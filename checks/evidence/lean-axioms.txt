@@ -188,6 +188,17 @@
 'TheoryOfInertia.concurrent_returns_not_early' depends on axioms: [propext, Quot.sound]
 'TheoryOfInertia.quiet_components_compose' depends on axioms: [propext]
 'TheoryOfInertia.guarded_prefix_continuation' does not depend on any axioms
+'TheoryOfInertia.square_bisection_encloses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.sqrt_two_convergents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.analytic_branch_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.constants_graph_complete' depends on axioms: [propext]
+'TheoryOfInertia.graph_physical_input_count' depends on axioms: [propext]
+'TheoryOfInertia.unit_and_geometric_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.atomic_ladder_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.planck_ladder_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.all_constants_have_executable_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.every_free_input_is_observable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.schwinger_first_partial_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.join_two_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.ring_read' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.ring_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -341,6 +352,23 @@
 'TheoryOfInertia.changed_law_intervention' depends on axioms: [propext]
 'TheoryOfInertia.causal_cone' does not depend on any axioms
 'TheoryOfInertia.relative_return_continues' does not depend on any axioms
+'TheoryOfInertia.echo_contact_origin_invariance' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.echo_candidates_equivariant' depends on axioms: [propext]
+'TheoryOfInertia.symmetric_release_has_no_unique_address' does not depend on any axioms
+'TheoryOfInertia.no_total_equivariant_contact_choice' does not depend on any axioms
+'TheoryOfInertia.history_breaks_address_tie' does not depend on any axioms
+'TheoryOfInertia.minimal_packet_replays_contact_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.light_standard_preserves_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.two_signed_light_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.conservative_shell_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.shell_cut_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.reciprocal_escape_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.mixed_port_depth_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.shell_operator_produces_impedance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.port_classes_give_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.reciprocal_tail_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.mixed_shell_impedance_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.shell_cannot_reach_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.counter_return_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.counter_return_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.elastic_rebinding_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -441,6 +469,10 @@
 'TheoryOfInertia.si_dimension_unimodular_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.si_dimension_unimodular_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.physical_quantities_collapse_to_period_powers' does not depend on any axioms
+'TheoryOfInertia.positive_reciprocal_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.certified_cf_on_whole_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.measured_centers_and_intervals_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.measured_interval_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.encounter_keeps_routing' depends on axioms: [propext, Quot.sound]
 'TheoryOfInertia.memory_step_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.memory_run_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -485,6 +517,14 @@
 'TheoryOfInertia.period_burden_causal' depends on axioms: [propext, Quot.sound]
 'TheoryOfInertia.transfer_ledger_balanced' depends on axioms: [propext, Quot.sound]
 'TheoryOfInertia.joined_transfer_ledgers_balanced' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.spin_exchange_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.symmetric_pair_spin_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.nucleon_charge_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.nucleon_tree_moment_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.nucleon_moment_witness_and_control' does not depend on any axioms
+'TheoryOfInertia.equal_third_debt_closes_first_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.cyclic_spin_phase_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.nested_return_all_depths' depends on axioms: [propext]
 'TheoryOfInertia.moved_continuation_future' depends on axioms: [propext]
 'TheoryOfInertia.moved_continuation_return' depends on axioms: [propext]
 'TheoryOfInertia.moved_resident_keeps_identity' depends on axioms: [propext]
@@ -536,6 +576,42 @@
 'TheoryOfInertia.car_fermion_and_path_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.hurwitz_3d_axis_three_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.counterexample_4d_u_and_even_subalg_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.pure_return_iff_finite_reach_and_injective' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.shift_has_no_pure_return' depends on axioms: [propext]
+'TheoryOfInertia.finite_tail_loses_origin' depends on axioms: [propext]
+'TheoryOfInertia.two_sheet_return_witness' does not depend on any axioms
+'TheoryOfInertia.infinite_shift_counterexample' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.finite_tail_reachable' depends on axioms: [propext]
+'TheoryOfInertia.phase_distance_origin' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.phase_distance_symm' depends on axioms: [propext]
+'TheoryOfInertia.phase_arc_in_range' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.phase_distance_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.phase_distance_triangle' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.directed_ring_forbids_first_swap' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.two_ring_allows_swap' does not depend on any axioms
+'TheoryOfInertia.stroboscopic_readings' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.spinor_periods_four_and_two' does not depend on any axioms
+'TheoryOfInertia.two_transverse_axis_classes' depends on axioms: [propext]
+'TheoryOfInertia.central_step_has_no_transverse_axis' does not depend on any axioms
+'TheoryOfInertia.finite_two_phase_image' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.arbitrarily_slow_joint_alias' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.memory_congruence_nested' does not depend on any axioms
+'TheoryOfInertia.endpoint_exchange_involution' does not depend on any axioms
+'TheoryOfInertia.opposed_loops_to_half_turns' does not depend on any axioms
+'TheoryOfInertia.two_sheet_exclusion' does not depend on any axioms
+'TheoryOfInertia.sheet_occupancy_saturation' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.both_sheets_fit_but_repeated_sheet_does_not' does not depend on any axioms
+'TheoryOfInertia.alternating_three_sheets_vanish' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.symmetric_same_sheet_copies' depends on axioms: [propext]
+'TheoryOfInertia.two_port_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.linear_magnitude_fails_balance' does not depend on any axioms
+'TheoryOfInertia.quadratic_two_port_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.balanced_weight_is_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.half_turn_support_uncertainty' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.support_bound_sharp' does not depend on any axioms
+'TheoryOfInertia.resolved_mode_sum_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.finite_aperture_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.no_uniform_mode_bound' depends on axioms: [propext, Quot.sound]
 'TheoryOfInertia.fraction_turn_four' does not depend on any axioms
 'TheoryOfInertia.fraction_turn_shift_inward' does not depend on any axioms
 'TheoryOfInertia.fraction_turn_shift_outward' does not depend on any axioms
@@ -550,6 +626,34 @@
 'TheoryOfInertia.radial_circulation_preserves_owners' depends on axioms: [propext]
 'TheoryOfInertia.spatial_retention_work' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.radial_absorption_changes_rest_incidence' does not depend on any axioms
+'TheoryOfInertia.light_cone_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.parallel_and_opposed_beams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.one_ray_cannot_supply_massive_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.echo_shell_capacity_and_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.quarter_telescopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.discrete_newton_potential_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.echo_optical_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.nonzero_optical_denominator' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.first_order_path_delay' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.neighboring_rays_delay_gradient' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.echo_radial_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.echo_orbit_coefficient_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.linear_clock_orbit_vs_schwarzschild' does not depend on any axioms
+'TheoryOfInertia.same_optics_different_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.weak_ray_delay_and_bending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.weak_ray_bending_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.finite_hinge_and_closed_aperture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.transmitting_path_has_positive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.echo_revival_iff' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.echo_first_positive_revival' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.echo_bezout_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.offset_echo_revival_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.spinor_relative_sheet_at_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.sheet_readout_at_reference_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.two_free_arms_agree_iff_same_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.packet_breakup_threshold' depends on axioms: [propext, Quot.sound]
+'TheoryOfInertia.packet_breakup_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoryOfInertia.unequal_release_offsets_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TheoryOfInertia.turnCount_pos' depends on axioms: [propext, Quot.sound]
 'TheoryOfInertia.leafTurnSum_pos' depends on axioms: [propext, Quot.sound]
 'TheoryOfInertia.remTicks_enterForm' depends on axioms: [propext, Quot.sound]

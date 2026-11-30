@@ -12,7 +12,7 @@
 1. **Нуль недоказанных допущений и пользовательских аксиом:** запрещены `sorry`, `admit`, `axiom`, `unsafe`.
 2. **Запрет `native_decide` (`Lean.ofReduceBool`):** все вычисления, индукции и алгебраические тождества проверяются доверенным ядром `Lean 4` (`decide`, `omega`, `grind`, индукция и эквациональные рассуждения).
 3. **`0% float`:** все формулировки и доказательства ведутся в точной целочисленной, диадической (`x / 2^s`) и булевой арифметике (`Nat`, `Int`, `Bool`, `BVec k`, `Fin N`) без типа `Float`.
-4. **Полный аудит аксиом ядра (`905` теорем в `34` модулях):** каждая публичная и вспомогательная теорема проверяется через `#print axioms` с `-DwarningAsError=true` в [formal/Audit.lean](formal/Audit.lean) (и `warningAsError = true` при `lake --wfail build` в `formal/lakefile.toml`); допускаются только стандартные основания ядра `Lean` (`propext`, `Classical.choice`, `Quot.sound`) либо пустой набор аксиом.
+4. **Полный аудит аксиом ядра (`1009` теорем в `42` модулях):** каждая публичная и вспомогательная теорема проверяется через `#print axioms` с `-DwarningAsError=true` в [formal/Audit.lean](formal/Audit.lean) (и `warningAsError = true` при `lake --wfail build` в `formal/lakefile.toml`); допускаются только стандартные основания ядра `Lean` (`propext`, `Classical.choice`, `Quot.sound`) либо пустой набор аксиом.
 
 Воспроизводимый прогон всей библиотеки, аудита аксиом и сквозной проверки репозитория:
 
@@ -28,7 +28,7 @@ python3 verify.py
 
 ---
 
-## 2. Четыре доказанных эшелона
+## 2. Эшелоны формального ядра
 
 ### Эшелон I — Базовая механика собственных возвратов, фазовых мостов и энергии (`23` модуля в `formal/TheoryOfInertia/`)
 
@@ -71,6 +71,10 @@ python3 verify.py
 | **[StarvationConfinement.lean](formal/TheoryOfInertia/StarvationConfinement.lean)** | `path_unit_mul_assoc`<br>`off_diagonal_path_nilpotent`<br>`matrix_car_and_collective_double_return`<br>`unified_dag_extinct_at_horizon`<br>`open_escape_confined_within_horizon`<br>`unified_dimer_exact_orbit`<br>`unified_dimer_eternal_survival`<br>`unified_dimer_dies_at_horizon_one` | **(1) Универсальная алгебра путей и матриц CAR ($\forall N \in \mathbb{N}$):** на `IntMat N` при $i \ne j$ доказаны $E_{ij}^2 = E_{ji}^2 = 0$, $E_{ij} E_{ji} + E_{ji} E_{ij} = E_{ii} + E_{jj}$ и $(E_{ij} - E_{ji})^2 = -(E_{ii} + E_{jj})$. **(2) Единый вычислимый закон подпитки `unifiedIter`:** с поглощающим нулём (`fuel = 0` не оживляется) и парной памятью `openDebt u v` **один и тот же** оператор шага даёт: (а) полное вымирание к $t \ge H_{\max}$ любого расписания переходов, строго увеличивающего ранг `rk : Fin N → Nat`, при начальном условии `initFuel w ≤ H_max`; (б) вечное взаимное выживание (`0 < fuel 0 ∧ 0 < fuel 1`, $\forall t \in \mathbb{N}$) спаренного димера $0 \leftrightarrow 1$ с чередующимися полушагами $0 \to 1$ и $1 \to 0$ при любом $H_{\max} \ge 2$; (в) точную гибель при всех $t \ge 1$ для $H_{\max} = 1$. **(3) Пространственный радиус:** для отдельной модели единичного уходящего пакета `openEscapeIter` на $\mathbb{N}$ доказана точная траектория $(\min(t, H_{\max}),\; H_{\max} - t)$ и радиус $\le H_{\max}$. *(Парная память `openDebt` распознаёт двухклеточные возвраты $u \leftrightarrow v$; циклы длины $k \ge 3$ требуют хранения маршрутов большей длины.)* |
 
 ---
+
+### Мосты от периодов к физическим измерениям
+
+Восемь модулей связывают прежние теоремы с исполнимыми опытами. `QuantumFromPeriods` и `RelativityFromEcho` доказывают критерии возврата, двухканального чтения, порога когерентности и коэффициенты конкретных оптических и орбитальных законов. `ConstantEnclosures`, `MeasuredRatios` и `ConstantsGraph` задают интервалы, проверяют цепные дроби и редуцируют 81 позицию. `EchoImpedance`, `EchoContactHistory` и `NucleonExchange` проверяют ограничения локальной маршрутизации, возвратный импеданс и трёхдольный магнитный узел. [Теоремы, свидетели и расхождения с измерениями](period-bridge-results.md)
 
 ## 3. Открытые цели следующего этапа (эксперимент `pm` и инварианты кода `prn-core v0.8+`)
 

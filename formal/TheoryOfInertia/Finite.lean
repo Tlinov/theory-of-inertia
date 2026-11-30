@@ -113,6 +113,6 @@ theorem quotient_continuation {m : FiniteSystem n a} (q : CertifiedQuotient m)
   representation_observation q.representation s word
 
 /- A structural certificate holds once for every future word. Neither a score,
-   a count of past matches, nor a bound on future word length admits a merge. -/
+   a count of past matches, nor a bound on future word length justifies a merge. -/
 
 end TheoryOfInertia

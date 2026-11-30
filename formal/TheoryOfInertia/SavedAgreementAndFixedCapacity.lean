@@ -893,7 +893,7 @@ theorem non_evicting_birth_share_bound_and_block {C_init P V K : Nat}
        `orgOwner'` satisfying `AdmissibleNonEvictingBirth pool (fun k => k == k₀) vComp orgOwner'`
        with `1 ≤ delegatedBerthsFromShare ... s₁ vComp` and `1 ≤ delegatedBerthsFromShare ... s₂ vComp`;
     2. **Joint participation lower bound (`2 ≤ countFin birthingCarrier`):** any `birthingCarrier`
-       admitting such a non-evicting multi-share birth under full saturation necessarily involves
+       supporting such a non-evicting multi-share birth under full saturation necessarily involves
        **at least two distinct carriers** (`2 ≤ countFin birthingCarrier`). -/
 theorem saturated_birth_requires_joint_carrier_participation {C_init P V K : Nat}
     (pool : FourAttrBerthPool C_init P V K)

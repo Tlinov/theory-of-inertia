@@ -7,7 +7,7 @@ namespace TheoryOfInertia
 # CyclicPhaseAndRingPacket: Double Return from Cyclic Order, Ring Uniqueness, and Minimal 3D Packets
 
 Pure finite Boolean and integer formalization (zero unproved holes, standard Lean 4 kernel
-foundations, zero Float, zero trigonometric or continuum dependencies):
+foundations, integer arithmetic, zero trigonometric or continuum dependencies):
 
 1. **Double Return Derived from Cyclic Order on `V_4` (`X^2 = -1` NOT Postulated):**
    - For any normalized 2-cocycle `ω` on `V_4 = {0, A, B, C}` (`C = A ⊕ B`) with pairwise
@@ -2200,7 +2200,7 @@ theorem bvecCount11_symm : ∀ {N : Nat} (x y : BVec N),
     simp only [bvecCount11, bvecCount11_symm xs ys]
     cases x <;> cases y <;> rfl
 
-/-- Integer Gram determinant squeeze theorem (`∀ N ∈ ℕ`, zero `Float`, zero tolerances):
+/-- Integer Gram determinant squeeze theorem (`∀ N ∈ ℕ`, exact coefficients):
     for any four bit-tapes `v0, v1, v2, v3 : BVec N` whose 3D base `(v0, v1, v2)` has positive
     `3 × 3` Gram determinant `0 < d3`:
     1. `(d3 : Int) * det G_4` equals the non-negative sum of squared integer residuals

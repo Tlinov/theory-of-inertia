@@ -7,7 +7,7 @@ namespace TheoryOfInertia
 # ReturnSpaceAndSignedZero: Signed Zero (`+0 / -0`), `2^D` Bit-Tape Ceiling, Two-Packet Funnel, and Echo Space
 
 Pure finite Boolean and integer formalization (zero unproved holes, standard Lean 4 kernel
-foundations, zero Float, zero Mathlib, zero trigonometric or continuum dependencies):
+foundations, integer arithmetic, zero Mathlib, zero trigonometric or continuum dependencies):
 
 1. **Signed Zero of Closure (`+0` vs `-0`) Separating Squares from Trees and Triangles:**
    - In `Q_8` (and its 8-element image in `S_16`), there are **exactly two** elements with zero

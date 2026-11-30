@@ -32,6 +32,8 @@ def source_manifest() -> dict[str, str]:
         FORMAL / "MutualReturnMain.lean", FORMAL / "ReturnGeometryMain.lean", FORMAL / "Audit.lean",
         FORMAL / "lean-toolchain", FORMAL / "lakefile.toml", FORMAL / "lake-manifest.json",
         ROOT / "verify.py", ROOT / "verify_phase_dimension.py",
+        ROOT / "physics/derive_fundamental_ratios.py", ROOT / "physics/echo_impedance.py",
+        ROOT / "physics/echo_contacts.py", ROOT / "physics/nucleon_holds.py",
         ROOT / "checks/models/relational-exchange.maude",
     ]
     sources += list((ROOT / "tests").glob("*.py"))
@@ -57,8 +59,8 @@ def require_same_manifest(before: dict[str, str], after: dict[str, str]) -> None
         raise RuntimeError(f"Sources changed during verification: {changed}")
 
 
-def invoke(argv: list[str], *, cwd: Path = FORMAL, expected: int = 0):
-    result = subprocess.run(argv, cwd=cwd, capture_output=True, text=True, timeout=180)
+def invoke(argv: list[str], *, cwd: Path = FORMAL, expected: int = 0, stdin: str | None = None):
+    result = subprocess.run(argv, cwd=cwd, input=stdin, capture_output=True, text=True, timeout=180)
     if result.returncode != expected:
         raise RuntimeError(f"{argv!r}: exit {result.returncode}\n{result.stdout}\n{result.stderr}")
     return result
@@ -70,7 +72,7 @@ def theorem_names() -> list[str]:
         text = source.read_text()
         # This also prevents admitting an unproved result that is not reached
         # from one of the public theorems in the audit below.
-        forbidden = re.search(r"\b(sorry|admit|axiom|native_decide|unsafe)\b", text)
+        forbidden = re.search(r"sorry|admit|axiom|native_decide|unsafe|Float", text)
         if forbidden:
             raise RuntimeError(f"Forbidden proof shortcut in {source.name}: {forbidden.group()}")
         namespace = "TheoryOfInertia.Examples" if source.stem == "Examples" else "TheoryOfInertia"
@@ -178,6 +180,44 @@ def check_maude(report):
     print("PASS: diagnostic changes leave the causal state unchanged", flush=True)
 
 
+def check_fundamental_ratios(report):
+    from fractions import Fraction
+    from physics.derive_fundamental_ratios import REFERENCES
+
+    measured = invoke(["lake", "env", "lean", "--stdin"], stdin="""
+import TheoryOfInertia.EchoImpedance
+import TheoryOfInertia.NucleonExchange
+import Lean.Data.Json
+open TheoryOfInertia
+#eval IO.println (Lean.toJson (measuredRatios.map fun v => Lean.Json.arr #[
+  Lean.toJson v.label, Lean.toJson v.numerator, Lean.toJson v.denominator,
+  Lean.toJson v.uncertainty, Lean.toJson v.centralPrefix, Lean.toJson v.intervalPrefix])).compress
+#eval IO.println (Lean.Json.arr #[Lean.toJson (toString (mixedPortZ 0 16)),
+  Lean.toJson (toString ((threeSlotMoment 2 (-1) 1 (-2) : Rat) / threeSlotNorm 1 (-2) / 3)),
+  Lean.toJson (toString ((threeSlotMoment (-1) 2 1 (-2) : Rat) / threeSlotNorm 1 (-2) / 3)),
+  Lean.toJson (cyclicSpinCurrent (1,1,-2) (-2,1,1)),
+  Lean.toJson (cyclicSpinCurrent (1,1,-2) (1,-2,1))]).compress
+""")
+    readings, mechanical = map(json.loads, measured.stdout.splitlines())
+    test = json.loads(invoke([sys.executable, "physics/derive_fundamental_ratios.py", "--json"], cwd=ROOT).stdout)
+    if {r[0] for r in readings} != set(REFERENCES):
+        raise RuntimeError("Lean and the comparator cover different measurements")
+    for label, n, d, u, central, stable in readings:
+        digits = test["reference_digits"][label]
+        if ((n, d, u) != REFERENCES[label] or digits["central"][:len(central)] != central
+                or digits["stable"] != stable):
+            raise RuntimeError(f"Exact reference or continued fraction differs: {label}")
+    shell, p, n, forward, reverse = mechanical
+    baryon = test["nucleon_exchange"]
+    if (Fraction(shell) != Fraction(test["shell_exchange"]["finite"])
+            or Fraction(p) != Fraction(baryon["p"]["tree_moment"])
+            or Fraction(n) != Fraction(baryon["n"]["tree_moment"])
+            or any(baryon[k]["cyclic_spin_currents"] != [forward, reverse] for k in ("p","n"))):
+        raise RuntimeError("The Lean and Python shell or three-contact readouts differ")
+    report["fundamental_ratios"] = test
+    print("PASS: exact return, contact and nucleon experiments; all CODATA intervals agree with Lean", flush=True)
+
+
 def main():
     EVIDENCE.mkdir(exist_ok=True)
     report = {"status": "running"}
@@ -189,6 +229,7 @@ def main():
         invoke([sys.executable, "verify_phase_dimension.py"], cwd=ROOT)
         report["phase_dimension_suites"] = "passed"
         check_proofs(report)
+        check_fundamental_ratios(report)
         check_native(report)
         check_maude(report)
         after = source_manifest()
