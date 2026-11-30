@@ -30,3 +30,4 @@ import PeriodicInertia.CyclicPhaseAndRingPacket
 import PeriodicInertia.RelationalSpaceAndSignedZero
 import PeriodicInertia.RelayGenesisAndCausalTime
 import PeriodicInertia.CollectiveTransitionAndHistoryMonoid
+import PeriodicInertia.SavedAgreementAndFixedCapacity

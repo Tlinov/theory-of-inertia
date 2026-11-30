@@ -1647,6 +1647,265 @@ def verify_collective_transition_and_history_monoid() -> None:
     print("[OK] 11. Collective transitions (Modes 1/2/4/5, Escrow/epoch, P_cap), <P,Q,S,J> monoid & memory break-even verified.")
 
 
+def verify_saved_agreement_and_fixed_capacity() -> None:
+    import itertools
+
+    def rotate_list(r: int, xs: list[int]) -> list[int]:
+        if not xs:
+            return []
+        m = r % len(xs)
+        return xs[m:] + xs[:m]
+
+    def cycle_shift(cyc: list[int], b: int) -> int:
+        if len(cyc) >= 2 and b in cyc:
+            idx = cyc.index(b)
+            return cyc[(idx + 1) % len(cyc)]
+        return b
+
+    # 12a. Individual participant epochs vs uniform epoch on collective rings:
+    hetero_nodes = {
+        0: {"loc": 0, "phase": "CommittedEscrow", "mc": True, "epoch": 3, "target": 1, "succ": (1, 0), "pred": (2, 11)},
+        1: {"loc": 1, "phase": "CommittedEscrow", "mc": True, "epoch": 0, "target": 2, "succ": (2, 11), "pred": (0, 3)},
+        2: {"loc": 2, "phase": "CommittedEscrow", "mc": True, "epoch": 11, "target": 0, "succ": (0, 3), "pred": (1, 0)},
+        3: {"loc": 2, "phase": "Idle", "mc": False, "epoch": 42, "target": None, "succ": None, "pred": None},
+    }
+
+    def indiv_confirmed(st: dict[int, dict[str, object]], ring: list[int]) -> bool:
+        if len(ring) < 2 or len(set(ring)) != len(ring):
+            return False
+        for idx, cur_b in enumerate(ring):
+            nxt_b = ring[(idx + 1) % len(ring)]
+            nc, nn = st[cur_b], st[nxt_b]
+            if not (
+                nc["phase"] == "CommittedEscrow"
+                and nc["mc"] is True
+                and nc["succ"] == (nxt_b, nn["epoch"])
+                and nn["pred"] == (cur_b, nc["epoch"])
+                and nc["target"] == nn["loc"]
+                and nc["loc"] != nn["loc"]
+            ):
+                return False
+        return True
+
+    def uniform_confirmed(st: dict[int, dict[str, object]], ring: list[int]) -> bool:
+        if not indiv_confirmed(st, ring):
+            return False
+        ep0 = st[ring[0]]["epoch"]
+        return all(st[b]["epoch"] == ep0 for b in ring)
+
+    def apply_indiv_shift(st: dict[int, dict[str, object]], ring: list[int]) -> dict[int, dict[str, object]]:
+        if not indiv_confirmed(st, ring):
+            return {b: dict(v) for b, v in st.items()}
+        out: dict[int, dict[str, object]] = {}
+        for b, v in st.items():
+            if b in ring:
+                nb = cycle_shift(ring, b)
+                out[b] = {
+                    "loc": st[nb]["loc"],
+                    "phase": "Idle",
+                    "mc": False,
+                    "epoch": int(v["epoch"]) + 1,
+                    "target": None,
+                    "succ": None,
+                    "pred": None,
+                }
+            else:
+                out[b] = dict(v)
+        return out
+
+    ring3 = [0, 1, 2]
+    require(indiv_confirmed(hetero_nodes, ring3) is True)
+    require(uniform_confirmed(hetero_nodes, ring3) is False)
+    after_hetero = apply_indiv_shift(hetero_nodes, ring3)
+    require([after_hetero[b]["epoch"] for b in range(4)] == [4, 1, 12, 42])
+    require([after_hetero[b]["loc"] for b in range(4)] == [1, 2, 0, 2])
+    for r in range(6):
+        rot = rotate_list(r, ring3)
+        require(indiv_confirmed(hetero_nodes, rot) is True)
+        require(apply_indiv_shift(hetero_nodes, rot) == after_hetero)
+        require(indiv_confirmed(after_hetero, rot) is False)
+    for v in range(3):
+        require(sum(1 for b in hetero_nodes if hetero_nodes[b]["loc"] == v) ==
+                sum(1 for b in after_hetero if after_hetero[b]["loc"] == v))
+
+    # 12b. Four-attribute unique physical berth pool (u, primaryHome, orgOwner, resident):
+    c_init = 5
+    primary_home = [0, 0, 1, 1, 2]  # P = 3 (A, B, C)
+    org_init = [0, 0, 1, 1, 2]      # V = 5 (0..2 primary, 3=<A,B>, 4=<<A,B>,C>)
+    resident_full = [0, 1, 2, 3, 4] # K = 5 saturated
+
+    def phys_cap(org: list[int], v_count: int) -> list[int]:
+        return [sum(1 for x in org if x == v) for v in range(v_count)]
+
+    require(sum(phys_cap(org_init, 5)) == c_init)
+    # Birth v=3 from berths {1, 2}, then nested v=4 from berths {1, 4}:
+    org_b1 = [3 if u in (1, 2) else org_init[u] for u in range(c_init)]
+    org_b2 = [4 if u in (1, 4) else org_b1[u] for u in range(c_init)]
+    require(sum(phys_cap(org_b1, 5)) == c_init and sum(phys_cap(org_b2, 5)) == c_init)
+    require(phys_cap(org_b1, 5)[3] == 2)
+    # Dissolve single composite v=3 from org_b1:
+    org_diss1 = [org_init[u] if org_b1[u] == 3 else org_b1[u] for u in range(c_init)]
+    require(org_diss1 == org_init)
+    # Cascade dissolve {3, 4} from org_b2:
+    org_casc = [org_init[u] if org_b2[u] in (3, 4) else org_b2[u] for u in range(c_init)]
+    require(org_casc == org_init)
+    # Intrinsic stack-backed push/pop reversibility (distinguishing (A,B) vs (B,A) merges without external priorOwner):
+    for init_ab in ([0, 1], [1, 0]):
+        st_org = list(init_ab)
+        st_stack: list[list[int]] = [[], []]
+        # Push merge of both berths into composite 2:
+        for u in range(2):
+            st_stack[u].insert(0, st_org[u])
+            st_org[u] = 2
+        require(st_org == [2, 2])
+        # Pop dissolve composite 2 from state alone:
+        for u in range(2):
+            if st_org[u] == 2:
+                st_org[u] = st_stack[u].pop(0)
+        require(st_org == init_ab and st_stack == [[], []])
+    # Primary visibility unchanged across all nested births:
+    require([sum(1 for x in primary_home if x == p) for p in range(3)] == [2, 2, 1])
+
+    # Unilateral birth impossibility under full saturation (requires >= 2 participating carriers):
+    for k0 in range(c_init):
+        # Try all org' in {0,1,2,3}^5 trying to delegate >=1 from share 0 and >=1 from share 1 to vComp=3
+        for org_prime in itertools.product(range(4), repeat=c_init):
+            non_evicting = all(
+                org_prime[u] == org_init[u]
+                for u in range(c_init)
+                if resident_full[u] != k0
+            )
+            del_s0 = sum(1 for u in range(c_init) if org_init[u] == 0 and org_prime[u] == 3)
+            del_s1 = sum(1 for u in range(c_init) if org_init[u] == 1 and org_prime[u] == 3)
+            require(not (non_evicting and del_s0 >= 1 and del_s1 >= 1))
+
+    # Zero single-carrier movement on fully occupied fixed-capacity pool even with composite v=3:
+    vessel_loc0 = tuple(org_b1[u] for u in range(4))
+    cap_b1 = phys_cap([org_b1[u] for u in range(4)], 4)
+    for vloc1 in itertools.product(range(4), repeat=4):
+        moved = sum(1 for i in range(4) if vloc1[i] != vessel_loc0[i])
+        fits = all(sum(1 for x in vloc1 if x == v) <= cap_b1[v] for v in range(4))
+        if fits and moved <= 1:
+            require(vloc1 == vessel_loc0)
+
+    # 12c. Saved agreement continuation, primary contact vs essential perturbation, causal locality:
+    # 6 physical berths split into two disjoint saved contours [0, 1, 2] and [3, 4], plus idle [5]
+    def make_saved_world() -> list[dict[str, object]]:
+        w = []
+        for u in range(6):
+            if u in (0, 1, 2):
+                nxt = (u + 1) % 3
+                own = 3
+                ph = 7
+                rdy = True
+            elif u in (3, 4):
+                nxt = 4 if u == 3 else 3
+                own = 4
+                ph = 2
+                rdy = True
+            else:
+                nxt = None
+                own = 2
+                ph = 0
+                rdy = False
+            w.append({
+                "prim": u % 3,
+                "owner": own,
+                "exp_owner": own,
+                "res": u,
+                "exp_res": u,
+                "target": nxt,
+                "ready": rdy,
+                "phase": ph,
+                "note": 0,
+            })
+        return w
+
+    def intact(w: list[dict[str, object]], c: list[int]) -> bool:
+        if len(c) < 2 or len(set(c)) != len(c):
+            return False
+        ph0 = w[c[0]]["phase"]
+        for i, cur_u in enumerate(c):
+            nxt_u = c[(i + 1) % len(c)]
+            bc, bn = w[cur_u], w[nxt_u]
+            if not (
+                bc["res"] is not None
+                and bc["exp_res"] == bc["res"]
+                and bc["exp_owner"] == bc["owner"]
+                and bc["ready"] is True
+                and bc["phase"] == ph0
+                and bn["phase"] == ph0
+                and bc["target"] == nxt_u
+                and cur_u != nxt_u
+            ):
+                return False
+        return True
+
+    def step_contour(w: list[dict[str, object]], c: list[int]) -> list[dict[str, object]]:
+        if not intact(w, c):
+            return [dict(b) for b in w]
+        rev = list(reversed(c))
+        out = [dict(b) for b in w]
+        for u in c:
+            pred_u = cycle_shift(rev, u)
+            out[u]["res"] = w[pred_u]["res"]
+            out[u]["exp_res"] = w[pred_u]["exp_res"]
+            out[u]["phase"] = int(w[u]["phase"]) + 1
+        return out
+
+    w0_s = make_saved_world()
+    c_a, c_b = [0, 1, 2], [3, 4]
+    require(intact(w0_s, c_a) and intact(w0_s, c_b))
+    # Advance c_a 3 steps -> exact periodic return of residents while preserving intact at every step:
+    cur_w = [dict(b) for b in w0_s]
+    for step_idx in range(1, 7):
+        cur_w = step_contour(cur_w, c_a)
+        require(intact(cur_w, c_a) and intact(cur_w, c_b))
+        require(sorted(b["res"] for b in cur_w) == list(range(6)))
+        if step_idx % 3 == 0:
+            require([b["res"] for b in cur_w] == [b["res"] for b in w0_s])
+
+    # Non-essential primary contact on prim == 1 updates note while keeping both contours intact:
+    w_note = [dict(b) for b in w0_s]
+    for b in w_note:
+        if b["prim"] == 1:
+            b["note"] = 99
+    require(w_note[1]["note"] == 99 and w_note[4]["note"] == 99)
+    require(intact(w_note, c_a) and intact(w_note, c_b))
+
+    # Single-berth essential perturbation on u=1 (including BOTH res=None AND carrier swap res=5!) breaks ONLY c_a:
+    for field, bad_val in (("target", 0), ("ready", False), ("owner", 0), ("res", None), ("res", 5), ("phase", 8)):
+        w_bad = [dict(b) for b in w0_s]
+        w_bad[1][field] = bad_val
+        require(not intact(w_bad, c_a) and step_contour(w_bad, c_a) == w_bad)
+        require(intact(w_bad, c_b))
+        broken = sum(1 for c in (c_a, c_b) if not intact(w_bad, c))
+        require(broken == 1)
+
+    # 12d. Non-tautological positive-budget efficiency effLt(N1, W1, N2, W2) vs E(N2) = N2 * (w0 - w1) - C:
+    def eff_lt(n1: int, w1_tot: int, n2: int, w2_tot: int) -> bool:
+        return w1_tot > 0 and w2_tot > 0 and n1 * w2_tot < n2 * w1_tot
+
+    require(not eff_lt(1, 1, 1, 0) and not eff_lt(1, 0, 1, 1))
+    for w0 in range(1, 9):
+        for w1 in range(0, 9):
+            for c_cost in range(0, 18):
+                for n1 in range(1, 5):
+                    for n2 in range(0, 16):
+                        w1_tot = n1 * w0
+                        w2_tot = c_cost + n2 * w1
+                        lhs = eff_lt(n1, w1_tot, n2, w2_tot)
+                        e2 = n2 * (w0 - w1) - c_cost
+                        require(lhs == (w2_tot > 0 and e2 > 0))
+                        if w0 <= w1:
+                            require(e2 <= 0 and not lhs)
+                        elif c_cost > 0 or w1 > 0:
+                            n_star = c_cost // (w0 - w1) + 1
+                            require(lhs == (n2 >= n_star))
+
+    print("[OK] 12. GENESIS III.5 individual epochs, 4-attr C_init pool, saved-agreement locality & conditional eta verified.")
+
+
 def main() -> None:
     verify_spinor_teleport()
     verify_three_state_spins()
@@ -1659,7 +1918,8 @@ def main() -> None:
     verify_relational_space_and_signed_zero()
     verify_relay_genesis_and_causal_time()
     verify_collective_transition_and_history_monoid()
-    print("\nALL 11 EXACT VERIFICATION SUITES PASSED.")
+    verify_saved_agreement_and_fixed_capacity()
+    print("\nALL 12 EXACT VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":

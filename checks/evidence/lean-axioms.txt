@@ -773,6 +773,56 @@
 'PeriodicInertia.relational_velocity_change' depends on axioms: [propext, Quot.sound]
 'PeriodicInertia.reciprocal_return_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PeriodicInertia.no_fixed_work_per_new_open_return' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.escrowEdgeOk_implies_indivEscrowEdgeOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.uniform_escrow_implies_indiv_escrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.heterogeneous_epochs_confirmed_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.isIndivConfirmedEscrowCycleBool_rotateOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.isIndivConfirmedEscrowCycleBool_rotateList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.applyIndivConfirmedCollectiveShift_of_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.indiv_confirmed_shift_rotation_safety_and_replay_immunity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.fourAttrBerthPool_ext' does not depend on any axioms
+'PeriodicInertia.applyNestedTransfers_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.four_attr_budget_conservation_and_dissolution_reversibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.stackBerthPool_ext' does not depend on any axioms
+'PeriodicInertia.stack_birth_pop_intrinsic_reversibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.countFin_le_of_imp' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.non_evicting_birth_share_bound_and_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.saturated_birth_requires_joint_carrier_participation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.fixed_capacity_saturated_zero_single_move_with_composites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.savedAgreementWorld_ext' does not depend on any axioms
+'PeriodicInertia.mem_cycleShift_reverse_of_mem' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.cycleShift_iter_getElem' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.cycleShift_period_return' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.stepSavedContour_preserves_intact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.advance_stepSavedContour_resident_and_intact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.saved_contour_step_correctness_safety_and_periodicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.stepSavedContour_blocked_of_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.saved_agreement_essential_vs_nonessential_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.essentialRelationsIntactBool_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.brokenContourCount_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.brokenContourCount_le_touched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.saved_agreement_causal_locality_of_recoordination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.effLt_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.conditional_efficiency_criterion_and_break_even_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.conditional_efficiency_distinct_commitments' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PeriodicInertia.two_role_nontrivial_exchange' depends on axioms: [propext, Quot.sound]
 'PeriodicInertia.relay_composition' depends on axioms: [propext]
 'PeriodicInertia.nested_return_same_rule' depends on axioms: [propext]
