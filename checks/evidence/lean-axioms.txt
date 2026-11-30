@@ -47,6 +47,131 @@
 'PeriodicInertia.conjIterTwoU_three_linear_obs_dependent_all_t' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'PeriodicInertia.getElem_congr_idx' does not depend on any axioms
+'PeriodicInertia.advance_succ' does not depend on any axioms
+'PeriodicInertia.ite_true_eq' does not depend on any axioms
+'PeriodicInertia.ite_false_eq' does not depend on any axioms
+'PeriodicInertia.mod_add_one_mod' depends on axioms: [propext]
+'PeriodicInertia.getElem1_of_eq_cons2' does not depend on any axioms
+'PeriodicInertia.filter_finRange_succ' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.countFin_eq_filter_finRange' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.countFin_ext' depends on axioms: [propext]
+'PeriodicInertia.countFin_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.countFin_pos_of_true' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.countFin_ge_two_of_two' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.bool_disjoint_or_count' does not depend on any axioms
+'PeriodicInertia.bool_and_not_right_disj' does not depend on any axioms
+'PeriodicInertia.bool_and_not_left_disj' does not depend on any axioms
+'PeriodicInertia.countFin_disjoint_or' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.countAt_eq_stay_add_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.countAt_next_eq_stay_add_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.countAt_flow_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.sumNatFin_add' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.sumNatFin_eq_zero_of_all_zero' depends on axioms: [propext]
+'PeriodicInertia.sumNatFin_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.sumNatFin_countAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.sumNatFin_le_of_le' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.sumNatFin_eq_pointwise_of_le' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.saturated_le_cap_forces_eq_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.saturated_single_carrier_zero_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.ringSuccVal_eq_mod' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.countFin_le_one_of_unique' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.latchCycleTrajectory_unchanged_except' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.single_latch_unlocks_saturated_cycle_single_steps' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.list_mem_split' depends on axioms: [propext]
+'PeriodicInertia.exists_index_of_mem' depends on axioms: [propext]
+'PeriodicInertia.nodup_getElem_inj' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.nodup_append_singleton' depends on axioms: [propext]
+'PeriodicInertia.nodup_reverse_of_nodup' depends on axioms: [propext]
+'PeriodicInertia.listPredCount_append' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.nodup_remove_middle' depends on axioms: [propext]
+'PeriodicInertia.nodup_subset_length_le' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.nodup_map_of_injective' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.finRange_nodup_and_mem' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.nodup_fin_length_le' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.orbitPrefix_length' depends on axioms: [propext]
+'PeriodicInertia.getElem_append_singleton_left' does not depend on any axioms
+'PeriodicInertia.getElem_append_singleton_last' does not depend on any axioms
+'PeriodicInertia.not_nodup_exists_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.get_orbitPrefix' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.injective_fin_minimal_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.sumNatFin_const_one' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.unit_countAt_injective_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.saturated_transition_zero_flow_balance_and_unit_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.lockedSucc_injective_of_mutual' does not depend on any axioms
+'PeriodicInertia.rotateOne_length' depends on axioms: [propext]
+'PeriodicInertia.rotateList_length' depends on axioms: [propext]
+'PeriodicInertia.mem_rotateOne_iff' depends on axioms: [propext]
+'PeriodicInertia.mem_rotateList_iff' depends on axioms: [propext]
+'PeriodicInertia.rotateOne_nodup' depends on axioms: [propext]
+'PeriodicInertia.rotateList_nodup' depends on axioms: [propext]
+'PeriodicInertia.getElem_rotateOne' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.getElem_rotateList' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.nextInCycle_not_mem' depends on axioms: [propext]
+'PeriodicInertia.nextInCycle_cons_eq' does not depend on any axioms
+'PeriodicInertia.nextInCycle_cons_ne' does not depend on any axioms
+'PeriodicInertia.nextInCycle_append_rot' depends on axioms: [propext]
+'PeriodicInertia.cycleShift_rotateOne_eq' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.cycleShift_rotateList_eq' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.cycleShift_getElem' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.cycleShift_not_mem' depends on axioms: [propext]
+'PeriodicInertia.cycleShift_reverse_cancel' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.lockedCycle_iter_getElem' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.mutual_lock_cycle_disjointness_and_leaderless_shift' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.four_ring_neighbor_check_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.listPredCount_eq_of_nodup_same_mem' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.listPredCount_map' does not depend on any axioms
+'PeriodicInertia.countFin_eq_listPredCount_finRange' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.countFin_bijection_invariant' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.isConfirmedEscrowCycleBool_rotateOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.isConfirmedEscrowCycleBool_rotateList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.applyConfirmedCollectiveShift_of_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.escrow_irrevocability_and_confirmed_collective_shift_safety' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.probeRingState_ext' does not depend on any axioms
+'PeriodicInertia.shiftBackVal_lt' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.shiftBackVal_inj' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.ringPredVal_spec' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.shiftBackVal_pred' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.shiftBackVal_last_eq_succ' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.forwardedPrefix_length' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.splitFirstPending_forwardedPrefix_append' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.mem_forwardedPrefix_iff' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.finRange_take_append_step' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.oneProbeRound_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.oneProbeRound_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.oneProbeRound_final_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.oneProbeRound_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.advance_oneProbeRound_eq_expected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.probe_buffer_pcap_one_deadlock_vs_pcap_k_full_traversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.causal_then_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.causal_then_empty_left' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.causal_then_empty_right' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.listCausalSummary_eq_foldl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.listCausalSummary_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.treeCausalSummary_eq_listCausalSummary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.orientedPairHead_eq_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.listCausalSummary_J_eq_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.causal_then_J_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.listCausalSummary_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.palindrome_history_J_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.causal_history_monoid_and_reversal_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.pole_summary_PQ' depends on axioms: [propext]
+'PeriodicInertia.pole_list_J_eq_forward_sub_reverse' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.causal_history_calibration_contrasts_and_boundary' does not depend on any axioms
+'PeriodicInertia.replicate_bilateralComposite_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.unbound_primary_steps_vs_born_bilateral_composite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.netCausalSavings_strict_mono_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.memory_payoff_strict_monotone_and_exact_break_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'PeriodicInertia.two_child_work_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PeriodicInertia.relative_return_work_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PeriodicInertia.shared_return_rate_has_no_relative_work' depends on axioms: [propext]

@@ -1387,6 +1387,266 @@ def verify_relay_genesis_and_causal_time() -> None:
     print("[OK] 10. Relay trees (2d refs, d-step fastTowerStand), ownership DAG/GC, rational (p+q,p-q,4pq) & Lagrange, mixed-sheet CRT verified.")
 
 
+def verify_collective_transition_and_history_monoid() -> None:
+    import itertools
+
+    # 11a. Saturated single-carrier zero-move boundary, Mode 2 1-latch unlock, flow balance & Mode 4 cycles:
+    cap = (2, 1)
+    loc0 = (0, 0, 1)  # saturated: count(0)=2, count(1)=1
+    for loc1 in itertools.product(range(2), repeat=3):
+        counts1 = tuple(sum(1 for x in loc1 if x == v) for v in range(2))
+        moved = sum(1 for i in range(3) if loc1[i] != loc0[i])
+        in_c = tuple(sum(1 for i in range(3) if loc0[i] != v and loc1[i] == v) for v in range(2))
+        out_c = tuple(sum(1 for i in range(3) if loc0[i] == v and loc1[i] != v) for v in range(2))
+        if all(counts1[v] <= cap[v] for v in range(2)) and moved <= 1:
+            require(loc1 == loc0)
+        require((counts1 == cap) == all(counts1[v] <= cap[v] for v in range(2)))
+        require((counts1 == cap) == (in_c == out_c))
+
+    # Unit capacities cap = (1, 1, 1, 1): every saturated loc1 != loc0 decomposes into simple cycles k >= 2
+    loc_unit = (0, 1, 2, 3)
+    for loc1 in itertools.product(range(4), repeat=4):
+        counts1 = tuple(sum(1 for x in loc1 if x == v) for v in range(4))
+        if counts1 == (1, 1, 1, 1) and loc1 != loc_unit:
+            require(len(set(loc1)) == 4)
+            for i in range(4):
+                if loc1[i] != i:
+                    orb = [i]
+                    cur = loc1[i]
+                    while cur != i:
+                        require(cur not in orb)
+                        orb.append(cur)
+                        cur = loc1[cur]
+                    require(2 <= len(orb) <= 4)
+
+    # Mode 2 single transient latch unlocks every saturated k-ring in k + 1 single-carrier steps:
+    for k in range(2, 8):
+        cur = [("berth", i) for i in range(k)]
+        for s in range(k + 1):
+            nxt = list(cur)
+            if s == 0:
+                nxt[k - 1] = ("latch",)
+            elif s < k:
+                mover = k - 1 - s
+                nxt[mover] = ("berth", mover + 1)
+            else:
+                nxt[k - 1] = ("berth", 0)
+            require(sum(1 for i in range(k) if nxt[i] != cur[i]) == 1)
+            for v in range(k):
+                require(sum(1 for x in nxt if x == ("berth", v)) <= 1)
+            require(sum(1 for x in nxt if x == ("latch",)) <= 1)
+            cur = nxt
+        require(cur == [("berth", (i + 1) % k) for i in range(k)])
+
+    # MutualLock cycle disjointness and rotation-invariant leaderless cycleShift:
+    def rotate_list(r: int, xs: list[int]) -> list[int]:
+        if not xs:
+            return []
+        m = r % len(xs)
+        return xs[m:] + xs[:m]
+
+    def cycle_shift(cyc: list[int], b: int) -> int:
+        if len(cyc) >= 2 and b in cyc:
+            idx = cyc.index(b)
+            return cyc[(idx + 1) % len(cyc)]
+        return b
+
+    c1, c2 = [0, 2, 4], [1, 3]
+    require(set(c1).isdisjoint(set(c2)))
+    for r in range(10):
+        c1_rot = rotate_list(r, c1)
+        require([cycle_shift(c1_rot, b) for b in range(6)] == [cycle_shift(c1, b) for b in range(6)])
+
+    # 11b. 4-ring neighbor-check counterexample, CommittedEscrow + epoch +1 safety, P_cap=1 vs P_cap>=k:
+    # 4-ring A(0)->B(1)->C(2)->D(3)->A(0): D, A, B ready, C unready (stays at 2)
+    partial_shift = (1, 2, 2, 0)
+    partial_counts = tuple(sum(1 for x in partial_shift if x == v) for v in range(4))
+    require(partial_counts[2] == 2 and partial_counts[3] == 0)
+
+    # Confirmed collective shift primitive: berth conservation, rotation invariance, +1 epoch & replay immunity
+    for k in range(2, 7):
+        nodes = {
+            b: {"loc": b, "phase": "CommittedEscrow", "mc": True, "epoch": 5, "succ": (b + 1) % k, "pred": (b - 1) % k}
+            for b in range(k)
+        }
+        nodes[k] = {"loc": k, "phase": "Idle", "mc": False, "epoch": 9, "succ": None, "pred": None}
+        cyc = list(range(k))
+
+        def confirmed(st: dict[int, dict[str, object]], ring: list[int]) -> bool:
+            if len(ring) < 2 or len(set(ring)) != len(ring):
+                return False
+            ep0 = st[ring[0]]["epoch"]
+            for idx, cur_b in enumerate(ring):
+                nxt_b = ring[(idx + 1) % len(ring)]
+                nc, nn = st[cur_b], st[nxt_b]
+                if not (
+                    nc["phase"] == "CommittedEscrow"
+                    and nc["mc"] is True
+                    and nc["succ"] == nxt_b
+                    and nn["pred"] == cur_b
+                    and nc["epoch"] == ep0
+                    and nn["epoch"] == ep0
+                    and nc["loc"] != nn["loc"]
+                ):
+                    return False
+            return True
+
+        def apply_shift(st: dict[int, dict[str, object]], ring: list[int]) -> dict[int, dict[str, object]]:
+            if not confirmed(st, ring):
+                return {b: dict(v) for b, v in st.items()}
+            out: dict[int, dict[str, object]] = {}
+            for b, v in st.items():
+                if b in ring:
+                    nb = cycle_shift(ring, b)
+                    out[b] = {
+                        "loc": st[nb]["loc"],
+                        "phase": "Idle",
+                        "mc": False,
+                        "epoch": int(v["epoch"]) + 1,
+                        "succ": None,
+                        "pred": None,
+                    }
+                else:
+                    out[b] = dict(v)
+            return out
+
+        st_after = apply_shift(nodes, cyc)
+        for r in range(k + 2):
+            require(confirmed(nodes, rotate_list(r, cyc)) is True)
+            require(apply_shift(nodes, rotate_list(r, cyc)) == st_after)
+            require(confirmed(st_after, rotate_list(r, cyc)) is False)
+            require(apply_shift(st_after, rotate_list(r, cyc)) == st_after)
+        for v in range(k + 1):
+            c_before = sum(1 for b in nodes if nodes[b]["loc"] == v)
+            c_after = sum(1 for b in st_after if st_after[b]["loc"] == v)
+            require(c_before == c_after == 1)
+        for b in cyc:
+            require(st_after[b]["epoch"] == 6 and st_after[b]["loc"] == (b + 1) % k)
+        require(st_after[k]["epoch"] == 9 and st_after[k]["loc"] == k)
+
+    # Probe mailbox P_cap = 1 deadlock vs P_cap >= k k-round traversal (k^2 hops, 0 drops):
+    def run_probe_ring(k: int, p_cap: int, rounds: int) -> tuple[int, int, list[bool], int]:
+        ep = [10 + u for u in range(k)]
+        buf: list[list[list[object]]] = [[[u, ep[u], True]] for u in range(k)]
+        returned = [False] * k
+        hops = 0
+        drops = 0
+        for _ in range(rounds):
+            for u in range(k):
+                idx = next((i for i, c in enumerate(buf[u]) if c[2] is True), None)
+                if idx is None:
+                    continue
+                orig, c_ep, _ = buf[u][idx]
+                v = (u + 1) % k
+                if v == orig and ep[v] == c_ep:
+                    buf[u][idx][2] = False
+                    returned[v] = True
+                    hops += 1
+                elif any(c[0] == orig and c[1] == c_ep for c in buf[v]):
+                    buf[u][idx][2] = False
+                    hops += 1
+                elif len(buf[v]) < p_cap:
+                    buf[u][idx][2] = False
+                    buf[v].append([orig, c_ep, True])
+                    hops += 1
+                else:
+                    drops += 1
+        max_len = max(len(b) for b in buf)
+        return hops, drops, returned, max_len
+
+    for k in range(2, 7):
+        h1, d1, ret1, m1 = run_probe_ring(k, 1, k + 2)
+        require(h1 == 0 and d1 == k * (k + 2) and not any(ret1) and m1 == 1)
+        for p_cap in (k, k + 3):
+            hk, dk, retk, mk = run_probe_ring(k, p_cap, k)
+            require(hk == k * k and dk == 0 and all(retk) and mk == k <= p_cap)
+
+    # 11c. Non-commutative causal history monoid <P, Q, S, J> and composite-fusion contrast for D:
+    def h_then(h1: tuple[int, int, int, int], h2: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        p1, q1, s1, j1 = h1
+        p2, q2, s2, j2 = h2
+        return (p1 + p2, q1 + q2, s1 + s2, j1 + j2 + p1 * q2 - q1 * p2)
+
+    def h_fold(steps: list[tuple[int, int, int]]) -> tuple[int, int, int, int]:
+        acc = (0, 0, 0, 0)
+        for p, q, s in steps:
+            acc = h_then(acc, (p, q, s, 0))
+        return acc
+
+    def h_disc_d(h: tuple[int, int, int, int]) -> int:
+        p, q, s, _ = h
+        return 4 * (p * q - s * s)
+
+    sample_histories = [
+        [(9, 1, 3), (1, 9, 3)],
+        [(1, 9, 3), (9, 1, 3)],
+        [(9, 1, 3), (1, 9, 3), (9, 1, 3)],
+        [(1, 0, 0), (1, 0, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0)],
+        [(2, 5, 3), (7, 1, 2), (4, 9, 6), (3, 3, 3)],
+    ]
+    for xs in sample_histories:
+        summary = h_fold(xs)
+        require(h_then((0, 0, 0, 0), summary) == summary and h_then(summary, (0, 0, 0, 0)) == summary)
+        pair_j = sum(
+            xs[i][0] * xs[j][1] - xs[i][1] * xs[j][0]
+            for i in range(len(xs))
+            for j in range(i + 1, len(xs))
+        )
+        require(summary[3] == pair_j)
+        rev_summary = h_fold(list(reversed(xs)))
+        require(rev_summary == (summary[0], summary[1], summary[2], -summary[3]))
+        if xs == list(reversed(xs)):
+            require(summary[3] == 0)
+        # Associativity across all 3-way splits:
+        for i in range(len(xs) + 1):
+            for j in range(i, len(xs) + 1):
+                a, b, c = h_fold(xs[:i]), h_fold(xs[i:j]), h_fold(xs[j:])
+                require(h_then(h_then(a, b), c) == h_then(a, h_then(b, c)))
+                require(h_then(a, b)[3] - h_then(b, a)[3] == 2 * (a[0] * b[1] - a[1] * b[0]))
+
+    # Explicit calibration contrasts:
+    h_fwd = h_fold([(9, 1, 3), (1, 9, 3)])
+    h_rev = h_fold([(1, 9, 3), (9, 1, 3)])
+    require(h_fwd == (10, 10, 6, 80) and h_rev == (10, 10, 6, -80))
+    require(h_disc_d(h_fwd) == 256 and h_disc_d(h_rev) == 256)
+
+    A, B = (1, 0, 0), (0, 1, 0)
+    require(h_fold([A, A, B])[3] == 2 and h_fold([A, B, A])[3] == 0 and h_fold([B, A, A])[3] == -2)
+    h_pal_comp = h_fold([(9, 1, 3), (1, 9, 3), (9, 1, 3)])
+    require(h_pal_comp[3] == 0 and h_disc_d(h_pal_comp) == 512 > 0)
+
+    w_aabba = [A, A, B, B, A]
+    w_abaab = [A, B, A, A, B]
+    require(w_aabba != w_abaab and h_fold(w_aabba) == h_fold(w_abaab) == (3, 2, 0, 2))
+
+    # Unbound primary steps vs m-fold born bilateral composite:
+    for t_a in range(1, 7):
+        for t_b in range(1, 7):
+            h_unbound = h_fold([(t_a, 0, 0), (0, t_b, 0)])
+            require(h_unbound == (t_a, t_b, 0, t_a * t_b) and h_disc_d(h_unbound) == 4 * t_a * t_b > 0)
+    for a in range(1, 6):
+        for b in range(1, 6):
+            comp = (a * a, b * b, a * b)
+            for m in range(0, 8):
+                hm = h_fold([comp] * m)
+                require(hm == (m * a * a, m * b * b, m * a * b, 0) and h_disc_d(hm) == 0)
+
+    # 11d. Exact memory break-even threshold E(n) = n * (w0 - w1) - C:
+    for w0 in range(1, 13):
+        for w1 in range(0, w0):
+            for c_cost in range(0, 41):
+                n_star = c_cost // (w0 - w1) + 1
+                for n in range(0, 46):
+                    e_n = n * (w0 - w1) - c_cost
+                    e_next = (n + 1) * (w0 - w1) - c_cost
+                    require(e_n < e_next)
+                    require((e_n > 0) == (n >= n_star))
+                e_star = n_star * (w0 - w1) - c_cost
+                require(1 <= e_star <= w0 - w1)
+
+    print("[OK] 11. Collective transitions (Modes 1/2/4/5, Escrow/epoch, P_cap), <P,Q,S,J> monoid & memory break-even verified.")
+
+
 def main() -> None:
     verify_spinor_teleport()
     verify_three_state_spins()
@@ -1398,7 +1658,8 @@ def main() -> None:
     verify_cyclic_phase_and_ring_packet()
     verify_relational_space_and_signed_zero()
     verify_relay_genesis_and_causal_time()
-    print("\nALL 10 EXACT VERIFICATION SUITES PASSED.")
+    verify_collective_transition_and_history_monoid()
+    print("\nALL 11 EXACT VERIFICATION SUITES PASSED.")
 
 
 if __name__ == "__main__":
