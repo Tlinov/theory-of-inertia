@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify formal provenance and build Paper I (Zenodo Version 1.0, RU + EN PDFs and source archive)."""
+"""Verify formal provenance and build Paper I (Zenodo Version 1.0, classical LaTeX RU + EN PDFs and source archive)."""
 
 from __future__ import annotations
 
@@ -7,9 +7,11 @@ import hashlib
 import io
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tarfile
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
@@ -39,47 +41,33 @@ def verify_provenance() -> dict:
     return receipt
 
 
-def build_manuscript(stem: str, out_base: str) -> None:
-    src = OUT / f"{stem}.md"
-    bib = OUT / "references.bib"
+def build_latex(tex_stem: str, out_base: str) -> None:
+    src = OUT / f"{tex_stem}.tex"
     pdf_out = OUT / f"{out_base}.pdf"
-    html_out = OUT / f"{out_base}.html"
-    common = [
-        "pandoc",
-        str(src),
-        "--from=markdown",
-        "--standalone",
-        "--citeproc",
-        f"--bibliography={bib}",
-    ]
-    subprocess.run(
-        [
-            *common,
-            "--pdf-engine=xelatex",
-            "-V",
-            "mainfont=PT Serif",
-            "-V",
-            "sansfont=PT Sans",
-            "-V",
-            "monofont=PT Mono",
-            "-o",
-            str(pdf_out),
-        ],
-        cwd=ROOT,
-        check=True,
-    )
-    subprocess.run(
-        [
-            *common,
-            "--math-method=mathml",
-            "--embed-resources",
-            f"--css={ROOT / 'publication/style.css'}",
-            "-o",
-            str(html_out),
-        ],
-        cwd=ROOT,
-        check=True,
-    )
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmp = Path(tmpdir)
+        for _ in range(2):
+            proc = subprocess.run(
+                [
+                    "xelatex",
+                    "-interaction=nonstopmode",
+                    "-halt-on-error",
+                    f"-output-directory={tmp}",
+                    str(src),
+                ],
+                cwd=OUT,
+                capture_output=True,
+                text=True,
+            )
+            if proc.returncode != 0:
+                sys.stderr.write(proc.stdout)
+                sys.stderr.write(proc.stderr)
+                raise RuntimeError(f"xelatex failed on {src.name}")
+        log_text = (tmp / f"{tex_stem}.log").read_text(encoding="utf-8", errors="replace")
+        for line in log_text.splitlines():
+            if "Missing character:" in line or "Overfull \\hbox" in line:
+                print(f"[LAYOUT NOTICE: {src.name}] {line}")
+        shutil.copy2(tmp / f"{tex_stem}.pdf", pdf_out)
 
 
 def build_archive(receipt: dict) -> Path:
@@ -96,19 +84,16 @@ def build_archive(receipt: dict) -> Path:
         "lean-proof-program.md",
         "checks/evidence/formal-results.json",
         "checks/evidence/lean-axioms.txt",
-        "publication/style.css",
     ):
         paths.add(doc)
     for item in (
-        "manuscript-en.md",
-        "manuscript-ru.md",
+        "manuscript-en.tex",
+        "manuscript-ru.tex",
         "references.bib",
         "zenodo.json",
         "build.py",
         "theory-of-time-en.pdf",
         "theory-of-time-ru.pdf",
-        "theory-of-time-en.html",
-        "theory-of-time-ru.html",
     ):
         paths.add(str((OUT / item).relative_to(ROOT)))
 
@@ -117,14 +102,14 @@ def build_archive(receipt: dict) -> Path:
         "# Theory of Time: Space, Matter, and Memory as the Organization of Return Periods\n\n"
         "**Author:** Amir Tlinov / Тлинов Амир Муратович (`ORCID: 0009-0009-0745-9141`)  \n"
         "**Version:** 1.0 (November 2026) · **License:** CC BY 4.0\n\n"
-        "- English preprint: `publication/theory-of-time/theory-of-time-en.pdf`\n"
-        "- Russian preprint: `publication/theory-of-time/theory-of-time-ru.pdf`\n"
+        "- English manuscript (PDF & LaTeX): `publication/theory-of-time/theory-of-time-en.pdf`, `publication/theory-of-time/manuscript-en.tex`\n"
+        "- Russian manuscript (PDF & LaTeX): `publication/theory-of-time/theory-of-time-ru.pdf`, `publication/theory-of-time/manuscript-ru.tex`\n"
         "- Zenodo metadata: `publication/theory-of-time/zenodo.json`\n"
         "- Formal Lean 4 package (`33` modules, `879` verified theorems): `formal/TheoryOfTime/`\n\n"
-        "Offline reproduction:\n\n"
+        "Offline verification:\n\n"
         "```sh\n"
         "cd formal && lake --wfail build && lake env lean -DwarningAsError=true Audit.lean\n"
-        "cd .. && python3 verify_phase_dimension.py\n"
+        "cd .. && python3 verify_phase_dimension.py && python3 verify.py\n"
         "```\n"
     ).encode("utf-8")
 
@@ -147,8 +132,8 @@ def build_archive(receipt: dict) -> Path:
     deliverables = [
         OUT / "theory-of-time-en.pdf",
         OUT / "theory-of-time-ru.pdf",
-        OUT / "theory-of-time-en.html",
-        OUT / "theory-of-time-ru.html",
+        OUT / "manuscript-en.tex",
+        OUT / "manuscript-ru.tex",
         OUT / "zenodo.json",
         target,
     ]
@@ -161,8 +146,8 @@ def build_archive(receipt: dict) -> Path:
 
 def main() -> int:
     receipt = verify_provenance()
-    build_manuscript("manuscript-en", "theory-of-time-en")
-    build_manuscript("manuscript-ru", "theory-of-time-ru")
+    build_latex("manuscript-en", "theory-of-time-en")
+    build_latex("manuscript-ru", "theory-of-time-ru")
     archive = build_archive(receipt)
     verify_provenance()
     print(
