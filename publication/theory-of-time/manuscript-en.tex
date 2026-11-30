@@ -1,7 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 
-\usepackage[margin=24mm,top=25mm,bottom=25mm,headheight=14pt]{geometry}
-\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm,top=24.5mm,bottom=24.5mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
 \usepackage{booktabs,array}
 \usepackage{fontspec}
 \usepackage{polyglossia}
@@ -22,12 +22,12 @@
 \setlength{\parindent}{1.5em}
 \setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{2.5em}
-\renewcommand{\baselinestretch}{1.08}
+\renewcommand{\baselinestretch}{1.10}
 
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small\itshape A.~Tlinov}
-\fancyhead[R]{\small\itshape Theory of Time: Organization of Return Periods}
+\fancyhead[R]{\small\itshape Theory of Time}
 \fancyfoot[C]{\small\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 
@@ -39,364 +39,247 @@
 
 \makeatletter
 \renewcommand{\section}{\@startsection{section}{1}{\z@}%
-  {-3.2ex \@plus -0.8ex \@minus -0.2ex}%
+  {-3.4ex \@plus -0.8ex \@minus -0.2ex}%
   {1.6ex \@plus 0.3ex}%
   {\normalfont\large\bfseries}}
-\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
-  {-2.4ex \@plus -0.5ex \@minus -0.2ex}%
-  {1.0ex \@plus 0.2ex}%
-  {\normalfont\normalsize\bfseries}}
-\renewcommand{\@seccntformat}[1]{%
-  \expandafter\ifx\csname c@#1\endcsname\c@section\S\,\fi
-  \csname the#1\endcsname.\hspace{0.6em}}
 \makeatother
 
-\theoremstyle{plain}
-\newtheorem{postulate}{Postulate}
-\newtheorem{theorem}{Theorem}
-\newtheorem{proposition}{Proposition}
-\newtheorem{corollary}{Corollary}
-
-\theoremstyle{definition}
-\newtheorem{definition}{Definition}
-
-\theoremstyle{remark}
-\newtheorem{remark}{Remark}
-
 \begin{document}
+
+\makeatletter
+\renewcommand{\@seccntformat}[1]{%
+  \expandafter\ifx\csname c@#1\endcsname\c@section\S\,\fi
+  \csname the#1\endcsname.\hspace{0.55em}}
+\makeatother
 
 \thispagestyle{plain}
 
 \begin{center}
-  {\LARGE\bfseries Theory of Time: Space, Matter, and Memory\\[0.25em]
-  as the Organization of Return Periods\par}
-  \vspace{1.2em}
-  {\large Amir Tlinov\footnote{ORCID: \href{https://orcid.org/0009-0009-0745-9141}{0009-0009-0745-9141}. Version~1.0 (November 2026); distributed under the Creative Commons Attribution~4.0 International License (CC~BY~4.0).}\par}
-  \vspace{0.4em}
-  {\small November 2026\par}
-\end{center}
-
-\vspace{0.8em}
-\begin{center}
-\begin{minipage}{0.88\textwidth}
-\small
-\noindent\textbf{Abstract.}
-Every operational determination of time compares one physical process with the recurrences of another, yet classical dynamics places a privileged periodic process outside the interacting world as an external parameter $t$ on a pre-assigned spatial manifold. We formulate a strictly finite discrete theory in which neither external world clocks nor pre-existing spatial coordinates are postulated, and whose elementary object is a return period understood as a closed transition organization $P$, distinct from its scalar duration $T(P)$. Decomposing any finite evolution into opposing integer transition counts $p, q \in \mathbb{N}$ yields the quadratic identity $T^2 - X^2 = 4pq \ge 0$, within which constancy of the ratio $p_1 : q_1 = p_2 : q_2$ is proved to be the unique composite trajectory free of cross-segment deficit, providing a purely arithmetic origin for kinematic inertia. We prove further that associative composition and cyclic three-step symmetry on the Klein four-group $V_4$—without assuming imaginary units or continuous rotations—uniquely force the double-return law of the quaternion group $Q_8$ and bound universal double return by $\dim_{\mathbb{F}_2} E \le 2$, cleanly separating the three local anticommuting channels of an individual node from macroscopic echo-graph dimension and from the rank of coexisting periods. For nested periods we derive the monodromy decomposition of phase return, define memory via inequivalence of future continuations under identical instantaneous manifestation, and demarcate proved theorems of the discrete calculus from open physical hypotheses.
-\end{minipage}
+  {\LARGE\bfseries Theory of Time\par}
+  \vspace{1.0em}
+  {\large Amir Tlinov\footnote{ORCID: \href{https://orcid.org/0009-0009-0745-9141}{0009-0009-0745-9141}. November 2026 (CC~BY~4.0).}\par}
 \end{center}
 \vspace{1.2em}
 
-\section{Operational Meaning of Time and Statement of the Problem}
+\section{On the Distinguishability of Time}
 
-Every mathematical description of motion appeals to the concept of time. If, however, we ask what is operationally meant by the statement that an event $E$ takes place at instant $t$, we find invariably a statement of coincidence between the event $E$ and a definite phase of some other recurring physical process serving as a clock. A clock completely decoupled from the system under study could convey no information whatever about the succession of its states; once physical coupling is admitted, the clock ceases to stand outside nature and enters as one interacting periodic process among others.
+Consider a clock whose dial bears no markings of any kind. By what means could we detect the passage of time from the position of its hand?
 
-Classical mechanics and field theory nevertheless retain a twofold idealization: events are embedded in a pre-assigned spatial manifold of fixed dimension, while dynamics unfolds with respect to a universal real parameter $t \in \mathbb{R}$ advancing uniformly regardless of whether any interaction occurs. A closely parallel assumption underlies standard models of computation and memory, in which state variables form a static array updated at the ticks of an external clock while memory is treated as a passive record of vanished states.
-
-The view that spatial and temporal order express relations of coexistence and succession dates back to Leibniz's correspondence with Clarke~\cite{leibniz1717}. Within relativistic kinematics, Bondi demonstrated through his $k$-calculus that Lorentz transformations and the invariant interval follow directly from ratios of signal reception and emission periods without introducing a prior coordinate grid~\cite{bondi1964}. In discrete and quantum approaches to spacetime, combinatorial origins of geometry were investigated through $SU(2)$ spin networks by Penrose~\cite{penrose1971}, locally finite causal posets by Bombelli, Lee, Meyer, and Sorkin~\cite{bombelli1987}, thermal time and relational quantum mechanics by Connes and Rovelli~\cite{connes1994,rovelli1996}, and causal hypergraph rewriting models~\cite{gorard2020}. Independently, in ergodic theory and finite automata, Kac's lemma related mean recurrence time to inverse stationary measure~\cite{kac1947}, the Krohn--Rhodes theorem established prime cascade decompositions of finite transformation semigroups~\cite{krohn1965}, and canonical macro-step reuse revealed logarithmic compression of recurrent cellular evolutions~\cite{gosper1984}. In neurophysiology, cross-frequency nesting of oscillatory assemblies and bidirectional—forward and reverse—replay of experienced sequences in the hippocampus~\cite{hebb1949,buzsaki2006,foster2006,diba2007,pfeiffer2013} indicate that biological retention of the past and anticipation of future paths likewise rest upon coupled periods.
-
-The purpose of the present paper is to construct a unified, strictly finite mathematical foundation for a \emph{theory of time} grounded in the primacy of return, free of external clocks, continuum coordinates, and real-valued amplitudes. No claim is made to a completed ``theory of everything.'' Rather, our aim is to place a minimal set of explicit principles at the foundation, deduce their exact algebraic and kinematic consequences, and identify with equal candor the fundamental questions that remain open.
-
-To prevent mathematical identities from being conflated with physical interpretation, \S\S\,2--5 establish rigorous theorems of the discrete return-period calculus, whereas \S\,6 examines separately the physical hypotheses linking return invariants to rest mass, momentum, electric charge, and macroscopic spatial dimension, together with falsifiable experimental signatures.
-
-\section{Postulates of Internal Commensurability and the Concept of Period}
-
-In mathematical analysis the word ``period'' denotes a positive number $T > 0$ satisfying $f(t + T) = f(t)$. Such a definition collapses the process to a single scalar, rendering two processes of equal repetition interval indistinguishable in period. Once the external axis $t$ is removed, that identification is no longer tenable: before any count of steps can be spoken of, there must exist the self-reproducing organization of transitions itself.
-
-\begin{postulate}[Principle of Internal Commensurability of Time]
-\label{post:primacy}
-No external time parameter and no pre-assigned spatial metric exist outside interacting processes. Temporal determination arises solely from state distinction, mutual coupling, and the return of a process to a previously traversed boundary of participation. Two processes measure one another directly through mutual completions of their cycles.
-\end{postulate}
-
-\begin{postulate}[Principle of Structural Individuality of a Period]
-\label{post:organization}
-A period $P$ is a closed organization of transitions, whereas its duration $T(P) \in \mathbb{N}_{>0}$ is the scalar count of one complete traversal of the outer boundary of $P$. Equality of durations $T(P_1) = T(P_2)$ does not imply identity of the organizations $P_1$ and $P_2$; likewise, return of the outer boundary of a composite period does not imply simultaneous return of all its internal constituents.
-\end{postulate}
-
-Let us make these notions precise over a finite set of elementary carriers and admissible local transitions.
-
-\begin{definition}[Composite Period, Full Return, and Phase Return]
-\label{def:period}
-An ordered sequential organization (period) $P = (e_0, e_1, \dots, e_{n-1})$ of natural length $n \ge 1$ is a closed cycle of constituent participations $e_i$ in which progression from $e_i$ to $e_{(i+1)\bmod n}$ is triggered by the actual return completion of $e_i$, without reference to any external tick counter. Sequential duration is additive:
-\begin{equation}
-  T(P) = \sum_{i=0}^{n-1} T(e_i).
-  \label{eq:additive_duration}
-\end{equation}
-During evolution, the state of a composite period is specified by the outer phase $\phi \in \{0, 1, \dots, W-1\}$ of its leading cycle of length $W$ together with the internal configuration $u \in \mathcal{U}$ of its constituents. A completion $\phi \mapsto \phi$ after $W$ steps is called a \emph{full return} if the internal configuration is restored identically ($u' = u$), and a \emph{phase (partial) return} if the outer boundary closes while the internal state is transformed ($u' \neq u$).
-\end{definition}
-
-Definition~\ref{def:period} makes plain why $T(P)$ cannot exhaust $P$: if non-commuting constituents $A$ and $B$ have durations $T(A)$ and $T(B)$, the composite periods $(A, A, B)$ and $(A, B, A)$ share the scalar duration $2T(A) + T(B)$ while possessing inequivalent internal couplings and distinct responses to perturbation.
-
-Upon the minimal binary distinction between two poles $A \neq B$ (encoded by $\{1, 0\}$), four directed transitions arise: two pole-preserving steps ($A \to A$ and $B \to B$) and two pole-exchanging half-steps ($A \to B$ and $B \to A$). Iterated ordered pairing yields the combinatorial upper-bound sequence $2 \to 4 \to 16 \to 256 \to 2^{2^k}$, which counts formal pair combinations rather than physically realized states. Admissible dynamics is governed instead by a conservative elementary interaction rule: when an incoming participation meets an occupied site, roles exchange while preserving the participant multiset, and an open half-step $A \to B$ requires the complementary half-step $B \to A$ for closure.
-
-Two elementary propositions fix the exact structural boundaries of any finite dynamics of this type.
-
-\begin{proposition}[Recurrence in Finite Injective Dynamics]
-\label{prop:recurrence}
-Let $\Omega$ be a finite state set and $F : \Omega \to \Omega$ an injective transition map. Then for every $\omega_0 \in \Omega$ there exists an integer $T$ ($1 \le T \le |\Omega|$) such that $F^T(\omega_0) = \omega_0$.
-\end{proposition}
-\begin{proof}
-Among the $|\Omega| + 1$ states $\omega_0, F(\omega_0), \dots, F^{|\Omega|}(\omega_0)$ in the finite set $\Omega$, at least two coincide: $F^i(\omega_0) = F^j(\omega_0)$ for some $0 \le i < j \le |\Omega|$. Applying injectivity of $F$ $i$ times yields $F^{j-i}(\omega_0) = \omega_0$ with $1 \le j - i \le |\Omega|$.
-\end{proof}
-
-\begin{proposition}[Immobility of a Vacancy-Free Contour under Single-Participant Moves]
-\label{prop:saturated}
-Let a finite set of sites $U$ be completely occupied via a bijective placement $\sigma : U \to U$ with zero vacancies and zero auxiliary buffers. If an admissible transition $\sigma \mapsto \sigma'$ displaces at most one participant, i.e., $\#\{u \in U : \sigma'(u) \neq \sigma(u)\} \le 1$, then $\sigma' = \sigma$.
-\end{proposition}
-\begin{proof}
-Suppose $\sigma'(u_0) = v \neq \sigma(u_0)$ for some $u_0 \in U$. Since $\sigma$ is surjective, there exists a unique $u_1 \in U$ with $\sigma(u_1) = v$, and necessarily $u_1 \neq u_0$. Because $\sigma'$ is injective and $\sigma'(u_0) = v$, one must have $\sigma'(u_1) \neq v = \sigma(u_1)$. Thus at least two distinct participants ($u_0$ and $u_1$) change position, contradicting the hypothesis.
-\end{proof}
-
-Proposition~\ref{prop:saturated} proves that along a closed ring of length $k \ge 2$ devoid of empty sites, cyclic progression cannot be decomposed into single-participant steps and must either be postulated as an irreducible $k$-body collective transition or be mediated by vacancies.
-
-\begin{remark}[Deepest Open Problem of the Foundation]
-\label{rem:encounter}
-Although Postulate~\ref{post:primacy} eliminates pre-assigned spatial geometry, any concrete exchange rule still presupposes an incidence relation specifying which processes can encounter one another at a given step. If the primacy of time is taken strictly, the medium of admissible encounters must itself emerge without a pre-given adjacency graph according to the chain
-\begin{equation}
-  \begin{gathered}
-    \text{temporal difference} \;\longrightarrow\; \text{possibility of encounter} \;\longrightarrow\; \text{interaction} \\
-    \longrightarrow\; \text{persistent coupling} \;\longrightarrow\; \text{space}.
-  \end{gathered}
-  \label{eq:deep_problem}
-\end{equation}
-Whether encounterability itself can arise solely from coincidence of temporal continuations remains the deepest unsolved problem of the physical theory.
-\end{remark}
-
-\section{Kinematics of Counter-Participation and the Origin of Inertia}
-
-Let us now examine the quantitative relations generated when a process is resolved into opposing elementary transitions. For arbitrary signed integer contributions $u, v \in \mathbb{Z}$, the parallelogram identity holds identically:
-\begin{equation}
-  2(u^2 + v^2) = (u + v)^2 + (u - v)^2.
-  \label{eq:parallelogram}
-\end{equation}
-In the physically meaningful parameterization where $p \in \mathbb{N}$ counts forward transitions and $q \in \mathbb{N}$ counts opposing (return-ward) transitions across a segment of history ($u = +p$, $v = -q$), the total transition count (elapsed duration) and net external displacement read
-\begin{equation}
-  T = p + q \ge 0, \qquad X = p - q \in \mathbb{Z},
-  \label{eq:TX_def}
-\end{equation}
-from which the exact integer Lorentz-type identity follows immediately:
-\begin{equation}
-  T^2 - X^2 = (p + q)^2 - (p - q)^2 = 4pq \ge 0.
-  \label{eq:interval}
-\end{equation}
-Unlike Minkowski's interval postulated on a continuum manifold, non-negativity of $T^2 - X^2$ here reflects nothing more than $p, q \ge 0$, while the invariant $I(p,q) = 4pq$ measures the magnitude of bilateral (counter-directed) participation.
-
-Observe that $4pq$ alone does not suffice to classify states: when $p > 0, q = 0$, one has $4pq = 0$ even though the process is active ($T = p > 0$). Complete kinematic classification requires the pair $(T, X)$, partitioning all states into four qualitatively distinct regimes (Table~\ref{tab:regimes}).
-
-\begin{table}[ht]
-\centering
-\small
-\caption{The four kinematic regimes of the pair $(T, X)$ for $p, q \in \mathbb{N}$.}
-\label{tab:regimes}
-\vspace{0.4em}
-\begin{tabular}{@{}llccc@{}}
-\toprule
-Regime & Condition on $(p, q)$ & $T = p + q$ & $X = p - q$ & $4pq = T^2 - X^2$ \\
-\midrule
-1. Absence of participation ($\varnothing$) & $p = 0,\; q = 0$ & $0$ & $0$ & $0$ \\
-2. Unilateral propagation & $pq = 0,\; p + q > 0$ & $> 0$ & $\pm T \neq 0$ & $0$ \\
-3. Drifted counter-continuation & $p > 0,\; q > 0,\; p \neq q$ & $> |X| > 0$ & $\neq 0$ & $> 0$ \\
-4. Closed counter-participation & $p = q > 0$ & $2p > 0$ & $0$ & $T^2 > 0$ \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Interchanging $p \leftrightarrow q$ leaves both $T$ and $4pq$ invariant while reversing the sign of $X \mapsto -X$. In Regime~4 ($p = q > 0$), external transport vanishes ($X = 0$), yet internal counter-participation attains its maximum $4pq = T^2 > 0$ for given $T$, sharply distinguishing standing internal activity from absence of participation $\varnothing$ ($T = 0$).
-
-We now compose sequential history segments and show how kinematic inertia emerges directly from~\eqref{eq:interval}.
-
-\begin{theorem}[Composite History Monoid and Extremality of Uniform Continuation]
-\label{thm:inertia}
-Let a composite history consist of consecutive segments $(p_1, q_1), \dots, (p_n, q_n)$ with $p_i, q_i \in \mathbb{N}$, and define
-\begin{equation}
-  P = \sum_{i=1}^{n} p_i, \qquad Q = \sum_{i=1}^{n} q_i, \qquad J = \sum_{1 \le i < j \le n} (p_i q_j - q_i p_j).
-  \label{eq:monoid_PQJ}
-\end{equation}
-Then:
-\begin{enumerate}
-  \item Under concatenation of histories, the triple $\langle P, Q, J \rangle$ forms a non-commutative monoid with identity $\langle 0, 0, 0 \rangle$ and multiplication
-  \begin{equation}
-    \langle P_1, Q_1, J_1 \rangle \circ \langle P_2, Q_2, J_2 \rangle = \langle P_1 + P_2,\; Q_1 + Q_2,\; J_1 + J_2 + P_1 Q_2 - Q_1 P_2 \rangle.
-    \label{eq:monoid_law}
-  \end{equation}
-  \item For any two non-empty consecutive segments $(p_1, q_1)$ and $(p_2, q_2)$ with invariants $I_1 = 4p_1 q_1$, $I_2 = 4p_2 q_2$, and joint invariant $I_{1+2} = 4(p_1 + p_2)(q_1 + q_2)$, one has the exact polynomial identity
-  \begin{equation}
-    \bigl(I_{1+2} - I_1 - I_2\bigr)^2 - 4 I_1 I_2 = 16(p_1 q_2 - p_2 q_1)^2 \ge 0,
-    \label{eq:inertia_deficit}
-  \end{equation}
-  with equality if and only if $p_1 q_2 = p_2 q_1$, i.e., if and only if the counter-participation ratio $p_1 : q_1 = p_2 : q_2$ (and hence the dimensionless transport velocity $v_i = X_i / T_i$) remains constant.
-\end{enumerate}
-\end{theorem}
-\begin{proof}
-Splitting the double sum~\eqref{eq:monoid_PQJ} across the concatenation of two histories into pairs internal to the first ($J_1$), internal to the second ($J_2$), and cross pairs $i \in \mathrm{I}, j \in \mathrm{II}$ yielding $\sum_i p_i \sum_j q_j - \sum_i q_i \sum_j p_j = P_1 Q_2 - Q_1 P_2$ establishes~\eqref{eq:monoid_law}; associativity follows immediately since both parenthesizations of three histories yield the cross sum $P_1 Q_2 - Q_1 P_2 + P_1 Q_3 - Q_1 P_3 + P_2 Q_3 - Q_2 P_3$.
-
-To prove~\eqref{eq:inertia_deficit}, note that $I_{1+2} - I_1 - I_2 = 4(p_1 q_2 + p_2 q_1)$. Squaring and subtracting $4 I_1 I_2 = 64 p_1 q_1 p_2 q_2$ gives
+If at every observation the hand is found in one and the same state $A$, the sequence of its continuations
 \[
-  16(p_1 q_2 + p_2 q_1)^2 - 64 p_1 p_2 q_1 q_2 = 16\bigl((p_1 q_2 + p_2 q_1)^2 - 4 p_1 q_2 p_2 q_1\bigr) = 16(p_1 q_2 - p_2 q_1)^2 \ge 0.
+  A \longrightarrow A \longrightarrow A \longrightarrow A
 \]
-For $T_1, T_2 > 0$, $p_1 q_2 = p_2 q_1$ is equivalent to $(T_1 + X_1)(T_2 - X_2) = (T_1 - X_1)(T_2 + X_2)$, hence $X_1 / T_1 = X_2 / T_2$.
-\end{proof}
+reveals no change whatever. From such a sequence it is impossible to decide whether the hand has remained motionless or has completed whole revolutions between observations: it expresses the self-continuation of a state, yet furnishes no distinguishable passage of time.
 
-Identity~\eqref{eq:inertia_deficit} expresses in pure integer arithmetic the discrete counterpart of maximal proper time: because $I_{1+2} - I_1 - I_2 \ge 2\sqrt{I_1 I_2}$, the composite interval obeys the reverse triangle inequality $\sqrt{I_{1+2}} \ge \sqrt{I_1} + \sqrt{I_2}$, with equality exclusively along uniform continuation $p_1 : q_1 = p_2 : q_2$. Every change of ratio $p : q$ introduces a strictly positive discrepancy $16(p_1 q_2 - p_2 q_1)^2 > 0$ (and, for amplitude decompositions $p_i = a_i^2, q_i = b_i^2, S = \sum a_i b_i$, the Lagrange deficit $D = 4(PQ - S^2) = 4\sum_{i<j}(a_i b_j - a_j b_i)^2 > 0$), requiring internal phase recoordination. Inertia thus appears not as an independent law of motion through empty space, but as the arithmetic persistence of an established ratio $p : q$. Note also that while $J$ records pairwise step ordering, it does not exhaust full nested parenthesization: at length~$5$, the mirror words $AABBA$ and $ABAAB$ share $\langle P, Q, J \rangle = \langle 3, 2, +2 \rangle$.
-
-\section{Non-Commutative Return Paths, the Group $Q_8$, and Dimension}
-
-Consider next the internal structure of Regime~4 ($X = 0$, $p = q > 0$). Along a single commuting channel, every closed walk contracts trivially. When a node possesses non-commuting return channels $g_1, g_2$, however, two distinct closed histories arise at zero external displacement:
-\begin{equation}
-  g_1 g_2 g_2^{-1} g_1^{-1} = +1, \qquad [g_1, g_2] = g_1 g_2 g_1^{-1} g_2^{-1} = -1.
-  \label{eq:signed_zero}
-\end{equation}
-Both paths yield $X_1 = X_2 = 0$, yet palindromic retracing $g_1 g_2 g_2^{-1} g_1^{-1}$ restores the home sheet (denoted $+0$), whereas traversing a closed commutator loop $[g_1, g_2]$ lands on the inverted internal sheet ($-0$), requiring two full circuits ($[g_1, g_2]^2 = +1$) for complete restoration.
-
-We now prove that the algebra of double return—the quaternion group $Q_8$, consisting of the eight elements $\{\pm 1, \pm i, \pm j, \pm k\}$—requires neither postulating $i^2 = -1$ nor assuming continuous $SO(3)$ rotations: it follows uniquely from cyclic three-step order on the Klein four-group $V_4 = \mathbb{F}_2 \times \mathbb{F}_2$.
-
-\begin{theorem}[Derivation of $Q_8$ Double Return from Cyclic Three-Phase Symmetry]
-\label{thm:q8}
-Let $V_4 = \{0, e_1, e_2, e_3\}$ ($e_1 + e_2 + e_3 = 0$ over $\mathbb{F}_2$), and consider a central extension generated by $u(x)$ ($x \in V_4$) and central sign $\pm 1$ with multiplication $u(x)u(y) = (-1)^{\omega(x,y)} u(x+y)$, normalized by $\omega(x,0) = \omega(0,x) = 0$ for $\omega : V_4 \times V_4 \to \mathbb{F}_2$. Assume:
-\begin{enumerate}
-  \item associativity of sequential composition, $(u(x)u(y))u(z) = u(x)(u(y)u(z))$;
-  \item mutual anticommutativity of distinct non-zero channels, $\omega(x,y) + \omega(y,x) \equiv 1 \pmod 2$ for $x \neq y \in \{e_1, e_2, e_3\}$;
-  \item invariance under cyclic permutation $e_1 \to e_2 \to e_3 \to e_1$, namely $\omega(e_1, e_2) = \omega(e_2, e_3) = \omega(e_3, e_1) = c \in \mathbb{F}_2$.
-\end{enumerate}
-Then the square of every non-zero channel necessarily inverts the sheet:
-\begin{equation}
-  \omega(e_1, e_1) = \omega(e_2, e_2) = \omega(e_3, e_3) = 1, \qquad u(e_1)^2 = u(e_2)^2 = u(e_3)^2 = -1,
-  \label{eq:double_return}
-\end{equation}
-selecting out of all $2^9 = 512$ normalized cocycle tables precisely the two chiral realizations of $Q_8$ ($c = 0$ and $c = 1$).
-\end{theorem}
-\begin{proof}
-Associativity is equivalent to the 2-cocycle condition modulo~$2$:
-\begin{equation}
-  \omega(x, y) + \omega(x + y, z) \equiv \omega(y, z) + \omega(x, y + z) \pmod 2.
-  \label{eq:cocycle}
-\end{equation}
-Setting $x = e_1$, $y = e_2$, $z = e_2$ in~\eqref{eq:cocycle} and using $e_1 + e_2 = e_3$, $e_2 + e_2 = 0$, and $\omega(e_1, 0) = 0$ yields
+To detect change, at least two distinguishable states must exist; let us denote them by $A$ and $B$. Suppose that at the next observation the hand is found in the opposite position $B$, and at the following observation once again in the initial position $A$:
 \[
-  \omega(e_1, e_2) + \omega(e_3, e_2) \equiv \omega(e_2, e_2) \pmod 2.
+  A \longrightarrow B \longrightarrow A.
 \]
-By cyclic symmetry $\omega(e_1, e_2) = \omega(e_2, e_3) = c$, while anticommutativity gives $\omega(e_3, e_2) \equiv 1 - \omega(e_2, e_3) = 1 - c \pmod 2$. Adding the two terms gives $\omega(e_2, e_2) \equiv c + (1 - c) \equiv 1 \pmod 2$. Cyclic permutation of indices yields $\omega(e_1, e_1) = \omega(e_3, e_3) = 1$, establishing~\eqref{eq:double_return}. Since every diagonal and off-diagonal entry is fixed uniquely by $c \in \{0, 1\}$, exactly two tables satisfy the hypotheses, both isomorphic to $Q_8$.
-\end{proof}
+Change and return have now been established, yet we remain unable to determine the direction in which the hand moves: clockwise and counterclockwise motion yield the very same sequence of observations. Algebraically, in a two-state cycle opposite shifts coincide:
+\begin{equation}
+  +1 \equiv -1 \pmod 2.
+  \label{eq:mod2}
+\end{equation}
+Temporal distinction thus precedes the determination of direction.
 
-Next we show why universal double return imposes a strict upper bound on the number of independent generators of a single node.
+\section{The First Persistent Relation}
 
-\begin{theorem}[Rank Bound for Universal Double Return]
-\label{thm:rank_bound}
-Let $M$ be an associative monoid with identity $1$ and central sign involution $-1 \neq +1$. Any two elements $A, B \in M$ satisfying $A^2 = B^2 = (AB)^2 = -1$ anticommute ($BA = -AB$), and no three independent elements $A, B, C \in M$ can satisfy the double-return condition $X^2 = -1$ simultaneously on all seven non-empty products $A, B, C, AB, AC, BC, CAB$. Consequently, any $\mathbb{F}_2$-vector space $E$ carrying universal double return on its non-zero elements obeys $\dim_{\mathbb{F}_2} E \le 2$ and admits at most $2^2 - 1 = 3$ anticommuting channels.
-\end{theorem}
-\begin{proof}
-From $A^2 = -1$ and $B^2 = -1$ one has $(-A)A = 1$ and $B(-B) = 1$. Multiplying $(AB)(AB) = -1$ on the left by $-A$ and on the right by $-B$ gives, by associativity,
-\[
-  BA = (-A)A(BA)B(-B) = (-A)(ABAB)(-B) = (-A)(-1)(-B) = -AB.
-\]
-Suppose now that $C$ satisfies $C^2 = (AC)^2 = (BC)^2 = (CAB)^2 = -1$. Applying the anticommutativity just proved to $(A, C)$ and $(B, C)$ gives $CA = -AC$ and $CB = -BC$, so passing $C$ across the product $AB$ cancels two minus signs:
-\[
-  C(AB) = (CA)B = -A(CB) = +A(BC) = (AB)C.
-\]
-Yet applying the same lemma to the pair $C$ and $AB$—since $C^2 = (AB)^2 = (C(AB))^2 = -1$—yields $(AB)C = -C(AB)$. Combining both equalities gives $C(AB) = -C(AB)$; multiplying on the right by $C(AB)$ and using $(CAB)^2 = -1$ produces $-1 = +1$, a contradiction.
-\end{proof}
+Let us now remove the dial altogether and refer the states $A$ and $B$ solely to one another, without presupposing any surrounding spatial container.
 
-Theorems~\ref{thm:q8} and~\ref{thm:rank_bound} explain the algebraic origin of three mutually anticommuting local channels without invoking spatial coordinates, while simultaneously guarding against conflating local node structure with macroscopic spatial dimension. Four distinct quantities must be kept strictly separate:
-\begin{enumerate}
-  \item the \emph{algebraic generator rank of a single node}, $k = \dim_{\mathbb{F}_2} E \le 2$;
-  \item the \emph{number of local anticommuting node channels}, $2^k - 1 = 3$ ($\pm i, \pm j, \pm k$ in $Q_8$);
-  \item the \emph{macroscopic dimension $D$ of the coupled period network}, defined operationally through the volume growth $M(r) \sim r^D$ of mutual-return (echo) balls of radius $r$;
-  \item the \emph{rank $m$ of simultaneously coexisting periods}, which governs state capacity ($\le 2^m$ binary configurations) and organizational complexity.
-\end{enumerate}
-Indeed, three-channel local branching generates exponential growth $M(r) \sim 5^r$ on the free tree $F_3$ and quartic growth $M(r) \sim r^4$ on the discrete Heisenberg group; only when external translations commute as on $\mathbb{Z}^3$ does the $\ell_1$-sphere shell obey $S(r) = 4r^2 + 2$ ($r \ge 1$) with constant third finite difference $\Delta^3 M(r) = 8$. Conversely, restricting the global rank of coexisting periods to $m = 3$ would cap binary state spaces at $2^3 = 8$; structural richness of matter and memory requires high rank $m \gg 3$ of coexisting periods.
+Take one complete return as the unit of phase. If the two halves of the return are commensurate, then relative to state $A$ the state $B$ lies at half a period; by the very same token, relative to $B$ the state $A$ lies at half of the same period. Taking each participant's own state as its origin and denoting the opposite phase by a minus sign, we have
+\begin{equation}
+  A \longrightarrow B \;:\; -\frac{1}{2}, \qquad B \longrightarrow A \;:\; -\frac{1}{2}.
+  \label{eq:half_turn}
+\end{equation}
+This mutual assignment is consistent because on a closed period of unit length $+\tfrac{1}{2} \equiv -\tfrac{1}{2} \pmod 1$. Moreover, half a period possesses a unique property: the congruence
+\begin{equation}
+  \delta \equiv -\delta \pmod 1, \qquad \delta \in [0, 1),
+  \label{eq:self_inverse_phase}
+\end{equation}
+admits only $\delta = 0$ (coincidence with oneself) and $\delta = \tfrac{1}{2}$ (symmetric opposition). Neither state holds priority over the other, and the minus sign in~\eqref{eq:half_turn} expresses opposition relative to one's own state rather than a preferred sense of rotation.
 
-\section{Phase Return, Memory, and Coupling of Continuations}
+Suppose now that both conjugate states continue at equal pace, alternating through $0, 1, 0, 1, \dots$ and $1, 0, 1, 0, \dots$. Although each state changes at every step, their modulo-$2$ sum remains invariant throughout:
+\begin{equation}
+  A \oplus B = 1.
+  \label{eq:xor_invariant}
+\end{equation}
+Change generates permanence: what remains invariant is not the state of an isolated participant, but the mutual relation between continuing states. Space does not separate $A$ and $B$; rather, the persistent distinction of their temporal continuations forms the first invariant relation out of which spatial organization is to be derived.
 
-We now turn to the dynamics of nested periods and show how the distinction between full and phase return (Definition~\ref{def:period}) unifies computation and memory without external clocks.
+\section{Continuity of Time}
 
-Consider a composite contour of outer cycle length $W \ge 1$ initialized at phase $\phi \in \{0, \dots, W-1\}$ with internal constituent state $u \in \mathcal{U}$. After $n \ge 0$ agreed steps of this contour, Euclidean division $n = kW + r$ ($k = \lfloor n / W \rfloor$, $0 \le r < W$) yields the exact monodromy representation
+That at least two states $A$ and $B$ are required in order to detect change does not imply that the transition $A \to B$ is an instantaneous jump, nor that time itself is composed of indivisible parts.
+
+We take as a foundational principle that \emph{time is continuous}. Between the states $A$ and $B$ there exists an inexhaustible multitude of intermediate states of continuation open to finer discrimination. Half a return may be commensurated with a third, a third with a fifth, and between any two distinct rational phases $\frac{a}{b} < \frac{c}{d}$ ($b, d > 0$) joint counting of returns always interpolates the mediant
+\begin{equation}
+  \frac{a}{b} < \frac{a + c}{b + d} < \frac{c}{d}.
+  \label{eq:mediant}
+\end{equation}
+Two states represent the minimal condition for detecting change, not minimal atoms of time.
+
+From this follows a decisive consequence for every discrete count of steps: time does not consist of absolute ticks—\emph{ticks arise when time is commensurated by time itself}. What appears to one process as a single transition $A \to B$ resolves, relative to a more rapidly returning process, into a whole sequence of nested returns. Elementarity of a transition is therefore never absolute; it is determined by the resolving power of the processes entering into mutual interaction.
+
+\section{Commensuration and Nesting of Periods}
+
+Consider two processes $A$ and $B$ possessing the property of return~\cite{leibniz1717}. Suppose that between two consecutive joint returns process $A$ completes $p$ revolutions while process $B$ completes $q$ revolutions ($p, q \in \mathbb{N}_{>0}$). So long as their relative pace remains unchanged, the durations of their individual returns satisfy
+\begin{equation}
+  \frac{T_A}{T_B} = \frac{q}{p}.
+  \label{eq:commensuration}
+\end{equation}
+Establishing~\eqref{eq:commensuration} requires no independent unit of time and no external universal clock: one process is measured directly through the returns of another.
+
+Whenever the joint return of $A$ and $B$ reproduces itself, their coupled continuation forms a composite period $P$ capable of entering into commensuration with a third process $C$. A relation between two periods becomes a participant in a relation of higher order, while the periods previously treated on their own become the internal constitution of the encompassing period.
+
+At this point we must distinguish the \emph{period} $P$—understood as a definite organization of coupled continuations—from its scalar \emph{return duration} $T(P)$:
+\begin{equation}
+  T(P_1) = T(P_2) \;\not\Longrightarrow\; P_1 = P_2.
+  \label{eq:P_vs_T}
+\end{equation}
+Indeed, if a sequential composite period $P = (e_0, e_1, \dots, e_{n-1})$ advances as each constituent participation $e_i$ completes its return, its total duration is $T(P) = \sum_{i=0}^{n-1} T(e_i)$. Two organizations $(A, A, B)$ and $(A, B, A)$ built from the same non-commuting constituents $A$ and $B$ share the duration $2T(A) + T(B)$ while differing in internal order and in their response to external coupling.
+
+Furthermore, return of the outer boundary of a composite period relative to one scale need not entail simultaneous return of all its internal constituents relative to another. Let a leading contour of length $W \ge 1$ (measured in the chosen commensuration units) start at phase $\phi \in \{0, \dots, W - 1\}$ with internal constituent configuration $u \in \mathcal{U}$. After $n = kW + r$ steps ($k = \lfloor n / W \rfloor$, $0 \le r < W$), the internal state is given by
 \begin{equation}
   u' = R_{\phi, r}\bigl(G_\phi^k(u)\bigr),
   \label{eq:monodromy}
 \end{equation}
-where $G_\phi : \mathcal{U} \to \mathcal{U}$ is the return map of one complete outer turn of length $W$ starting at phase $\phi$, and $R_{\phi, r}$ advances the remaining $r$ steps. Under full return, $G_\phi(u) = u$ along the traversed cycle (without requiring $G_\phi$ to be the identity on all of $\mathcal{U}$); under phase return, $G_\phi(u) \neq u$, so an externally periodic contour carries ongoing internal state transformation. Genuine computational acceleration over horizons $n \gg W$ occurs if and only if $G_\phi^k$ admits compact composition without state-description growth proportional to $k$ (for instance, when $G_\phi$ has finite order, acts by finite port permutation in $O(\log k)$ operations, or forms a dyadic tower $T_d = 2^d$ evaluated in $d$ descent steps).
+where $G_\phi : \mathcal{U} \to \mathcal{U}$ is the transformation induced by one complete turn of the outer boundary and $R_{\phi, r}$ advances through the remainder $r$. When $G_\phi(u) = u$ along the cycle, \emph{full return} occurs; when the outer phase closes while $G_\phi(u) \neq u$, \emph{phase (partial) return} takes place, carrying ongoing internal transformation within a repeating boundary. Within any finite closed state space $\Omega$ evolving under an injective map $F : \Omega \to \Omega$, full return is guaranteed: among the $|\Omega| + 1$ iterates $\omega_0, F(\omega_0), \dots, F^{|\Omega|}(\omega_0)$ two must coincide, $F^i(\omega_0) = F^j(\omega_0)$ ($i < j$), whence $F^{j-i}(\omega_0) = \omega_0$ by injectivity~\cite{kac1947}. Under uniform phase traversal, an event occupying $m$ out of $T(P)$ equal phases has exact residence fraction $m / T(P)$.
 
-Three exact arithmetic consequences follow in this setting. First, on the two-sheeted cover of modulus $2q$ ($q \ge 1$), fractional progression of step $p \in \mathbb{N}$ obeys
+Two coupled periods of lengths $W_1, W_2$ and initial phases $r_1, r_2$ achieve joint return if and only if $r_1 \equiv r_2 \pmod{\gcd(W_1, W_2)}$. Conversely, if within a composite period $N = pq$ ($p, q > 1$) two states exhibit partial return—coinciding modulo~$p$ while differing modulo~$q$ ($x \equiv y \pmod p$, $x \not\equiv y \pmod q$)—then $|x - y|$ is divisible by $p$ but not by $N$, so the greatest common divisor
 \begin{equation}
-  r_n = (n \cdot p) \bmod (2q), \qquad T_{2q} = \frac{2q}{\gcd(p, 2q)}.
-  \label{eq:double_cover_step}
-\end{equation}
-When $\gcd(p, q) = 1$ and $p$ is odd, $\gcd(p, 2q) = 1$, giving full period $T_{2q} = 2q$ and half-period residue $r_q = q$ (true sheet inversion $+0 \leftrightarrow -0$ at $n = q$); when $p$ is even with $\gcd(p, q) = 1$, $\gcd(p, 2q) = 2$ and the period reduces to $q$ with no sheet flip. Second, under uniform phase distribution along a period of duration $T(P)$, an event $E$ occupying $m$ phases ($0 \le m \le T(P)$) has exact rational residence fraction $\mu(E) = m / T(P)$ without exponential normalization or stochastic sampling. Third, two coupled contours of lengths $W_1, W_2$ and initial phases $r_1, r_2$ achieve simultaneous return if and only if $r_1 \equiv r_2 \pmod{\gcd(W_1, W_2)}$, while a partial return in a composite period $N = pq$ ($p, q > 1$)—where two states coincide modulo~$p$ but differ modulo~$q$ ($x \equiv y \pmod p$, $x \not\equiv y \pmod q$)—immediately exposes a nontrivial proper divisor
-\begin{equation}
-  1 < \gcd(|x - y|, N) < N,
+  1 < \gcd(|x - y|, N) < N
   \label{eq:partial_divisor}
 \end{equation}
-equal to one of the prime factors whenever $p, q$ are distinct primes (for composite factors another proper divisor may appear, e.g., $\gcd(6, 12) = 6$ for $p = 3, q = 4, x = 7, y = 1$).
+directly isolates a proper structural factor of the composite period.
 
-Formation and dissolution of composite periods obey strict conservation of carrier capacity and locality of unfolding.
+\section{Direction, Double Return, and Spatial Relations}
 
-\begin{proposition}[Conservation of Carrier Capacity and Perturbation Locality]
-\label{prop:capacity}
-Let the underlying carrier be a finite set $U$ of $|U| = C_0$ elementary sites equipped with an immutable home map $h_0 : U \to U$, current organizational membership $\omega_t : U \to \mathcal{O}_t$, and local state $\rho_t : U \to \Sigma$. Formation and cascade dissolution of composite periods act solely by reassigning $\omega_t$, preserving total capacity $|U| = C_0$ identically for all $t$. So long as external transitions leave the essential internal couplings of a composite period $P$ intact, $P$ advances as a single unit; an external perturbation supported on $S \subset U$ forces internal unfolding of at most $|S|$ pairwise disjoint composite periods.
-\end{proposition}
-\begin{proof}
-Invariance of $|U| = C_0$ holds because transitions repartition the fixed set $U$ among ownership fibers $\omega_t^{-1}(P)$ without creating or destroying elements of $U$. If $\{P_\alpha\}$ is any family of composite periods occupying pairwise disjoint subsets $U_\alpha \subset U$, each perturbed site $s \in S$ belongs to at most one $U_\alpha$, so at most $|S|$ periods intersect $S$.
-\end{proof}
+Let us return to the question left open in \S\,1: how does a definite sense of traversal arise if two states cannot distinguish opposite directions in view of~\eqref{eq:mod2}?
 
-Variable resolution depth yields an intrinsic dynamical definition of memory. Let $O : \mathcal{S} \to \mathcal{Y}$ denote the instantaneous observable manifestation of state $s \in \mathcal{S}$, and let $\mathrm{run}(s, w)$ denote the state reached from $s$ under an admissible sequence of external interactions $w \in \mathcal{W}^*$. Two states are continuation-equivalent ($s \sim t$) if and only if
+For forward order to differ intrinsically from reverse order, a cycle must comprise at least \emph{three} nontrivial phases $e_1 \to e_2 \to e_3 \to e_1$. The minimal closed balanced system of three symmetric channels is the Klein four-group $V_4 = \{0, e_1, e_2, e_3\}$ with $e_1 + e_2 + e_3 = 0$ over $\mathbb{F}_2$. Consider sequential composition $u(x)u(y) = (-1)^{\omega(x,y)} u(x + y)$ with normalized sign factor $\omega : V_4 \times V_4 \to \mathbb{F}_2$ ($\omega(x, 0) = \omega(0, x) = 0$), requiring only: (a)~associativity of sequential continuation, (b)~mutual non-commutativity of distinct channels $\omega(x, y) + \omega(y, x) \equiv 1 \pmod 2$ ($x \neq y \in \{e_1, e_2, e_3\}$), and (c)~invariance under the cyclic shift $e_1 \to e_2 \to e_3 \to e_1$, so that $\omega(e_1, e_2) = \omega(e_2, e_3) = \omega(e_3, e_1) = c \in \{0, 1\}$.
+
+Associativity $(u(x)u(y))u(z) = u(x)(u(y)u(z))$ is expressed by the identity
 \begin{equation}
-  \forall w \in \mathcal{W}^*, \qquad O\bigl(\mathrm{run}(s, w)\bigr) = O\bigl(\mathrm{run}(t, w)\bigr).
-  \label{eq:nerode}
+  \omega(x, y) + \omega(x + y, z) \equiv \omega(y, z) + \omega(x, y + z) \pmod 2.
+  \label{eq:cocycle}
 \end{equation}
-Whenever $O(s) = O(t)$ while $s \not\sim t$, two states indistinguishable at the present step carry distinct retained histories expressed through inequivalent admissible future continuations. Thus \emph{memory} in a system of return periods is not an archive of vanished events, but the continuing organization of past couplings active within the present.
+Evaluating~\eqref{eq:cocycle} at $x = e_1$, $y = e_2$, $z = e_2$ and using $e_1 + e_2 = e_3$ together with $e_2 + e_2 = 0$ gives $\omega(e_1, e_2) + \omega(e_3, e_2) \equiv \omega(e_2, e_2) \pmod 2$. By cyclic symmetry $\omega(e_1, e_2) = \omega(e_2, e_3) = c$, while non-commutativity yields $\omega(e_3, e_2) \equiv 1 - \omega(e_2, e_3) = 1 - c \pmod 2$. Adding the two terms yields—independently of the chosen handedness $c \in \{0, 1\}$—the necessary consequence
+\begin{equation}
+  \omega(e_2, e_2) \equiv c + (1 - c) \equiv 1 \pmod 2 \quad \Longrightarrow \quad u(e_1)^2 = u(e_2)^2 = u(e_3)^2 = -1.
+  \label{eq:q8_double}
+\end{equation}
+The emergence of distinguishable direction in a three-phase cycle thus inevitably forces the \emph{double return} of the quaternion group $Q_8$: a single traversal carries the state onto the opposite internal sheet, and only a second traversal restores the initial sign. Accordingly, fractional commensuration $r_n = (n \cdot p) \bmod (2q)$ on the two-sheeted cover has exact period $T_{2q} = 2q / \gcd(p, 2q)$: for coprime $p, q$ with $p$ odd, the half-period $n = q$ lands on the opposite sheet ($r_q = q$), while closed walks of zero external shift split into two distinct path states—palindromic retracing $g_1 g_2 g_2^{-1} g_1^{-1} = +1$ (sheet $+0$) versus traversal of a non-commuting square $g_1 g_2 g_1^{-1} g_2^{-1} = -1$ (sheet $-0$).
 
-When constituent periods $P_1, \dots, P_m$ couple into an encompassing period $P$, the relation is symmetric in mechanism and confers no external controller privilege upon $P$: the very phase-closure conditions through which the returns of $P_i$ sustain $P$ reciprocally select among internal arrangements $\mathcal{M}_1, \mathcal{M}_2$ those continuations compatible with closing $P$. The present thereby acts as the locus of coupling between established past periods and admissible future continuations, exhibiting four ascending dynamical regimes:
-\begin{enumerate}
-  \item \emph{retention and reproduction} of a previously closed period;
-  \item \emph{transitive composition} of separately acquired links $A \to B$, $B \to C$, $C \to D$ into a composite continuation $A \to B \to C \to D$;
-  \item \emph{contextual reorganization} of identical retained past structure into distinct working configurations $\mathcal{M}_1 \neq \mathcal{M}_2$ when coupled to distinct encompassing periods $P_1 \neq P_2$ (without degenerating into trivial cessation of exchange);
-  \item \emph{endogenous closure}, wherein an unclosed phase residual within retained couplings drives local rearrangement toward closure while distinguishing resolvable phase mismatch from incommensurable divergence.
-\end{enumerate}
+At the same time, the number of independent generators of an individual node is strictly bounded. In any associative monoid with central sign $-1 \neq +1$, the relations $A^2 = B^2 = (AB)^2 = -1$ imply anticommutativity upon multiplying $(AB)(AB) = -1$ on the left by $-A$ and on the right by $-B$: $BA = (-A)(ABAB)(-B) = -AB$. Were a third independent element $C$ to satisfy double return across all seven non-empty products $A, B, C, AB, AC, BC, CAB$, then $CA = -AC$ and $CB = -BC$ would force $C$ to commute with $AB$:
+\[
+  C(AB) = (CA)B = -A(CB) = +(AB)C,
+\]
+whereas applying the same anticommutativity rule to the pair $C$ and $AB$ requires $(AB)C = -C(AB)$, whence $C(AB) = -C(AB)$ and $-1 = +1$, which is impossible. Consequently, universal double return within a single node obeys $\dim_{\mathbb{F}_2} E \le 2$ and admits at most $2^2 - 1 = 3$ mutually anticommuting channels~\cite{penrose1971}.
 
-\section{Physical Hypotheses and Observable Signatures}
+Passing from a single node to an ensemble of continuing processes capable of detecting one another's changes, persistent mutual relations allow us to count how many returns of a reference period elapse between sending a perturbation to another process and receiving its return echo. The totality of such mutual returns defines proximity, reachability, and network geometry. Here three distinct quantities must be kept separate: the three local anticommuting channels of an individual node ($\dim_{\mathbb{F}_2} E \le 2$), the macroscopic spatial dimension $D$ measured by the growth $M(r) \sim r^D$ of reachable nodes within $r$ mutual-return steps (exponential $5^r$ on the free tree $F_3$, quartic $r^4$ on the discrete Heisenberg group, and cubic $M(r) \sim r^3$ with shell $S(r) = 4r^2 + 2$ and $\Delta^3 M(r) = 8$ when external shifts commute), and the rank $m$ of simultaneously coexisting periods governing state richness.
 
-We conclude by examining the correspondence between the discrete invariants of \S\S\,2--5 and physical observables, explicitly separating testable hypotheses from proved theorems.
+Two foundational dynamical constraints arise here. First, if a finite set of positions $U$ is completely occupied by a bijection $\sigma : U \to U$ without vacancies, no single-participant move can advance a contour: $\sigma'(u_0) = v \neq \sigma(u_0)$ forces the previous occupant $u_1 = \sigma^{-1}(v) \neq u_0$ to vacate $v$ simultaneously, making vacancy-free cyclic shift an irreducible collective transition. Second, in general relativity Einstein reduced spacetime coordinates to coincidences of events~\cite{einstein1916,bombelli1987,rovelli1996}. Within the theory of time a still deeper problem opens: can the very \emph{possibility of encounter} arise solely from coincidence of temporal continuations without any pre-given graph of admissible contacts, and under what local coupling law do $Q_8$ nodes self-assemble into an extended three-dimensional mutual-return metric $M(r) \sim r^3$~\cite{gorard2020}?
 
-\subsection{Rest Mass, Momentum, and Electric Charge}
+\section{Stability and Materiality}
 
-Table~\ref{tab:regimes} suggests a natural physical reading of the pair $(T, X)$:
-\begin{enumerate}
-  \item In Regime~2 of unilateral propagation ($q = 0, p > 0$ or $p = 0, q > 0$), external transport is maximal ($|X| = T > 0$) while counter-participation vanishes ($4pq = 0$), corresponding to massless null propagation (the photon).
-  \item In Regime~4 of closed counter-participation ($X = 0, 4pq = T^2 > 0$), the node is at rest externally yet sustains non-vanishing bilateral activity across sheets $+0 / -0$. We hypothesize that $\sqrt{4pq}$ governs the \emph{rest mass} of an elementary return node, modifying the mutual return rate of surrounding periods.
-  \item In Regime~3 ($X = p - q \neq 0, 4pq > 0$), the net shift $X$ represents directed kinematic transport, i.e., \emph{momentum}.
-\end{enumerate}
+Let us place a hand upon the surface of a table. Throughout our observation the table preserves its shape and resists the hand, even though the internal processes constituting its substance never cease changing. Their continual transitions do not disrupt the coordinated organization of returns with which the hand interacts.
 
-Crucially, $X = p - q$ cannot be identified with electric charge. A resting electron carries zero momentum ($X = 0$) yet non-zero electric charge, whereas a photon carries non-zero momentum ($|X| = T > 0$) with zero electric charge. Electric charge must therefore correspond to a motion-invariant topological or chiral character of internal return (such as the orientation class $c \in \{0, 1\}$ in Theorem~\ref{thm:q8} or pole-exchange asymmetry), rather than external drift $X$. Deriving the exact conservation and interaction law of such invariants, as well as macroscopic $1/r^2$ gravitation between bodies of constant rest mass, remains an open theoretical problem.
+Suppose now that the ratio between the durations of our own processes and those of the internal rearrangements of the table were greatly altered. If within a single return of the observing process the substance completed a vast number of internal rearrangements, displacements and bond breakings invisible at ordinary pace would become directly manifest—the solid would exhibit flow and finite persistence of form. Conversely, when the duration of an external action is far shorter than the internal rearrangement period, internal couplings have no time to recoordinate and the medium responds with greater rigidity. In continuum rheology a particular instance of this relation is expressed by the dimensionless ratio of relaxation time to observation or action time (the Deborah number~\cite{reiner1964}):
+\begin{equation}
+  \mathrm{De} = \frac{T_{\mathrm{int}}}{T_{\mathrm{ext}}}.
+  \label{eq:deborah}
+\end{equation}
 
-\subsection{Open Theoretical Problems}
+Here that principle acquires a foundational meaning: materiality is not an attribute of inert substance filling space, but the stability of an organization of periods relative to interacting periods. By a \emph{material body} we understand a persistent self-sustaining organization of mutually continuing periods, and by its \emph{physical boundary} the domain of interaction conditions under which that organization preserves the integrity of its return. Three distinct properties of a body must accordingly be distinguished: \emph{stability} (how long the coupled organization endures), \emph{rigidity} (how strongly its internal relations resist external perturbation), and \emph{density} (the concentration of internal participation per unit of emergent mutual-return volume).
 
-Alongside the emergence of encounterability itself from temporal continuations (Remark~\ref{rem:encounter}), three principal theoretical problems remain open:
-\begin{enumerate}
-  \item \emph{Dynamical self-assembly of three-dimensional echo geometry:} determining whether local conservative coupling of $Q_8$ nodes—without pre-assigned coordinates or artificial rewards for commuting squares—spontaneously forms an extended network with spherical echo growth $M(r) \sim r^3$ ($\Delta^3 M = 8$).
-  \item \emph{Net causal-work economy under fixed carrier capacity:} establishing by direct measurement at constant $|U| = C_0$ (Proposition~\ref{prop:capacity}) whether composite period retention yields a strict reduction in total elementary operations once all maintenance and dissolution costs are counted.
-  \item \emph{Collective dynamics of partial returns:} determining whether coupled-period ensembles can draw phases toward partial-return divisors~\eqref{eq:partial_divisor} faster than classical search.
-\end{enumerate}
+\section{Counter-Continuation, Inertia, and Relativistic Kinematics}
 
-\subsection{Falsifiable Signatures in Low-Noise Coherent Media}
+Let us express quantitatively the relation between internal retention of a body and its external transport. At a chosen scale of commensuration, consider two opposing continuations counted by non-negative integers $p \ge 0$ and $q \ge 0$. Denote their sum by $T$ and their difference by $X$:
+\begin{equation}
+  T = p + q, \qquad X = p - q.
+  \label{eq:TX}
+\end{equation}
+Then the difference of squares of total participation and net transport equals four times the product of the opposing continuations:
+\begin{equation}
+  T^2 - X^2 = (p + q)^2 - (p - q)^2 = 4pq \ge 0.
+  \label{eq:4pq}
+\end{equation}
+The pair $(T, X)$ partitions continuation into four distinct regimes (Table~\ref{tab:regimes}). Interchanging $p \leftrightarrow q$ leaves $T$ and $4pq$ invariant while reversing $X \mapsto -X$. When $p = q > 0$, net external shift vanishes ($X = 0$), yet total participation does not disappear and attains its maximum $4pq = T^2 > 0$ for given $T$: absence of external transport is compatible with sustained internal counter-continuation across sheets $+0 / -0$.
 
-If elementary excitations in a coherent condensed-matter system at suppressed thermal noise are governed by discrete return periods $T(P)$ rather than smooth continuum relaxation, two-pulse and resonance experiments must exhibit three quantitative signatures whose absence would falsify the hypothesis:
-\begin{enumerate}
-  \item \emph{Stepwise delay-phase modulation:} the response to two short perturbations separated by $\Delta t$ must display discrete plateaus in $\Delta t \bmod T(P)$ rather than smooth exponential decay.
-  \item \emph{Threshold residue ejection upon $1:1$ locking:} as two coupled modes lock into synchronous $1:1$ return, non-commensurate phase excess must be expelled as a quantized impulse at the locking threshold rather than dissipating continuously.
-  \item \emph{Arithmetic transmission windows and handedness inversion:} energy transfer between contours of durations $W_1$ and $W_2$ must vanish outside $\gcd(W_1, W_2)$ resonance windows, accompanied by inversion of internal sheet orientation ($+0 \leftrightarrow -0$) across a balanced $X = 0$ node.
-\end{enumerate}
+\begin{table}[ht]
+\centering
+\small
+\caption{Regimes of counter-continuation for $p, q \ge 0$.}
+\label{tab:regimes}
+\vspace{0.4em}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Continuation regime & Relation of $p$ and $q$ & $T = p + q$ & $X = p - q$ & $4pq = T^2 - X^2$ \\
+\midrule
+Absence of participation ($\varnothing$) & $p = 0,\; q = 0$ & $0$ & $0$ & $0$ \\
+Unilateral transport & $pq = 0,\; p + q > 0$ & $> 0$ & $\pm T \neq 0$ & $0$ \\
+Drifted counter-continuation & $p > 0,\; q > 0,\; p \neq q$ & $> |X| > 0$ & $\neq 0$ & $> 0$ \\
+Closed retention ($+0 / -0$) & $p = q > 0$ & $2p > 0$ & $0$ & $T^2 > 0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
 
-\section*{Appendix A. Machine Verification of the Discrete Kernel}
+Consider next a sequence of consecutive segments $(p_1, q_1), \dots, (p_n, q_n)$ along a trajectory. Setting $P = \sum_{i=1}^n p_i$, $Q = \sum_{i=1}^n q_i$, and $J = \sum_{1 \le i < j \le n} (p_i q_j - q_i p_j)$, splitting the double sum into internal and cross pairs shows that under concatenation the triple $\langle P, Q, J \rangle$ composes via the non-commutative law
+\begin{equation}
+  \langle P_1, Q_1, J_1 \rangle \circ \langle P_2, Q_2, J_2 \rangle = \langle P_1 + P_2,\; Q_1 + Q_2,\; J_1 + J_2 + P_1 Q_2 - Q_1 P_2 \rangle.
+  \label{eq:history_monoid}
+\end{equation}
+Writing $I_i = 4p_i q_i$ for each segment and $I_{1+2} = 4(p_1 + p_2)(q_1 + q_2)$ for two consecutive non-empty segments gives $I_{1+2} - I_1 - I_2 = 4(p_1 q_2 + p_2 q_1)$, whose square yields the exact identity
+\begin{equation}
+  \bigl(I_{1+2} - I_1 - I_2\bigr)^2 - 4 I_1 I_2 = 16(p_1 q_2 - p_2 q_1)^2 \ge 0.
+  \label{eq:inertia}
+\end{equation}
+Hence $\sqrt{I_{1+2}} \ge \sqrt{I_1} + \sqrt{I_2}$, with vanishing right-hand side in~\eqref{eq:inertia} if and only if $p_1 q_2 = p_2 q_1$—that is, if and only if the counter-continuation ratio $p_1 : q_1 = p_2 : q_2$ (and thus the drift velocity $v = X / T$) remains constant. Every change in $p : q$ introduces a strictly positive discrepancy $16(p_1 q_2 - p_2 q_1)^2 > 0$ demanding phase recoordination. Inertial motion thus arises directly as persistence of an established counter-continuation ratio.
 
-All definitions, algebraic identities, and theorems of the discrete calculus in \S\S\,2--5—including recurrence in finite injective dynamics (Proposition~\ref{prop:recurrence}), immobility of vacancy-free contours under single-participant moves (Proposition~\ref{prop:saturated}), the composite history monoid and inertial deficit identity (Theorem~\ref{thm:inertia}), 2-cocycle classification on $V_4$ and derivation of $Q_8$ (Theorem~\ref{thm:q8}), the rank bound $\dim_{\mathbb{F}_2} E \le 2$ for universal double return (Theorem~\ref{thm:rank_bound}), fractional progression on the two-sheeted cover~\eqref{eq:double_cover_step}, proper-divisor extraction from partial returns~\eqref{eq:partial_divisor}, carrier capacity conservation and perturbation locality (Proposition~\ref{prop:capacity}), and Nerode continuation equivalence~\eqref{eq:nerode}—have been formalized and mechanically verified in the Lean~4 theorem prover~\cite{moura2021}.
+These relations connect immediately with special-relativistic kinematics~\cite{einstein1905,bondi1964}. For $T > 0$, the dimensionless transport velocity in units of unilateral propagation ($|v| \le 1$) is
+\begin{equation}
+  v = \frac{X}{T} = \frac{p - q}{p + q}, \qquad \frac{p}{q} = \frac{1 + v}{1 - v} = k^2,
+  \label{eq:velocity_ratio}
+\end{equation}
+where $k = \sqrt{p/q}$ is Bondi's radar period-ratio factor~\cite{bondi1964}. If a first process has counter-rate ratio $p_1 : q_1$ (velocity $v_1$) relative to a second, and the second has ratio $p_2 : q_2$ (velocity $v_2$) relative to a third, successive commensuration multiplies the period ratios: $(p_{12} : q_{12}) = (p_1 p_2 : q_1 q_2)$. Substituting $p_{12} = p_1 p_2$ and $q_{12} = q_1 q_2$ into~\eqref{eq:velocity_ratio} yields identically
+\begin{equation}
+  v_{12} = \frac{p_1 p_2 - q_1 q_2}{p_1 p_2 + q_1 q_2} = \frac{(p_1 - q_1)(p_2 + q_2) + (p_1 + q_1)(p_2 - q_2)}{(p_1 + q_1)(p_2 + q_2) + (p_1 - q_1)(p_2 - q_2)} = \frac{v_1 + v_2}{1 + v_1 v_2},
+  \label{eq:lorentz_add}
+\end{equation}
+recovering Einstein's relativistic velocity addition law directly from multiplication of period ratios. Likewise, reciprocal scaling $p' = k p$, $q' = k^{-1} q$ preserves $4p'q' = 4pq = T^2 - X^2$ while transforming $(T, X)$ by the Lorentz boost $T' = \gamma(T + \beta X)$, $X' = \gamma(X + \beta T)$ with $\beta = (k^2 - 1)/(k^2 + 1)$ and $\gamma = (k + k^{-1})/2 = (1 - \beta^2)^{-1/2}$.
 
-The formal package \texttt{TheoryOfTime} (\texttt{leanprover/lean4:v4.35.0}) comprises $33$ modules and $879$ machine-checked theorems using exact integer arithmetic, with zero floating-point operations, zero unproved assumptions, and zero axioms beyond the standard Lean~4 kernel. Machine verification certifies logical deduction within the discrete mathematical model, whereas the physical correspondence of \S\,6 requires independent empirical and dynamical testing. Offline verification of the accompanying source archive runs via:
+This exact one-dimensional correspondence defines the physical equations yet to be established. Internal retention $\sqrt{4pq}$ at $X = 0$ corresponds naturally to rest energy (rest mass), unilateral propagation $|X| = T$ at $4pq = 0$ to massless radiation, and net shift $X \neq 0$ at $4pq > 0$ to transport momentum; electric charge, by contrast, cannot coincide with $X$ (since a resting electron is charged at $X = 0$ whereas a photon is neutral at $|X| = T > 0$) and must belong to a motion-invariant orientation of internal return (such as the chiral class $c \in \{0, 1\}$ in \S\,5). Extending~\eqref{eq:lorentz_add} to full three-dimensional Lorentz invariance on an emergent echo metric, and deriving the quantitative law by which concentrated retention $4pq > 0$ alters surrounding return rates (connecting to gravitation and general relativity~\cite{einstein1916,connes1994}), remain central tasks of the theory. In low-noise coherent media, finite return periods $T(P)$ also yield falsifiable experimental signatures against smooth relaxation: stepwise modulation of two-pulse response in $\Delta t \bmod T(P)$, threshold impulse ejection of non-commensurate phase residue upon $1:1$ locking, and suppression of energy exchange outside $\gcd(W_1, W_2)$ windows.
+
+\section{Preservation of Acquired Organization}
+
+Once interaction among several periods forms a stable joint continuation, its further persistence depends not upon repeating the external circumstances of its birth, but upon preserving the essential internal relations among its constituents~\cite{krohn1965}. The consequence of a past interaction continues to exist after the interaction itself has ended. We call such preserved organization \emph{memory}.
+
+Upon subsequent encounter with another period, the outcome is governed not only by the instantaneous manifestation $O(s)$ at the moment of contact, but also by retained internal couplings. Writing $\mathrm{run}(s, w)$ for the state reached from $s$ across an external interaction sequence $w$, two states are continuation-indistinguishable if and only if
+\begin{equation}
+  s \sim t \quad \Longleftrightarrow \quad \forall w,\; O\bigl(\mathrm{run}(s, w)\bigr) = O\bigl(\mathrm{run}(t, w)\bigr).
+  \label{eq:memory_equiv}
+\end{equation}
+Whenever $O(s) = O(t)$ while $s \not\sim t$, identical present appearance conceals distinct memory revealed through divergence of subsequent continuations.
+
+Over a carrier of $|U| = C_0$ elementary sites, formation and dissolution of composite periods repartition membership across existing sites while conserving $|U| = C_0$. So long as external interactions leave the essential couplings of a composite period intact, it advances as a single unit without internal recoordination~\cite{gosper1984}; an external perturbation on $S \subset U$ forces internal unfolding only within those pairwise disjoint composite periods intersecting $S$ (at most $|S|$ in number). Preserved organization capable of selective unfolding and re-closure thereby acts as a medium of computation, framing the quantitative problem of determining when retained coordination reduces total operational work at fixed capacity $C_0$.
+
+\section{Past and Future}
+
+Consider finally a composite period whose internal couplings have been shaped by prior interactions, yet have not reached complete joint return.
+
+Its preserved organization holds already established periods within the present—\emph{the continuing past}. At the same time, its unclosed couplings determine the set of admissible closures—\emph{the possible future active within the present}. The present is therefore not a durationless boundary point on a real line, but the ongoing coupling of continuing past and possible future.
+
+Crucially, an encompassing period $P$ acquires no privileged external authority over its constituents: its reciprocal influence upon them arises from the very same mutual-closure condition through which the constituents formed and sustain $P$. A striking biological counterpart appears in hippocampal cell assemblies, where experienced sequences replay both in reverse and in anticipatory forward order, assembling novel goal-directed trajectories out of separately traversed segments~\cite{hebb1949,buzsaki2006,foster2006,diba2007,pfeiffer2013}.
+
+We place the coexistence of multiple continuing periods across scales within a single encompassing period at the foundation of investigating \emph{consciousness}. And we place the capacity of that period to transform its own organization through the coupling of retained and possible continuations—reproducing established structure, composing separate links $A \to B$, $B \to C$, $C \to D$ into $A \to D$, reorganizing identical retained memory into distinct working arrangements $\mathcal{M}_1 \neq \mathcal{M}_2$ under distinct admissible closures $P_1 \neq P_2$, and generating directed search from internal non-closure—at the foundation of investigating \emph{intelligence}.
+
+\section*{Appendix. Formal Verification of Finite Relations}
+
+The finite algebraic and combinatorial propositions employed in \S\S\,4, 5, 7, and~8—recurrence in finite injective dynamics, proper-factor extraction via partial return~\eqref{eq:partial_divisor}, derivation of $Q_8$ double return from cyclic order on $V_4$~\eqref{eq:q8_double}, the three-channel generator bound $\dim_{\mathbb{F}_2} E \le 2$, immobility of vacancy-free contours under single-participant moves, the non-commutative history monoid~\eqref{eq:history_monoid} and inertial discrepancy identity~\eqref{eq:inertia}, conservation of finite carrier capacity $|U| = C_0$, locality of unfolding under perturbation, and continuation equivalence~\eqref{eq:memory_equiv}—have been mechanically checked in the Lean~4 theorem prover~\cite{moura2021} within the \texttt{TheoryOfTime} package (\texttt{formal/TheoryOfTime/}, $33$ modules). Verification from the source archive runs via:
 \begin{quote}
 \small\ttfamily
 cd formal \&\& lake --wfail build\\
 lake env lean -DwarningAsError=true Audit.lean\\
 cd .. \&\& python3 verify\_phase\_dimension.py \&\& python3 verify.py
 \end{quote}
-Detailed computational investigations of self-organizing period memory under fixed capacity and multi-scale coupling of past and future continuations will be presented in subsequent papers.
 
 \begin{thebibliography}{99}
 \small
@@ -406,10 +289,10 @@ G.\,W.~Leibniz and S.~Clarke,
 \emph{A Collection of Papers, Which Passed Between the Late Learned Mr.~Leibnitz, and Dr.~Clarke, In the Years 1715 and 1716}
 (James Knapton, London, 1717).
 
-\bibitem{bondi1964}
-H.~Bondi,
-\emph{Relativity and Common Sense: A New Approach to Einstein}
-(Doubleday, Garden City, NY, 1964).
+\bibitem{kac1947}
+M.~Kac,
+``On the notion of recurrence in discrete stochastic processes,''
+Bull.\ Amer.\ Math.\ Soc.\ \textbf{53} (10), 1002--1010 (1947).
 
 \bibitem{penrose1971}
 R.~Penrose,
@@ -417,15 +300,15 @@ R.~Penrose,
 in \emph{Quantum Theory and Beyond}, ed.\ by T.~Bastin
 (Cambridge Univ.\ Press, Cambridge, 1971), pp.~151--180.
 
+\bibitem{einstein1916}
+A.~Einstein,
+``Die Grundlage der allgemeinen Relativit\"atstheorie,''
+Ann.\ Phys.\ (Leipzig) \textbf{49} (7), 769--822 (1916).
+
 \bibitem{bombelli1987}
 L.~Bombelli, J.~Lee, D.~Meyer, and R.\,D.~Sorkin,
 ``Space-time as a causal set,''
 Phys.\ Rev.\ Lett.\ \textbf{59} (5), 521--524 (1987).
-
-\bibitem{connes1994}
-A.~Connes and C.~Rovelli,
-``Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories,''
-Class.\ Quantum Grav.\ \textbf{11} (12), 2899--2917 (1994).
 
 \bibitem{rovelli1996}
 C.~Rovelli,
@@ -437,10 +320,25 @@ J.~Gorard,
 ``Some relativistic and gravitational properties of the Wolfram model,''
 Complex Systems \textbf{29} (2), 599--654 (2020).
 
-\bibitem{kac1947}
-M.~Kac,
-``On the notion of recurrence in discrete stochastic processes,''
-Bull.\ Amer.\ Math.\ Soc.\ \textbf{53} (10), 1002--1010 (1947).
+\bibitem{reiner1964}
+M.~Reiner,
+``The Deborah number,''
+Physics Today \textbf{17} (1), 62 (1964).
+
+\bibitem{einstein1905}
+A.~Einstein,
+``Zur Elektrodynamik bewegter K\"orper,''
+Ann.\ Phys.\ (Leipzig) \textbf{17} (10), 891--921 (1905).
+
+\bibitem{bondi1964}
+H.~Bondi,
+\emph{Relativity and Common Sense: A New Approach to Einstein}
+(Doubleday, Garden City, NY, 1964).
+
+\bibitem{connes1994}
+A.~Connes and C.~Rovelli,
+``Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories,''
+Class.\ Quantum Grav.\ \textbf{11} (12), 2899--2917 (1994).
 
 \bibitem{krohn1965}
 K.~Krohn and J.~Rhodes,

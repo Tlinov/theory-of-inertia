@@ -3,26 +3,24 @@
   "publication_type": "preprint",
   "publication_date": "2026-11-30",
   "version": "1.0",
-  "title": "Theory of Time: Space, Matter, and Memory as the Organization of Return Periods",
+  "title": "Theory of Time",
   "creators": [
     {
       "name": "Tlinov, Amir",
       "orcid": "0009-0009-0745-9141"
     }
   ],
-  "description": "Every operational determination of time compares one physical process with the recurrences of another, yet classical dynamics places a privileged periodic process outside the interacting world as an external parameter t on a pre-assigned spatial manifold. This paper formulates a strictly finite discrete theory in which neither external world clocks nor pre-existing spatial coordinates are postulated, and whose elementary object is a return period understood as a closed transition organization P, distinct from its scalar duration T(P). Decomposing any finite evolution into opposing integer transition counts p, q in N yields the quadratic identity T^2 - X^2 = 4pq >= 0, within which constancy of the ratio p_1 : q_1 = p_2 : q_2 is proved to be the unique composite trajectory free of cross-segment deficit, providing a purely arithmetic origin for kinematic inertia. Associative composition and cyclic three-step symmetry on the Klein four-group V_4—without assuming imaginary units or continuous rotations—uniquely force the double-return law of the quaternion group Q_8 and bound universal double return by dim_{F_2} E <= 2, separating local anticommuting node channels from macroscopic echo-graph dimension and from the rank of coexisting periods. For nested periods we derive the monodromy decomposition of phase return, define memory via Nerode inequivalence of future continuations under identical instantaneous manifestation, and demarcate the 879 machine-checked Lean 4 theorems of the discrete kernel from open physical hypotheses.",
+  "description": "Develops a foundational theory of time proceeding from temporal distinguishability, return, and continuous commensuration without external clocks or pre-assigned spatial coordinates. Shows how invariant mutual relations, direction and double return, materiality, inertial and special-relativistic kinematics, preserved memory, and the coupling of past and future arise sequentially from the organization of return periods.",
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
   "keywords": [
     "theory of time",
     "return periods",
-    "relational kinematics",
-    "discrete spacetime",
-    "quaternion double cover",
-    "kinematic inertia",
-    "monodromy and memory",
-    "Lean 4 formal verification"
+    "temporal commensuration",
+    "relational spacetime",
+    "inertia and relativity",
+    "memory and continuation"
   ],
-  "notes": "Includes both English (theory-of-time-en.pdf) and Russian (theory-of-time-ru.pdf, «Теория времени: пространство, материя и память как организация периодов возврата») manuscripts together with the reproducible formal verification archive (theory-of-time-source.tar.gz, 33 Lean 4 modules, 879 verified theorems)."
+  "notes": "Includes the English manuscript (theory-of-time-en.pdf, Theory of Time), the Russian manuscript (theory-of-time-ru.pdf, Теория времени), and the reproducible source archive (theory-of-time-source.tar.gz)."
 }

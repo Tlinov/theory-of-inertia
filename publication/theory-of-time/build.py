@@ -99,7 +99,7 @@ def build_archive(receipt: dict) -> Path:
 
     blobs = {name: (ROOT / name).read_bytes() for name in sorted(paths)}
     blobs["ZENODO_README.md"] = (
-        "# Theory of Time: Space, Matter, and Memory as the Organization of Return Periods\n\n"
+        "# Theory of Time / Теория времени\n\n"
         "**Author:** Amir Tlinov / Тлинов Амир Муратович (`ORCID: 0009-0009-0745-9141`)  \n"
         "**Version:** 1.0 (November 2026) · **License:** CC BY 4.0\n\n"
         "- English manuscript (PDF & LaTeX): `publication/theory-of-time/theory-of-time-en.pdf`, `publication/theory-of-time/manuscript-en.tex`\n"
