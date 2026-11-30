@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.prefixes.5b61b0cd6ad9",
+  "source": {
+    "path": "models/prefixes.maude",
+    "module": "SAT-PREFIXES"
+  },
+  "operation": "eval",
+  "input": "accepts(cons(a,cons(b,nil)),cons(a,cons(b,nil)))",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

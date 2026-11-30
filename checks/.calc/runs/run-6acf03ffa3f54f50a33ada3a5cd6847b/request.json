@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.contact-rank.900c458f7dbc",
+  "source": {
+    "path": "models/contact-rank.maude",
+    "module": "CONTACT-RANK"
+  },
+  "operation": "eval",
+  "input": "total(lift(three(7,-3,2)))",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

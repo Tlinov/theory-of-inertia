@@ -1,0 +1,59 @@
+{
+  "content": [
+    {
+      "text": "{\"commandID\":\"2D5F838B-CA52-421F-AA05-484D7A4EEBE2\",\"status\":\"committed\",\"acceptedAt\":1793702924127,\"updatedAt\":1793702924659,\"delivery\":\"synchronized\",\"result\":{\"commandID\":\"2D5F838B-CA52-421F-AA05-484D7A4EEBE2\",\"nativeCommandID\":\"CA9D45EE-1D89-4BCF-9BF4-8C982CE206B9\",\"pageID\":\"D4907874-0071-424A-A3CD-85E4AB1F275D\",\"receipt\":{\"changedRefs\":[\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AZf6CdNrv2ZwXZYw==\"],\"commandID\":\"CA9D45EE-1D89-4BCF-9BF4-8C982CE206B9\",\"committedAt\":815395724.490761,\"deferredRootID\":\"CA9D45EE-1D89-4BCF-9BF4-8C982CE206B9\",\"origin\":\"desktop:1c870d8b-653a-4e07-9af6-28574cc0bfd7\",\"publication\":[{\"id\":\"AFF07E8D-FB85-4D77-94E6-6C8A70677B35\",\"kind\":\"notebook\",\"version\":1766},{\"id\":\"D4907874-0071-424A-A3CD-85E4AB1F275D\",\"kind\":\"page\",\"version\":1765}],\"referenceMap\":{},\"requestHash\":\"8ab17b5e2ef7de8c645030f8816bce94a2a6bba4110c07c6f6e9f2b9fe077023\",\"resolution\":\"applied\",\"resultingRevision\":\"CACD91CD-F367-4E00-8FF0-AC83DA8DF2D6\",\"scope\":{\"page\":{\"_0\":\"D4907874-0071-424A-A3CD-85E4AB1F275D\"}},\"sourcePageID\":\"D4907874-0071-424A-A3CD-85E4AB1F275D\",\"undoAvailable\":true},\"referenceMap\":{},\"resolution\":\"applied\",\"snapshotID\":\"CACD91CD-F367-4E00-8FF0-AC83DA8DF2D6\",\"sourcePageID\":\"D4907874-0071-424A-A3CD-85E4AB1F275D\",\"status\":\"committed\"},\"resolution\":\"applied\"}",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "acceptedAt": 1793702924127,
+    "commandID": "2D5F838B-CA52-421F-AA05-484D7A4EEBE2",
+    "delivery": "synchronized",
+    "resolution": "applied",
+    "result": {
+      "commandID": "2D5F838B-CA52-421F-AA05-484D7A4EEBE2",
+      "nativeCommandID": "CA9D45EE-1D89-4BCF-9BF4-8C982CE206B9",
+      "pageID": "D4907874-0071-424A-A3CD-85E4AB1F275D",
+      "receipt": {
+        "changedRefs": [
+          "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AZf6CdNrv2ZwXZYw=="
+        ],
+        "commandID": "CA9D45EE-1D89-4BCF-9BF4-8C982CE206B9",
+        "committedAt": 815395724.490761,
+        "deferredRootID": "CA9D45EE-1D89-4BCF-9BF4-8C982CE206B9",
+        "origin": "desktop:1c870d8b-653a-4e07-9af6-28574cc0bfd7",
+        "publication": [
+          {
+            "id": "AFF07E8D-FB85-4D77-94E6-6C8A70677B35",
+            "kind": "notebook",
+            "version": 1766
+          },
+          {
+            "id": "D4907874-0071-424A-A3CD-85E4AB1F275D",
+            "kind": "page",
+            "version": 1765
+          }
+        ],
+        "referenceMap": {},
+        "requestHash": "8ab17b5e2ef7de8c645030f8816bce94a2a6bba4110c07c6f6e9f2b9fe077023",
+        "resolution": "applied",
+        "resultingRevision": "CACD91CD-F367-4E00-8FF0-AC83DA8DF2D6",
+        "scope": {
+          "page": {
+            "_0": "D4907874-0071-424A-A3CD-85E4AB1F275D"
+          }
+        },
+        "sourcePageID": "D4907874-0071-424A-A3CD-85E4AB1F275D",
+        "undoAvailable": true
+      },
+      "referenceMap": {},
+      "resolution": "applied",
+      "snapshotID": "CACD91CD-F367-4E00-8FF0-AC83DA8DF2D6",
+      "sourcePageID": "D4907874-0071-424A-A3CD-85E4AB1F275D",
+      "status": "committed"
+    },
+    "status": "committed",
+    "updatedAt": 1793702924659
+  }
+}

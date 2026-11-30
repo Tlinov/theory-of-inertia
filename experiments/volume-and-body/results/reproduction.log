@@ -1,0 +1,45 @@
+joined-ring-layer-1 reading(1, 2, 3)
+joined-ring-layer-2 reading(2, 2, 5)
+joined-ring-layer-3 reading(3, 2, 7)
+joined-ring-layer-4 reading(4, 2, 9)
+joined-ring-layer-5 reading(5, 2, 11)
+joined-ring-layer-6 reading(6, 2, 13)
+three-locked-layer-1 reading(1, 2, 3)
+three-locked-layer-2 reading(2, 2, 5)
+three-locked-layer-3 reading(3, 2, 7)
+three-locked-layer-4 reading(4, 2, 9)
+three-locked-layer-5 reading(5, 2, 11)
+three-locked-layer-6 reading(6, 2, 13)
+sheet-layer-1 reading(1, 4, 5)
+sheet-layer-2 reading(2, 8, 13)
+sheet-layer-3 reading(3, 12, 25)
+sheet-layer-4 reading(4, 16, 41)
+sheet-layer-5 reading(5, 20, 61)
+sheet-layer-6 reading(6, 24, 85)
+three-free-layer-1 reading(1, 6, 7)
+three-free-layer-2 reading(2, 18, 25)
+three-free-layer-3 reading(3, 38, 63)
+three-free-layer-4 reading(4, 66, 129)
+three-free-layer-5 reading(5, 102, 231)
+three-free-layer-6 reading(6, 146, 377)
+four-contacts-layer-1 reading(1, 12, 13)
+four-contacts-layer-2 reading(2, 42, 55)
+four-contacts-layer-3 reading(3, 92, 147)
+four-contacts-layer-4 reading(4, 162, 309)
+four-contacts-layer-5 reading(5, 252, 561)
+four-contacts-layer-6 reading(6, 362, 923)
+contact-stock-conserved true
+full-return-after-1 false
+full-return-after-2 false
+full-return-after-3 false
+full-return-after-4 false
+full-return-after-5 false
+full-return-after-6 false
+full-return-after-7 false
+full-return-after-8 true
+t0 response(0, 1, 1, 0)
+t1 response(1, 0, 1/12, 0)
+t2 response(2, -11/12, 1/144, 0)
+t3 response(3, -29/36, 1/1728, 0)
+t4 response(4, 7/64, 1/20736, 0)
+t6 response(6, 7483/15552, 1/2985984, 0)

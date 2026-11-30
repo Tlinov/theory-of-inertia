@@ -1,0 +1,429 @@
+{
+  "scope": "same owned period law; no Newtonian equations substituted",
+  "first_prediction": true,
+  "inputs_sha256": "42473d1a026f61bfea7c47bb8e6e0a5a8d120a2db710d8f268ad92601459029c",
+  "source_sha256": {
+    "physics/__init__.py": "d09a410ca8db3dc19c41fdc7f0bac0bc04459ba9a24982d6bc62629d9e75b4ba",
+    "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
+    "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
+    "physics/active_return_forms.py": "5c452d8ad0e8014d8174a7049818691416b259459d3ff00621dc3e2bec95de2b",
+    "physics/active_returns.py": "5c329c0228cac9e341c0a77b72cf0860aeb0efc4db6bfbf9eba76b6777ad4c8f",
+    "physics/bridge_symbolic.py": "e7badd6f3bf49508c7ea9d4398ce265e65f23bbc1b037d89f6c2d8397762deb5",
+    "physics/causal_ports.py": "711bab042dbf617cf825d27107947158d799c60337b10cb1f77add6c63f9903a",
+    "physics/clock_comparison.py": "a89aea1dcadc1863e991fcff9db4e27f6f5449f5d8c02ac91642a6cebc9065df",
+    "physics/collective_experiment.py": "48c85f20467ac605f8d8ce20be74c8d05d2720e5c29bea992f2724a6b91dfe82",
+    "physics/collective_period.py": "58c3d3e5abee83613cd3ebf0f92e0e7060e28712966edca691fe9cfc940f4941",
+    "physics/compiled_incidence.py": "54c199181f8c816f08d272b1ca1f789530a5284ad68bb73e9a7041054d39a4e7",
+    "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
+    "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
+    "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/continuum_geometry.py": "f98c1461fa0ee35d4cb69fb792b72bfe9aaf7c8ced3120ea750c26b9d93d6ff7",
+    "physics/continuum_particle_checks.py": "b8bbe12f41ca1a483d32376609584bb50c5a7d89ca7aa98f5ef2810661f6df2e",
+    "physics/continuum_particles.py": "d3cd7d843dc986731b0e22394eaca8cbf38e70cee5f128d10dee09ffe669c2d0",
+    "physics/coupled_checks.py": "9bdc400584fb2a5f10bca6ae52d78aa8507a8b531f8f88fdd6703360ed9b7ae1",
+    "physics/coupled_returns.py": "4eccb17734ca885af91d65c869c3e64fefd47fe002a35a3e0eb8b2c6ae98880a",
+    "physics/coupled_symbolic.py": "29a7562d55a2323bf19a833f4810235331947438907dca6d6c3b4157395f2da8",
+    "physics/cyclic_ports.py": "b0a2661754e943cc37a4b42fb5bfe036d18a0339eff94bb98cae92f2f142da96",
+    "physics/discrete_bridge.py": "fe1c1875806714c3204e7bace75aace6d121107fb24d2430d10d1530fa53047e",
+    "physics/energy_network.py": "2046ff3151803bfa9ac1bf734de7c212832224a1d28be3530eb63b321995c8bc",
+    "physics/energy_observer.py": "4ae112dc6131c779d196cee83d2f39698c4a4bc07a9cfd515092098678bb9bf0",
+    "physics/energy_period.py": "805a770778fd2723ce4e4ed68278125a160b9dd77b82d68a9e52143d0a0bdd5c",
+    "physics/ensemble_symbolic.py": "388b42514d81c9d370a39ecbc17c36737cf8d5ef76bd7a9747d1c383e056afa2",
+    "physics/geometry_symbolic.py": "0f0aa42b4843b48bacf80bc195184e623094dfb9a7bd11bcd791b5ec9746b283",
+    "physics/incidence_body.py": "77b3297d2c3c1d10a476de121ad06f44483da87542057ce88da9e3ea08510a33",
+    "physics/incidence_experiment.py": "fc291dd7aa74c3a11875c56c0d251e2962604a2deaf0a30587db0d7e2fbbbeb0",
+    "physics/incidence_returns.py": "a1d1b8ebb6c684b7317d56415ac7b454e3d022dac21e514598529ca19ba17098",
+    "physics/interactions.py": "41b4a6336508c3ab183267652dbd6b88cf531e1f8e771b2199fd524e5b734000",
+    "physics/native_ports.py": "8a4f2b606eb171db4dcf4c2478ddf4e7d6ac089b026e1f3a25ad37c32ebfe483",
+    "physics/pair.py": "85e835ed9b73aee43c071f47af692b05b6b34e5e7cb3650e84ab792bb6a2b3c5",
+    "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
+    "physics/period_ensemble.py": "5b225fe16be88432e631903364e70f2365cd7afbd98115048085911fe5599c0c",
+    "physics/period_fabric.py": "3c118d7d61e6d1839100ba263d99c5d58fb46201576d84d168f1eb532872ee49",
+    "physics/period_relations.py": "48c0d9294e502fe563f5e419921254168211aeb7880ee1df4203a88159acbe24",
+    "physics/phase_field.py": "f712268abdf7c555f56d42751635591905e25abcfdd2144c2dcbdb7aa3865d25",
+    "physics/physical_units.py": "ac51261806f328cb361208dca6c1648114dda9a41c099e86c503ba0d1491355f",
+    "physics/private_incidence.py": "ebaa8811ed0d4eb3e5153a8e338abde10639fb653ddaf437bf215c2ad7d8188b",
+    "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
+    "physics/render_periodic_results.py": "f1f21f6d501ded446eabfb644dcbe2a5cfa3caf8907bbeb57a042cdfc6c50f50",
+    "physics/retained_period.py": "62a0fa60dc38ce41b6f4ea813186075e0365ea111482333a4c4619523c5a4f06",
+    "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
+    "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
+    "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
+    "physics/return_geometry.py": "53b95d47661a20e5acce4e94acc5bdc6ad95b891b7bf98c075a274218691b552",
+    "physics/return_particles.py": "0f1d70d3eb0ce741ae5a2834f86b35e087e3388b3987f3c94fe74d063ae2e3b1",
+    "physics/return_symbolic.py": "496183abf1b7dbbf4e7b6080aade0729d8fa59bbfd2b6a8b0cb143ea0a2e09b7",
+    "physics/return_weave.py": "77d524620ae7d13c5cc7db35ac525bf388baa6b89f30d16f893df0dc25c44ed5",
+    "physics/return_work.py": "705d14a2be93963c4c9ec03fdfa1805be08a79fdebfa86590e88e17b20ce3ca3",
+    "physics/run.py": "64561aca984f7df126f25a8d793af4c50c978ee92156cdf4524c084c0400fb56",
+    "physics/run_bridges.py": "090a2d208417b483c22a2474748bd7c4d876e9de6eeb3c6fb55c1f71d1e0947e",
+    "physics/run_contact_gravity.py": "941a5eba9b4939a5f38eb09e834c3de30967ecbfcc20422f22fb56f48fdfa831",
+    "physics/run_continuum_gravity.py": "cb9ee466f877309a9b5c60d6f2991499f345b8b9d35e06f08b8261f5dd094f62",
+    "physics/run_coupled.py": "0f88e041186d48b08f19076f54fa1a70acee7fd16bfeff9fb091730e1609a9c1",
+    "physics/run_energy_returns.py": "c47978d81c45faa6f79cb15a1f6f68f5912cda96cccd0f05d59154df502ef960",
+    "physics/run_ensembles.py": "827028e88cfb20e4d78b64f0483f1571a2d3559bdf1cd66a5f0eac03b067a122",
+    "physics/run_geometry.py": "ee42c46421b8d9a652dd085f48d243900da95bfd6608c033b91e045c02c5692e",
+    "physics/run_incidence.py": "9ee793ba428746bc17ce70e7e8eb09c673206c810f04dbbbc25101c0ee05af6d",
+    "physics/run_returns.py": "0aa9d308086670dc35eb5bab4d34954c2f68a00ff65fcc02f23f657836f03511",
+    "physics/run_scale_closure.py": "d4c2506a4a5ee97b91d3e7781c16486036198c39e64f3ea40edd8dcb6d181df9",
+    "physics/seam_returns.py": "adbfc7a12867bec2e895f2234f62ede3ff24479619e0a68d8c77cb18b8eb30ff",
+    "physics/spatial_energy.py": "d5c2ed51ff9d20fb419fb7e9507728b7994cc319cae76915360de653e39dc1e3",
+    "physics/symbolic.py": "be238ef11117742524f18c0efd75534e480db18dda0035f972b6bbe0ced6210b",
+    "physics/work_experiment.py": "4f574754cee46a35aa4df1c0614d894b2ba5332940220613e943aca05d5bf297",
+    "physics/native_ports.c": "9eec83904c092d3fbb4c6b2838c185f549ef28d7f17dabb4ff8dd5750ad38894",
+    "checks/verify_compiled_returns.py": "942b7bc4ce9126f699c88989d366ae1384a92dee71e938280f9474e0d35b168b",
+    "formal/PeriodicInertia/CompiledReturns.lean": "85741cb1a917d213685f1dd889aff280f3a182881dbbb3e00b235633c203a26e",
+    "checks/models/compiled-incidence.maude": "4cbf18e475db8df7be2370a287bcff222bc335055a919814f2679fb7bd95ff18"
+  },
+  "coupled_replays": [
+    {
+      "id": "coupled-0",
+      "local_actions": 15047,
+      "full_body_checks": 875,
+      "every_outgoing_envelope_checked": true,
+      "final_report_equal": true,
+      "movements": 1,
+      "meetings": 0,
+      "return_receipts": 208,
+      "trace_sha256": "df44f041aca06d74ffc0dedd8a9557e05c3fab0a63f0a9ec2aab0a330923d7cf"
+    },
+    {
+      "id": "coupled-1",
+      "local_actions": 30241,
+      "full_body_checks": 1759,
+      "every_outgoing_envelope_checked": true,
+      "final_report_equal": true,
+      "movements": 3,
+      "meetings": 0,
+      "return_receipts": 144,
+      "trace_sha256": "8763ad55a0ed2587a4c378ee23a8a0433549d7a94fecf6486ff8de8fcdaf51db"
+    },
+    {
+      "id": "coupled-2",
+      "local_actions": 15283,
+      "full_body_checks": 890,
+      "every_outgoing_envelope_checked": true,
+      "final_report_equal": true,
+      "movements": 1,
+      "meetings": 0,
+      "return_receipts": 208,
+      "trace_sha256": "c8d3370089d986b5484139a2faef6d5fa58808c949372f51c282c6920011be1e"
+    }
+  ],
+  "measurements": [
+    {
+      "id": "private-1000",
+      "timing": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.0011414579930715263,
+          "prediction_and_readback_seconds": 0.03034737502457574,
+          "total_seconds": 0.031488833017647266,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 23642112,
+          "returns": 20,
+          "literal_microcontacts": 12504,
+          "final_state_sha256": "455da0b30c8ba1f90973f038b412aab8453d66fdb93e4bed5212ca6768cc8b24",
+          "fresh_process_seconds": 0.21672345895785838
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0008902910049073398,
+          "prediction_and_readback_seconds": 0.005285584018565714,
+          "total_seconds": 0.006175875023473054,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 24002560,
+          "returns": 20,
+          "literal_microcontacts": 12504,
+          "final_state_sha256": "455da0b30c8ba1f90973f038b412aab8453d66fdb93e4bed5212ca6768cc8b24",
+          "fresh_process_seconds": 0.15829666698118672
+        }
+      ],
+      "memory": [],
+      "total_speedup": 5.09868365178466,
+      "fresh_process_speedup": 1.369096792060793
+    },
+    {
+      "id": "private-10000",
+      "timing": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.0010267500183545053,
+          "prediction_and_readback_seconds": 0.25792479200754315,
+          "total_seconds": 0.25895154202589765,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 23855104,
+          "returns": 208,
+          "literal_microcontacts": 125016,
+          "final_state_sha256": "df0694875ff3016c8b6b9d361010c80e06e614d1420dcc31a8e4b518b4278689",
+          "fresh_process_seconds": 0.4259619159856811
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0010331660159863532,
+          "prediction_and_readback_seconds": 0.003889499988872558,
+          "total_seconds": 0.004922666004858911,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 23904256,
+          "returns": 208,
+          "literal_microcontacts": 125016,
+          "final_state_sha256": "df0694875ff3016c8b6b9d361010c80e06e614d1420dcc31a8e4b518b4278689",
+          "fresh_process_seconds": 0.16333325003506616
+        }
+      ],
+      "memory": [],
+      "total_speedup": 52.603922705765505,
+      "fresh_process_speedup": 2.6079314278888774
+    },
+    {
+      "id": "private-100000",
+      "timing": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.0006738749798387289,
+          "prediction_and_readback_seconds": 2.5321579999872483,
+          "total_seconds": 2.532831874967087,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 23805952,
+          "returns": 2083,
+          "literal_microcontacts": 1250016,
+          "final_state_sha256": "a18df3314029cb7c9b1df3ee7ea948ea0cd5d3b6d4d3ad4e046c949db7d5a0e5",
+          "fresh_process_seconds": 2.6818834579898976
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0017129160114564002,
+          "prediction_and_readback_seconds": 0.004200999974273145,
+          "total_seconds": 0.005913915985729545,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 24051712,
+          "returns": 2083,
+          "literal_microcontacts": 1250016,
+          "final_state_sha256": "a18df3314029cb7c9b1df3ee7ea948ea0cd5d3b6d4d3ad4e046c949db7d5a0e5",
+          "fresh_process_seconds": 0.14504924998618662
+        }
+      ],
+      "memory": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.003129042044747621,
+          "prediction_and_readback_seconds": 14.766496790980455,
+          "total_seconds": 14.769625833025202,
+          "python_peak_bytes": 359426,
+          "process_peak_rss_bytes": 23920640,
+          "returns": 2083,
+          "literal_microcontacts": 1250016,
+          "final_state_sha256": "a18df3314029cb7c9b1df3ee7ea948ea0cd5d3b6d4d3ad4e046c949db7d5a0e5",
+          "fresh_process_seconds": 14.925300000002608
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.001995083992369473,
+          "prediction_and_readback_seconds": 0.027435291034635156,
+          "total_seconds": 0.02943037502700463,
+          "python_peak_bytes": 371773,
+          "process_peak_rss_bytes": 24264704,
+          "returns": 2083,
+          "literal_microcontacts": 1250016,
+          "final_state_sha256": "a18df3314029cb7c9b1df3ee7ea948ea0cd5d3b6d4d3ad4e046c949db7d5a0e5",
+          "fresh_process_seconds": 0.13916508300462738
+        }
+      ],
+      "total_speedup": 428.2833711332534,
+      "fresh_process_speedup": 18.489467944476097
+    },
+    {
+      "id": "private-billion",
+      "timing": [
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0005597919807769358,
+          "prediction_and_readback_seconds": 0.0053660409757867455,
+          "total_seconds": 0.005925832956563681,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 24100864,
+          "returns": 20833333,
+          "literal_microcontacts": 12500000016,
+          "final_state_sha256": "ce7bb03b748c76a9ac876ee2d399a0b23146b3b0dccb8ae57cc22845e9b0e028",
+          "fresh_process_seconds": 0.1181943750125356
+        }
+      ],
+      "memory": [
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0011004580301232636,
+          "prediction_and_readback_seconds": 0.026538416976109147,
+          "total_seconds": 0.02763887500623241,
+          "python_peak_bytes": 371873,
+          "process_peak_rss_bytes": 24543232,
+          "returns": 20833333,
+          "literal_microcontacts": 12500000016,
+          "final_state_sha256": "ce7bb03b748c76a9ac876ee2d399a0b23146b3b0dccb8ae57cc22845e9b0e028",
+          "fresh_process_seconds": 0.12432195799192414
+        }
+      ]
+    },
+    {
+      "id": "coupled-0",
+      "timing": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.0017083329730667174,
+          "prediction_and_readback_seconds": 0.2540581669891253,
+          "total_seconds": 0.25576649996219203,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 27672576,
+          "local_actions": 15047,
+          "evaluated_local_actions": 15047,
+          "world_folds": 0,
+          "movements": 1,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 208,
+          "final_state_sha256": "214b74ffa92a3ecc29a43ead5b03fe40d84df08372a593e260cdd75b8b41f72b",
+          "fresh_process_seconds": 0.34709683299297467
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0034480830072425306,
+          "prediction_and_readback_seconds": 0.24478383298264816,
+          "total_seconds": 0.2482319159898907,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 27459584,
+          "local_actions": 15047,
+          "evaluated_local_actions": 15047,
+          "world_folds": 0,
+          "movements": 1,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 208,
+          "final_state_sha256": "214b74ffa92a3ecc29a43ead5b03fe40d84df08372a593e260cdd75b8b41f72b",
+          "fresh_process_seconds": 0.3646087910165079
+        }
+      ],
+      "memory": [],
+      "total_speedup": 1.0303530025228833,
+      "fresh_process_speedup": 0.9519705545916463
+    },
+    {
+      "id": "coupled-1",
+      "timing": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.006180165975820273,
+          "prediction_and_readback_seconds": 0.3976554590044543,
+          "total_seconds": 0.4038356249802746,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 28082176,
+          "local_actions": 30241,
+          "evaluated_local_actions": 30241,
+          "world_folds": 0,
+          "movements": 3,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 144,
+          "final_state_sha256": "c607d46efbf2411f954717d096b2e2e9882bc8162c0ebfc8dbbbffc038b83623",
+          "fresh_process_seconds": 0.5061215829919092
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0014677500003017485,
+          "prediction_and_readback_seconds": 0.4191942500183359,
+          "total_seconds": 0.4206620000186376,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 28196864,
+          "local_actions": 30241,
+          "evaluated_local_actions": 30241,
+          "world_folds": 0,
+          "movements": 3,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 144,
+          "final_state_sha256": "c607d46efbf2411f954717d096b2e2e9882bc8162c0ebfc8dbbbffc038b83623",
+          "fresh_process_seconds": 0.5185532500036061
+        }
+      ],
+      "memory": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.015984583005774766,
+          "prediction_and_readback_seconds": 3.46725545800291,
+          "total_seconds": 3.483240041008685,
+          "python_peak_bytes": 3456145,
+          "process_peak_rss_bytes": 30883840,
+          "local_actions": 30241,
+          "evaluated_local_actions": 30241,
+          "world_folds": 0,
+          "movements": 3,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 144,
+          "final_state_sha256": "c607d46efbf2411f954717d096b2e2e9882bc8162c0ebfc8dbbbffc038b83623",
+          "fresh_process_seconds": 3.5721146250143647
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.009179749991744757,
+          "prediction_and_readback_seconds": 3.4483726249891333,
+          "total_seconds": 3.457552374980878,
+          "python_peak_bytes": 3377721,
+          "process_peak_rss_bytes": 30195712,
+          "local_actions": 30241,
+          "evaluated_local_actions": 30241,
+          "world_folds": 0,
+          "movements": 3,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 144,
+          "final_state_sha256": "c607d46efbf2411f954717d096b2e2e9882bc8162c0ebfc8dbbbffc038b83623",
+          "fresh_process_seconds": 3.5516874580061994
+        }
+      ],
+      "total_speedup": 0.9600002495171479,
+      "fresh_process_speedup": 0.9760262480051752
+    },
+    {
+      "id": "coupled-2",
+      "timing": [
+        {
+          "mode": "literal",
+          "preparation_seconds": 0.004591708013322204,
+          "prediction_and_readback_seconds": 0.27223833301104605,
+          "total_seconds": 0.27683004102436826,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 28704768,
+          "local_actions": 15283,
+          "evaluated_local_actions": 15283,
+          "world_folds": 0,
+          "movements": 1,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 208,
+          "final_state_sha256": "8227fd6daa3013efff1f2d74e64c558dd7091a1533c763bbd70c4fcaabf90edb",
+          "fresh_process_seconds": 0.38333970797248185
+        },
+        {
+          "mode": "compiled",
+          "preparation_seconds": 0.0013854170101694763,
+          "prediction_and_readback_seconds": 0.25390995800262317,
+          "total_seconds": 0.25529537501279265,
+          "python_peak_bytes": null,
+          "process_peak_rss_bytes": 28180480,
+          "local_actions": 15283,
+          "evaluated_local_actions": 15283,
+          "world_folds": 0,
+          "movements": 1,
+          "radiation_emitted": 2,
+          "field_crossings": 0,
+          "return_debt_events": 208,
+          "final_state_sha256": "8227fd6daa3013efff1f2d74e64c558dd7091a1533c763bbd70c4fcaabf90edb",
+          "fresh_process_seconds": 0.3461665000068024
+        }
+      ],
+      "memory": [],
+      "total_speedup": 1.0843519629389937,
+      "fresh_process_speedup": 1.1073853419234645
+    }
+  ],
+  "complete": true,
+  "finished": "2026-11-03T16:12:43.425957+00:00"
+}

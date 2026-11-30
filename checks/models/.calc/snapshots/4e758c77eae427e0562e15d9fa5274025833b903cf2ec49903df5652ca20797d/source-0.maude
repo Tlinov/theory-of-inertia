@@ -1,0 +1,19 @@
+mod PHASE-BRIDGE is
+  protecting INT .
+  sort Four State .
+  op four : Int Int Int Int -> Four [ctor] .
+  op state : Int Int -> State [ctor] .
+  op mixNumerator : Four -> Four .
+  op correlation : Four -> Four .
+  op reverse : State -> State .
+  op kick : Int -> Int .
+  vars A B C D P Q : Int .
+  eq mixNumerator(four(A,B,C,D)) =
+    four(D + 2 * A + B, A + 2 * B + C, B + 2 * C + D, C + 2 * D + A) .
+  eq correlation(four(A,B,C,D)) =
+    four(A * A + B * B + C * C + D * D, A * B + B * C + C * D + D * A,
+         2 * A * C + 2 * B * D, A * D + B * A + C * B + D * C) .
+  eq kick(Q) = - Q .
+  eq reverse(state(P,Q)) = state(2 * P - Q + kick(P),P) .
+  rl [retained-phase-step] : state(P,Q) => state(Q,2 * Q - P + kick(Q)) .
+endm

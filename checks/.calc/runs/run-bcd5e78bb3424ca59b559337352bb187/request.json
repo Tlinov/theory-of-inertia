@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.three-body-mixed-return.44897440d116",
+  "source": {
+    "path": "models/three-body-mixed-return.maude",
+    "module": "THREE-BODY-MIXED-RETURN"
+  },
+  "operation": "eval",
+  "input": "mixed",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

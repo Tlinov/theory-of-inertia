@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "trace": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "representatives": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "reachable_classes": 3,
+      "quotient_trace": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "original_states": 6,
+      "labels": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "kind": "certified-future-quotient",
+      "hidden_future_classes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "all_futures": "certificate_sound + quotient_continuation"
+    },
+    {
+      "skipped_impact_changes_future": true,
+      "same_current_observation": [
+        0,
+        0,
+        1
+      ],
+      "response_without_contact": [
+        0,
+        0,
+        1
+      ],
+      "response_with_retained_contact": [
+        1,
+        0,
+        0
+      ],
+      "other_participation_unchanged": true,
+      "kind": "retained-causal-relation",
+      "impact_after_passages": 17,
+      "after_impact": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "structural_first_return": 8,
+      "source_address_visits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ],
+      "reversible": true,
+      "kind": "mutual-link-exchange",
+      "homogeneous_value_period": 1,
+      "homogeneous_address_period": 2,
+      "general_theorem": "join_two_rings + joined_first_return",
+      "before_sources": [
+        1,
+        2,
+        0,
+        4,
+        5,
+        6,
+        7,
+        3
+      ],
+      "before_lengths": [
+        3,
+        5
+      ],
+      "after_sources": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        0
+      ]
+    },
+    {
+      "output": [
+        23,
+        11,
+        59,
+        31,
+        41,
+        47,
+        17
+      ],
+      "new_input_output": [
+        107,
+        101,
+        131,
+        109,
+        113,
+        127,
+        103
+      ],
+      "kind": "hierarchical-return",
+      "input": [
+        11,
+        17,
+        23,
+        31,
+        41,
+        47,
+        59
+      ],
+      "arity": 7
+    },
+    {
+      "table_compositions": 43,
+      "rounds": 1000000000,
+      "power_levels": 30,
+      "output": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        10
+      ],
+      "native_elapsed_ns": 2167,
+      "kind": "compiled-relay",
+      "input": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "checksum": 280
+    }
+  ]
+}

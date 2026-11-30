@@ -1,0 +1,88 @@
+fmod PERIODIC-INERTIA-CHECKS is
+  protecting RAT .
+
+  --- These are executable examples, not universally quantified proofs.
+  sorts Pole Poles Flow Clock Cycle Hidden Verdict Meeting .
+  ops a b : -> Pole [ctor] .
+  op nil : -> Poles [ctor] .
+  op cell : Pole Poles -> Poles [ctor] .
+  op flow : Poles Pole -> Flow [ctor] .
+  op clock : Nat Nat -> Clock [ctor] .
+  op cycle : Nat Nat -> Cycle [ctor] .
+  op hidden : Nat Pole -> Hidden [ctor] .
+  op verdict : Bool Bool -> Verdict [ctor] .
+  op at : Nat -> Meeting [ctor] .
+  op absent : -> Meeting [ctor] .
+
+  vars P Q : Pole .
+  vars L : Poles .
+  vars N W PH D Z A B T LIMIT : Nat .
+  vars C : Cycle .
+  vars H : Hidden .
+  vars MOM J M : Rat .
+
+  op carry : Pole Flow -> Flow .
+  eq carry(P, flow(L, Q)) = flow(cell(P, L), Q) .
+  op relay : Pole Poles -> Flow .
+  eq relay(P, nil) = flow(nil, P) .
+  eq relay(P, cell(Q, L)) = carry(P, relay(Q, L)) .
+  op poleCount : Pole -> Nat .
+  eq poleCount(a) = 1 .
+  eq poleCount(b) = 0 .
+  op count : Poles -> Nat .
+  eq count(nil) = 0 .
+  eq count(cell(P, L)) = poleCount(P) + count(L) .
+  op total : Flow -> Nat .
+  eq total(flow(L, P)) = count(L) + poleCount(P) .
+
+  op split : Nat Nat Nat -> Clock .
+  ceq split(PH, D, W) = clock((PH + D) quo W, (PH + D) rem W)
+    if W > 0 .
+
+  --- A five-phase example with a phase-dependent additive observation.
+  --- One whole turn contributes 1+2+3+4+5. It does not read Z.
+  op tick : Cycle -> Cycle .
+  eq tick(cycle(PH, Z)) = cycle((PH + 1) rem 5, Z + PH + 1) .
+  op steps : Cycle Nat -> Cycle .
+  eq steps(C, 0) = C .
+  eq steps(C, s N) = steps(tick(C), N) .
+  op folded : Cycle Nat -> Cycle .
+  eq folded(cycle(PH, Z), N) =
+    steps(cycle(PH, Z + ((N quo 5) * 15)), N rem 5) .
+  op hit : Cycle -> Cycle .
+  eq hit(cycle(PH, Z)) = cycle((PH + 1) rem 5, Z) .
+
+  --- Equal observations can conceal different future continuations.
+  op flip : Pole -> Pole .
+  eq flip(a) = b .
+  eq flip(b) = a .
+  op hiddenTick : Hidden -> Hidden .
+  eq hiddenTick(hidden(0, P)) = hidden(1, P) .
+  eq hiddenTick(hidden(1, P)) = hidden(0, flip(P)) .
+  op hiddenSteps : Hidden Nat -> Hidden .
+  eq hiddenSteps(H, 0) = H .
+  eq hiddenSteps(H, s N) = hiddenSteps(hiddenTick(H), N) .
+  op visible : Hidden -> Pole .
+  eq visible(hidden(0, P)) = a .
+  eq visible(hidden(1, P)) = P .
+
+  --- Bounded enumeration is independent of the CRT formula in the text.
+  op meeting : Nat Nat Nat Nat Nat Nat -> Meeting .
+  ceq meeting(W, A, D, B, T, LIMIT) = absent if T > LIMIT .
+  ceq meeting(W, A, D, B, T, LIMIT) = at(T)
+    if T <= LIMIT /\ ((T rem W) == A) /\ ((T rem D) == B) .
+  ceq meeting(W, A, D, B, T, LIMIT) = meeting(W, A, D, B, T + 1, LIMIT)
+    if T <= LIMIT /\ not (((T rem W) == A) and ((T rem D) == B)) .
+
+  --- Standard impulsive change of kinetic energy at fixed position.
+  op energyChange : Rat Rat Rat -> Rat .
+  ceq energyChange(MOM, J, M) =
+    ((((MOM + J) * (MOM + J)) - (MOM * MOM)) / (2 * M)) if M > 0 .
+
+  op leading : Nat -> Nat .
+  ceq leading(N) = N if N < 10 .
+  ceq leading(N) = leading(N quo 10) if N >= 10 .
+  op cardinality : Nat -> Nat .
+  eq cardinality(0) = 2 .
+  eq cardinality(s N) = cardinality(N) * cardinality(N) .
+endfm

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.energy-rebinding.7aa25d39c469",
+    "source_digest": "sha256:42b301ae9e8244e5d7b16526d8be0c8642b26e6f4a1d426729f747900b36d31a",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 11
+    },
+    "transitions_committed": 11
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-aa3c5b5bedf3487d8f8266be455fa558",
+    "created_at": "2026-11-01T18:26:49.23571Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "closed(u(0) u(1) u(4) u(5), u(3), u(2), link(0) link(1) link(2) link(3))",
+    "sort": "World",
+    "native": "(('closed).Qid[((('__).Qid[((('u).Qid[('0.Zero).Qid]), ((('u).Qid[(('s_).Qid[('0.Zero).Qid])]), ((('u).Qid[(('s_^4).Qid[('0.Zero).Qid])]), (('u).Qid[(('s_^5).Qid[('0.Zero).Qid])]))))]), ((('u).Qid[(('s_^3).Qid[('0.Zero).Qid])]), ((('u).Qid[(('s_^2).Qid[('0.Zero).Qid])]), (('__).Qid[((('link).Qid[('0.Zero).Qid]), ((('link).Qid[(('s_).Qid[('0.Zero).Qid])]), ((('link).Qid[(('s_^2).Qid[('0.Zero).Qid])]), (('link).Qid[(('s_^3).Qid[('0.Zero).Qid])]))))]))))])"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "model": "body-quotient",
+  "operation": "run",
+  "input": "seek(remember(compressed(prepare(5,128,52428,periodic,uniform(125,cell(0,20))))),1000000000)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 30000,
+    "output_bytes": 8000000,
+    "transitions": 10
+  }
+}

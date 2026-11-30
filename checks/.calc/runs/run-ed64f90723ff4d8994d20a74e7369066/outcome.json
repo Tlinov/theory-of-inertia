@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.core.dbc8f6716fe4",
+    "source_digest": "sha256:b2d74751bd41bdd93222f445313349ce2a43511c93c5cc6cc7cc723fe8048836",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-ed64f90723ff4d8994d20a74e7369066",
+    "created_at": "2026-11-01T04:43:23.431574Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "true",
+    "sort": "Bool",
+    "native": "('true.Bool).Qid"
+  }
+}

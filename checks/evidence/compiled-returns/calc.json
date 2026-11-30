@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "private",
+      "outcome": {
+        "operation": "run",
+        "preview": {
+          "term": {
+            "reference": "run-1ddd0fa20aee49ed95c5b72208cce30f",
+            "sort": "Work",
+            "text": "work(cut(10 :: 11 :: 12 :: nil, 5, 6), 0)",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.compiled-incidence.d6813041fb63",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:a3fac1cb5f5cd9b7de994fdb14273ea6cd85b70e2a4744f39863db5bd9f6e3b4",
+          "transitions_committed": 4
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+          "runs",
+          "show",
+          "run-1ddd0fa20aee49ed95c5b72208cce30f",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-1ddd0fa20aee49ed95c5b72208cce30f",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "no_transition",
+        "view": "summary"
+      }
+    },
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "blocked",
+      "outcome": {
+        "operation": "run",
+        "preview": {
+          "term": {
+            "reference": "run-fffb016d723745bead95378b4ddf20e7",
+            "sort": "Work",
+            "text": "work(cut(10 :: 11 :: 12 :: nil, 3, 3), 1000000000)",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.compiled-incidence.d6813041fb63",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:a3fac1cb5f5cd9b7de994fdb14273ea6cd85b70e2a4744f39863db5bd9f6e3b4",
+          "transitions_committed": 0
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+          "runs",
+          "show",
+          "run-fffb016d723745bead95378b4ddf20e7",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-fffb016d723745bead95378b4ddf20e7",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "no_transition",
+        "view": "summary"
+      }
+    }
+  ],
+  "command": "batch",
+  "not_run": [],
+  "schema_version": 1,
+  "status": "complete",
+  "view": "summary"
+}

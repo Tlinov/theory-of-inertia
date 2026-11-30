@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "model": "body-quotient",
+  "operation": "run",
+  "input": "seek(remember(compressed(prepare(5,128,52428,periodic,addMomentum(build(0,125,5,0),center(5),1887437)))),1000)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 30000,
+    "output_bytes": 64000000,
+    "transitions": 10
+  }
+}

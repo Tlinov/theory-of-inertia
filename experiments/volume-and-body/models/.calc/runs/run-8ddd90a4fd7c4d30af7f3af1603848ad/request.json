@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "model": "source.retained-cycle.3b3dc23cfbbc",
+  "source": {
+    "path": "retained-cycle.maude",
+    "module": "RETAINED-CYCLE"
+  },
+  "operation": "eval",
+  "input_native": "(('world).Qid[(('detailed.Mode).Qid, ((('s_^7).Qid[('0.Zero).Qid]), ((('s_^7).Qid[('0.Zero).Qid]), ((('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]))]), (('at).Qid[((('s_^23).Qid[('0.Zero).Qid]), ((('s_^2).Qid[('0.Zero).Qid]), ((('s_^7).Qid[('0.Zero).Qid]), ('noEvents.Events).Qid)))])))))])",
+  "apply": "sameWorld",
+  "args": [
+    {
+      "input_native": "(('world).Qid[(('folded.Mode).Qid, ((('s_^7).Qid[('0.Zero).Qid]), ((('s_^7).Qid[('0.Zero).Qid]), ((('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]))]), (('at).Qid[((('s_^23).Qid[('0.Zero).Qid]), ((('s_^2).Qid[('0.Zero).Qid]), ((('s_^7).Qid[('0.Zero).Qid]), ('noEvents.Events).Qid)))])))))])"
+    }
+  ],
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

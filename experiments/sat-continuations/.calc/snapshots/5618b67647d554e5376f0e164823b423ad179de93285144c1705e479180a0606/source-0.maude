@@ -1,0 +1,6 @@
+fmod SAT-CARDINALITY is
+  protecting NAT .
+  vars N K T : Nat .
+  op allowed : Nat Nat Nat -> Bool .
+  eq allowed(N,K,T) = (T <= N) and (T < K) and (sd(N,T) < K) .
+endfm

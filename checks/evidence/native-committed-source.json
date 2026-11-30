@@ -1,0 +1,7 @@
+{
+  "source_head": "4ac33947fb093733eb42c2aa62dbcefc50c4d23a",
+  "source_dirty": false,
+  "archive": "native-committed-source.tar.gz",
+  "archive_sha256": "bf7c5f56f54fe5470de78da2ae6f2f6c8b6a4d437fb62c192e9f813c4f7a3397",
+  "scope": "contact and native_core integration tests on committed source"
+}

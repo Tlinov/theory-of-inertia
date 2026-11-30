@@ -1,0 +1,10 @@
+fmod SAT-CAPACITY is
+  protecting BOOL .
+  vars A B X Y Z : Bool .
+  op linked : Bool Bool Bool -> Bool .
+  op projected : Bool Bool -> Bool .
+  op fits : Bool Bool Bool -> Bool .
+  eq linked(X,A,B) = (X or A) and ((not X) or B) .
+  eq projected(A,B) = linked(false,A,B) or linked(true,A,B) .
+  eq fits(X,Y,Z) = (not (X == Y)) and (not (X == Z)) and (not (Y == Z)) .
+endfm

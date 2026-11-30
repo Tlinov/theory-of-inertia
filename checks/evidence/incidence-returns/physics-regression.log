@@ -1,0 +1,45 @@
+Exact algebra checked
+Independent continuous charge and action integrals checked
+Trajectory w=0.6 v=0.0 dx=0.04: clock error=0.000103, velocity error=3.92e-17
+Trajectory w=0.6 v=0.2 dx=0.04: clock error=0.0001, velocity error=3.2e-05
+Trajectory w=0.6 v=0.6 dx=0.04: clock error=2.41e-05, velocity error=0.000164
+Trajectory w=0.4 v=0.0 dx=0.04: clock error=0.000264, velocity error=7.03e-16
+Trajectory w=0.8 v=0.0 dx=0.04: clock error=2.81e-05, velocity error=1.79e-16
+Trajectory w=0.6 v=0.6 dx=0.08: clock error=1.76e-06, velocity error=0.000677
+Trajectory w=0.6 v=0.6 dx=0.02: clock error=7.53e-06, velocity error=4.06e-05
+Impulse w=0.4 k=0.02 dx=0.04: mass=14.66627926, relative error=0.000139, outside-core P fraction=-7.33e-06
+Impulse w=0.6 k=0.02 dx=0.04: mass=12.80065159, relative error=5.09e-05, outside-core P fraction=-2.41e-05
+Impulse w=0.8 k=0.02 dx=0.04: mass=9.59988786, relative error=1.17e-05, outside-core P fraction=-4.33e-05
+Impulse w=0.6 k=-0.02 dx=0.04: mass=12.80065159, relative error=5.09e-05, outside-core P fraction=-2.41e-05
+Impulse w=0.6 k=0.01 dx=0.04: mass=12.79982828, relative error=1.34e-05, outside-core P fraction=-1.62e-05
+Impulse w=0.6 k=0.02 dx=0.08: mass=12.79934397, relative error=5.13e-05, outside-core P fraction=-6.03e-05
+Impulse w=0.6 k=0.02 dx=0.02: mass=12.80098871, relative error=7.72e-05, outside-core P fraction=-1.4e-05
+Strong impulse phase=0.0pi dx=0.04: E=17.112500, late separation rate=0.609913
+Strong impulse phase=0.5pi dx=0.04: E=13.112273, late separation rate=0.004824
+Strong impulse phase=1.0pi dx=0.04: E=9.112500, late separation rate=0.000000
+Strong impulse phase=0.0pi dx=0.02: E=17.112500, late separation rate=0.609794
+{
+  "passed": true,
+  "checks": {
+    "exact_charges": true,
+    "exact_momenta": true,
+    "action_integral": true,
+    "local_clock": true,
+    "local_trajectory": true,
+    "local_energy_conservation": true,
+    "localized_form_retained": true,
+    "inertial_mass_from_applied_impulse": true,
+    "inertial_mass_from_core_momentum": true,
+    "outside_core_momentum_accounted": true,
+    "total_impulse_momentum_conserved": true,
+    "phase_work_balance": true,
+    "uncoupled_form_spreads": true,
+    "strong_impulse_energy_conservation": true,
+    "phase_zero_opens_pair": true,
+    "opposite_phases_retain_core": true,
+    "second_order_grid_convergence": true,
+    "sources_unchanged_during_run": true
+  },
+  "elapsed": 25.611632040992845
+}
+PASS: physical equations, local evolution, independent core response, calibrated units

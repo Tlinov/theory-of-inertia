@@ -1,0 +1,43 @@
+--- Место как стопка колец снизу вверх. Удар всегда входит в своё младшее кольцо:
+--- общей линейки масштабов между местами нет.
+mod PLACE is
+  protecting NAT .
+  sorts Ring Rings Result .
+  ops AA BB : -> Ring [ctor] .          --- расширение / уплотнение 2:1
+  op nil : -> Rings [ctor] .
+  op _;_ : Ring Rings -> Rings [ctor] .
+  op <_|_> : Rings Bool -> Result [ctor] .
+
+  vars R : Rings . var X : Ring . var N : Nat . var E : Bool .
+
+  op hasBB : Rings -> Bool .
+  eq hasBB(nil) = false .
+  eq hasBB(BB ; R) = true .
+  eq hasBB(AA ; R) = hasBB(R) .
+
+  op prepend : Ring Result -> Result .
+  eq prepend(X, < R | E >) = < X ; R | E > .
+
+  --- удар снизу: уплотнение замыкается и передаёт удар выше;
+  --- расширение принимает фронт: под ямой он уходит внутрь, иначе выходит наружу
+  op strike : Rings -> Result .
+  eq strike(nil) = < nil | true > .
+  eq strike(BB ; R) = prepend(AA, strike(R)) .
+  eq strike(AA ; R) = if hasBB(R) then < BB ; R | false > else < AA ; R | true > fi .
+
+  --- сколько собственных входящих ударов место поглощает до одного выхода
+  op untilEmit : Rings -> Nat .
+  op loop : Result Nat -> Nat .
+  eq untilEmit(R) = loop(strike(R), 1) .
+  eq loop(< R | true >, N) = N .
+  eq loop(< R | false >, N) = loop(strike(R), N + 1) .
+
+  --- то же из состояния после выхода: период места в его же единицах
+  op after : Result -> Rings .
+  eq after(< R | E >) = R .
+  op settle : Rings -> Rings .
+  op settleL : Result -> Rings .
+  eq settle(R) = settleL(strike(R)) .
+  eq settleL(< R | true >) = R .
+  eq settleL(< R | false >) = settleL(strike(R)) .
+endm

@@ -1,0 +1,17 @@
+formulas=422 boundary_checks=39840 cofactor_checks=128008 batch_checks=31104
+test_all_partial_assignments_through_nested_dags (__main__.CircuitExactness.test_all_partial_assignments_through_nested_dags) ... ok
+test_asymmetric_overlap_preserves_every_continuation (__main__.CircuitExactness.test_asymmetric_overlap_preserves_every_continuation) ... ok
+test_deep_guards_are_retained_and_nested_contradictions_disappear (__main__.CircuitExactness.test_deep_guards_are_retained_and_nested_contradictions_disappear) ... ok
+test_diagnostic_independence_and_reused_graph (__main__.CircuitExactness.test_diagnostic_independence_and_reused_graph) ... ok
+test_direct_xor_substitution_and_gates (__main__.CircuitExactness.test_direct_xor_substitution_and_gates) ... ok
+test_distribution_and_subsumption_preserve_arbitrary_boolean_operands (__main__.CircuitExactness.test_distribution_and_subsumption_preserve_arbitrary_boolean_operands) ... ok
+test_every_ternary_formula_and_small_mixed_cnfs (__main__.CircuitExactness.test_every_ternary_formula_and_small_mixed_cnfs) ... ok
+test_independent_random_sat_reference (__main__.CircuitExactness.test_independent_random_sat_reference) ... ok
+test_limits_are_resource_outcomes_and_orders_are_checked (__main__.CircuitExactness.test_limits_are_resource_outcomes_and_orders_are_checked) ... ok
+test_nested_expressions_and_all_cofactors (__main__.CircuitExactness.test_nested_expressions_and_all_cofactors) ... ok
+test_wide_individual_roles_have_no_count_group_to_merge (__main__.CircuitExactness.test_wide_individual_roles_have_no_count_group_to_merge) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.650s
+
+OK

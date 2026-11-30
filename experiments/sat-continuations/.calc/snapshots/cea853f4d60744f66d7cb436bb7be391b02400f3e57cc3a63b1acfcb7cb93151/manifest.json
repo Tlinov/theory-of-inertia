@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.overlap.8448a5f4084e",
+  "summary": "Direct source models/overlap.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "SAT-OVERLAP",
+  "sources": [
+    "overlap.maude"
+  ]
+}

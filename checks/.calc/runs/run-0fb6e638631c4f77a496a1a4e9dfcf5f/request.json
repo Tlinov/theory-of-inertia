@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.return-formation.b0d7fd3f00c5",
+  "source": {
+    "path": "models/return-formation.maude",
+    "module": "RETURN-FORMATION"
+  },
+  "operation": "run",
+  "input": "fresh(pair(7,9,11),clear)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 1
+  }
+}

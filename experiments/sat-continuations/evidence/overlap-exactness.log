@@ -1,0 +1,18 @@
+profile_valuations=12800 overlap_boundaries=42720 defect_valuations=65472 composed_boundaries=3840
+test_all_pairs_of_partially_overlapping_ternary_count_profiles (__main__.OverlapExactness.test_all_pairs_of_partially_overlapping_ternary_count_profiles) ... ok
+test_all_small_block_profiles_and_owner_orders (__main__.OverlapExactness.test_all_small_block_profiles_and_owner_orders) ... ok
+test_block_forms_are_exact_when_falling_back_to_bit_tables (__main__.OverlapExactness.test_block_forms_are_exact_when_falling_back_to_bit_tables) ... ok
+test_budgets_and_input_certificates (__main__.OverlapExactness.test_budgets_and_input_certificates) ... ok
+test_cached_profiles_keep_separate_bindings (__main__.OverlapExactness.test_cached_profiles_keep_separate_bindings) ... ok
+test_composed_partial_families_all_continuations_and_orders (__main__.OverlapExactness.test_composed_partial_families_all_continuations_and_orders) ... ok
+test_count_regions_can_carry_parity_without_the_xor_backend (__main__.OverlapExactness.test_count_regions_can_carry_parity_without_the_xor_backend) ... ok
+test_crossing_partitions_refine_and_mix_with_signed_tables (__main__.OverlapExactness.test_crossing_partitions_refine_and_mix_with_signed_tables) ... ok
+test_every_missing_subset_of_a_five_variable_triple_family (__main__.OverlapExactness.test_every_missing_subset_of_a_five_variable_triple_family) ... ok
+test_four_missing_triples_allow_four_ones (__main__.OverlapExactness.test_four_missing_triples_allow_four_ones) ... ok
+test_small_tables_recover_partial_symmetries_and_cofactors (__main__.OverlapExactness.test_small_tables_recover_partial_symmetries_and_cofactors) ... ok
+test_wide_partial_overlap_and_missing_clause_avoid_bit_tables (__main__.OverlapExactness.test_wide_partial_overlap_and_missing_clause_avoid_bit_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.425s
+
+OK

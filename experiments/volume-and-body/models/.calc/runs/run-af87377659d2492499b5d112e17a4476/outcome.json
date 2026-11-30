@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.localized-body.2175176862a8",
+    "source_digest": "sha256:637a93056bacbbc23cfd5877c4e313ae55336df3f87cdbac9a28cebfe11cba8b",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-af87377659d2492499b5d112e17a4476",
+    "created_at": "2026-11-03T10:15:04.974716Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "-436361",
+    "sort": "NzInt",
+    "native": "(('-_).Qid[(('s_^436361).Qid[('0.Zero).Qid])])"
+  }
+}

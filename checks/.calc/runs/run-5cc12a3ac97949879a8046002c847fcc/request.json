@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.core.dbc8f6716fe4",
+  "source": {
+    "path": "models/core.maude",
+    "module": "PERIODIC-INERTIA-CHECKS"
+  },
+  "operation": "eval",
+  "input": "meeting(6, 1, 8, 2, 0, 24)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

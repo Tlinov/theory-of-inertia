@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.overlap.8448a5f4084e",
+  "source": {
+    "path": "models/overlap.maude",
+    "module": "SAT-OVERLAP"
+  },
+  "operation": "eval",
+  "input": "separate(0,0,1)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

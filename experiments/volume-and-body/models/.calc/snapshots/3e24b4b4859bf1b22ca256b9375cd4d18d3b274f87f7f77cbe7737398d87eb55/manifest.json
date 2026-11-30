@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.body-analysis.c8d412688c76",
+  "summary": "Direct source body-analysis.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "BODY-ANALYSIS",
+  "sources": [
+    "body-analysis.maude"
+  ]
+}

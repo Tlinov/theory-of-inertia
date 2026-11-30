@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.return-formation.b0d7fd3f00c5",
+  "summary": "Direct source models/return-formation.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "RETURN-FORMATION",
+  "sources": [
+    "return-formation.maude"
+  ]
+}

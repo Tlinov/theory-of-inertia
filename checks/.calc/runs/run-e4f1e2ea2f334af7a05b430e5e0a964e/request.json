@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model": "source.energy-rebinding.7aa25d39c469",
+  "source": {
+    "path": "models/energy-rebinding.maude",
+    "module": "ENERGY-REBINDING"
+  },
+  "operation": "eval",
+  "input_native": "(('closed).Qid[((('__).Qid[((('u).Qid[('0.Zero).Qid]), ((('u).Qid[(('s_).Qid[('0.Zero).Qid])]), ((('u).Qid[(('s_^4).Qid[('0.Zero).Qid])]), (('u).Qid[(('s_^5).Qid[('0.Zero).Qid])]))))]), ((('u).Qid[(('s_^3).Qid[('0.Zero).Qid])]), ((('u).Qid[(('s_^2).Qid[('0.Zero).Qid])]), (('__).Qid[((('link).Qid[('0.Zero).Qid]), ((('link).Qid[(('s_).Qid[('0.Zero).Qid])]), ((('link).Qid[(('s_^2).Qid[('0.Zero).Qid])]), (('link).Qid[(('s_^3).Qid[('0.Zero).Qid])]))))]))))])",
+  "apply": "physical",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

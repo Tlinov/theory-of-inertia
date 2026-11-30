@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.contact-wave.5b4a8f8b328e",
+    "source_digest": "sha256:a5eb76ea51492c111b20b3f956f685f9347c91789e8a20d655f06628a58802d5",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 30000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-2503a9d3aede44cd971f43a87c8acd58",
+    "created_at": "2026-11-03T09:56:51.446123Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "response(0, 1, 1, 0)",
+    "sort": "Reading",
+    "native": "(('response).Qid[(('0.Zero).Qid, ((('s_).Qid[('0.Zero).Qid]), ((('s_).Qid[('0.Zero).Qid]), ('0.Zero).Qid)))])"
+  }
+}

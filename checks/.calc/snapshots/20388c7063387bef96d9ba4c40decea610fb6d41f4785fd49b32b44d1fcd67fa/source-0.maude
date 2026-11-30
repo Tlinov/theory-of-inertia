@@ -1,0 +1,34 @@
+mod RETURN-SOURCE is
+  protecting RAT .
+  sorts Port Word .
+  subsort Port < Word .
+  op p : Nat Nat -> Port [ctor] .
+  op nil : -> Word [ctor] .
+  op __ : Word Word -> Word [ctor assoc id: nil] .
+  vars A B C D : Nat .
+  vars P : Port .
+  vars W : Word .
+  op incidences : Port Port -> Nat .
+  eq incidences(p(A,B),p(C,D)) =
+    (if A =/= C then 1 else 0 fi) + (if B =/= D then 1 else 0 fi) +
+    (if A == D then 1 else 0 fi) + (if B == C then 1 else 0 fi) .
+  op orbit : Port Word -> Nat .
+  eq orbit(P,nil) = 0 .
+  eq orbit(P,p(A,B) W) = incidences(P,p(A,B)) + orbit(P,W) .
+  op allClosed : Word Word -> Nat .
+  eq allClosed(nil,W) = 0 .
+  eq allClosed(p(A,B) W,nil) = 0 .
+  vars V : Word .
+  ceq allClosed(p(A,B) W,V) = orbit(p(A,B),V) + allClosed(W,V) if V =/= nil .
+  op slowest : Word Word -> Nat .
+  eq slowest(nil,V) = 0 .
+  eq slowest(p(A,B) W,V) = max(orbit(p(A,B),V),slowest(W,V)) .
+  op period : Word -> Nat .
+  eq period(W) = 2 * slowest(W,W) .
+  ops w4 w8 : -> Word .
+  eq w4 = p(0,2) p(2,1) p(1,3) p(3,0) .
+  eq w8 = w4 w4 .
+  ops bodyRate encounterRate : Word -> Rat .
+  eq bodyRate(W) = 1 / period(W) .
+  eq encounterRate(W) = allClosed(W,W) / period(W) .
+endm

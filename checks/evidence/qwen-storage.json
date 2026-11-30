@@ -1,0 +1,82 @@
+{
+  "source": "../Qwen2.5-0.5B/model.safetensors",
+  "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "machine": "Apple M5 Max",
+  "rustc": "1.94.1 (e408947bf 2026-03-25)",
+  "measurement_scope": "One full conversion and exact reconstruction; no model inference benchmark",
+  "conversion": {
+    "artifact_bytes": 677150012,
+    "canonicalization_seconds": 4.350048625,
+    "cells_after_folding_repeated_bodies": 494032768,
+    "conversion_seconds": 11.670800542,
+    "native_bank_file_bytes": 1704064,
+    "native_bank_logical_bytes": 648008,
+    "native_periods_including_shared_children_and_routes": 10122,
+    "relative_weight_forms": 4784,
+    "representation": "Native relative period DAG plus immutable shared sequence bodies and independent scope/orientation/phase bindings",
+    "routing_bits_before_sequence_dedup": 5255217383,
+    "routing_payload_bytes": 657099336,
+    "shared_sequence_participations": 2,
+    "size_ratio": 0.6853066523907252,
+    "source_bytes": 988097824,
+    "source_elements": 494032768,
+    "source_unique_bf16_readings": 6723,
+    "tensor_participations": 456185,
+    "unique_sequence_forms": 456183
+  },
+  "verification": {
+    "compared_with_original": true,
+    "elements": 494032768,
+    "exact": true,
+    "reconstructed_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "seconds": 9.882311458,
+    "tensors": 290
+  },
+  "shared_sequences": [
+    {
+      "sequence": 151652,
+      "first": {
+        "tensor": "model.embed_tokens.weight",
+        "row": 151652,
+        "scope_form": 277,
+        "phase": 212,
+        "opposite": true
+      },
+      "shared": {
+        "tensor": "model.embed_tokens.weight",
+        "row": 151656,
+        "scope_form": 277,
+        "phase": 212,
+        "opposite": true
+      }
+    },
+    {
+      "sequence": 151653,
+      "first": {
+        "tensor": "model.embed_tokens.weight",
+        "row": 151653,
+        "scope_form": 277,
+        "phase": 212,
+        "opposite": true
+      },
+      "shared": {
+        "tensor": "model.embed_tokens.weight",
+        "row": 151657,
+        "scope_form": 277,
+        "phase": 212,
+        "opposite": true
+      }
+    }
+  ],
+  "checks": {
+    "unit_tests": 6,
+    "integration_tests": 2,
+    "clippy": "all targets, warnings denied"
+  },
+  "calc_cases": {
+    "double": "2",
+    "half": "1/2",
+    "orientation": "-1",
+    "same_reading_at_related_scopes": "true"
+  }
+}

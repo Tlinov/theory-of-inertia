@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.contact-wave.5b4a8f8b328e",
+  "summary": "Direct source contact-wave.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "CONTACT-WAVE",
+  "sources": [
+    "contact-wave.maude"
+  ]
+}

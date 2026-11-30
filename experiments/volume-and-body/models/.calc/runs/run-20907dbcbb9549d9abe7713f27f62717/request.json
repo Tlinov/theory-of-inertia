@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "model": "body-quotient",
+  "operation": "eval",
+  "input": "denseMany(prepare(5,128,52428,periodic,uniform(125,cell(0,20))),1000000000 rem 122)",
+  "limits": {
+    "wall_ms": 120000,
+    "output_bytes": 16000000
+  }
+}

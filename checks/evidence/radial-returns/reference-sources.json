@@ -1,0 +1,12 @@
+[
+  {
+    "original": "/Users/amir/Documents/Периодическая система/память/circle/calc/place.maude",
+    "fixture": "checks/models/circle-place.maude",
+    "sha256": "451a795eeb203c81c7d67a7437ac627587062b96417a33f1e1f16210c70fe226"
+  },
+  {
+    "original": "/Users/amir/Documents/Периодическая система/память/self_figure.maude",
+    "fixture": "checks/models/fraction-figure.maude",
+    "sha256": "cb42cd260ea6925525944fd57d2db877a412103308b86bdf0048b0222448cbdd"
+  }
+]

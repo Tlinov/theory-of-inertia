@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.continuation-ownership.ebb7cb60f0fe",
+  "source": {
+    "path": "models/continuation-ownership.maude",
+    "module": "CONTINUATION-OWNERSHIP"
+  },
+  "operation": "run",
+  "input": "world(token(3,0),cell(0,token(0,1)) cell(1,token(1,2)) cell(2,token(2,0)))",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 4
+  }
+}

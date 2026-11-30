@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-11-01T04:43:23.054242+00:00",
+  "finished_utc": "2026-11-01T04:44:12.714614+00:00",
+  "argv": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--test",
+    "contact",
+    "--test",
+    "native_core"
+  ],
+  "source_head": "4ac33947fb093733eb42c2aa62dbcefc50c4d23a",
+  "source_archive": "native-committed-source.tar.gz",
+  "source_archive_sha256": "bf7c5f56f54fe5470de78da2ae6f2f6c8b6a4d437fb62c192e9f813c4f7a3397",
+  "exit_code": 0,
+  "log": "native-committed-tests.log"
+}

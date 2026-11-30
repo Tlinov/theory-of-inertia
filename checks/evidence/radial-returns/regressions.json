@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "completed": true,
+  "stages": [
+    {
+      "name": "energy",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "verify_energy_returns.py",
+        "--reuse-formal"
+      ],
+      "passed": true,
+      "seconds": 10.168
+    },
+    {
+      "name": "scale",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "verify_scale_closure.py"
+      ],
+      "passed": true,
+      "seconds": 104.31
+    },
+    {
+      "name": "physics",
+      "command": [
+        ".venv/bin/python",
+        "verify_physics.py"
+      ],
+      "passed": true,
+      "seconds": 30.731
+    },
+    {
+      "name": "bridges",
+      "command": [
+        ".venv/bin/python",
+        "verify_bridges.py"
+      ],
+      "passed": true,
+      "seconds": 141.343
+    },
+    {
+      "name": "returns",
+      "command": [
+        ".venv/bin/python",
+        "verify_returns.py"
+      ],
+      "passed": true,
+      "seconds": 75.4
+    },
+    {
+      "name": "geometry",
+      "command": [
+        ".venv/bin/python",
+        "verify_geometry.py"
+      ],
+      "passed": true,
+      "seconds": 58.437
+    },
+    {
+      "name": "coupled",
+      "command": [
+        ".venv/bin/python",
+        "verify_coupled.py"
+      ],
+      "passed": true,
+      "seconds": 174.088
+    },
+    {
+      "name": "continuum",
+      "command": [
+        ".venv/bin/python",
+        "verify_continuum_gravity.py"
+      ],
+      "passed": true,
+      "seconds": 122.678
+    }
+  ]
+}

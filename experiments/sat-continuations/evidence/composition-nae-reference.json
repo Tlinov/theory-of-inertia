@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "size": 12,
+      "clauses": 440,
+      "status": "UNSAT",
+      "solve_seconds": 0.004430083004990593,
+      "cnf_sha256": "cc9c0d539d7c9652e5e9b5764c091a719d095bd1dee63a35bf193f9811f7afb3"
+    },
+    {
+      "size": 16,
+      "clauses": 1120,
+      "status": "UNSAT",
+      "solve_seconds": 0.00420362499426119,
+      "cnf_sha256": "147eb010a0631cb6b043b1aed80b84ba6937c6f7ed4e198dc8d598085f3ded6b"
+    },
+    {
+      "size": 30,
+      "clauses": 8120,
+      "status": "UNSAT",
+      "solve_seconds": 0.06617074999667238,
+      "cnf_sha256": "8baa9ea786379ae1ba3a52a14b81d28c3849c10e45027968cfdaf950cff7ca25"
+    }
+  ],
+  "sources": {
+    "reference.py": "0e28407546d2943ca50855133688bbd982add76a840731e31bbc9ad2d80ce90e",
+    "composition_benchmark.py": "d2b115704dd1c0c4f170e8c8cb7df12da48d9c4d652143840e88151abde76999",
+    "cnf.py": "77bfb6f003659aa6f52eb6fab6310e3bc3237afa5a223b2050c9b345b946018c"
+  }
+}

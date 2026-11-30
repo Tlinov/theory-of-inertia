@@ -1,0 +1,28 @@
+mod THREE-BODY-MIXED-RETURN is
+  protecting RAT .
+  sort Vec .
+  op vec : Rat Rat Rat -> Vec [ctor] .
+  op plus : Vec Vec -> Vec .
+  op minus : Vec Vec -> Vec .
+  vars X Y Z U V W : Rat .
+  var S : Vec .
+  eq plus(vec(X,Y,Z),vec(U,V,W)) = vec(X + U,Y + V,Z + W) .
+  eq minus(vec(X,Y,Z),vec(U,V,W)) = vec(X - U,Y - V,Z - W) .
+  --- Three unit masses, positions 0,1,3, all velocities zero, G=1.
+  ops a12 a13 a23 : -> Vec .
+  eq a12 = vec(1,-1,0) .
+  eq a13 = vec(1/9,0,-1/9) .
+  eq a23 = vec(0,1/4,-1/4) .
+  ops j12 j13 j23 : Vec -> Vec .
+  eq j12(vec(X,Y,Z)) = vec(2 * (X - Y),2 * (Y - X),0) .
+  eq j13(vec(X,Y,Z)) = vec((2/27) * (X - Z),0,(2/27) * (Z - X)) .
+  eq j23(vec(X,Y,Z)) = vec(0,(1/4) * (Y - Z),(1/4) * (Z - Y)) .
+  ops total joint separate mixed : -> Vec .
+  eq total = plus(plus(a12,a13),a23) .
+  eq joint = plus(plus(j12(total),j13(total)),j23(total)) .
+  eq separate = plus(plus(j12(a12),j13(a13)),j23(a23)) .
+  eq mixed = minus(joint,separate) .
+  op sixCrossed : -> Vec .
+  eq sixCrossed = plus(plus(plus(j12(a13),j12(a23)),plus(j13(a12),j13(a23))),
+                       plus(j23(a12),j23(a13))) .
+endm

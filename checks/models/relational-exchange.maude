@@ -1,0 +1,17 @@
+mod RELATIONAL-EXCHANGE is
+  protecting NAT .
+  sorts Carrier Place State Physical .
+  ops a b c : -> Carrier [ctor] .
+  ops left right : -> Place [ctor] .
+  op world : Carrier Carrier Carrier Place Nat -> State [ctor] .
+  op picture : Carrier Carrier Carrier Place -> Physical [ctor] .
+  op physical : State -> Physical .
+  vars X Y Z : Carrier .
+  var P : Place .
+  var D : Nat .
+  eq physical(world(X, Y, Z, P, D)) = picture(X, Y, Z, P) .
+
+  --- The reached relation chooses its own continuation. D is diagnostic only.
+  rl [left-contact] : world(X, Y, Z, left, D) => world(Y, X, Z, right, D + 1) .
+  rl [right-contact] : world(X, Y, Z, right, D) => world(X, Z, Y, left, D + 1) .
+endm

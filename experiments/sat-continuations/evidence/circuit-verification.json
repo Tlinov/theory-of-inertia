@@ -1,0 +1,103 @@
+{
+  "recorded_utc": "2026-11-01T15:56:18.260711+00:00",
+  "stages": [
+    {
+      "name": "circuit-exactness",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_circuits.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "sha512-continuations",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_sha512.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "circuit-proofs",
+      "argv": [
+        "lean",
+        "CircuitProof.lean"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "circuit-maude",
+      "argv": [
+        "/Users/amir/.local/bin/calc",
+        "--workspace",
+        ".",
+        "eval",
+        "--source",
+        "models/asymmetric.maude",
+        "--case",
+        "accepted=projected(true,false,false,false)",
+        "--case",
+        "same-weight-rejected=projected(false,false,true,false)",
+        "--case",
+        "independent-wrong=separate(false,false,true,false)",
+        "--case",
+        "all-16=agrees(false,false,false,false) and agrees(false,false,false,true) and agrees(false,false,true,false) and agrees(false,false,true,true) and agrees(false,true,false,false) and agrees(false,true,false,true) and agrees(false,true,true,false) and agrees(false,true,true,true) and agrees(true,false,false,false) and agrees(true,false,false,true) and agrees(true,false,true,false) and agrees(true,false,true,true) and agrees(true,true,false,false) and agrees(true,true,false,true) and agrees(true,true,true,false) and agrees(true,true,true,true)",
+        "--brief"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "circuit-reductions",
+      "argv": [
+        "/Users/amir/.local/bin/calc",
+        "--workspace",
+        ".",
+        "eval",
+        "--source",
+        "models/circuit-reduction.maude",
+        "--brief",
+        "--case",
+        "context-all-16=context-agrees(false,false,false,false) and context-agrees(false,false,false,true) and context-agrees(false,false,true,false) and context-agrees(false,false,true,true) and context-agrees(false,true,false,false) and context-agrees(false,true,false,true) and context-agrees(false,true,true,false) and context-agrees(false,true,true,true) and context-agrees(true,false,false,false) and context-agrees(true,false,false,true) and context-agrees(true,false,true,false) and context-agrees(true,false,true,true) and context-agrees(true,true,false,false) and context-agrees(true,true,false,true) and context-agrees(true,true,true,false) and context-agrees(true,true,true,true)",
+        "--case",
+        "distribution-all-16=distribution-agrees(false,false,false,false) and distribution-agrees(false,false,false,true) and distribution-agrees(false,false,true,false) and distribution-agrees(false,false,true,true) and distribution-agrees(false,true,false,false) and distribution-agrees(false,true,false,true) and distribution-agrees(false,true,true,false) and distribution-agrees(false,true,true,true) and distribution-agrees(true,false,false,false) and distribution-agrees(true,false,false,true) and distribution-agrees(true,false,true,false) and distribution-agrees(true,false,true,true) and distribution-agrees(true,true,false,false) and distribution-agrees(true,true,false,true) and distribution-agrees(true,true,true,false) and distribution-agrees(true,true,true,true)",
+        "--case",
+        "carry-throat-dual-all-8=carry-throat-dual(false,false,false) and carry-throat-dual(false,false,true) and carry-throat-dual(false,true,false) and carry-throat-dual(false,true,true) and carry-throat-dual(true,false,false) and carry-throat-dual(true,false,true) and carry-throat-dual(true,true,false) and carry-throat-dual(true,true,true)",
+        "--case",
+        "carry-throat-decouple-all-8=carry-throat-decouple(false,false,false) and carry-throat-decouple(false,false,true) and carry-throat-decouple(false,true,false) and carry-throat-decouple(false,true,true) and carry-throat-decouple(true,false,false) and carry-throat-decouple(true,false,true) and carry-throat-decouple(true,true,false) and carry-throat-decouple(true,true,true)"
+      ],
+      "exit_code": 0,
+      "passed": true
+    }
+  ],
+  "sources": {
+    "circuits.py": "1b74b27c9caf5b5272acdd24d89d7988b0d45f042347a1b33fc7d55a56d976b9",
+    "circuit_compiler.py": "3c478169c2cd6ea3750e6d5caf07b5ad6a98223a9d8fa9c7b9d781cdef000181",
+    "circuit_benchmark.py": "b8309670bed052013b9a1bc610565a9f4bfcc1280777e078588f199fe3978ec2",
+    "circuit_ablations.py": "48f2b68bf15ba5b69108649c518846bcf8d943986a7f7ff35b5261ba84e23470",
+    "asymmetric_families.py": "1761f2b96dc221ef6e94559a7a92d2bbf13dcfd5d003321369fed5d84b3a2385",
+    "test_circuits.py": "3dc977c0e0a45187b61853a23a1019ec96325bd732df5cb786a3ef8e3482a037",
+    "sha512_continuations.py": "e71b09ebd4571f7f5319a6aaa5cdc83611d3a8e6f1eab80008745e102454416f",
+    "test_sha512.py": "0cff179ce40c73a890195cebd42df052b686664e56b9f8e6f21609a785af40e1",
+    "verify_circuits.py": "e4f25213f5f6031c5270c6f5a749432b3be0e9a75778c6ce66998cff18de91b6",
+    "CircuitProof.lean": "6235c7372bdaf89d9f9f6064b66e658d0d65240d6b222be3e4a022af9973a189",
+    "models/asymmetric.maude": "3dc74162bee1a63291bc0fbfa140ddaa2589c77c27c965aac65e4ab546a09707",
+    "models/circuit-reduction.maude": "4df6ac3bdf1bff75be5cabedb2b7a8034e955a4a30c5ad13028b634089a52bae",
+    "cnf.py": "77bfb6f003659aa6f52eb6fab6310e3bc3237afa5a223b2050c9b345b946018c",
+    "families.py": "d58cb95b73116a82ed2b3d1935a342876c261ae0e7b7411f6a2f3dda55c52399",
+    "reference.py": "0e28407546d2943ca50855133688bbd982add76a840731e31bbc9ad2d80ce90e",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "control_sources": {
+    "composition.py": "ce734ef05f8c4d6c067c541b1d7864f86292931f6b01e71fd1a1c752c1c1ec76",
+    "relations.py": "f7ccfe25db67bfa778a6d16fc4c07c1303015e95c307eab0bfe2eb8f13228240",
+    "profiles.py": "810ee09243b10fe6c84689c409e657a901985b4995567a8076d7b60c077b4158",
+    "overlap.py": "6528c9df069b63e4b1ec020db2659b1e07845e4646a948a236008f8300e458db",
+    "cardinality.py": "87ab1f7adb570e99e6a2f0a2c875c154813b34e1e2a3681ca8d95bcdca788948",
+    "test_composition.py": "636c3d8c7e3a221c15e13e1b223d5244e32dd0f7ad202dbdd3197e728cf43894"
+  },
+  "changed_during_run": []
+}

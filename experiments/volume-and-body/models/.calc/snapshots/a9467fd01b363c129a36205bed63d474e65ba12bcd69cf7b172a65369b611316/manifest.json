@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.float-probe.a815561c3de5",
+  "summary": "Direct source float-probe.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "FLOAT-PROBE",
+  "sources": [
+    "float-probe.maude"
+  ]
+}

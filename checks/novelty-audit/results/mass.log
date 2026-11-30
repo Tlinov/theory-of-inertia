@@ -1,0 +1,15 @@
+pinned: impulse delivered vs inertia of receiver and source
+{"MA": 2, "MB": 8, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 8, "MB": 8, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 32, "MB": 8, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 128, "MB": 8, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 512, "MB": 8, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 8, "MB": 2, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 8, "MB": 32, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 8, "MB": 128, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+{"MA": 8, "MB": 512, "sep": 4, "window": 4096, "motion": false, "inwardA": 127.5, "inwardB": 127.5, "holdsA": 362, "movesA": 0, "movesB": 0, "dist": 4, "returnsA": 4042, "returnsB": 4042, "labels_ok": true}
+free: receiver displacement in the field of a heavy source, same window
+{"MA": 16, "MB": 4096, "sep": 6, "window": 4096, "motion": true, "inwardA": -2.0, "inwardB": 0.0, "holdsA": 96, "movesA": 8, "movesB": 0, "dist": 10, "returnsA": 4096, "returnsB": 4120, "labels_ok": true}
+{"MA": 64, "MB": 4096, "sep": 6, "window": 4096, "motion": true, "inwardA": -3.0, "inwardB": 4.0, "holdsA": 109, "movesA": 8, "movesB": 7, "dist": 7, "returnsA": 4087, "returnsB": 4114, "labels_ok": true}
+{"MA": 256, "MB": 4096, "sep": 6, "window": 4096, "motion": true, "inwardA": 5.0, "inwardB": 1.0, "holdsA": 184, "movesA": 11, "movesB": 0, "dist": 8, "returnsA": 4068, "returnsB": 4105, "labels_ok": true}
+{"MA": 1024, "MB": 4096, "sep": 6, "window": 4096, "motion": true, "inwardA": 23.0, "inwardB": 39.0, "holdsA": 146, "movesA": 8, "movesB": 7, "dist": 2, "returnsA": 4089, "returnsB": 4074, "labels_ok": true}

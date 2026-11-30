@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.circle-place.1d7b794e836a",
+  "source": {
+    "path": "models/circle-place.maude",
+    "module": "PLACE"
+  },
+  "operation": "eval",
+  "input": "untilEmit(AA ; AA ; BB ; nil)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

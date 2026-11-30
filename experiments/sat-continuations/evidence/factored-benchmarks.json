@@ -1,0 +1,223 @@
+{
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+  "external_timeout": 8.0,
+  "cases": [
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 2
+      },
+      "clauses": 8,
+      "expected": "SAT",
+      "formula_sha256": "f2718724cb0d73dffc66fa9ad35b23863a4cbe2f256afffb8f33d97e1e0d283a",
+      "generation_seconds": 3.8875004975125194e-05,
+      "literal_occurrences": 24,
+      "process_peak_bytes": 23052288,
+      "solve_seconds": 0.00013354199472814798,
+      "stats": {
+        "binding_entries": 6,
+        "participations": 2,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.00017241699970327318,
+      "variables": 6,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 4
+      },
+      "clauses": 16,
+      "expected": "SAT",
+      "formula_sha256": "6af8e7ee6c06788c9e2852ac00b78c1097586993da6f9ead0f0827fa132fcf7a",
+      "generation_seconds": 5.7958008255809546e-05,
+      "literal_occurrences": 48,
+      "process_peak_bytes": 22904832,
+      "solve_seconds": 0.0006582089990843087,
+      "stats": {
+        "binding_entries": 12,
+        "participations": 4,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.0007161670073401183,
+      "variables": 12,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 6
+      },
+      "clauses": 24,
+      "expected": "SAT",
+      "formula_sha256": "5899aeaf95b6382d0aef3c0bee00944fd2e8258de7ac279cb9a627de9b3a9854",
+      "generation_seconds": 7.416700827889144e-05,
+      "literal_occurrences": 72,
+      "process_peak_bytes": 22659072,
+      "solve_seconds": 0.0002127499901689589,
+      "stats": {
+        "binding_entries": 18,
+        "participations": 6,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.00028691699844785035,
+      "variables": 18,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 8
+      },
+      "clauses": 32,
+      "expected": "SAT",
+      "formula_sha256": "274ef0832204396e2243138d33370c92876ab1dbe4a7fa2028ae172e6af28991",
+      "generation_seconds": 9.129199315793812e-05,
+      "literal_occurrences": 96,
+      "process_peak_bytes": 22855680,
+      "solve_seconds": 0.00025541700597386807,
+      "stats": {
+        "binding_entries": 24,
+        "participations": 8,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.0003467089991318062,
+      "variables": 24,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 10
+      },
+      "clauses": 40,
+      "expected": "SAT",
+      "formula_sha256": "8866a65bd5a2d179787b5da5c30edaee4cf100139f8193996ec918d7c324be3f",
+      "generation_seconds": 0.00010537500202190131,
+      "literal_occurrences": 120,
+      "process_peak_bytes": 22937600,
+      "solve_seconds": 0.00034425000194460154,
+      "stats": {
+        "binding_entries": 30,
+        "participations": 10,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.00044962500396650285,
+      "variables": 30,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 12
+      },
+      "clauses": 48,
+      "expected": "SAT",
+      "formula_sha256": "7c1100a3ab69dd47b7e3e80ac468af1107a36b5fa9f428b11de9229339f96e6c",
+      "generation_seconds": 0.00012808300380129367,
+      "literal_occurrences": 144,
+      "process_peak_bytes": 23035904,
+      "solve_seconds": 0.0012974999990547076,
+      "stats": {
+        "binding_entries": 36,
+        "participations": 12,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.0014255830028560013,
+      "variables": 36,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 14
+      },
+      "clauses": 56,
+      "expected": "SAT",
+      "formula_sha256": "0cfd49fba34d7b733be9b192174b4e7b0c9f6ffbf8fec47aabdf25715d8df45e",
+      "generation_seconds": 0.00013991699961479753,
+      "literal_occurrences": 168,
+      "process_peak_bytes": 22888448,
+      "solve_seconds": 0.000385124993044883,
+      "stats": {
+        "binding_entries": 42,
+        "participations": 14,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.0005250419926596805,
+      "variables": 42,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 100
+      },
+      "clauses": 400,
+      "expected": "SAT",
+      "formula_sha256": "1baad677a7db06eb1c86e29517cea4989cc5300ae91a34542179011b3aa50971",
+      "generation_seconds": 0.0010168750013690442,
+      "literal_occurrences": 1200,
+      "process_peak_bytes": 23019520,
+      "solve_seconds": 0.0020454170007724315,
+      "stats": {
+        "binding_entries": 300,
+        "participations": 100,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.0030622920021414757,
+      "variables": 300,
+      "witness_valid": null
+    },
+    {
+      "case": {
+        "family": "equality",
+        "method": "factored_bdd",
+        "size": 1000
+      },
+      "clauses": 4000,
+      "expected": "SAT",
+      "formula_sha256": "7937537eeb0bab390f2e29114ecc77d1faa58bd6ab03febdfdc7a39a7d04ab37",
+      "generation_seconds": 0.012018624998745508,
+      "literal_occurrences": 12000,
+      "process_peak_bytes": 24821760,
+      "solve_seconds": 0.032862958003534004,
+      "stats": {
+        "binding_entries": 3000,
+        "participations": 1000,
+        "shared_forms": 1,
+        "shared_nodes": 3
+      },
+      "status": "SAT",
+      "total_seconds": 0.04488158300227951,
+      "variables": 3000,
+      "witness_valid": null
+    }
+  ]
+}

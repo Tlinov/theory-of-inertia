@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.return-source.800f291057f9",
+  "summary": "Direct source models/return-source.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "RETURN-SOURCE",
+  "sources": [
+    "return-source.maude"
+  ]
+}

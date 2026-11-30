@@ -1,0 +1,16 @@
+'SymbolicCircuit.restriction_semantics' depends on axioms: [propext]
+'SymbolicCircuit.projection_semantics' depends on axioms: [propext]
+'SymbolicCircuit.reconstruction_semantics' depends on axioms: [propext]
+'SymbolicCircuit.common_factor' does not depend on any axioms
+'SymbolicCircuit.context_absorption' does not depend on any axioms
+'SymbolicCircuit.context_restriction' does not depend on any axioms
+'SymbolicCircuit.simultaneous_restriction_semantics' depends on axioms: [propext]
+'SymbolicCircuit.guarded_simultaneous_restriction' depends on axioms: [propext, Quot.sound]
+'SymbolicCircuit.distribute_four' does not depend on any axioms
+'SymbolicCircuit.distribute_lists' depends on axioms: [propext]
+'SymbolicCircuit.two_asymmetric_triples' depends on axioms: [propext, Quot.sound]
+'SymbolicCircuit.distinct_coordinate_roles' does not depend on any axioms
+'SymbolicCircuit.substitution_semantics' depends on axioms: [propext]
+'SymbolicCircuit.xor_pivot_projection' depends on axioms: [propext, Quot.sound]
+'SymbolicCircuit.carry_throat_dual' does not depend on any axioms
+'SymbolicCircuit.carry_throat_decoupling' does not depend on any axioms

@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "checks": [
+    "full-field calc agreement",
+    "new geometry and signed laws",
+    "ordered impacts",
+    "old future invalidation",
+    "past retained across impact",
+    "save/load",
+    "complete-period skip",
+    "impact after a billion-tick skip",
+    "bounded first-time calculation"
+  ],
+  "sites": 125,
+  "groups_before": 10,
+  "groups_after_hit": 45,
+  "new_group_updates_4000": 40000,
+  "exact_return_found_in_localized_body": false,
+  "control_period": 122,
+  "median_first_4000_ms": 3.57804,
+  "median_dense_4000_ms": 40.2794,
+  "median_retained_read_ms": 0.00175,
+  "base_retained_payload_bytes": 642120
+}

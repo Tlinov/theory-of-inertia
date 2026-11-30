@@ -1,0 +1,16 @@
+Building the proved executor...
+Checking the complete theorem dependency audit...
+PASS: 152 theorem declarations; no domain axioms or admitted proofs
+Running contact, retention, quotient, hierarchy and billion-round examples...
+PASS: native end-to-end examples and negative controls
+Replaying independent Maude root transitions...
+PASS: diagnostic changes leave the causal state unchanged
+released pair 48 12 force 0.0006675131020796102 clock -0.0003055920252811317
+released pair 48 20 force 0.0002233445320307155 clock -0.00013365692277989005
+released pair 48 28 force 0.00010221094801870081 clock -6.61520437120755e-05
+released pair 64 12 force 0.0006729864928629283 clock -0.0003376258766166762
+released pair 64 16 force 0.0003695747644631005 clock -0.00022733944724684374
+released pair 64 20 force 0.00023153035133815437 clock -0.0001626345563557896
+released pair 64 24 force 0.00015697391982380827 clock -0.00012045553349304683
+released pair 64 28 force 0.00011201317355009595 clock -9.111238361381169e-05
+PASS: exact contact coordinates, A3 return channel, moving periods and clock/force laws

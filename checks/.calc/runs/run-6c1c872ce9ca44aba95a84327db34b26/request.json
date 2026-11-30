@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model": "source.four-contact-rectangle.e23c2cf167bc",
+  "source": {
+    "path": "models/four-contact-rectangle.maude",
+    "module": "FOUR-CONTACT-RECTANGLE"
+  },
+  "operation": "eval",
+  "input_native": "(('world).Qid[((('token).Qid[(('0.Zero).Qid, ('true.Bool).Qid)]), ((('token).Qid[((('s_).Qid[('0.Zero).Qid]), ('true.Bool).Qid)]), ((('token).Qid[((('s_^4).Qid[('0.Zero).Qid]), ('true.Bool).Qid)]), ((('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('false.Bool).Qid)]), ((('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('false.Bool).Qid)]), ('done.Stage).Qid)))))])",
+  "apply": "physical",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

@@ -1,0 +1,54 @@
+mod ENERGY-REBINDING is
+  protecting NAT .
+  sorts Unit Word Link Links Slot Slots World Reading .
+  subsort Unit < Word .
+  subsort Link < Links .
+  subsort Slot < Slots .
+  op u : Nat -> Unit [ctor] .
+  op nil : -> Word [ctor] .
+  op __ : Word Word -> Word [ctor assoc id: nil] .
+  op link : Nat -> Link [ctor] .
+  op noLinks : -> Links [ctor] .
+  op __ : Links Links -> Links [ctor assoc id: noLinks] .
+  op slot : Link Unit Unit -> Slot [ctor] .
+  op noSlots : -> Slots [ctor] .
+  op __ : Slots Slots -> Slots [ctor assoc id: noSlots] .
+  op units : Nat Nat -> Word .
+  op links : Nat Nat -> Links .
+  op reverse : Word -> Word .
+  op size : Word -> Nat .
+  op count : Slots -> Nat .
+  op world : Word Word Word Links -> World [ctor] .
+  --- Full inner word, unfinished inner word, outer word, returned owners.
+  op weaving : Word Word Word Word Links Slots -> World [ctor] .
+  op closed : Word Word Word Slots -> World [ctor] .
+  op picture : Nat Nat Nat Nat -> Reading [ctor] .
+  op physical : World -> Reading .
+  vars I N : Nat .
+  vars X Y : Unit .
+  vars P Q A O W : Word .
+  var L : Links .
+  var H : Link .
+  var S : Slot .
+  var T : Slots .
+  eq units(I,0) = nil .
+  eq units(I,s(N)) = u(I) units(s(I),N) .
+  eq links(I,0) = noLinks .
+  eq links(I,s(N)) = link(I) links(s(I),N) .
+  eq reverse(nil) = nil .
+  eq reverse(X P) = reverse(P) X .
+  eq size(nil) = 0 .
+  eq size(X P) = s(size(P)) .
+  eq count(noSlots) = 0 .
+  eq count(S T) = s(count(T)) .
+  eq physical(closed(P,Q,O,T)) = picture(size(P),size(Q),size(O),count(T)) .
+
+  rl [arrived-participations] : world(P,Q,A,L)
+    => weaving(P A,P A,reverse(Q),nil,L,noSlots) .
+  rl [one-owned-handover] : weaving(P,X W,Y Q,O,H L,T)
+    => weaving(P,W,Y Q,O,L,T slot(H,X,Y)) .
+  rl [inner-word-return] : weaving(P,nil,Y Q,O,L,T)
+    => weaving(P,P,Q,Y O,L,T) .
+  rl [common-return] : weaving(P,P,Q,O,noLinks,T)
+    => closed(P,O,reverse(Q),T) .
+endm

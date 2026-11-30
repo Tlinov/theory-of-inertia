@@ -1,0 +1,26 @@
+fmod CIRCUIT-REDUCTION is
+  protecting BOOL .
+  vars P A B C D X Y : Bool .
+  op nested : Bool Bool Bool Bool -> Bool .
+  op context-agrees : Bool Bool Bool Bool -> Bool .
+  op distribution-agrees : Bool Bool Bool Bool -> Bool .
+  op maj3 : Bool Bool Bool -> Bool .
+  op xor3 : Bool Bool Bool -> Bool .
+  op carry-throat-dual : Bool Bool Bool -> Bool .
+  op carry-throat-decouple : Bool Bool Bool -> Bool .
+  eq nested(P, A, B, C) = P and ((not P and A) or (B and ((not P and A) or C))) .
+  eq context-agrees(P, A, B, C) = (nested(P, A, B, C) == (P and B and C)) .
+  eq distribution-agrees(A, B, C, D) =
+    (((A and B) or (C and D)) ==
+     ((A or C) and (A or D) and (B or C) and (B or D))) .
+  eq maj3(X, Y, C) = (X and Y) or (X and C) or (Y and C) .
+  eq xor3(X, Y, C) = (X xor Y) xor C .
+  eq carry-throat-dual(X, Y, C) =
+    (maj3(X, Y, C) == maj3(X, C, not xor3(X, Y, C))) and
+    (maj3(X, Y, C) == maj3(Y, C, not xor3(X, Y, C))) .
+  eq carry-throat-decouple(X, Y, C) =
+    ((C xor xor3(X, Y, C)) implies (maj3(X, Y, C) == C and (X xor Y))) and
+    ((not (C xor xor3(X, Y, C))) implies (maj3(X, Y, C) == X and (X == Y))) and
+    ((xor3(X, Y, C) == maj3(X, Y, C)) implies
+     (X == maj3(X, Y, C) and Y == maj3(X, Y, C) and C == maj3(X, Y, C))) .
+endfm

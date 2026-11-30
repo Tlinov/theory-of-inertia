@@ -1,0 +1,6 @@
+fmod FLOAT-PROBE is
+ protecting FLOAT .
+ protecting RAT .
+ op sample : -> Float .
+ eq sample = sin(float(1)) + cos(0.0) .
+endfm

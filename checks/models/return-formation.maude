@@ -1,0 +1,15 @@
+mod RETURN-FORMATION is
+  protecting NAT .
+  sorts Word Debt State .
+  op pair : Nat Nat Nat -> Word [ctor] .
+  ops clear open : -> Debt [ctor] .
+  op fresh : Word Debt -> State [ctor] .
+  op retained : Word Word Debt -> State [ctor] .
+  op continuing : Word -> State [ctor] .
+  op formed : Word -> State [ctor] .
+  vars A B C X Y Z : Nat .
+  rl [keep-own-return] : fresh(pair(A,B,C),clear) => continuing(pair(A,B,C)) .
+  rl [same-owned-return] : retained(pair(A,B,C),pair(A,B,C),clear) => formed(pair(A,B,C)) .
+  crl [changed-return] : retained(pair(A,B,C),pair(X,Y,Z),clear)
+    => continuing(pair(X,Y,Z)) if pair(A,B,C) =/= pair(X,Y,Z) .
+endm

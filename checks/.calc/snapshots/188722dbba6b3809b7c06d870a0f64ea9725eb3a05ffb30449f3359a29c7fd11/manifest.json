@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.contact-rank.900c458f7dbc",
+  "summary": "Direct source models/contact-rank.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "CONTACT-RANK",
+  "sources": [
+    "contact-rank.maude"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.retained-cycle.3b3dc23cfbbc",
+  "source": {
+    "path": "retained-cycle.maude",
+    "module": "RETAINED-CYCLE"
+  },
+  "operation": "eval",
+  "input": "jump(jump(joined,123456789),876543211) == jump(joined,1000000000)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

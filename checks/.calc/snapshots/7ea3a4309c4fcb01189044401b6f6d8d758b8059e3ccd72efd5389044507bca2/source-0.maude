@@ -1,0 +1,29 @@
+mod SCALE-CLOSURE is
+  protecting NAT .
+  sorts Token Nodes Flights Claims State .
+  op token : Nat Nat -> Token [ctor] .
+  op noneN : -> Nodes [ctor] .
+  op node : Nat Token Nat -> Nodes [ctor] .
+  op __ : Nodes Nodes -> Nodes [ctor assoc comm id: noneN] .
+  op noneF : -> Flights [ctor] .
+  op fly : Nat Token Nat -> Flights [ctor] .
+  op __ : Flights Flights -> Flights [ctor assoc comm id: noneF] .
+  op noneC : -> Claims [ctor] .
+  op claim : Nat Nat Nat Nat -> Claims [ctor] .
+  op __ : Claims Claims -> Claims [ctor assoc comm id: noneC] .
+  op world : Nodes Flights Claims -> State [ctor] .
+  op waiting : Nat Nat Claims -> Bool .
+  vars P Q I J K L : Nat .
+  vars X Y H G : Token .
+  var NS : Nodes . var FS : Flights . var CS : Claims .
+  eq waiting(P,I,claim(P,I,Q,J) CS) = true .
+  eq waiting(P,I,claim(Q,J,P,I) CS) = true .
+  eq waiting(P,I,CS) = false [owise] .
+
+  crl [arrive] : world(node(I,X,J) NS,fly(P,H,I) FS,CS)
+    => world(node(I,H,J) NS,fly(P,X,J) FS,CS)
+    if not waiting(P,I,CS) .
+  rl [mutual] : world(node(I,X,K) node(J,Y,L) NS,
+                        fly(P,H,I) fly(Q,G,J) FS,claim(P,I,Q,J) CS)
+    => world(node(I,H,L) node(J,G,K) NS,fly(P,X,L) fly(Q,Y,K) FS,CS) .
+endm

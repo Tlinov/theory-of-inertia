@@ -1,0 +1,35 @@
+mod SCALE-CLOSURE is
+  protecting NAT .
+  --- Independent projections: private passages and already reached returns.
+  --- Multi-arrival FIFO admission is tested in the Python executor.
+  sorts Token Nodes Flights Claims State .
+  op token : Nat Nat -> Token [ctor] .
+  op noneN : -> Nodes [ctor] .
+  op node : Nat Token Nat -> Nodes [ctor] .
+  op __ : Nodes Nodes -> Nodes [ctor assoc comm id: noneN] .
+  op noneF : -> Flights [ctor] .
+  op fly : Nat Token Nat -> Flights [ctor] .
+  op held : Nat Token Nat -> Flights [ctor] .
+  op __ : Flights Flights -> Flights [ctor assoc comm id: noneF] .
+  op noneC : -> Claims [ctor] .
+  op claim : Nat Nat -> Claims [ctor] .
+  op __ : Claims Claims -> Claims [ctor assoc comm id: noneC] .
+  op world : Nodes Flights Claims -> State [ctor] .
+  op waiting : Nat Claims -> Bool .
+  vars P Q I J K L : Nat .
+  vars X Y H G : Token .
+  var NS : Nodes . var FS : Flights . var CS : Claims .
+  eq waiting(I,claim(I,J) CS) = true .
+  eq waiting(I,claim(J,I) CS) = true .
+  eq waiting(I,CS) = false [owise] .
+
+  crl [arrive] : world(node(I,X,J) NS,fly(P,H,I) FS,CS)
+    => world(node(I,H,J) NS,fly(P,X,J) FS,CS)
+    if not waiting(I,CS) .
+  crl [arrive-and-retain-departure] : world(node(I,X,J) NS,fly(P,H,I) FS,CS)
+    => world(node(I,H,J) NS,held(P,X,I) FS,CS)
+    if waiting(I,CS) .
+  rl [complete-mutual-return] : world(node(I,X,K) node(J,Y,L) NS,
+                        held(P,H,I) held(Q,G,J) FS,claim(I,J) CS)
+    => world(node(I,X,L) node(J,Y,K) NS,fly(P,H,L) fly(Q,G,K) FS,CS) .
+endm

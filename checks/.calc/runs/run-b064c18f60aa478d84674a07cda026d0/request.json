@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model": "source.paired-return.2b10a537841d",
+  "source": {
+    "path": "models/paired-return.maude",
+    "module": "PAIRED-RETURN"
+  },
+  "operation": "eval",
+  "input_native": "(('world).Qid[((('__).Qid[((('unit).Qid[(('s_^2).Qid[('0.Zero).Qid])]), ((('unit).Qid[(('s_^3).Qid[('0.Zero).Qid])]), ((('unit).Qid[('0.Zero).Qid]), (('unit).Qid[(('s_).Qid[('0.Zero).Qid])]))))]), (('nil.Word).Qid, (('nil.Word).Qid, (('nil.Word).Qid, (('nil.Word).Qid, (('nil.Word).Qid, ('closed.Phase).Qid))))))])",
+  "apply": "physical",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

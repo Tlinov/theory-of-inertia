@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.energy-rebinding.7aa25d39c469",
+    "source_digest": "sha256:921ba7f1bef8f40998a253d7e5e12653d599113bc230e419bb392aabaa52f768",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 726
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-d2477468ece145aa9a610d12dc95c2c0",
+    "created_at": "2026-11-01T18:23:13.739371Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"energy-rebinding.maude\", line 34 (mod ENERGY-REBINDING): runaway equation:\nsource: energy-rebinding.maude:34\n34 | eq units(I,0)=nil .\n  eq"
+}

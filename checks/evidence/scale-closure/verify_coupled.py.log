@@ -1,0 +1,17 @@
+Building the proved executor...
+Checking the complete theorem dependency audit...
+PASS: 218 theorem declarations; no domain axioms or admitted proofs
+Running contact, retention, quotient, hierarchy and billion-round examples...
+PASS: native end-to-end examples and negative controls
+Replaying independent Maude root transitions...
+PASS: diagnostic changes leave the causal state unchanged
+case 0 0.1 32 0.06 ball 0.8016 gap slope 0.00117 energy error 0.001054
+case 3.141592653589793 0.1 32 0.06 ball 0.0431 gap slope 0.04945 energy error 0.001055
+case 0 0.1 32 0.06 ball 0.7106 gap slope -0.03088 energy error 0.001042
+case 0 0.1 32 0.03 ball 0.8016 gap slope 0.00117 energy error 0.000262
+case 3.141592653589793 0.1 32 0.03 ball 0.1738 gap slope 0.02424 energy error 0.000253
+case 0 0.1 36 0.06 ball 0.8494 gap slope 0.00162 energy error 0.001031
+case 3.141592653589793 0.1 36 0.06 ball 0.1781 gap slope 0.02582 energy error 0.001008
+case 0 0.16 32 0.06 ball 0.7227 gap slope -0.09376 energy error 0.000986
+case 3.141592653589793 0.16 32 0.06 ball 0.1755 gap slope 0.05557 energy error 0.001025
+PASS: shared Hamiltonian, delayed response, 3D contact and outgoing energy

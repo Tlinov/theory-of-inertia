@@ -1,0 +1,13 @@
+'Overlap.shared_projection' does not depend on any axioms
+'Overlap.partial_overlap' depends on axioms: [propext]
+'Overlap.reconstruct_choice' depends on axioms: [propext]
+'Overlap.preserves_every_continuation' does not depend on any axioms
+'Overlap.refinement_adds_counts' depends on axioms: [propext]
+'Overlap.factorized_throat_exact' depends on axioms: [propext, Quot.sound]
+'Overlap.factorized_throat_witness' depends on axioms: [propext]
+'Overlap.absorbed_cofactor' depends on axioms: [propext]
+'Overlap.joint_cofactor_implication' depends on axioms: [propext, Quot.sound]
+'Overlap.increasing_throat_absorption' depends on axioms: [propext, Quot.sound]
+'Overlap.count_observation_sufficient' depends on axioms: [propext, Quot.sound]
+'Overlap.count_bad_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Overlap.defects_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

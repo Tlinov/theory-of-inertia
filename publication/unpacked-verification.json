@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "bundle_sha256": "2992a1418e4e1aca4c05f533d56c57ceab79e0716f699b2c205d2506eac0df24",
+  "all_archive_file_hashes_match": true,
+  "fresh_lean_build_and_audit": true,
+  "fresh_native_build": true,
+  "executed_conditions": 41,
+  "energy_conditions": 24,
+  "complete_energy_payload_matches": true,
+  "microscopic_spatial_conditions": 10,
+  "complete_spatial_payload_matches": true,
+  "scale_closure_conditions": 12,
+  "complete_scale_payload_matches": true,
+  "active_return_conditions": 10,
+  "complete_active_return_payload_matches": true,
+  "formation_conditions": 11,
+  "complete_formation_payload_matches": true,
+  "complete_execution_payload_matches": true,
+  "changed_source_rejected": true,
+  "independent_subject_review": false
+}

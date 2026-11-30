@@ -1,0 +1,17 @@
+mod MOTION-RETURNS is
+  protecting RAT .
+  sorts Action State .
+  op act : Rat Rat Rat -> Action [ctor] .
+  op state : Rat Rat -> State [ctor] .
+  op then : Action Action -> Action .
+  op apply : Action State -> State .
+  vars H J K D I L X V : Rat .
+  eq then(act(H,J,K),act(D,I,L)) = act(H + D,J + I,K + D * J + L) .
+  eq apply(act(H,J,K),state(X,V)) = state(X + H * V + K,V + J) .
+  op transported : -> Action .
+  eq transported = then(then(act(0,1,0),act(1,0,0)),act(0,-1,0)) .
+  ops first second third : -> Action .
+  eq first = act(3/7,5/9,-2/11) .
+  eq second = act(4/9,-1/3,7/13) .
+  eq third = act(1/2,3/4,-5/6) .
+endm

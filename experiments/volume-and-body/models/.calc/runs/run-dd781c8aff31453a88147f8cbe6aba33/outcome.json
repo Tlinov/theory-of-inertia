@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.body-analysis.c8d412688c76",
+    "source_digest": "sha256:3e24b4b4859bf1b22ca256b9375cd4d18d3b274f87f7f77cbe7737398d87eb55",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-dd781c8aff31453a88147f8cbe6aba33",
+    "created_at": "2026-11-03T10:29:40.830168Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"body-analysis.maude\", line 57 (fmod BODY-ANALYSIS): multiple distinct parses for statement\nsource: body-analysis.maude:57\n57 | eq angular(cells(cell(A,P),CS),DS,I,L) = plus(\nhint: parenthesize mixed infix expressions; disambiguate overloaded terms as (term).Sort."
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.four-contact-rectangle.e23c2cf167bc",
+  "source": {
+    "path": "models/four-contact-rectangle.maude",
+    "module": "FOUR-CONTACT-RECTANGLE"
+  },
+  "operation": "run",
+  "input": "world(token(0,true),token(1,true),token(2,false),token(3,false),token(4,true),ready)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 1
+  }
+}

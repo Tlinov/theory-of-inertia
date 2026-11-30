@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "model": "source.retained-cycle.3b3dc23cfbbc",
+  "source": {
+    "path": "retained-cycle.maude",
+    "module": "RETAINED-CYCLE"
+  },
+  "operation": "run",
+  "input": "joined",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 8,
+    "trace_bytes": 65536
+  }
+}

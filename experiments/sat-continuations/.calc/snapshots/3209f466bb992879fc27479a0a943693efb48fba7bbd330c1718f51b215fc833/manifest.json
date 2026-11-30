@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.prefixes.5b61b0cd6ad9",
+  "summary": "Direct source models/prefixes.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "SAT-PREFIXES",
+  "sources": [
+    "prefixes.maude"
+  ]
+}

@@ -1,0 +1,28 @@
+fmod SAT-CARDINALITY is
+  protecting NAT .
+  vars N K T : Nat .
+  op allowed : Nat Nat Nat -> Bool .
+  eq allowed(N,K,T) = (T <= N) and (T < K) and (sd(N,T) < K) .
+  sort Bits .
+  op nil : -> Bits [ctor] .
+  op cons : Bool Bits -> Bits [ctor] .
+  vars A B C : Bool .
+  var XS : Bits .
+  ops size ones : Bits -> Nat .
+  eq size(nil) = 0 .
+  eq size(cons(A,XS)) = 1 + size(XS) .
+  eq ones(nil) = 0 .
+  eq ones(cons(false,XS)) = ones(XS) .
+  eq ones(cons(true,XS)) = 1 + ones(XS) .
+  op withPair : Bool Bool Bits -> Bool .
+  op withFirst : Bool Bits -> Bool .
+  op allTriples : Bits -> Bool .
+  eq withPair(A,B,nil) = true .
+  eq withPair(A,B,cons(C,XS)) = (not ((A == B) and (B == C))) and withPair(A,B,XS) .
+  eq withFirst(A,nil) = true .
+  eq withFirst(A,cons(B,XS)) = withPair(A,B,XS) and withFirst(A,XS) .
+  eq allTriples(nil) = true .
+  eq allTriples(cons(A,XS)) = withFirst(A,XS) and allTriples(XS) .
+  op agrees : Bits -> Bool .
+  eq agrees(XS) = (allTriples(XS) == allowed(size(XS),3,ones(XS))) .
+endfm

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.energy-rebinding.7aa25d39c469",
+    "source_digest": "sha256:6eac486d882e44b6a4daf6f01024a5fcb03e01eee847edd2afa06bdd35b9996d",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-6473565a89d04515a7cd8501a4d49f6d",
+    "created_at": "2026-11-02T01:36:03.877278Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "picture(4, 1, 1, 4)",
+    "sort": "Reading",
+    "native": "(('picture).Qid[((('s_^4).Qid[('0.Zero).Qid]), ((('s_).Qid[('0.Zero).Qid]), ((('s_).Qid[('0.Zero).Qid]), (('s_^4).Qid[('0.Zero).Qid]))))])"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.return-wave.bfc85ed74a4b",
+    "source_digest": "sha256:40c68ebfba4d74886692cd8754c8b3ef62e1dec9a2126edbec7d5f7564c5f350",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-93d04813561d460099351d68b5ca34e5",
+    "created_at": "2026-11-01T08:12:17.787862Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "1/128",
+    "sort": "PosRat",
+    "native": "(('_/_).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^128).Qid[('0.Zero).Qid]))])"
+  }
+}

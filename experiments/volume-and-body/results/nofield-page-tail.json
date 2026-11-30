@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "text": "{\"error\":\"expired_reference\",\"message\":\"The synchronized source changed; read it again.\"}",
+      "type": "text"
+    }
+  ],
+  "isError": true
+}

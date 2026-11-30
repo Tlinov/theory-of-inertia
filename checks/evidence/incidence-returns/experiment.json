@@ -1,0 +1,8442 @@
+{
+  "checks": {
+    "rest_depth_and_gate_from_same_owned_word": true,
+    "literal_and_private_fold_equal": true,
+    "assembly_disassembly_count": true,
+    "measured_mass_from_delivered_cuts": true,
+    "measured_signal_speed": true,
+    "measured_reference_matches_structural_prediction": true,
+    "every_live_inventory_conserved": true,
+    "every_causal_comparison_completed": true,
+    "fixed_source_positions_preserved": true,
+    "every_transfer_has_named_closed_cut": true,
+    "independent_event_orders_equal": true,
+    "comparison_shell_flux_conserved": true,
+    "comparison_cut_area_quadratic": true
+  },
+  "mechanism_verified": true,
+  "requested_program_complete": false,
+  "structures": [
+    {
+      "loaded": false,
+      "assembly": [],
+      "reading": {
+        "energy_units": 4,
+        "momentum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "momentum_squared": "0",
+        "retained_incidence": 16,
+        "rest_energy_squared": 16,
+        "identity_holds": true,
+        "word_direction_per_return": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "open_momentum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "radial_participants": 0,
+        "rings": [
+          "11",
+          "11"
+        ]
+      },
+      "literal": {
+        "returns": 257,
+        "return_depth": 16,
+        "literal_contacts": 18504,
+        "evaluated_contacts": 18504,
+        "identical_complete_state": true
+      },
+      "folded": {
+        "returns": 257,
+        "return_depth": 16,
+        "literal_contacts": 18504,
+        "evaluated_contacts": 72,
+        "identical_complete_state": true
+      },
+      "gate_lengths": [
+        8
+      ]
+    },
+    {
+      "loaded": true,
+      "assembly": [
+        {
+          "ring": 0,
+          "before": "11",
+          "after": "10",
+          "emitted": []
+        },
+        {
+          "ring": 0,
+          "before": "10",
+          "after": "00",
+          "emitted": []
+        },
+        {
+          "ring": 0,
+          "before": "00",
+          "after": "01",
+          "emitted": []
+        },
+        {
+          "ring": 0,
+          "before": "01",
+          "after": "11",
+          "emitted": []
+        },
+        {
+          "ring": 1,
+          "before": "00",
+          "after": "01",
+          "emitted": []
+        },
+        {
+          "ring": 1,
+          "before": "01",
+          "after": "11",
+          "emitted": [
+            [
+              "assembly",
+              0
+            ],
+            [
+              "assembly",
+              1
+            ]
+          ]
+        }
+      ],
+      "reading": {
+        "energy_units": 6,
+        "momentum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "momentum_squared": "0",
+        "retained_incidence": 36,
+        "rest_energy_squared": 36,
+        "identity_holds": true,
+        "word_direction_per_return": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "open_momentum": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "radial_participants": 0,
+        "rings": [
+          "11",
+          "11"
+        ]
+      },
+      "literal": {
+        "returns": 257,
+        "return_depth": 24,
+        "literal_contacts": 39064,
+        "evaluated_contacts": 39064,
+        "identical_complete_state": true
+      },
+      "folded": {
+        "returns": 257,
+        "return_depth": 24,
+        "literal_contacts": 39064,
+        "evaluated_contacts": 152,
+        "identical_complete_state": true
+      },
+      "gate_lengths": [
+        12
+      ]
+    }
+  ],
+  "disassembly": {
+    "before": {
+      "energy_units": 6,
+      "momentum": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "momentum_squared": "0",
+      "retained_incidence": 36,
+      "rest_energy_squared": 36,
+      "identity_holds": true,
+      "word_direction_per_return": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "open_momentum": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radial_participants": 0,
+      "rings": [
+        "11",
+        "11"
+      ]
+    },
+    "after": {
+      "energy_units": 4,
+      "momentum": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "momentum_squared": "0",
+      "retained_incidence": 16,
+      "rest_energy_squared": 16,
+      "identity_holds": true,
+      "word_direction_per_return": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "open_momentum": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radial_participants": 0,
+      "rings": [
+        "11",
+        "11"
+      ]
+    },
+    "outgoing": [
+      [
+        "assembly",
+        0
+      ],
+      [
+        "assembly",
+        1
+      ]
+    ],
+    "returned_debt_microsteps": 80,
+    "positive_count_balanced": true
+  },
+  "comparison_flux": {
+    "scope": "fixed fully enumerated A3 mediator fabric comparison",
+    "shells": [
+      1,
+      12,
+      42,
+      92,
+      162,
+      252,
+      362,
+      492,
+      642,
+      812,
+      1002
+    ],
+    "cuts": [
+      12,
+      84,
+      228,
+      444,
+      732,
+      1092,
+      1524,
+      2028,
+      2604,
+      3252
+    ],
+    "cut_second_differences": [
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72,
+      72
+    ],
+    "source_closed": true,
+    "participants_conserved": true,
+    "cut_net_crossings": [
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768
+    ],
+    "mean_flux": [
+      "1/12",
+      "1/84",
+      "1/228",
+      "1/444",
+      "1/732",
+      "1/1092",
+      "1/1524",
+      "1/2028",
+      "1/2604",
+      "1/3252"
+    ],
+    "mean_holding": [
+      "14225/131072",
+      "29719/1179648",
+      "11549/917504",
+      "68041/9043968",
+      "51461/10616832",
+      "317953/99090432",
+      "50027/23724032",
+      "21383/16121856",
+      "189317/252444672",
+      "3637/11403264",
+      "0"
+    ],
+    "mean_neighbor_difference": [
+      "49153/589824",
+      "131051/11010048",
+      "431/98304",
+      "98257/43646976",
+      "24577/17989632",
+      "393797/429391872",
+      "131359/199753728",
+      "43801/88604672",
+      "56281/146276352",
+      "196711/639369216"
+    ],
+    "inverse_distance_relative_residual": 0.0034529087973305768
+  },
+  "energy_calibration": [
+    {
+      "reference_return": 16,
+      "period": "A",
+      "retained_count": 4,
+      "inertial_mass": "1",
+      "signal_speed": "16",
+      "mass_times_signal_speed_squared": "256",
+      "count_equals_mass_times_c_squared": false
+    },
+    {
+      "reference_return": 16,
+      "period": "D",
+      "retained_count": 6,
+      "inertial_mass": "3/2",
+      "signal_speed": "16",
+      "mass_times_signal_speed_squared": "384",
+      "count_equals_mass_times_c_squared": false
+    },
+    {
+      "reference_return": 32,
+      "period": "A",
+      "retained_count": 4,
+      "inertial_mass": "1/2",
+      "signal_speed": "32",
+      "mass_times_signal_speed_squared": "512",
+      "count_equals_mass_times_c_squared": false
+    },
+    {
+      "reference_return": 32,
+      "period": "D",
+      "retained_count": 6,
+      "inertial_mass": "3/4",
+      "signal_speed": "32",
+      "mass_times_signal_speed_squared": "768",
+      "count_equals_mass_times_c_squared": false
+    }
+  ],
+  "scientific_status": {
+    "named_gate_and_rest_inertia": "proved and executed under the stated incidence organization",
+    "conserved_positive_measure": "actual participant ownership; it does not select mechanical energy",
+    "rest_energy_mass_equivalence": "not derived; a separate work/energy calibration is required",
+    "universal_attraction": "not derived; fixed-source incoming responses are reported separately from mechanical force",
+    "three_dimensional_inverse_square_force": "not derived; quadratic shell flux is a separate fabric control",
+    "phase_capture": "not implemented in the incidence body; incomplete return cuts are preserved at encounters",
+    "independent_subject_review": "not performed"
+  },
+  "mass_trials": [
+    {
+      "signal_speed": "16",
+      "echo": [
+        [
+          6,
+          5
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "measured_reference_return": 16,
+      "predicted_reference_return": 16,
+      "rows": [
+        {
+          "period": "A",
+          "rest_word": 4,
+          "full_L": 24,
+          "orbit_incidents": 8,
+          "actual_displacement": 68,
+          "delivered_window": 64,
+          "velocity_on_delivered_marks": "17/16",
+          "phase_resolved_velocity_on_marks": "273/256",
+          "inertial_response_on_marks": "256/273",
+          "velocity_interval": [
+            "34/37",
+            "34/31"
+          ],
+          "mass_interval": [
+            "31/34",
+            "37/34"
+          ],
+          "own_returns": 50,
+          "reference_interval_bounds": [
+            62,
+            74
+          ],
+          "directed_microsteps": 1092,
+          "measured": {
+            "actual_transfers": 68,
+            "cut_microsteps": 4,
+            "elapsed_reference_returns": "273/4",
+            "signal_path_change": 68,
+            "velocity": "1",
+            "inertial_mass": "1",
+            "counted_impulse": 1,
+            "exact_cut_balance": true,
+            "actual_integer_velocity": "272/273",
+            "work_calibrated": false
+          }
+        },
+        {
+          "period": "D",
+          "rest_word": 6,
+          "full_L": 48,
+          "orbit_incidents": 12,
+          "actual_displacement": 45,
+          "delivered_window": 64,
+          "velocity_on_delivered_marks": "45/64",
+          "phase_resolved_velocity_on_marks": "1069/1536",
+          "inertial_response_on_marks": "1536/1069",
+          "velocity_interval": [
+            "9/14",
+            "5/7"
+          ],
+          "mass_interval": [
+            "7/5",
+            "14/9"
+          ],
+          "own_returns": 33,
+          "reference_interval_bounds": [
+            63,
+            70
+          ],
+          "directed_microsteps": 1069,
+          "measured": {
+            "actual_transfers": 45,
+            "cut_microsteps": -11,
+            "elapsed_reference_returns": "1069/16",
+            "signal_path_change": 45,
+            "velocity": "2/3",
+            "inertial_mass": "3/2",
+            "counted_impulse": 1,
+            "exact_cut_balance": true,
+            "actual_integer_velocity": "720/1069",
+            "work_calibrated": false
+          }
+        }
+      ],
+      "world": {
+        "clocks": [
+          {
+            "period": "A",
+            "own_returns": 50,
+            "reference_interval_bounds": [
+              62,
+              74
+            ]
+          },
+          {
+            "period": "D",
+            "own_returns": 33,
+            "reference_interval_bounds": [
+              63,
+              70
+            ]
+          },
+          {
+            "period": "B",
+            "own_returns": 13,
+            "reference_interval_bounds": [
+              63,
+              65
+            ]
+          },
+          {
+            "period": "R1",
+            "own_returns": 64,
+            "reference_interval_bounds": [
+              64,
+              64
+            ]
+          },
+          {
+            "period": "R2",
+            "own_returns": 64,
+            "reference_interval_bounds": [
+              64,
+              64
+            ]
+          }
+        ],
+        "clock_protocol_complete": true,
+        "reference_window": 64,
+        "initial_sites": {
+          "A": [
+            0,
+            0,
+            1,
+            -1
+          ],
+          "D": [
+            0,
+            0,
+            3,
+            -3
+          ],
+          "B": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "C": [
+            -4,
+            4,
+            2,
+            -2
+          ],
+          "R1": [
+            -6,
+            6,
+            1,
+            -1
+          ],
+          "R2": [
+            -8,
+            8,
+            4,
+            -4
+          ]
+        },
+        "sites": {
+          "B": [
+            -8,
+            8,
+            0,
+            0
+          ],
+          "R2": [
+            -8,
+            8,
+            4,
+            -4
+          ],
+          "R1": [
+            -6,
+            6,
+            1,
+            -1
+          ],
+          "C": [
+            -4,
+            4,
+            2,
+            -2
+          ],
+          "D": [
+            56,
+            -56,
+            3,
+            -3
+          ],
+          "A": [
+            89,
+            -89,
+            1,
+            -1
+          ]
+        },
+        "pair_distances": {
+          "A:D": 35,
+          "A:B": 98,
+          "A:C": 94,
+          "A:R1": 95,
+          "A:R2": 100,
+          "D:R1": 64,
+          "D:R2": 65,
+          "B:D": 67,
+          "B:C": 6,
+          "B:R1": 3,
+          "B:R2": 4,
+          "C:D": 61,
+          "C:R1": 3,
+          "C:R2": 6,
+          "R1:R2": 5
+        },
+        "movements": 151,
+        "first_movements": [
+          {
+            "body": "B",
+            "before": 30,
+            "after": 25,
+            "port": [
+              0,
+              1
+            ],
+            "own_returns": 1,
+            "continuation": [
+              [
+                "B",
+                0
+              ],
+              0
+            ],
+            "returned_cut": [
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-crossed"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 41,
+            "after": 46,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 18,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 46,
+            "after": 51,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 19,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 51,
+            "after": 56,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 20,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          },
+          {
+            "body": "B",
+            "before": 25,
+            "after": 20,
+            "port": [
+              0,
+              1
+            ],
+            "own_returns": 3,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              0
+            ],
+            "returned_cut": [
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-crossed"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 56,
+            "after": 61,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 21,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          }
+        ],
+        "meetings": [],
+        "participants_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "balance": {
+          "by_ownership": {
+            "source_closed": 1528,
+            "body_directed": 4,
+            "body_radial": 0,
+            "body_bound": 2,
+            "source_waiting": 2
+          },
+          "total": 1536,
+          "initial": 1536,
+          "identities_conserved": true,
+          "directed_charge": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "radiation_emitted": 2,
+        "radiation_reached_cut": 2,
+        "retention": {
+          "A": {
+            "energy_units": 5,
+            "momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "momentum_squared": "1",
+            "retained_incidence": 24,
+            "rest_energy_squared": 24,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "1/5",
+              "-1/5",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "D": {
+            "energy_units": 7,
+            "momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "momentum_squared": "1",
+            "retained_incidence": 48,
+            "rest_energy_squared": 48,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "1/7",
+              "-1/7",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "B": {
+            "energy_units": 18,
+            "momentum": [
+              -2,
+              2,
+              0,
+              0
+            ],
+            "momentum_squared": "4",
+            "retained_incidence": 320,
+            "rest_energy_squared": 320,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-1/9",
+              "1/9",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              -2,
+              2,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "C": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "R1": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "00"
+            ]
+          },
+          "R2": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "00"
+            ]
+          }
+        },
+        "budget_exhausted": false
+      }
+    },
+    {
+      "signal_speed": "32",
+      "echo": [
+        [
+          6,
+          5
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "measured_reference_return": 32,
+      "predicted_reference_return": 32,
+      "rows": [
+        {
+          "period": "A",
+          "rest_word": 4,
+          "full_L": 24,
+          "orbit_incidents": 8,
+          "actual_displacement": 137,
+          "delivered_window": 64,
+          "velocity_on_delivered_marks": "137/64",
+          "phase_resolved_velocity_on_marks": "2185/1024",
+          "inertial_response_on_marks": "1024/2185",
+          "velocity_interval": [
+            "137/75",
+            "137/61"
+          ],
+          "mass_interval": [
+            "61/137",
+            "75/137"
+          ],
+          "own_returns": 99,
+          "reference_interval_bounds": [
+            61,
+            75
+          ],
+          "directed_microsteps": 2185,
+          "measured": {
+            "actual_transfers": 137,
+            "cut_microsteps": -7,
+            "elapsed_reference_returns": "2185/32",
+            "signal_path_change": 137,
+            "velocity": "2",
+            "inertial_mass": "1/2",
+            "counted_impulse": 1,
+            "exact_cut_balance": true,
+            "actual_integer_velocity": "4384/2185",
+            "work_calibrated": false
+          }
+        },
+        {
+          "period": "D",
+          "rest_word": 6,
+          "full_L": 48,
+          "orbit_incidents": 12,
+          "actual_displacement": 89,
+          "delivered_window": 64,
+          "velocity_on_delivered_marks": "89/64",
+          "phase_resolved_velocity_on_marks": "2137/1536",
+          "inertial_response_on_marks": "1536/2137",
+          "velocity_interval": [
+            "89/71",
+            "89/62"
+          ],
+          "mass_interval": [
+            "62/89",
+            "71/89"
+          ],
+          "own_returns": 67,
+          "reference_interval_bounds": [
+            62,
+            71
+          ],
+          "directed_microsteps": 2137,
+          "measured": {
+            "actual_transfers": 89,
+            "cut_microsteps": 1,
+            "elapsed_reference_returns": "2137/32",
+            "signal_path_change": 89,
+            "velocity": "4/3",
+            "inertial_mass": "3/4",
+            "counted_impulse": 1,
+            "exact_cut_balance": true,
+            "actual_integer_velocity": "2848/2137",
+            "work_calibrated": false
+          }
+        }
+      ],
+      "world": {
+        "clocks": [
+          {
+            "period": "A",
+            "own_returns": 99,
+            "reference_interval_bounds": [
+              61,
+              75
+            ]
+          },
+          {
+            "period": "D",
+            "own_returns": 67,
+            "reference_interval_bounds": [
+              62,
+              71
+            ]
+          },
+          {
+            "period": "B",
+            "own_returns": 27,
+            "reference_interval_bounds": [
+              64,
+              64
+            ]
+          },
+          {
+            "period": "R1",
+            "own_returns": 128,
+            "reference_interval_bounds": [
+              64,
+              64
+            ]
+          },
+          {
+            "period": "R2",
+            "own_returns": 128,
+            "reference_interval_bounds": [
+              64,
+              64
+            ]
+          }
+        ],
+        "clock_protocol_complete": true,
+        "reference_window": 64,
+        "initial_sites": {
+          "A": [
+            0,
+            0,
+            1,
+            -1
+          ],
+          "D": [
+            0,
+            0,
+            3,
+            -3
+          ],
+          "B": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "C": [
+            -4,
+            4,
+            2,
+            -2
+          ],
+          "R1": [
+            -6,
+            6,
+            1,
+            -1
+          ],
+          "R2": [
+            -8,
+            8,
+            4,
+            -4
+          ]
+        },
+        "sites": {
+          "B": [
+            -8,
+            8,
+            0,
+            0
+          ],
+          "R2": [
+            -8,
+            8,
+            4,
+            -4
+          ],
+          "R1": [
+            -6,
+            6,
+            1,
+            -1
+          ],
+          "C": [
+            -4,
+            4,
+            2,
+            -2
+          ],
+          "D": [
+            129,
+            -129,
+            3,
+            -3
+          ],
+          "A": [
+            192,
+            -192,
+            1,
+            -1
+          ]
+        },
+        "pair_distances": {
+          "A:D": 65,
+          "A:B": 201,
+          "A:C": 197,
+          "A:R1": 198,
+          "A:R2": 203,
+          "D:R1": 137,
+          "D:R2": 138,
+          "B:D": 140,
+          "B:C": 6,
+          "B:R1": 3,
+          "B:R2": 4,
+          "C:D": 134,
+          "C:R1": 3,
+          "C:R2": 6,
+          "R1:R2": 5
+        },
+        "movements": 327,
+        "first_movements": [
+          {
+            "body": "B",
+            "before": 30,
+            "after": 25,
+            "port": [
+              0,
+              1
+            ],
+            "own_returns": 1,
+            "continuation": [
+              [
+                "B",
+                0
+              ],
+              0
+            ],
+            "returned_cut": [
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-crossed"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 41,
+            "after": 46,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 18,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 46,
+            "after": 51,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 19,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 51,
+            "after": 56,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 20,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          },
+          {
+            "body": "B",
+            "before": 25,
+            "after": 20,
+            "port": [
+              0,
+              1
+            ],
+            "own_returns": 3,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              0
+            ],
+            "returned_cut": [
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  1,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  2,
+                  3
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  2
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "B",
+                  "word",
+                  3,
+                  3
+                ],
+                "give-crossed"
+              ]
+            ]
+          },
+          {
+            "body": "A",
+            "before": 56,
+            "after": 61,
+            "port": [
+              1,
+              0
+            ],
+            "own_returns": 21,
+            "continuation": [
+              [
+                "B",
+                2
+              ],
+              1
+            ],
+            "returned_cut": [
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  0
+                ],
+                "receive-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  1
+                ],
+                "give-crossed"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  2
+                ],
+                "receive-unshared"
+              ],
+              [
+                [
+                  "A",
+                  "word",
+                  0,
+                  3
+                ],
+                "give-unshared"
+              ]
+            ]
+          }
+        ],
+        "meetings": [],
+        "participants_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "balance": {
+          "by_ownership": {
+            "source_closed": 1528,
+            "body_directed": 4,
+            "body_radial": 0,
+            "body_bound": 2,
+            "source_waiting": 2
+          },
+          "total": 1536,
+          "initial": 1536,
+          "identities_conserved": true,
+          "directed_charge": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "radiation_emitted": 2,
+        "radiation_reached_cut": 2,
+        "retention": {
+          "A": {
+            "energy_units": 5,
+            "momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "momentum_squared": "1",
+            "retained_incidence": 24,
+            "rest_energy_squared": 24,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "1/5",
+              "-1/5",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "D": {
+            "energy_units": 7,
+            "momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "momentum_squared": "1",
+            "retained_incidence": 48,
+            "rest_energy_squared": 48,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "1/7",
+              "-1/7",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              1,
+              -1,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "B": {
+            "energy_units": 18,
+            "momentum": [
+              -2,
+              2,
+              0,
+              0
+            ],
+            "momentum_squared": "4",
+            "retained_incidence": 320,
+            "rest_energy_squared": 320,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-1/9",
+              "1/9",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              -2,
+              2,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "C": {
+            "energy_units": 8,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 64,
+            "rest_energy_squared": 64,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "R1": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "00"
+            ]
+          },
+          "R2": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "00"
+            ]
+          }
+        },
+        "budget_exhausted": false
+      }
+    }
+  ],
+  "pair_phases": [
+    {
+      "initial_phase": 0,
+      "clocks": [
+        {
+          "period": "A",
+          "own_returns": 46,
+          "reference_interval_bounds": [
+            64,
+            65
+          ]
+        },
+        {
+          "period": "B",
+          "own_returns": 46,
+          "reference_interval_bounds": [
+            64,
+            65
+          ]
+        }
+      ],
+      "clock_protocol_complete": true,
+      "reference_window": 64,
+      "initial_sites": {
+        "A": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "B": [
+          1,
+          -1,
+          0,
+          0
+        ],
+        "C": [
+          0,
+          0,
+          -4,
+          4
+        ]
+      },
+      "sites": {
+        "C": [
+          0,
+          0,
+          -4,
+          4
+        ],
+        "A": [
+          5,
+          -5,
+          0,
+          0
+        ],
+        "B": [
+          -5,
+          5,
+          0,
+          0
+        ]
+      },
+      "pair_distances": {
+        "A:B": 10,
+        "A:C": 9,
+        "B:C": 9
+      },
+      "movements": 12,
+      "first_movements": [
+        {
+          "body": "B",
+          "before": 1,
+          "after": 0,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "A",
+              6
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-crossed"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 4,
+          "after": 0,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "B",
+              0
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "B",
+          "before": 0,
+          "after": 4,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "A",
+              7
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-crossed"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 0,
+          "after": 1,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "B",
+              1
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 1,
+          "after": 13,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 26,
+          "continuation": [
+            [
+              "C",
+              22
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "receive-crossed"
+            ]
+          ]
+        },
+        {
+          "body": "B",
+          "before": 4,
+          "after": 28,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 26,
+          "continuation": [
+            [
+              "C",
+              23
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "receive-crossed"
+            ]
+          ]
+        }
+      ],
+      "meetings": [
+        {
+          "first": "B",
+          "second": "A",
+          "site": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome": "preserved_unfinished_returns",
+          "first_signature": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "second_signature": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "participants_conserved": true,
+      "directed_charge": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "balance": {
+        "by_ownership": {
+          "source_closed": 752,
+          "body_directed": 4,
+          "body_radial": 0,
+          "source_waiting": 4,
+          "mediator_held": 8
+        },
+        "total": 768,
+        "initial": 768,
+        "identities_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "radiation_emitted": 28,
+      "radiation_reached_cut": 28,
+      "retention": {
+        "A": {
+          "energy_units": 6,
+          "momentum": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "momentum_squared": "4",
+          "retained_incidence": 32,
+          "rest_energy_squared": 32,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "1/3",
+            "-1/3",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        },
+        "B": {
+          "energy_units": 6,
+          "momentum": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "momentum_squared": "4",
+          "retained_incidence": 32,
+          "rest_energy_squared": 32,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "-1/3",
+            "1/3",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        },
+        "C": {
+          "energy_units": 4,
+          "momentum": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "momentum_squared": "0",
+          "retained_incidence": 16,
+          "rest_energy_squared": 16,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        }
+      },
+      "budget_exhausted": false
+    },
+    {
+      "initial_phase": 2,
+      "clocks": [
+        {
+          "period": "A",
+          "own_returns": 46,
+          "reference_interval_bounds": [
+            64,
+            65
+          ]
+        },
+        {
+          "period": "B",
+          "own_returns": 46,
+          "reference_interval_bounds": [
+            64,
+            65
+          ]
+        }
+      ],
+      "clock_protocol_complete": true,
+      "reference_window": 64,
+      "initial_sites": {
+        "A": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "B": [
+          1,
+          -1,
+          0,
+          0
+        ],
+        "C": [
+          0,
+          0,
+          -4,
+          4
+        ]
+      },
+      "sites": {
+        "C": [
+          0,
+          0,
+          -4,
+          4
+        ],
+        "A": [
+          5,
+          -5,
+          0,
+          0
+        ],
+        "B": [
+          -5,
+          5,
+          0,
+          0
+        ]
+      },
+      "pair_distances": {
+        "A:B": 10,
+        "A:C": 9,
+        "B:C": 9
+      },
+      "movements": 12,
+      "first_movements": [
+        {
+          "body": "B",
+          "before": 1,
+          "after": 0,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "A",
+              6
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "receive-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 4,
+          "after": 0,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "B",
+              0
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "B",
+          "before": 0,
+          "after": 4,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "A",
+              7
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "receive-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 0,
+          "after": 1,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "B",
+              1
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 1,
+          "after": 13,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 26,
+          "continuation": [
+            [
+              "C",
+              22
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "receive-crossed"
+            ]
+          ]
+        },
+        {
+          "body": "B",
+          "before": 4,
+          "after": 28,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 26,
+          "continuation": [
+            [
+              "C",
+              23
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "receive-crossed"
+            ]
+          ]
+        }
+      ],
+      "meetings": [
+        {
+          "first": "B",
+          "second": "A",
+          "site": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome": "preserved_unfinished_returns",
+          "first_signature": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "second_signature": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "participants_conserved": true,
+      "directed_charge": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "balance": {
+        "by_ownership": {
+          "source_closed": 752,
+          "body_directed": 4,
+          "body_radial": 0,
+          "source_waiting": 4,
+          "mediator_held": 8
+        },
+        "total": 768,
+        "initial": 768,
+        "identities_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "radiation_emitted": 28,
+      "radiation_reached_cut": 28,
+      "retention": {
+        "A": {
+          "energy_units": 6,
+          "momentum": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "momentum_squared": "4",
+          "retained_incidence": 32,
+          "rest_energy_squared": 32,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "1/3",
+            "-1/3",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        },
+        "B": {
+          "energy_units": 6,
+          "momentum": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "momentum_squared": "4",
+          "retained_incidence": 32,
+          "rest_energy_squared": 32,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "-1/3",
+            "1/3",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        },
+        "C": {
+          "energy_units": 4,
+          "momentum": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "momentum_squared": "0",
+          "retained_incidence": 16,
+          "rest_energy_squared": 16,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        }
+      },
+      "budget_exhausted": false
+    },
+    {
+      "initial_phase": 4,
+      "clocks": [
+        {
+          "period": "A",
+          "own_returns": 46,
+          "reference_interval_bounds": [
+            64,
+            65
+          ]
+        },
+        {
+          "period": "B",
+          "own_returns": 46,
+          "reference_interval_bounds": [
+            64,
+            65
+          ]
+        }
+      ],
+      "clock_protocol_complete": true,
+      "reference_window": 64,
+      "initial_sites": {
+        "A": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "B": [
+          1,
+          -1,
+          0,
+          0
+        ],
+        "C": [
+          0,
+          0,
+          -4,
+          4
+        ]
+      },
+      "sites": {
+        "C": [
+          0,
+          0,
+          -4,
+          4
+        ],
+        "A": [
+          5,
+          -5,
+          0,
+          0
+        ],
+        "B": [
+          -5,
+          5,
+          0,
+          0
+        ]
+      },
+      "pair_distances": {
+        "A:B": 10,
+        "A:C": 9,
+        "B:C": 9
+      },
+      "movements": 12,
+      "first_movements": [
+        {
+          "body": "B",
+          "before": 1,
+          "after": 0,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "A",
+              6
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 4,
+          "after": 0,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "B",
+              0
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "B",
+          "before": 0,
+          "after": 4,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "A",
+              7
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 0,
+          "after": 1,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 24,
+          "continuation": [
+            [
+              "B",
+              1
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ]
+          ]
+        },
+        {
+          "body": "A",
+          "before": 1,
+          "after": 13,
+          "port": [
+            1,
+            0
+          ],
+          "own_returns": 26,
+          "continuation": [
+            [
+              "C",
+              22
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "A",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  24
+                ],
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "A",
+                  25
+                ],
+                0
+              ],
+              "receive-crossed"
+            ]
+          ]
+        },
+        {
+          "body": "B",
+          "before": 4,
+          "after": 28,
+          "port": [
+            0,
+            1
+          ],
+          "own_returns": 26,
+          "continuation": [
+            [
+              "C",
+              23
+            ],
+            0
+          ],
+          "returned_cut": [
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                1
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                2
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                "B",
+                "word",
+                0,
+                3
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  24
+                ],
+                0
+              ],
+              "receive-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "give-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "receive-unshared"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "give-crossed"
+            ],
+            [
+              [
+                [
+                  "B",
+                  25
+                ],
+                0
+              ],
+              "receive-crossed"
+            ]
+          ]
+        }
+      ],
+      "meetings": [
+        {
+          "first": "B",
+          "second": "A",
+          "site": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "outcome": "preserved_unfinished_returns",
+          "first_signature": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "second_signature": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "participants_conserved": true,
+      "directed_charge": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "balance": {
+        "by_ownership": {
+          "source_closed": 752,
+          "body_directed": 4,
+          "body_radial": 0,
+          "source_waiting": 4,
+          "mediator_held": 8
+        },
+        "total": 768,
+        "initial": 768,
+        "identities_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "radiation_emitted": 28,
+      "radiation_reached_cut": 28,
+      "retention": {
+        "A": {
+          "energy_units": 6,
+          "momentum": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "momentum_squared": "4",
+          "retained_incidence": 32,
+          "rest_energy_squared": 32,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "1/3",
+            "-1/3",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        },
+        "B": {
+          "energy_units": 6,
+          "momentum": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "momentum_squared": "4",
+          "retained_incidence": 32,
+          "rest_energy_squared": 32,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "-1/3",
+            "1/3",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            -2,
+            2,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        },
+        "C": {
+          "energy_units": 4,
+          "momentum": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "momentum_squared": "0",
+          "retained_incidence": 16,
+          "rest_energy_squared": 16,
+          "identity_holds": true,
+          "word_direction_per_return": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "open_momentum": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "radial_participants": 0,
+          "rings": [
+            "11",
+            "11"
+          ]
+        }
+      },
+      "budget_exhausted": false
+    }
+  ],
+  "triple": {
+    "clocks": [
+      {
+        "period": "A",
+        "own_returns": 49,
+        "reference_interval_bounds": [
+          64,
+          64
+        ]
+      },
+      {
+        "period": "B",
+        "own_returns": 68,
+        "reference_interval_bounds": [
+          64,
+          64
+        ]
+      },
+      {
+        "period": "D",
+        "own_returns": 47,
+        "reference_interval_bounds": [
+          64,
+          64
+        ]
+      }
+    ],
+    "clock_protocol_complete": true,
+    "reference_window": 64,
+    "initial_sites": {
+      "A": [
+        -1,
+        1,
+        0,
+        0
+      ],
+      "B": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "C": [
+        0,
+        0,
+        -4,
+        4
+      ],
+      "D": [
+        0,
+        1,
+        -1,
+        0
+      ]
+    },
+    "sites": {
+      "A": [
+        5,
+        -3,
+        -2,
+        0
+      ],
+      "B": [
+        -3,
+        5,
+        -2,
+        0
+      ],
+      "C": [
+        0,
+        5,
+        -5,
+        0
+      ],
+      "D": [
+        0,
+        -5,
+        5,
+        0
+      ]
+    },
+    "pair_distances": {
+      "A:B": 8,
+      "A:C": 8,
+      "A:D": 7,
+      "B:C": 3,
+      "B:D": 10,
+      "C:D": 10
+    },
+    "movements": 39,
+    "first_movements": [
+      {
+        "body": "B",
+        "before": 1,
+        "after": 0,
+        "port": [
+          0,
+          1
+        ],
+        "own_returns": 24,
+        "continuation": [
+          [
+            "A",
+            6
+          ],
+          0
+        ],
+        "returned_cut": [
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              1
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-crossed"
+          ],
+          [
+            [
+              [
+                "D",
+                6
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                7
+              ],
+              0
+            ],
+            "give-unshared"
+          ]
+        ]
+      },
+      {
+        "body": "B",
+        "before": 0,
+        "after": 4,
+        "port": [
+          0,
+          1
+        ],
+        "own_returns": 24,
+        "continuation": [
+          [
+            "A",
+            7
+          ],
+          0
+        ],
+        "returned_cut": [
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              1
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-crossed"
+          ],
+          [
+            [
+              [
+                "D",
+                6
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                7
+              ],
+              0
+            ],
+            "give-unshared"
+          ]
+        ]
+      },
+      {
+        "body": "B",
+        "before": 4,
+        "after": 28,
+        "port": [
+          0,
+          1
+        ],
+        "own_returns": 24,
+        "continuation": [
+          [
+            "D",
+            8
+          ],
+          0
+        ],
+        "returned_cut": [
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              1
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-crossed"
+          ],
+          [
+            [
+              [
+                "D",
+                6
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                7
+              ],
+              0
+            ],
+            "give-unshared"
+          ]
+        ]
+      },
+      {
+        "body": "B",
+        "before": 28,
+        "after": 92,
+        "port": [
+          0,
+          1
+        ],
+        "own_returns": 24,
+        "continuation": [
+          [
+            "D",
+            9
+          ],
+          0
+        ],
+        "returned_cut": [
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              1
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-crossed"
+          ],
+          [
+            [
+              [
+                "D",
+                6
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                7
+              ],
+              0
+            ],
+            "give-unshared"
+          ]
+        ]
+      },
+      {
+        "body": "B",
+        "before": 92,
+        "after": 217,
+        "port": [
+          2,
+          1
+        ],
+        "own_returns": 24,
+        "continuation": [
+          [
+            "D",
+            6
+          ],
+          0
+        ],
+        "returned_cut": [
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "give-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              [
+                "A",
+                6
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "A",
+                7
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                8
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                9
+              ],
+              0
+            ],
+            "give-unshared"
+          ]
+        ]
+      },
+      {
+        "body": "B",
+        "before": 217,
+        "after": 427,
+        "port": [
+          2,
+          1
+        ],
+        "own_returns": 24,
+        "continuation": [
+          [
+            "D",
+            7
+          ],
+          0
+        ],
+        "returned_cut": [
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              0
+            ],
+            "give-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              2
+            ],
+            "receive-crossed"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              "B",
+              "word",
+              0,
+              3
+            ],
+            "receive-unshared"
+          ],
+          [
+            [
+              [
+                "A",
+                6
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "A",
+                7
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                8
+              ],
+              0
+            ],
+            "give-unshared"
+          ],
+          [
+            [
+              [
+                "D",
+                9
+              ],
+              0
+            ],
+            "give-unshared"
+          ]
+        ]
+      }
+    ],
+    "meetings": [
+      {
+        "first": "A",
+        "second": "B",
+        "site": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "outcome": "preserved_unfinished_returns",
+        "first_signature": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "second_signature": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "participants_conserved": true,
+    "directed_charge": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "balance": {
+      "by_ownership": {
+        "source_closed": 964,
+        "body_directed": 28,
+        "body_radial": 0,
+        "source_waiting": 28,
+        "in_transfer": 4
+      },
+      "total": 1024,
+      "initial": 1024,
+      "identities_conserved": true,
+      "directed_charge": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "radiation_emitted": 92,
+    "radiation_reached_cut": 92,
+    "retention": {
+      "A": {
+        "energy_units": 14,
+        "momentum": [
+          2,
+          0,
+          -2,
+          0
+        ],
+        "momentum_squared": "4",
+        "retained_incidence": 192,
+        "rest_energy_squared": 192,
+        "identity_holds": true,
+        "word_direction_per_return": [
+          "1/7",
+          "0",
+          "-1/7",
+          "0"
+        ],
+        "open_momentum": [
+          2,
+          0,
+          -2,
+          0
+        ],
+        "radial_participants": 0,
+        "rings": [
+          "11",
+          "11"
+        ]
+      },
+      "B": {
+        "energy_units": 6,
+        "momentum": [
+          0,
+          2,
+          -2,
+          0
+        ],
+        "momentum_squared": "4",
+        "retained_incidence": 32,
+        "rest_energy_squared": 32,
+        "identity_holds": true,
+        "word_direction_per_return": [
+          "0",
+          "1/3",
+          "-1/3",
+          "0"
+        ],
+        "open_momentum": [
+          0,
+          2,
+          -2,
+          0
+        ],
+        "radial_participants": 0,
+        "rings": [
+          "11",
+          "11"
+        ]
+      },
+      "C": {
+        "energy_units": 10,
+        "momentum": [
+          2,
+          2,
+          -2,
+          -2
+        ],
+        "momentum_squared": "8",
+        "retained_incidence": 92,
+        "rest_energy_squared": 92,
+        "identity_holds": true,
+        "word_direction_per_return": [
+          "1/5",
+          "1/5",
+          "-1/5",
+          "-1/5"
+        ],
+        "open_momentum": [
+          2,
+          2,
+          -2,
+          -2
+        ],
+        "radial_participants": 0,
+        "rings": [
+          "11",
+          "11"
+        ]
+      },
+      "D": {
+        "energy_units": 14,
+        "momentum": [
+          2,
+          -2,
+          -2,
+          2
+        ],
+        "momentum_squared": "8",
+        "retained_incidence": 188,
+        "rest_energy_squared": 188,
+        "identity_holds": true,
+        "word_direction_per_return": [
+          "1/7",
+          "-1/7",
+          "-1/7",
+          "1/7"
+        ],
+        "open_momentum": [
+          2,
+          -2,
+          -2,
+          2
+        ],
+        "radial_participants": 0,
+        "rings": [
+          "11",
+          "11"
+        ]
+      }
+    },
+    "budget_exhausted": false
+  },
+  "far_controls": [
+    {
+      "rows": [
+        {
+          "body": "A",
+          "distance": 2,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 96,
+            "partner_inward_input": "24",
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "24",
+          "inward_received_from_partner": "24",
+          "retention": {
+            "energy_units": 38,
+            "momentum": [
+              16,
+              -32,
+              8,
+              8
+            ],
+            "momentum_squared": "704",
+            "retained_incidence": 740,
+            "rest_energy_squared": 740,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "8/19",
+              "-16/19",
+              "4/19",
+              "4/19"
+            ],
+            "open_momentum": [
+              16,
+              -32,
+              8,
+              8
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 109
+        },
+        {
+          "body": "B",
+          "distance": 2,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 144,
+            "partner_inward_input": "13",
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "15",
+          "inward_received_from_partner": "13",
+          "retention": {
+            "energy_units": 34,
+            "momentum": [
+              -24,
+              6,
+              9,
+              9
+            ],
+            "momentum_squared": "387",
+            "retained_incidence": 769,
+            "rest_energy_squared": 769,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-12/17",
+              "3/17",
+              "9/34",
+              "9/34"
+            ],
+            "open_momentum": [
+              -24,
+              6,
+              9,
+              9
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 161
+        }
+      ],
+      "world": {
+        "clocks": [
+          {
+            "period": "A",
+            "own_returns": 109,
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          {
+            "period": "B",
+            "own_returns": 161,
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          }
+        ],
+        "clock_protocol_complete": true,
+        "reference_window": 256,
+        "initial_sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -4,
+            4
+          ]
+        },
+        "sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            2,
+            -2,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -4,
+            4
+          ]
+        },
+        "pair_distances": {
+          "A:B": 2,
+          "A:C": 4,
+          "B:C": 6
+        },
+        "movements": 0,
+        "first_movements": [],
+        "meetings": [],
+        "participants_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "balance": {
+          "by_ownership": {
+            "source_closed": 624,
+            "body_directed": 72,
+            "body_radial": 0,
+            "source_waiting": 72
+          },
+          "total": 768,
+          "initial": 768,
+          "identities_conserved": true,
+          "directed_charge": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "radiation_emitted": 168,
+        "radiation_reached_cut": 168,
+        "retention": {
+          "A": {
+            "energy_units": 38,
+            "momentum": [
+              16,
+              -32,
+              8,
+              8
+            ],
+            "momentum_squared": "704",
+            "retained_incidence": 740,
+            "rest_energy_squared": 740,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "8/19",
+              "-16/19",
+              "4/19",
+              "4/19"
+            ],
+            "open_momentum": [
+              16,
+              -32,
+              8,
+              8
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "B": {
+            "energy_units": 34,
+            "momentum": [
+              -24,
+              6,
+              9,
+              9
+            ],
+            "momentum_squared": "387",
+            "retained_incidence": 769,
+            "rest_energy_squared": 769,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-12/17",
+              "3/17",
+              "9/34",
+              "9/34"
+            ],
+            "open_momentum": [
+              -24,
+              6,
+              9,
+              9
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "C": {
+            "energy_units": 12,
+            "momentum": [
+              4,
+              4,
+              -4,
+              -4
+            ],
+            "momentum_squared": "32",
+            "retained_incidence": 112,
+            "rest_energy_squared": 112,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "1/3",
+              "1/3",
+              "-1/3",
+              "-1/3"
+            ],
+            "open_momentum": [
+              4,
+              4,
+              -4,
+              -4
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          }
+        },
+        "budget_exhausted": false
+      },
+      "positions_fixed": true,
+      "scope": "fixed positions; incoming directional participations and pending transfer claims, not a measured mechanical force"
+    },
+    {
+      "rows": [
+        {
+          "body": "A",
+          "distance": 3,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 240,
+            "partner_inward_input": "1",
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "1",
+          "inward_received_from_partner": "1",
+          "retention": {
+            "energy_units": 14,
+            "momentum": [
+              -4,
+              -6,
+              5,
+              5
+            ],
+            "momentum_squared": "51",
+            "retained_incidence": 145,
+            "rest_energy_squared": 145,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-2/7",
+              "-3/7",
+              "5/14",
+              "5/14"
+            ],
+            "open_momentum": [
+              -4,
+              -6,
+              5,
+              5
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 259
+        },
+        {
+          "body": "B",
+          "distance": 3,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 120,
+            "partner_inward_input": "4",
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "4",
+          "inward_received_from_partner": "4",
+          "retention": {
+            "energy_units": 10,
+            "momentum": [
+              -6,
+              2,
+              2,
+              2
+            ],
+            "momentum_squared": "24",
+            "retained_incidence": 76,
+            "rest_energy_squared": 76,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-3/5",
+              "1/5",
+              "1/5",
+              "1/5"
+            ],
+            "open_momentum": [
+              -6,
+              2,
+              2,
+              2
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 142
+        }
+      ],
+      "world": {
+        "clocks": [
+          {
+            "period": "A",
+            "own_returns": 259,
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          {
+            "period": "B",
+            "own_returns": 142,
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          }
+        ],
+        "clock_protocol_complete": true,
+        "reference_window": 256,
+        "initial_sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            3,
+            -3,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -5,
+            5
+          ]
+        },
+        "sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            3,
+            -3,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -5,
+            5
+          ]
+        },
+        "pair_distances": {
+          "A:B": 3,
+          "A:C": 5,
+          "B:C": 8
+        },
+        "movements": 0,
+        "first_movements": [],
+        "meetings": [],
+        "participants_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "balance": {
+          "by_ownership": {
+            "source_closed": 736,
+            "body_directed": 16,
+            "body_radial": 0,
+            "source_waiting": 16
+          },
+          "total": 768,
+          "initial": 768,
+          "identities_conserved": true,
+          "directed_charge": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "radiation_emitted": 168,
+        "radiation_reached_cut": 168,
+        "retention": {
+          "A": {
+            "energy_units": 14,
+            "momentum": [
+              -4,
+              -6,
+              5,
+              5
+            ],
+            "momentum_squared": "51",
+            "retained_incidence": 145,
+            "rest_energy_squared": 145,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-2/7",
+              "-3/7",
+              "5/14",
+              "5/14"
+            ],
+            "open_momentum": [
+              -4,
+              -6,
+              5,
+              5
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "B": {
+            "energy_units": 10,
+            "momentum": [
+              -6,
+              2,
+              2,
+              2
+            ],
+            "momentum_squared": "24",
+            "retained_incidence": 76,
+            "rest_energy_squared": 76,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "-3/5",
+              "1/5",
+              "1/5",
+              "1/5"
+            ],
+            "open_momentum": [
+              -6,
+              2,
+              2,
+              2
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "C": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          }
+        },
+        "budget_exhausted": false
+      },
+      "positions_fixed": true,
+      "scope": "fixed positions; incoming directional participations and pending transfer claims, not a measured mechanical force"
+    },
+    {
+      "rows": [
+        {
+          "body": "A",
+          "distance": 4,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 336,
+            "partner_inward_input": "0",
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "0",
+          "inward_received_from_partner": "0",
+          "retention": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 340
+        },
+        {
+          "body": "B",
+          "distance": 4,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 240,
+            "partner_inward_input": "0",
+            "reference_interval_bounds": [
+              255,
+              257
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "0",
+          "inward_received_from_partner": "0",
+          "retention": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 256
+        }
+      ],
+      "world": {
+        "clocks": [
+          {
+            "period": "A",
+            "own_returns": 340,
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          {
+            "period": "B",
+            "own_returns": 256,
+            "reference_interval_bounds": [
+              255,
+              257
+            ]
+          }
+        ],
+        "clock_protocol_complete": true,
+        "reference_window": 256,
+        "initial_sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            4,
+            -4,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -6,
+            6
+          ]
+        },
+        "sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            4,
+            -4,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -6,
+            6
+          ]
+        },
+        "pair_distances": {
+          "A:B": 4,
+          "A:C": 6,
+          "B:C": 10
+        },
+        "movements": 0,
+        "first_movements": [],
+        "meetings": [],
+        "participants_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "balance": {
+          "by_ownership": {
+            "source_closed": 768,
+            "body_radial": 0
+          },
+          "total": 768,
+          "initial": 768,
+          "identities_conserved": true,
+          "directed_charge": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "radiation_emitted": 192,
+        "radiation_reached_cut": 192,
+        "retention": {
+          "A": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "B": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "C": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          }
+        },
+        "budget_exhausted": false
+      },
+      "positions_fixed": true,
+      "scope": "fixed positions; incoming directional participations and pending transfer claims, not a measured mechanical force"
+    },
+    {
+      "rows": [
+        {
+          "body": "A",
+          "distance": 6,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 336,
+            "partner_inward_input": "0",
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "0",
+          "inward_received_from_partner": "0",
+          "retention": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 338
+        },
+        {
+          "body": "B",
+          "distance": 6,
+          "initial_rest_word": 4,
+          "within_delivered_marks": {
+            "source_emissions": 240,
+            "partner_inward_input": "0",
+            "reference_interval_bounds": [
+              255,
+              257
+            ]
+          },
+          "inward_completed_transfers": "0",
+          "inward_pending_transfers": "0",
+          "inward_received_from_partner": "0",
+          "retention": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "own_returns": 255
+        }
+      ],
+      "world": {
+        "clocks": [
+          {
+            "period": "A",
+            "own_returns": 338,
+            "reference_interval_bounds": [
+              256,
+              256
+            ]
+          },
+          {
+            "period": "B",
+            "own_returns": 255,
+            "reference_interval_bounds": [
+              255,
+              257
+            ]
+          }
+        ],
+        "clock_protocol_complete": true,
+        "reference_window": 256,
+        "initial_sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            6,
+            -6,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -8,
+            8
+          ]
+        },
+        "sites": {
+          "A": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            6,
+            -6,
+            0,
+            0
+          ],
+          "C": [
+            0,
+            0,
+            -8,
+            8
+          ]
+        },
+        "pair_distances": {
+          "A:B": 6,
+          "A:C": 8,
+          "B:C": 14
+        },
+        "movements": 0,
+        "first_movements": [],
+        "meetings": [],
+        "participants_conserved": true,
+        "directed_charge": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "balance": {
+          "by_ownership": {
+            "source_closed": 768,
+            "body_radial": 0
+          },
+          "total": 768,
+          "initial": 768,
+          "identities_conserved": true,
+          "directed_charge": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "radiation_emitted": 192,
+        "radiation_reached_cut": 192,
+        "retention": {
+          "A": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "B": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          },
+          "C": {
+            "energy_units": 4,
+            "momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "momentum_squared": "0",
+            "retained_incidence": 16,
+            "rest_energy_squared": 16,
+            "identity_holds": true,
+            "word_direction_per_return": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "open_momentum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radial_participants": 0,
+            "rings": [
+              "11",
+              "11"
+            ]
+          }
+        },
+        "budget_exhausted": false
+      },
+      "positions_fixed": true,
+      "scope": "fixed positions; incoming directional participations and pending transfer claims, not a measured mechanical force"
+    }
+  ],
+  "execution_variants": [
+    {
+      "order": "fifo",
+      "folded": false,
+      "native": false
+    },
+    {
+      "order": "fifo",
+      "folded": true,
+      "native": true
+    },
+    {
+      "order": "reverse",
+      "folded": true,
+      "native": false
+    },
+    {
+      "order": "random",
+      "folded": true,
+      "native": false
+    }
+  ],
+  "full_trace": {
+    "path": "checks/evidence/incidence-returns/trace.json.gz",
+    "sha256": "2d54560d2811989957c3499874445587bd739a2c3a47678620733fb7d3fc25d2"
+  },
+  "source_sha256": {
+    "physics/collective_period.py": "58c3d3e5abee83613cd3ebf0f92e0e7060e28712966edca691fe9cfc940f4941",
+    "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
+    "physics/return_symbolic.py": "496183abf1b7dbbf4e7b6080aade0729d8fa59bbfd2b6a8b0cb143ea0a2e09b7",
+    "physics/run_ensembles.py": "827028e88cfb20e4d78b64f0483f1571a2d3559bdf1cd66a5f0eac03b067a122",
+    "physics/run_energy_returns.py": "c47978d81c45faa6f79cb15a1f6f68f5912cda96cccd0f05d59154df502ef960",
+    "physics/render_periodic_results.py": "f1f21f6d501ded446eabfb644dcbe2a5cfa3caf8907bbeb57a042cdfc6c50f50",
+    "physics/return_weave.py": "77d524620ae7d13c5cc7db35ac525bf388baa6b89f30d16f893df0dc25c44ed5",
+    "physics/run.py": "64561aca984f7df126f25a8d793af4c50c978ee92156cdf4524c084c0400fb56",
+    "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
+    "physics/motion_returns.py": "5b1ab0c80f34b8a9f293f184e370a98d9ba3ee5d3c5ad1dad2ff8b5e83dfe184",
+    "physics/run_bridges.py": "090a2d208417b483c22a2474748bd7c4d876e9de6eeb3c6fb55c1f71d1e0947e",
+    "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/spatial_energy.py": "d5c2ed51ff9d20fb419fb7e9507728b7994cc319cae76915360de653e39dc1e3",
+    "physics/energy_network.py": "2046ff3151803bfa9ac1bf734de7c212832224a1d28be3530eb63b321995c8bc",
+    "physics/clock_comparison.py": "a89aea1dcadc1863e991fcff9db4e27f6f5449f5d8c02ac91642a6cebc9065df",
+    "physics/work_experiment.py": "4f574754cee46a35aa4df1c0614d894b2ba5332940220613e943aca05d5bf297",
+    "physics/return_particles.py": "30dd56086b37adeaf2ac502ba69423df706d5ee91a57d11d442875af7bbde66f",
+    "physics/causal_ports.py": "711bab042dbf617cf825d27107947158d799c60337b10cb1f77add6c63f9903a",
+    "physics/energy_observer.py": "4ae112dc6131c779d196cee83d2f39698c4a4bc07a9cfd515092098678bb9bf0",
+    "physics/incidence_returns.py": "7a3a32216dafc04a1286cdb1a7ab841a41259414facfe786bc26a614fea3ea6d",
+    "physics/continuum_particle_checks.py": "b8bbe12f41ca1a483d32376609584bb50c5a7d89ca7aa98f5ef2810661f6df2e",
+    "physics/ensemble_symbolic.py": "388b42514d81c9d370a39ecbc17c36737cf8d5ef76bd7a9747d1c383e056afa2",
+    "physics/private_incidence.py": "ebaa8811ed0d4eb3e5153a8e338abde10639fb653ddaf437bf215c2ad7d8188b",
+    "physics/__init__.py": "d09a410ca8db3dc19c41fdc7f0bac0bc04459ba9a24982d6bc62629d9e75b4ba",
+    "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
+    "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
+    "physics/run_returns.py": "0aa9d308086670dc35eb5bab4d34954c2f68a00ff65fcc02f23f657836f03511",
+    "physics/active_returns.py": "5c329c0228cac9e341c0a77b72cf0860aeb0efc4db6bfbf9eba76b6777ad4c8f",
+    "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
+    "physics/symbolic.py": "be238ef11117742524f18c0efd75534e480db18dda0035f972b6bbe0ced6210b",
+    "physics/native_ports.py": "8a4f2b606eb171db4dcf4c2478ddf4e7d6ac089b026e1f3a25ad37c32ebfe483",
+    "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
+    "physics/period_fabric.py": "3c118d7d61e6d1839100ba263d99c5d58fb46201576d84d168f1eb532872ee49",
+    "physics/seam_returns.py": "adbfc7a12867bec2e895f2234f62ede3ff24479619e0a68d8c77cb18b8eb30ff",
+    "physics/run_incidence.py": "9fd638642ef4a2833438a884cbd8e2261989cb1d112477d31aed4c93a3efa521",
+    "physics/return_work.py": "705d14a2be93963c4c9ec03fdfa1805be08a79fdebfa86590e88e17b20ce3ca3",
+    "physics/bridge_symbolic.py": "e7badd6f3bf49508c7ea9d4398ce265e65f23bbc1b037d89f6c2d8397762deb5",
+    "physics/run_geometry.py": "ee42c46421b8d9a652dd085f48d243900da95bfd6608c033b91e045c02c5692e",
+    "physics/cyclic_ports.py": "b0a2661754e943cc37a4b42fb5bfe036d18a0339eff94bb98cae92f2f142da96",
+    "physics/period_ensemble.py": "5b225fe16be88432e631903364e70f2365cd7afbd98115048085911fe5599c0c",
+    "physics/continuum_geometry.py": "f98c1461fa0ee35d4cb69fb792b72bfe9aaf7c8ced3120ea750c26b9d93d6ff7",
+    "physics/incidence_body.py": "6f117dc8fa21b454048cab1c1164704e9f006db85e171e4acda9bad5be1cc4eb",
+    "physics/energy_period.py": "805a770778fd2723ce4e4ed68278125a160b9dd77b82d68a9e52143d0a0bdd5c",
+    "physics/geometry_symbolic.py": "0f0aa42b4843b48bacf80bc195184e623094dfb9a7bd11bcd791b5ec9746b283",
+    "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
+    "physics/period_relations.py": "48c0d9294e502fe563f5e419921254168211aeb7880ee1df4203a88159acbe24",
+    "physics/active_return_forms.py": "5c452d8ad0e8014d8174a7049818691416b259459d3ff00621dc3e2bec95de2b",
+    "physics/phase_field.py": "f712268abdf7c555f56d42751635591905e25abcfdd2144c2dcbdb7aa3865d25",
+    "physics/interactions.py": "41b4a6336508c3ab183267652dbd6b88cf531e1f8e771b2199fd524e5b734000",
+    "physics/run_continuum_gravity.py": "cb9ee466f877309a9b5c60d6f2991499f345b8b9d35e06f08b8261f5dd094f62",
+    "physics/run_scale_closure.py": "d4c2506a4a5ee97b91d3e7781c16486036198c39e64f3ea40edd8dcb6d181df9",
+    "physics/run_contact_gravity.py": "941a5eba9b4939a5f38eb09e834c3de30967ecbfcc20422f22fb56f48fdfa831",
+    "physics/coupled_checks.py": "9bdc400584fb2a5f10bca6ae52d78aa8507a8b531f8f88fdd6703360ed9b7ae1",
+    "physics/coupled_returns.py": "4eccb17734ca885af91d65c869c3e64fefd47fe002a35a3e0eb8b2c6ae98880a",
+    "physics/return_geometry.py": "53b95d47661a20e5acce4e94acc5bdc6ad95b891b7bf98c075a274218691b552",
+    "physics/incidence_experiment.py": "a0445a56c9ae181f1c7e1f13a20a97bf91f2c6e639d1ca21437c2a77f06e4087",
+    "physics/compiled_incidence.py": "0f7b834c235c6a1d29fde59be57b8d210d8a77ec99d4973a4612de5632ab748a",
+    "physics/coupled_symbolic.py": "29a7562d55a2323bf19a833f4810235331947438907dca6d6c3b4157395f2da8",
+    "physics/continuum_particles.py": "d3cd7d843dc986731b0e22394eaca8cbf38e70cee5f128d10dee09ffe669c2d0",
+    "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
+    "physics/physical_units.py": "ac51261806f328cb361208dca6c1648114dda9a41c099e86c503ba0d1491355f",
+    "physics/pair.py": "85e835ed9b73aee43c071f47af692b05b6b34e5e7cb3650e84ab792bb6a2b3c5",
+    "physics/discrete_bridge.py": "fe1c1875806714c3204e7bace75aace6d121107fb24d2430d10d1530fa53047e",
+    "physics/collective_experiment.py": "48c85f20467ac605f8d8ce20be74c8d05d2720e5c29bea992f2724a6b91dfe82",
+    "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
+    "physics/retained_period.py": "62a0fa60dc38ce41b6f4ea813186075e0365ea111482333a4c4619523c5a4f06",
+    "physics/run_coupled.py": "0f88e041186d48b08f19076f54fa1a70acee7fd16bfeff9fb091730e1609a9c1",
+    "physics/native_ports.c": "9eec83904c092d3fbb4c6b2838c185f549ef28d7f17dabb4ff8dd5750ad38894"
+  }
+}

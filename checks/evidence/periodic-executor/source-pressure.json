@@ -1,0 +1,233 @@
+{
+  "separation": 6,
+  "reference_returns": 1024,
+  "own_returns": 1017,
+  "causal_interval_bounds": [
+    1022,
+    1026
+  ],
+  "pressure_inventory_change": [
+    0,
+    -2,
+    1,
+    1
+  ],
+  "inward_pressure_per_reference_return": 0.0009765625,
+  "clock_count_ratio": 0.9931640625,
+  "participants_conserved": true,
+  "directed_exchange_charge": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "positive_participation_balance": {
+    "by_ownership": {
+      "source_closed": 760,
+      "body_directed": 4,
+      "source_waiting": 4
+    },
+    "total": 768,
+    "initial": 768,
+    "identities_conserved": true,
+    "directed_charge": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "quadratic_motion_change": "3/16",
+  "closed_pair_participation_change": -2,
+  "received_begin": {
+    "returns": 2,
+    "contacts": 136,
+    "site": [
+      -3,
+      3,
+      0,
+      0
+    ],
+    "signature": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "path": [
+      1414,
+      1880,
+      1879,
+      1878,
+      1837,
+      1802,
+      1208,
+      760,
+      438,
+      222,
+      92
+    ],
+    "gate_residues": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "received_impulse_by_source": {},
+    "open_charge": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "closed_pair_participants": 256,
+    "directed_participants": 0,
+    "quadratic_motion_candidate": "0"
+  },
+  "received_end": {
+    "returns": 1019,
+    "contacts": 65688,
+    "site": [
+      -3,
+      3,
+      0,
+      0
+    ],
+    "signature": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "path": [
+      1414,
+      1880,
+      1879,
+      1878,
+      1837,
+      1802,
+      1208,
+      760,
+      438,
+      222,
+      92
+    ],
+    "gate_residues": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "received_impulse_by_source": {
+      "B": [
+        0,
+        -2,
+        1,
+        1
+      ]
+    },
+    "open_charge": [
+      0,
+      -2,
+      1,
+      1
+    ],
+    "closed_pair_participants": 254,
+    "directed_participants": 2,
+    "quadratic_motion_candidate": "3/16"
+  },
+  "events": 16916767,
+  "impulse_change_by_source": {
+    "B": [
+      0,
+      -2,
+      1,
+      1
+    ]
+  },
+  "source_sha256": {
+    "physics/period_body.py": "7cf679ea599f6fa640be7af13c70219fc6da5de649e5ecf936deb7c723610d3c",
+    "physics/causal_ports.py": "b75436704a9ef6d0489ddcf549efa159e0f9e6f13695a7b91cf13af1e58e2e9f",
+    "physics/clock_comparison.py": "da4a2e9070eef280db16eef21714d57ccb21ce67922d30fadaa8ddb7146c0500",
+    "physics/return_particles.py": "830cb713028ff8f3970012fe9119a47c8104d8db757d01cd1bb51f8f61075d6f",
+    "physics/return_geometry.py": "53b95d47661a20e5acce4e94acc5bdc6ad95b891b7bf98c075a274218691b552",
+    "physics/period_fabric.py": "8b443e8f8e34377277169251005792ca852636d35159dd07c586a83c10498ca3",
+    "physics/run_contact_gravity.py": "c169a4144f4bae8c11bf774a92b08ca40913d4330bda8ca0c711c4d031dfbbe8"
+  },
+  "observer_sources": {
+    "checks/measure_source_pressure.py": "ca1c05705ced58c3de074e53da0c53214c7b3e519def8481196556d87520cbc1",
+    "checks/measure_return_scaling.py": "7c7ca4e8b246d337c36ac2d274761c6a812a2c1452bb1a35d87193b0a8b16a3b"
+  }
+}

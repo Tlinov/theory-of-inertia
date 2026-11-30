@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "path": "/Users/amir/Documents/Периодическая система/память/circle",
+  "checked_at": "2026-11-02T16:35:36.426381+00:00",
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked"
+  ],
+  "exit_code": 0,
+  "git_head": "4cbc0ec35071dfac3d4f5152722c5ef9572416aa",
+  "worktree_status": [],
+  "source_sha256": {
+    "Cargo.lock": "5f416d2d3982db146f240d566b99c2bdf87d8dd61034aae891cd6a643a1da79c",
+    "Cargo.toml": "46ad96c79940782ea35341abb05adc47f375ca527e2344183f0f3b84f12eca11",
+    "src/lib.rs": "29cc42178920f619b2c53b3878928e7f50f0b5d27e133311deebedb8ef18092d",
+    "src/main.rs": "4344ce0b35170077e182bf2e8fec46ad60030570207bdb30cc31a169a4e96f90",
+    "src/tests.rs": "51f6de79300e0e9ba7ce5f121a85e0952f61da434dd03284b4c49ba72c7811da"
+  },
+  "source_sha256_after": {
+    "Cargo.lock": "5f416d2d3982db146f240d566b99c2bdf87d8dd61034aae891cd6a643a1da79c",
+    "Cargo.toml": "46ad96c79940782ea35341abb05adc47f375ca527e2344183f0f3b84f12eca11",
+    "src/lib.rs": "29cc42178920f619b2c53b3878928e7f50f0b5d27e133311deebedb8ef18092d",
+    "src/main.rs": "4344ce0b35170077e182bf2e8fec46ad60030570207bdb30cc31a169a4e96f90",
+    "src/tests.rs": "51f6de79300e0e9ba7ce5f121a85e0952f61da434dd03284b4c49ba72c7811da"
+  },
+  "log_sha256": "eef2cf9737df3d4de7a0946ac1ada4fc8372a93e3c4f8a31638eef59df05e615",
+  "external_source_edited": false
+}

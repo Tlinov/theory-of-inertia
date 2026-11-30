@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.radial-returns.a76eab631e99",
+  "source": {
+    "path": "models/radial-returns.maude",
+    "module": "RADIAL-RETURNS"
+  },
+  "operation": "run",
+  "input": "state(nil,AA ; BB ; nil,none,u(0),ready,none)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 32
+  }
+}

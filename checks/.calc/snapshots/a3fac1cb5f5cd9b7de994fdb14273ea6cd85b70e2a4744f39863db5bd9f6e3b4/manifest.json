@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.compiled-incidence.d6813041fb63",
+  "summary": "Direct source models/compiled-incidence.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "COMPILED-INCIDENCE",
+  "sources": [
+    "compiled-incidence.maude"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.two-half-work.9812e2401603",
+  "summary": "Direct source models/two-half-work.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "TWO-HALF-WORK",
+  "sources": [
+    "two-half-work.maude"
+  ]
+}

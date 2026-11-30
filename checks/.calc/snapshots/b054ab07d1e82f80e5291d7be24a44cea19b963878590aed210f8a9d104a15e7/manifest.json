@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.incidence-cut.8eb7e698ba68",
+  "summary": "Direct source models/incidence-cut.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "INCIDENCE-CUT",
+  "sources": [
+    "incidence-cut.maude"
+  ]
+}

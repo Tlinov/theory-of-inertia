@@ -1,0 +1,58 @@
+{
+ "elastic_rebinding_is_boost": [
+  {
+   "body": [
+    18,
+    8
+   ],
+   "doppler_k": "3/2",
+   "beta": "5/13",
+   "clock_rate": "12/13",
+   "matches_project": true,
+   "work": 2
+  },
+  {
+   "body": [
+    24,
+    6
+   ],
+   "doppler_k": "2",
+   "beta": "3/5",
+   "clock_rate": "4/5",
+   "matches_project": true,
+   "work": 6
+  }
+ ],
+ "series_is_euclid_triple": true,
+ "capture_koenig": {
+  "children": "5/8",
+  "centre_of_mass": "1/8",
+  "internal": "1/2",
+  "matches_project": true
+ },
+ "port_identity_is_invariant_mass_of_null_vectors": true,
+ "radial_returns_L": [
+  {
+   "W": 33,
+   "J": [
+    1,
+    -1,
+    0,
+    0
+   ],
+   "L": 1088
+  },
+  {
+   "W": 34,
+   "J": [
+    2,
+    -2,
+    0,
+    0
+   ],
+   "L": 1152
+  }
+ ],
+ "mutual_returns_force_in_r": "F(r) = g e1 e2 / lambda * exp(-r/lambda)",
+ "breather_dE_dI_equals_omega": true
+}

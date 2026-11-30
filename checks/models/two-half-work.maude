@@ -1,0 +1,26 @@
+mod TWO-HALF-WORK is
+  protecting NAT .
+  sorts Participant Word Phase State Readout .
+  subsort Participant < Word .
+  op token : Nat -> Participant [ctor] .
+  ops a b c d e f g h : -> Participant [ctor] .
+  op nil : -> Word [ctor] .
+  op __ : Word Word -> Word [ctor assoc id: nil] .
+  ops begin first middle second closed : -> Phase [ctor] .
+  --- Source word, directed word, owned gate, remaining traversal, phase;
+  --- last two arguments only observe passages and completed source returns.
+  op state : Word Word Word Word Phase Nat Nat -> State [ctor] .
+  op picture : Word Word Word Nat Nat -> Readout [ctor] .
+  op physical : State -> Readout .
+  vars S P G W : Word .
+  vars X Y : Participant .
+  vars N K : Nat .
+  eq physical(state(S,P,G,nil,closed,N,K)) = picture(S,P,G,N,K) .
+  rl [first-half] : state(X S,P,G,nil,begin,N,K) => state(X S,P,G,P,first,N,K) .
+  rl [first-passage] : state(S,P,Y G,X W,first,N,K) => state(S,P,G Y,W,first,s(N),K) .
+  rl [encounter-seam] : state(S,P,G,nil,first,N,K) => state(S,P,G,nil,middle,N,K) .
+  rl [admit-participant] : state(X S,P,G,nil,middle,N,K) => state(S,P X,G,P X,second,N,K) .
+  rl [second-passage] : state(S,P,Y G,X W,second,N,K) => state(S,P,G Y,W,second,s(N),K) .
+  rl [full-return] : state(S,P,G,nil,second,N,K) => state(S,P,G,nil,begin,N,s(K)) .
+  rl [source-word-closed] : state(nil,P,G,nil,begin,N,K) => state(nil,P,G,nil,closed,N,K) .
+endm

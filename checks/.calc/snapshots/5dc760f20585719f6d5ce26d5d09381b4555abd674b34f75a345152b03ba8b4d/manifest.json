@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.continuation-ownership.ebb7cb60f0fe",
+  "summary": "Direct source models/continuation-ownership.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "CONTINUATION-OWNERSHIP",
+  "sources": [
+    "continuation-ownership.maude"
+  ]
+}

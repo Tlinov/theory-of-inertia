@@ -1,0 +1,99 @@
+mod BODY-CONTINUATION is
+  including BODY-QUOTIENT .
+  sorts Tape Kernel Archive Request .
+  op emptyTape : -> Tape [ctor] .
+  op frame : Tree -> Tape [ctor] .
+  op fork : Tape Tape -> Tape [ctor] .
+  op kernel : Form Nat Int Mode -> Kernel [ctor] .
+  --- Origin, last calculated tick, capacity, tape, cursor, cursor values,
+  --- calculated ticks, group updates, retained reads, exact cycle length.
+  op archive : Kernel Nat Nat Nat Tape Nat Tree Nat Nat Nat Nat -> Archive [ctor] .
+  op seek : Archive Nat -> Request [ctor] .
+  op ready : Archive -> Request [ctor] .
+  op unavailable : Nat Nat -> Request [ctor] .
+  vars I J K L N M C D T T0 END CAP CUR WORK UPDATES HITS PERIOD : Nat .
+  vars H F : Int . var MODE : Mode . var FM : Form . var LAW : Kernel .
+  vars G G1 G2 COLORS VALUES : Tree . var RS : Ids . var ADJ : Adjacency .
+  vars TP LEFT RIGHT : Tape . var CS : Compact . vars AR AR2 : Archive .
+  var S : State .
+
+  op tapeAt : Tape Nat Nat -> Tree .
+  eq tapeAt(frame(G),1,0) = G .
+  ceq tapeAt(fork(LEFT,RIGHT),CAP,I) = tapeAt(LEFT,CAP quo 2,I) if I < (CAP quo 2) .
+  ceq tapeAt(fork(LEFT,RIGHT),CAP,I) = tapeAt(RIGHT,CAP quo 2,sd(I,CAP quo 2)) if I >= (CAP quo 2) .
+  op tapePut : Tape Nat Nat Tree -> Tape .
+  eq tapePut(TP,1,0,G) = frame(G) .
+  ceq tapePut(emptyTape,CAP,I,G) = tapePut(fork(emptyTape,emptyTape),CAP,I,G) if CAP > 1 .
+  ceq tapePut(fork(LEFT,RIGHT),CAP,I,G) = fork(tapePut(LEFT,CAP quo 2,I,G),RIGHT)
+    if CAP > 1 /\ I < (CAP quo 2) .
+  ceq tapePut(fork(LEFT,RIGHT),CAP,I,G) = fork(LEFT,tapePut(RIGHT,CAP quo 2,sd(I,CAP quo 2),G))
+    if CAP > 1 /\ I >= (CAP quo 2) .
+  op remember : Compact -> Archive .
+  eq remember(compact(FM,K,H,MODE,T,G)) =
+    archive(kernel(FM,K,H,MODE),T,T,1,frame(G),T,G,0,0,0,0) .
+  op currentCompact : Archive -> Compact .
+  eq currentCompact(archive(kernel(FM,K,H,MODE),T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,PERIOD)) =
+    compact(FM,K,H,MODE,CUR,G) .
+  op queryArchive : Request -> Archive .
+  eq queryArchive(ready(AR)) = AR .
+  eq queryArchive(seek(AR,T)) = AR .
+  op seekAgain : Request Nat -> Request .
+  eq seekAgain(ready(AR),T) = seek(AR,T) .
+
+  --- A computed continuation is reusable only inside its unchanged kernel.
+  --- Its first complete-state return certifies an exact repeating orbit.
+  op growOnce : Archive -> Archive .
+  eq growOnce(archive(kernel(form(L,COLORS,RS,ADJ),K,H,MODE),T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,0)) =
+    appendFrame(kernel(form(L,COLORS,RS,ADJ),K,H,MODE),T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,
+      groupEvolution(tapeAt(TP,CAP,sd(END,T0)),ADJ,K,H,MODE),countIds(RS)) .
+  op appendFrame : Kernel Nat Nat Nat Tape Nat Tree Nat Nat Nat Tree Nat -> Archive .
+  ceq appendFrame(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,VALUES,N) =
+    appendFrame(LAW,T0,END,2 * CAP,fork(TP,emptyTape),CUR,G,WORK,UPDATES,HITS,VALUES,N)
+    if sd(END + 1,T0) >= CAP .
+  ceq appendFrame(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,VALUES,N) =
+    archive(LAW,T0,END + 1,CAP,tapePut(TP,CAP,sd(END + 1,T0),VALUES),CUR,G,
+      WORK + 1,UPDATES + N,HITS,
+      if VALUES == tapeAt(TP,CAP,0) then sd(END + 1,T0) else 0 fi)
+    if sd(END + 1,T0) < CAP .
+  op grow : Archive Nat -> Archive .
+  eq grow(AR,0) = AR .
+  ceq grow(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,PERIOD),s(N)) =
+    archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,PERIOD) if PERIOD > 0 .
+  eq grow(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,0),s(N)) =
+    grow(growOnce(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,0)),N) .
+  crl [extend-unseen-joint-continuation] :
+    seek(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,0),T)
+    => seek(grow(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,0),min(500,sd(T,END))),T)
+    if T > END .
+  crl [read-retained-joint-state] :
+    seek(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,0),T)
+    => ready(archive(LAW,T0,END,CAP,TP,T,tapeAt(TP,CAP,sd(T,T0)),WORK,UPDATES,HITS + 1,0))
+    if T >= T0 /\ T <= END .
+  crl [skip-confirmed-complete-returns] :
+    seek(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,PERIOD),T)
+    => ready(archive(LAW,T0,END,CAP,TP,T,tapeAt(TP,CAP,sd(T,T0) rem PERIOD),WORK,UPDATES,HITS + 1,PERIOD))
+    if T >= T0 /\ PERIOD > 0 .
+  crl [outside-retained-history] :
+    seek(archive(LAW,T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,PERIOD),T)
+    => unavailable(T,T0) if T < T0 .
+
+  --- An intervention starts a new continuation at the actual cursor.
+  --- The old future remains in its original receipt and is never reused here.
+  op hitArchive : Request Nat Int -> Request .
+  eq hitArchive(ready(AR),I,F) = ready(remember(hitCompact(currentCompact(AR),I,F))) .
+  op archivedMatches : Request State -> Bool .
+  eq archivedMatches(ready(AR),S) = matches(currentCompact(AR),S) .
+  op archiveReport : Request -> Reading .
+  op retainedReading : Nat Nat Nat Nat Nat Nat Nat Nat -> Reading [ctor] .
+  eq archiveReport(ready(AR)) = archiveReport(seek(AR,0)) .
+  eq archiveReport(seek(archive(kernel(form(L,COLORS,RS,ADJ),K,H,MODE),T0,END,CAP,TP,CUR,G,WORK,UPDATES,HITS,PERIOD),T)) =
+    retainedReading(CUR,T0,END,countIds(RS),WORK,UPDATES,HITS,PERIOD) .
+  op archiveValid : Request -> Bool .
+  eq archiveValid(ready(AR)) = validCompact(currentCompact(AR)) .
+  op archivedPhysical : Request -> State .
+  eq archivedPhysical(ready(AR)) = materialize(currentCompact(AR)) .
+  op uniform : Nat Cell -> Tree .
+  var CL : Cell .
+  eq uniform(1,CL) = leaf(CL) .
+  ceq uniform(N,CL) = branch(N quo 2,uniform(N quo 2,CL),uniform(sd(N,N quo 2),CL)) if N > 1 .
+endm

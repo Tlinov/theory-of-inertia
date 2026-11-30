@@ -1,0 +1,11 @@
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 publication/verify.py
+Running: lake build
+Running: lake env lean -DwarningAsError=true Audit.lean
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 -m unittest discover -s tests -p test_scale_closure.py
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 -m unittest discover -s tests -p test_active_returns.py
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 -m unittest discover -s tests -p test_return_formation.py
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 -m physics.run_scale_closure
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 -m physics.run_contact_gravity --output checks/evidence/periodic-executor/reproduced.json
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 -m physics.run_energy_returns --output checks/evidence/energy-returns/reproduced.json
+Running: /opt/homebrew/opt/python@3.15/bin/python3.15 checks/measure_spatial_energy_bridge.py
+{'status': 'passed', 'bundle_sha256': '2992a1418e4e1aca4c05f533d56c57ceab79e0716f699b2c205d2506eac0df24', 'all_archive_file_hashes_match': True, 'fresh_lean_build_and_audit': True, 'fresh_native_build': True, 'executed_conditions': 41, 'energy_conditions': 24, 'complete_energy_payload_matches': True, 'microscopic_spatial_conditions': 10, 'complete_spatial_payload_matches': True, 'scale_closure_conditions': 12, 'complete_scale_payload_matches': True, 'active_return_conditions': 10, 'complete_active_return_payload_matches': True, 'formation_conditions': 11, 'complete_formation_payload_matches': True, 'complete_execution_payload_matches': True, 'changed_source_rejected': True, 'independent_subject_review': False}

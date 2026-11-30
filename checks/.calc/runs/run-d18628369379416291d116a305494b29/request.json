@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.relational-exchange.342f065caea9",
+  "source": {
+    "path": "models/relational-exchange.maude",
+    "module": "RELATIONAL-EXCHANGE"
+  },
+  "operation": "run",
+  "input": "world(a,b,c,left,0)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 6
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "script": "verify_returns.py",
+    "exit_code": 0
+  },
+  {
+    "script": "verify_geometry.py",
+    "exit_code": 0
+  },
+  {
+    "script": "verify_coupled.py",
+    "exit_code": 0
+  },
+  {
+    "script": "verify_bridges.py",
+    "exit_code": 0
+  },
+  {
+    "script": "verify_physics.py",
+    "exit_code": 0
+  },
+  {
+    "script": "verify_continuum_gravity.py",
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,7 @@
+{"status": "CircuitLimit", "detail": "Circuit edges 30008533 exceeds limit 30000000", "case": "R80_top2_W0", "budget": "nodes=3e6 edges=3e7 cofactors=3e7", "wall_seconds": 211.3}
+{"status": "CircuitLimit", "detail": "Circuit edges 30002846 exceeds limit 30000000", "case": "R80_top3_W0", "budget": "nodes=3e6 edges=3e7 cofactors=3e7", "wall_seconds": 201.0}
+{"status": "CircuitLimit", "detail": "Circuit edges 30004255 exceeds limit 30000000", "case": "R80_top4_W0", "budget": "nodes=3e6 edges=3e7 cofactors=3e7", "wall_seconds": 179.6}
+{"status": "CircuitLimit", "detail": "Circuit edges 30004683 exceeds limit 30000000", "case": "R24_top4_W0", "budget": "nodes=3e6 edges=3e7 cofactors=3e7", "wall_seconds": 85.0}
+{"status": "CircuitLimit", "detail": "Circuit edges 30000820 exceeds limit 30000000", "case": "R17_W2-W8+top7_W9", "budget": "nodes=3e6 edges=3e7 cofactors=3e7", "wall_seconds": 85.2}
+{"status": "CircuitLimit", "detail": "Circuit edges 30000293 exceeds limit 30000000", "case": "R17_W2-W8+top8_W9", "budget": "nodes=3e6 edges=3e7 cofactors=3e7", "wall_seconds": 104.3}
+{"case": "R80_brute_force_24_bits_hashlib", "found": true, "tried": 13672401, "seconds": 4.58}

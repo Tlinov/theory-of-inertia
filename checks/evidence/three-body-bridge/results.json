@@ -1,0 +1,591 @@
+{
+  "passed": true,
+  "solver_created": false,
+  "newtonian_gravity_derived_from_periods": false,
+  "three_body_goal_complete": false,
+  "cases": [
+    {
+      "position": [
+        "0",
+        "1",
+        "3"
+      ],
+      "masses": [
+        "1",
+        "1",
+        "1"
+      ],
+      "first_mixed_order": 4,
+      "mixed_derivative_order4": [
+        "-5/27",
+        "1/18",
+        "7/54"
+      ],
+      "mixed_coefficients": {
+        "4": [
+          "-5/648",
+          "1/432",
+          "7/1296"
+        ],
+        "6": [
+          "-27989/2099520",
+          "3587/279936",
+          "2173/4199040"
+        ],
+        "8": [
+          "-11641573/634894848",
+          "38940121/2116316160",
+          "-404633/6348948480"
+        ],
+        "10": [
+          "-48647597549/1928493100800",
+          "16258235621/642831033600",
+          "-63554657/964246550400"
+        ],
+        "12": [
+          "-7774441183838431/219940781160038400",
+          "207570405120803/5865087497601024",
+          "-18898016383363/439881562320076800"
+        ],
+        "14": [
+          "-108878483994157047887/2161577997240857395200",
+          "72629867897521866853/1441051998160571596800",
+          "-26527140850300957/864631198896342958080"
+        ]
+      },
+      "all_mixed_terms_through_order": 14,
+      "mass_weighted_balance_exact": true,
+      "shared_context_matches_six_cross_actions": true
+    },
+    {
+      "position": [
+        "0",
+        "1",
+        "3"
+      ],
+      "masses": [
+        "1",
+        "2",
+        "5"
+      ],
+      "first_mixed_order": 4,
+      "mixed_derivative_order4": [
+        "-50/27",
+        "5/18",
+        "7/27"
+      ],
+      "mixed_coefficients": {
+        "4": [
+          "-25/324",
+          "5/432",
+          "7/648"
+        ],
+        "6": [
+          "-26105/139968",
+          "6997/93312",
+          "2557/349920"
+        ],
+        "8": [
+          "-2889865/7838208",
+          "8191471/47029248",
+          "119531/29393280"
+        ],
+        "10": [
+          "-132192779003/182849716224",
+          "43434156575/121899810816",
+          "945154639/457124290560"
+        ],
+        "12": [
+          "-312985980385987/217225462874112",
+          "378147980256493/526607182725120",
+          "5793695282173/6206441796403200"
+        ],
+        "14": [
+          "-11092021842936073297/3795363287336484864",
+          "55432323310169173091/37953632873364848640",
+          "4630984085198899/15814013697235353600"
+        ]
+      },
+      "all_mixed_terms_through_order": 14,
+      "mass_weighted_balance_exact": true,
+      "shared_context_matches_six_cross_actions": true
+    },
+    {
+      "position": [
+        "0",
+        "1/10",
+        "2"
+      ],
+      "masses": [
+        "1",
+        "3",
+        "2"
+      ],
+      "first_mixed_order": 4,
+      "mixed_derivative_order4": [
+        "-3300/19",
+        "18000/361",
+        "4350/361"
+      ],
+      "mixed_coefficients": {
+        "4": [
+          "-275/38",
+          "750/361",
+          "725/1444"
+        ],
+        "6": [
+          "-101098377325/3127704",
+          "481974509225/44569782",
+          "-7028867725/118852752"
+        ],
+        "8": [
+          "-30929811976933954525/343246747776",
+          "392117880846732625025/13043376415488",
+          "-1020787416707603125/26086752830976"
+        ],
+        "10": [
+          "-600606414865770611853398056709/2373164078539548672",
+          "713437431447730194507447791935/8454397029797142144",
+          "-3477020714041486904601593489/90180234984502849536"
+        ],
+        "12": [
+          "-24947372192055317556056082201883313931787/34378148459852238288715776",
+          "9876335912982641320672552643447595890005/40824051296074532967849984",
+          "-64052174115749827216965049701638016287/1306369641474385054971199488"
+        ],
+        "14": [
+          "-25958447212988680852524569279945789313723663270421/12261585454878578125959678394368",
+          "123311203467019271443066455543786755651061348131255/174727592732019738294925417119744",
+          "-34316821292149574299005856177025643495790387021/465940247285385968786467778985984"
+        ]
+      },
+      "all_mixed_terms_through_order": 14,
+      "mass_weighted_balance_exact": true,
+      "shared_context_matches_six_cross_actions": true
+    },
+    {
+      "position": [
+        "0",
+        "2",
+        "5"
+      ],
+      "masses": [
+        "3",
+        "1",
+        "7"
+      ],
+      "first_mixed_order": 4,
+      "mixed_derivative_order4": [
+        "-21/250",
+        "7/150",
+        "11/375"
+      ],
+      "mixed_coefficients": {
+        "4": [
+          "-7/2000",
+          "7/3600",
+          "11/9000"
+        ],
+        "6": [
+          "-587741/486000000",
+          "64757/32400000",
+          "9427/40500000"
+        ],
+        "8": [
+          "-948243227/2624400000000",
+          "1278848753/1574640000000",
+          "1069972639/27556200000000"
+        ],
+        "10": [
+          "-69046550336237/637729200000000000",
+          "106797215633197/382637520000000000",
+          "21858218715037/3348078300000000000"
+        ],
+        "12": [
+          "-151623126426205477/4545733737600000000000",
+          "190216500391153091/2066242608000000000000",
+          "12997528006457011/11364334344000000000000"
+        ],
+        "14": [
+          "-118182000105601005760799/11168867793283200000000000000",
+          "92228322707614276721297/3046054852713600000000000000",
+          "12281612791663001978231/58636555914736800000000000000"
+        ]
+      },
+      "all_mixed_terms_through_order": 14,
+      "mass_weighted_balance_exact": true,
+      "shared_context_matches_six_cross_actions": true
+    }
+  ],
+  "numerical": {
+    "time": "1/10",
+    "control": "independent validated Newtonian integration",
+    "control_steps": 6,
+    "control_tolerance": "1e-12",
+    "exact_isolated_pair_controls": {
+      "position_lower": [
+        "[7.85122001279281934248163770978475136294069792771778231322e-7 +/- 4.35e-64]",
+        "[2.44481689208488789161934643988761416573941838533940149661e-7 +/- 1.48e-64]",
+        "[5.40640312070793130787047167476180369530595824053323615429e-7 +/- 6.29e-65]"
+      ],
+      "position_upper": [
+        "[7.85122001279296664874937929439700699949054443784131156614e-7 +/- 1.87e-64]",
+        "[2.44481689208503528226011635008390237623950769413727899307e-7 +/- 1.19e-64]",
+        "[5.40640312070793150948108253944843812514635804554913462017e-7 +/- 1.89e-64]"
+      ],
+      "velocity_lower": [
+        "[3.16789916204912895961031919300446267999542468920525041283e-5 +/- 3.28e-62]",
+        "[1.00430550447506872836932299577059946292836786674576897556e-5 +/- 1.36e-62]",
+        "[2.16359365757406018318342103493610673485819451551917380932e-5 +/- 3.20e-62]"
+      ],
+      "velocity_upper": [
+        "[3.16789916204918745624820304628970247618973659983175695827e-5 +/- 2.41e-62]",
+        "[1.00430550447512725342966584013205473632285189952975988777e-5 +/- 3.73e-62]",
+        "[2.16359365757406025087611236845540422207574700724230469845e-5 +/- 3.81e-62]"
+      ]
+    },
+    "isolated_pairs_plus_first_mixed_term": {
+      "position_lower": [
+        "[1.35170630076769959765588327068701980224648545001732923918e-8 +/- 2.70e-65]",
+        "[1.30002077270073076804531625072799350924603570524588021504e-8 +/- 3.54e-65]",
+        "[5.16855280669673996923710686056912740472367263200524340465e-10 +/- 3.08e-67]"
+      ],
+      "position_upper": [
+        "[1.35170630076917266033329911680957616774495055125262176841e-8 +/- 2.50e-65]",
+        "[1.30002077270220467445301535269087561424692879322465517964e-8 +/- 5.86e-66]",
+        "[5.16855280669694157984797154720355724512347764790370928590e-10 +/- 4.69e-67]"
+      ],
+      "velocity_lower": [
+        "[8.14794089627092065238994399180429269090049361188306590991e-7 +/- 3.96e-64]",
+        "[7.83795785491428024433970698446735370024419408198430478473e-7 +/- 1.94e-64]",
+        "[3.09983041356635602292720777561290769770068835867998131561e-8 +/- 2.13e-65]"
+      ],
+      "velocity_upper": [
+        "[8.14794089627677031617832932032827231033168467453372045400e-7 +/- 9.27e-66]",
+        "[7.83795785492013275037399142061288103969259736038339600549e-7 +/- 8.55e-65]",
+        "[3.09983041356642371561854129491039491525318008181087043861e-8 +/- 3.59e-65]"
+      ]
+    },
+    "joint_degree14_series_control": {
+      "position_lower": [
+        "[1.60366774638579360824110739990270873366040112468602897391e-17 +/- 4.37e-74]",
+        "[1.60342088767788839174862567814162044120521163845335945791e-17 +/- 8.06e-75]",
+        "[2.45428789709265139146702807875274004197392133040047522506e-21 +/- 4.63e-78]"
+      ],
+      "position_upper": [
+        "[1.60514080906320945436366376540117383489569365391083634133e-17 +/- 2.92e-74]",
+        "[1.60489479408558749371150778314251352918398660305041016965e-17 +/- 4.60e-74]",
+        "[2.47444895817912005491001211873324163182050945617664748731e-21 +/- 3.65e-78]"
+      ],
+      "velocity_lower": [
+        "[2.57083221364112457428830638049158483010893169202303830519e-15 +/- 3.23e-72]",
+        "[2.57043734192798200425785484382206002193374125181585160778e-15 +/- 3.88e-72]",
+        "[3.94391137390947052886714580901738772114160758325767229147e-19 +/- 1.45e-77]"
+      ],
+      "velocity_upper": [
+        "[2.57141718001996310714070434243470393637399714643165203728e-15 +/- 2.15e-72]",
+        "[2.57102259253141044787240757776690034977365037389213004377e-15 +/- 3.80e-72]",
+        "[3.95068064304282245861586756426656003423051988382923692010e-19 +/- 3.93e-76]"
+      ]
+    },
+    "motion_return_composition": {
+      "time": "1/5",
+      "shared_changed_response": {
+        "position_upper": [
+          "[1.09317813919645980011488623621811718072481453657661377971e-12 +/- 4.23e-69]",
+          "[1.09301227838566612504562374785703097067757106694839897979e-12 +/- 1.75e-70]",
+          "[1.65860819668982430060009312794746528905910757134127057630e-16 +/- 1.44e-73]"
+        ],
+        "velocity_upper": [
+          "[8.80330788610881679632072291856119094028452603460887251214e-11 +/- 1.55e-68]",
+          "[8.80197502333463859767543607605637750054846613522459837937e-11 +/- 6.87e-69]",
+          "[1.33286279477403161400821207480587600689698689821945221023e-14 +/- 3.71e-72]"
+        ]
+      },
+      "repeated_fixed_moments": {
+        "position_upper": [
+          "[0.000165985961807104726465221765528825993927555341172120511295 +/- 9.55e-62]",
+          "[0.000165493887425271897264572150008100246733953861903359495839 +/- 1.14e-61]",
+          "[4.92074381832829209524922881523268145310015750423456301168e-7 +/- 1.83e-64]"
+        ],
+        "velocity_upper": [
+          "[0.00403768340704860608515031793514724417034381352766713500276 +/- 3.01e-60]",
+          "[0.00402587814378291806603505959550693296286321282033684036316 +/- 4.62e-60]",
+          "[1.18052632656880193212166693275249031805250700386655147471e-5 +/- 2.58e-62]"
+        ]
+      },
+      "fixed_repeat_position_error_lower_body_A": "[0.000165985961807104718744342691880402374680422094374208593337 +/- 6.39e-62]",
+      "changed_cut_refuses_cached_effect": true,
+      "scope": "summary reconstruction from precomputed control jets; no new prediction or speedup"
+    },
+    "scope": "pointwise certified differences at the indicated time; no first-forecast speedup claimed"
+  },
+  "calc": {
+    "cases": [
+      {
+        "exit_code": 0,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "separate_is_exact",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-9b8c9602b0b0481ebdf5fdaf462c9049",
+              "sort": "Bool",
+              "text": "false",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.three-body-mixed-return.44897440d116",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:bd00384cabcdcd2dadf60b1521ef1cd6da78989b321994dad3bf2c66f95aa7bf",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+            "runs",
+            "show",
+            "run-9b8c9602b0b0481ebdf5fdaf462c9049",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-9b8c9602b0b0481ebdf5fdaf462c9049",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "missing",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-bcd5e78bb3424ca59b559337352bb187",
+              "sort": "Vec",
+              "text": "vec(-5/27, 1/18, 7/54)",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.three-body-mixed-return.44897440d116",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:bd00384cabcdcd2dadf60b1521ef1cd6da78989b321994dad3bf2c66f95aa7bf",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+            "runs",
+            "show",
+            "run-bcd5e78bb3424ca59b559337352bb187",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-bcd5e78bb3424ca59b559337352bb187",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "shared_context_recovers_all_crosses",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-4506537a8e494cd7960365c3fd135647",
+              "sort": "Bool",
+              "text": "true",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.three-body-mixed-return.44897440d116",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:bd00384cabcdcd2dadf60b1521ef1cd6da78989b321994dad3bf2c66f95aa7bf",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+            "runs",
+            "show",
+            "run-4506537a8e494cd7960365c3fd135647",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-4506537a8e494cd7960365c3fd135647",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      }
+    ],
+    "command": "batch",
+    "not_run": [],
+    "schema_version": 1,
+    "status": "complete",
+    "view": "summary"
+  },
+  "motion_calc": {
+    "cases": [
+      {
+        "exit_code": 0,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "transport",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-0152bc30de7847d2a2db3be8bca2cc8a",
+              "sort": "State",
+              "text": "state(1, 0)",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.motion-returns.7cbf8b814293",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:74a6a303269f33db4e64a62c4648c3d4fc903f3a3d44bc6d6fea2ae36ea7a4ac",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+            "runs",
+            "show",
+            "run-0152bc30de7847d2a2db3be8bca2cc8a",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-0152bc30de7847d2a2db3be8bca2cc8a",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "composition",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-45b7f8e2b58a434fb9f9099f83742926",
+              "sort": "Bool",
+              "text": "true",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.motion-returns.7cbf8b814293",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:74a6a303269f33db4e64a62c4648c3d4fc903f3a3d44bc6d6fea2ae36ea7a4ac",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+            "runs",
+            "show",
+            "run-45b7f8e2b58a434fb9f9099f83742926",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-45b7f8e2b58a434fb9f9099f83742926",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "associative",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-4fbcbe726c71453e8b3b6e5dd479654a",
+              "sort": "Bool",
+              "text": "true",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.motion-returns.7cbf8b814293",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:74a6a303269f33db4e64a62c4648c3d4fc903f3a3d44bc6d6fea2ae36ea7a4ac",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks",
+            "runs",
+            "show",
+            "run-4fbcbe726c71453e8b3b6e5dd479654a",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-4fbcbe726c71453e8b3b6e5dd479654a",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      }
+    ],
+    "command": "batch",
+    "not_run": [],
+    "schema_version": 1,
+    "status": "complete",
+    "view": "summary"
+  },
+  "source_sha256": {
+    "checks/three_body_closure_audit.py": "c33e27480251c109129237db01d8f8f18360367f1180d20ae8c7ea4fec033a57",
+    "checks/models/three-body-mixed-return.maude": "c31a5161a757a6533d23b3c7ac19ea33746b3aa0f8f7099b692fc084e42166ee",
+    "physics/motion_returns.py": "5b1ab0c80f34b8a9f293f184e370a98d9ba3ee5d3c5ad1dad2ff8b5e83dfe184",
+    "checks/models/motion-returns.maude": "ded4007f96f9d72aad44b044f4ce18f396b832953139d8a5d9959e19a08f25f0",
+    "formal/PeriodicInertia/MotionReturns.lean": "7145941dc22e2950f0c781cf39f72f289f52cd8390a4f895b9c790116eba194c",
+    "experiments/three-body-closure/threebody/validated.py": "adc3e010aaf7c0525737ac94cb4f265905e6cf871b8d8e9b7a1e413f84f64c41",
+    "experiments/three-body-closure/threebody/model.py": "23e6203090b7862bc6b6242ce0b49ea49d356da9dadfb85b6f667c563f09fd34",
+    "experiments/three-body-closure/threebody/fold.py": "7a824e25c8722dd1e2ba3cd69446631b947ddc3d26ddce6b5baf223d7e23815a"
+  }
+}

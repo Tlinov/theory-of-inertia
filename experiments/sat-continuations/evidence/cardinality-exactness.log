@@ -1,0 +1,15 @@
+profiles=1022 profile_valuations=174762 family_valuations=4032 mixed_cases=250 mixed_boundaries=2000
+test_certificates_reject_changes (__main__.CardinalityExactness.test_certificates_reject_changes) ... ok
+test_complete_families_preserve_every_assignment (__main__.CardinalityExactness.test_complete_families_preserve_every_assignment) ... ok
+test_complete_nae_and_renaming (__main__.CardinalityExactness.test_complete_nae_and_renaming) ... ok
+test_conflicting_bounds_require_identical_owners (__main__.CardinalityExactness.test_conflicting_bounds_require_identical_owners) ... ok
+test_every_count_profile_up_to_eight_variables (__main__.CardinalityExactness.test_every_count_profile_up_to_eight_variables) ... ok
+test_family_certificates_belong_to_the_current_input (__main__.CardinalityExactness.test_family_certificates_belong_to_the_current_input) ... ok
+test_missing_clause_is_not_treated_as_complete (__main__.CardinalityExactness.test_missing_clause_is_not_treated_as_complete) ... ok
+test_mixed_relations_preserve_all_boundary_assignments (__main__.CardinalityExactness.test_mixed_relations_preserve_all_boundary_assignments) ... ok
+test_wide_bounded_parity_has_exactly_one_true_boundary_variable (__main__.CardinalityExactness.test_wide_bounded_parity_has_exactly_one_true_boundary_variable) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.344s
+
+OK

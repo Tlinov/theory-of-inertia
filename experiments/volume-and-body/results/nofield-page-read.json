@@ -1,0 +1,3620 @@
+{
+  "content": [
+    {
+      "text": "{\"pageID\":\"D4907874-0071-424A-A3CD-85E4AB1F275D\",\"revision\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\",\"geometry\":{\"heightMM\":297,\"widthMM\":420},\"paperStyle\":{\"backgroundColor\":{\"alpha\":1,\"blue\":0.969,\"green\":0.988,\"red\":0.992},\"kind\":\"blank\",\"lineColor\":{\"alpha\":0.105,\"blue\":0.67,\"green\":0.49,\"red\":0.31},\"lineWidthMM\":0.13,\"marginsMM\":{\"bottom\":0,\"leading\":0,\"top\":0,\"trailing\":0},\"spacingMM\":5},\"paperLayout\":{\"bounds\":{\"height\":841.8897637795277,\"width\":1190.5511811023623,\"x\":0,\"y\":0},\"contentRect\":{\"height\":841.8897637795277,\"width\":1190.5511811023623,\"x\":0,\"y\":0},\"kind\":\"blank\",\"spacing\":14.173228346456694},\"region\":{\"x\":0,\"y\":0,\"width\":1190.5511811023623,\"height\":841.8897637795276},\"objects\":[{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":80.60000000000001,\"width\":1080,\"x\":55,\"y\":30},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":80.60000000000001,\"width\":1080,\"x\":55,\"y\":30},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA0/+cO2JV3pgKa+W2g==\",\"text\":\"ОБЪЁМНОЕ ТЕЛО ИЗ ПЕРИОДОВ\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":1080,\"x\":55,\"y\":80},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.2,\"width\":1080,\"x\":55,\"y\":80},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA0//fkySREhh1V6E9g==\",\"text\":\"Совместный опыт calc / Maude · 3 ноября 2026\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":55,\"y\":120},\"geometry\":{\"control\":{\"x\":537.5,\"y\":0},\"end\":{\"x\":1075,\"y\":0},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.9,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":0.9000000000000057,\"width\":1075,\"x\":55,\"y\":119.55},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AAe86WgI+Rx7fV6A==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":57.2,\"width\":1080,\"x\":55,\"y\":135},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":57.19999999999999,\"width\":1080,\"x\":55,\"y\":135},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ABdAyJE652ANuBOA==\",\"text\":\"Один местный импульс вовлёк соседей в сохраняющийся общий ход.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":1080,\"x\":55,\"y\":173},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.19999999999999,\"width\":1080,\"x\":55,\"y\":173},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ACff+Okm5UwbLYVA==\",\"text\":\"Каждый участок хранит фазу и направленное продолжение. Форма получается из их взаимодействия.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":52,\"width\":510,\"x\":55,\"y\":222},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":52,\"width\":510,\"x\":55,\"y\":222},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ADf+Kb1jgXV0HD5Q==\",\"text\":\"1. ОБЪЁМНАЯ СЕТЬ КОНТАКТОВ\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":52,\"width\":500,\"x\":630,\"y\":222},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":52,\"width\":500,\"x\":630,\"y\":222},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AEfWuNjJFYzBNOSw==\",\"text\":\"2. ЧТО ДЕЛАЕТ КАЖДЫЙ УЧАСТОК\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":500,\"x\":630,\"y\":268},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.19999999999999,\"width\":500,\"x\":630,\"y\":268},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AFegOV4jct+mTVlw==\",\"text\":\"Ход изменяет фазу, фаза определяет возврат.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":500,\"x\":630,\"y\":302},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.19999999999999,\"width\":500,\"x\":630,\"y\":302},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AGdlmefajSzwRNbw==\",\"text\":\"Разность фаз соседей передаёт воздействие.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":500,\"x\":630,\"y\":336},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.19999999999999,\"width\":500,\"x\":630,\"y\":336},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AHcvmPSL/PruK6pA==\",\"text\":\"Сильное возбуждение меняет собственный темп.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":500,\"x\":630,\"y\":370},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.19999999999999,\"width\":500,\"x\":630,\"y\":370},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AHf4CUguid6YhL9g==\",\"text\":\"Большая часть движения остаётся собранной.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":500,\"x\":630,\"y\":415},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.19999999999999,\"width\":500,\"x\":630,\"y\":415},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AIeq+OxD+wfAK6jg==\",\"text\":\"25 циклов центрального участка за 4000 шагов.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":44.2,\"width\":500,\"x\":630,\"y\":449},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":44.19999999999999,\"width\":500,\"x\":630,\"y\":449},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AJdnqO2MskPWCh6w==\",\"text\":\"Период: 7,75–7,80 единицы времени модели.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":420.6763533913184,\"y\":380.74873734152914},\"geometry\":{\"control\":{\"x\":-55.3381766956592,\"y\":-12.374368670764568},\"end\":{\"x\":-110.6763533913184,\"y\":-24.748737341529136},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.431866403623076,\"width\":110.8291103372249,\"x\":309.92362152704675,\"y\":355.65843546895303},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AJf6CDRPYHKiRLjA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":309.6122850473419,\"y\":405.2391892996514},\"geometry\":{\"control\":{\"x\":0.19385747632904327,\"y\":-24.6195946498257},\"end\":{\"x\":0.38771495265808653,\"y\":-49.2391892996514},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":49.24470100805826,\"width\":1.0876932530863428,\"x\":309.2622958971278,\"y\":355.99724414579657},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKcmad89FLQIumkQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":309.6122850473419,\"y\":405.2391892996514},\"geometry\":{\"control\":{\"x\":55.53203417198824,\"y\":-12.245225979061132},\"end\":{\"x\":111.06406834397649,\"y\":-24.490451958122264},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.17403021712397,\"width\":111.21480242711709,\"x\":309.5369180057716,\"y\":380.4069482120283},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKdMyXSKNgSYyi2Q==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":346.7628794795534,\"y\":311.1496698032959},\"geometry\":{\"control\":{\"x\":-18.38143973977671,\"y\":22.42516509835204},\"end\":{\"x\":-36.76287947955342,\"y\":44.85033019670408},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":45.294082030318634,\"width\":37.30425209630056,\"x\":309.72931369162643,\"y\":310.92779388648864},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKd1+fO/954NfhZA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":346.7628794795534,\"y\":311.1496698032959},\"geometry\":{\"control\":{\"x\":36.95673695588249,\"y\":34.79953376911661},\"end\":{\"x\":73.91347391176498,\"y\":69.59906753823321},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":70.10869243018459,\"width\":74.39335146854751,\"x\":346.52294070116216,\"y\":310.89485735732023},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKed6PKC23MqNhKw==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":346.7628794795534,\"y\":311.1496698032959},\"geometry\":{\"control\":{\"x\":-18.575297216105753,\"y\":47.04475974817774},\"end\":{\"x\":-37.150594432211506,\"y\":94.08951949635548},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":94.34659590717388,\"width\":37.8016794642931,\"x\":309.2867425313011,\"y\":311.0211315978867},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKfDSVbNuCk6y4zg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":199.3236466086816,\"y\":331.25126265847086},\"geometry\":{\"control\":{\"x\":55.3381766956592,\"y\":12.374368670764568},\"end\":{\"x\":110.6763533913184,\"y\":24.748737341529136},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.431866403623076,\"width\":110.8291103372249,\"x\":199.24726813572835,\"y\":330.9096981274239},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKfnmJgy/phga2OQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":198.93593165602348,\"y\":380.49045195812226},\"geometry\":{\"control\":{\"x\":55.53203417198826,\"y\":-12.245225979061132},\"end\":{\"x\":111.06406834397652,\"y\":-24.490451958122264},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.17403021712397,\"width\":111.21480242711712,\"x\":198.86056461445318,\"y\":355.65821087049915},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALcMyHfLBDtJPsyg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":198.93593165602348,\"y\":380.49045195812226},\"geometry\":{\"control\":{\"x\":55.338176695659214,\"y\":12.374368670764568},\"end\":{\"x\":110.67635339131843,\"y\":24.748737341529136},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.431866403623076,\"width\":110.82911033722493,\"x\":198.85955318307023,\"y\":380.1488874270753},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALczudlOhw1axivg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":198.93593165602348,\"y\":380.49045195812226},\"geometry\":{\"control\":{\"x\":0.19385747632905748,\"y\":-24.6195946498257},\"end\":{\"x\":0.38771495265811495,\"y\":-49.2391892996514},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":49.24470100805826,\"width\":1.0876932530863712,\"x\":198.58594250580936,\"y\":331.24850680426744},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALdZ2Dgt8sWaNXvA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":236.08652608823502,\"y\":286.40093246176673},\"geometry\":{\"control\":{\"x\":36.95673695588249,\"y\":34.799533769116636},\"end\":{\"x\":73.91347391176498,\"y\":69.59906753823327},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":70.10869243018465,\"width\":74.39335146854751,\"x\":235.84658730984376,\"y\":286.14612001579104},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALeEmQveIOXtVg2g==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":236.08652608823502,\"y\":286.40093246176673},\"geometry\":{\"control\":{\"x\":55.3381766956592,\"y\":12.374368670764596},\"end\":{\"x\":110.6763533913184,\"y\":24.748737341529193},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.431866403623133,\"width\":110.8291103372249,\"x\":236.01014761528177,\"y\":286.05936793071976},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALelGIxG7ndtgVCA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":236.08652608823502,\"y\":286.40093246176673},\"geometry\":{\"control\":{\"x\":-18.38143973977671,\"y\":22.425165098352068},\"end\":{\"x\":-36.76287947955342,\"y\":44.850330196704135},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":45.29408203031869,\"width\":37.304252096300615,\"x\":199.052960300308,\"y\":286.17905654495945},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALfJ6KcyBoc5cNCg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":236.08652608823502,\"y\":286.40093246176673},\"geometry\":{\"control\":{\"x\":-18.575297216105767,\"y\":47.04475974817777},\"end\":{\"x\":-37.150594432211534,\"y\":94.08951949635554},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":94.34659590717393,\"width\":37.80167946429319,\"x\":198.61038913998266,\"y\":286.27239425635753},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALfp6HE9XERx7/Hg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":310.3877149526581,\"y\":306.7608107003486},\"geometry\":{\"control\":{\"x\":-0.19385747632904327,\"y\":24.6195946498257},\"end\":{\"x\":-0.38771495265808653,\"y\":49.2391892996514},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":49.24470100805826,\"width\":1.0876932530863428,\"x\":309.6500108497859,\"y\":306.75805484614517},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMcKuDil+EQ6rRVg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":310.3877149526581,\"y\":306.7608107003486},\"geometry\":{\"control\":{\"x\":-55.53203417198824,\"y\":12.245225979061132},\"end\":{\"x\":-111.06406834397649,\"y\":24.490451958122264},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.17403021712397,\"width\":111.21480242711709,\"x\":199.2482795671113,\"y\":306.41902157084775},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMcuWNJWRWD7OxlQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":421.0640683439765,\"y\":331.50954804187774},\"geometry\":{\"control\":{\"x\":-55.53203417198824,\"y\":12.245225979061132},\"end\":{\"x\":-111.06406834397649,\"y\":24.490451958122264},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.17403021712397,\"width\":111.21480242711709,\"x\":309.9246329584297,\"y\":331.1677589123769},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMdV+UMHbYnWPGxQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":421.0640683439765,\"y\":331.50954804187774},\"geometry\":{\"control\":{\"x\":-0.19385747632904327,\"y\":24.6195946498257},\"end\":{\"x\":-0.38771495265808653,\"y\":49.2391892996514},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":49.24470100805826,\"width\":1.0876932530863428,\"x\":420.3263642411043,\"y\":331.5067921876743},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMd5CZBvj/fcxrSA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":421.0640683439765,\"y\":331.50954804187774},\"geometry\":{\"control\":{\"x\":-55.3381766956592,\"y\":-12.374368670764568},\"end\":{\"x\":-110.6763533913184,\"y\":-24.748737341529136},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.431866403623076,\"width\":110.8291103372249,\"x\":310.31133647970483,\"y\":306.41924616930163},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMee6dL8p1mi5ZmQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":347.15059443221156,\"y\":261.9104805036445},\"geometry\":{\"control\":{\"x\":-18.57529721610578,\"y\":47.04475974817774},\"end\":{\"x\":-37.15059443221156,\"y\":94.08951949635548},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":94.34659590717388,\"width\":37.80167946429316,\"x\":309.6744574839592,\"y\":261.7819422982353},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMfCSQyy5eU+gZWA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":347.15059443221156,\"y\":261.9104805036445},\"geometry\":{\"control\":{\"x\":-0.1938574763290717,\"y\":24.6195946498257},\"end\":{\"x\":-0.3877149526581434,\"y\":49.2391892996514},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":49.24470100805826,\"width\":1.0876932530863996,\"x\":346.4128903293393,\"y\":261.9077246494411},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMfjiVsutLpohXeg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":347.15059443221156,\"y\":261.9104805036445},\"geometry\":{\"control\":{\"x\":-55.53203417198827,\"y\":12.245225979061104},\"end\":{\"x\":-111.06406834397654,\"y\":24.490451958122208},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.174030217123914,\"width\":111.21480242711715,\"x\":236.01115904666472,\"y\":261.56869137414367},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANcBiEWyHBE9dHyg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":347.15059443221156,\"y\":261.9104805036445},\"geometry\":{\"control\":{\"x\":-18.381439739776738,\"y\":22.42516509835204},\"end\":{\"x\":-36.762879479553476,\"y\":44.85033019670408},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":45.294082030318634,\"width\":37.304252096300615,\"x\":310.1170286442845,\"y\":261.68860458683724},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANcmabbTVEtPMMNQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":347.15059443221156,\"y\":261.9104805036445},\"geometry\":{\"control\":{\"x\":36.95673695588246,\"y\":34.79953376911661},\"end\":{\"x\":73.91347391176492,\"y\":69.59906753823321},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":70.10869243018459,\"width\":74.39335146854745,\"x\":346.9106556538203,\"y\":261.65566805766883},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANdG6TfMhrXrvhbA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":273.2371205204466,\"y\":400.8503301967041},\"geometry\":{\"control\":{\"x\":18.38143973977671,\"y\":-22.42516509835204},\"end\":{\"x\":36.76287947955342,\"y\":-44.85033019670408},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":45.294082030318634,\"width\":37.30425209630056,\"x\":272.966434212073,\"y\":355.7781240831927},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANdoKTVE0Vem+8uw==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":273.2371205204466,\"y\":400.8503301967041},\"geometry\":{\"control\":{\"x\":-36.95673695588249,\"y\":-34.79953376911661},\"end\":{\"x\":-73.91347391176498,\"y\":-69.59906753823321},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":70.10869243018459,\"width\":74.39335146854751,\"x\":199.08370783029034,\"y\":330.9964502124952},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANeJeY37afUc1XlA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":273.2371205204466,\"y\":400.8503301967041},\"geometry\":{\"control\":{\"x\":18.575297216105753,\"y\":-47.04475974817774},\"end\":{\"x\":37.150594432211506,\"y\":-94.08951949635548},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":94.34659590717388,\"width\":37.8016794642931,\"x\":272.9115780044058,\"y\":306.6322724949394},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANen6N8wsbO36QAg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":383.913473911765,\"y\":425.59906753823327},\"geometry\":{\"control\":{\"x\":-36.95673695588249,\"y\":-34.799533769116636},\"end\":{\"x\":-73.91347391176498,\"y\":-69.59906753823327},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":70.10869243018465,\"width\":74.39335146854751,\"x\":309.76006122160874,\"y\":355.7451875540243},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANfFWYkfm+wCawcg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":383.913473911765,\"y\":425.59906753823327},\"geometry\":{\"control\":{\"x\":18.38143973977671,\"y\":-22.425165098352068},\"end\":{\"x\":36.76287947955342,\"y\":-44.850330196704135},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":45.29408203031869,\"width\":37.30425209630056,\"x\":383.6427876033914,\"y\":380.52686142472186},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANfn6MZx2EGrETRA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":383.913473911765,\"y\":425.59906753823327},\"geometry\":{\"control\":{\"x\":18.575297216105753,\"y\":-47.04475974817777},\"end\":{\"x\":37.150594432211506,\"y\":-94.08951949635554},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":94.34659590717393,\"width\":37.8016794642931,\"x\":383.5879313957242,\"y\":331.38100983646854},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOcKudn29L2u2yIQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":383.913473911765,\"y\":425.59906753823327},\"geometry\":{\"control\":{\"x\":-55.3381766956592,\"y\":-12.374368670764596},\"end\":{\"x\":-110.6763533913184,\"y\":-24.748737341529193},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.431866403623133,\"width\":110.8291103372249,\"x\":273.16074204749333,\"y\":400.5087656656571},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOcq+FY84G8K/DPQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":272.84940556778844,\"y\":450.0895194963555},\"geometry\":{\"control\":{\"x\":18.57529721610578,\"y\":-47.04475974817774},\"end\":{\"x\":37.15059443221156,\"y\":-94.08951949635548},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":94.34659590717388,\"width\":37.80167946429316,\"x\":272.52386305174764,\"y\":355.8714617945908},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOdKeKKLLnEpNdqA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":272.84940556778844,\"y\":450.0895194963555},\"geometry\":{\"control\":{\"x\":18.381439739776738,\"y\":-22.42516509835204},\"end\":{\"x\":36.762879479553476,\"y\":-44.85033019670408},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":45.294082030318634,\"width\":37.304252096300615,\"x\":272.57871925941487,\"y\":405.0173133828441},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOdn6QYqHwFmyCAw==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":272.84940556778844,\"y\":450.0895194963555},\"geometry\":{\"control\":{\"x\":-36.95673695588248,\"y\":-34.79953376911661},\"end\":{\"x\":-73.91347391176495,\"y\":-69.59906753823321},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":70.10869243018459,\"width\":74.39335146854748,\"x\":198.69599287763222,\"y\":380.2356395121466},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOeIKEAVM8LHi2aQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":272.84940556778844,\"y\":450.0895194963555},\"geometry\":{\"control\":{\"x\":0.1938574763290717,\"y\":-24.6195946498257},\"end\":{\"x\":0.3877149526581434,\"y\":-49.2391892996514},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":49.24470100805826,\"width\":1.0876932530863996,\"x\":272.4994164175743,\"y\":400.84757434250065},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOemGKteMSqno3Wg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":272.84940556778844,\"y\":450.0895194963555},\"geometry\":{\"control\":{\"x\":55.53203417198827,\"y\":-12.245225979061104},\"end\":{\"x\":111.06406834397654,\"y\":-24.490451958122208},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.7,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":25.174030217123914,\"width\":111.21480242711715,\"x\":272.77403852621813,\"y\":425.2572784087324},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOfIqJsdm80S4YeA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":16,\"width\":16,\"x\":302,\"y\":348},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":16.399999999999977,\"width\":16.399999999999977,\"x\":301.8,\"y\":347.8},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOfsOLFuj5nXkKeg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":416.6763533913184,\"y\":376.74873734152914},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":416.4763533913184,\"y\":376.54873734152915},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APcEGP8Os3rG9gGw==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":305.6122850473419,\"y\":401.2391892996514},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":305.4122850473419,\"y\":401.0391892996514},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APcVyHxZcIPa323g==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":342.7628794795534,\"y\":307.1496698032959},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":342.56287947955343,\"y\":306.94966980329593},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APclGcxc+hwYbPjg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":195.3236466086816,\"y\":327.25126265847086},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":195.1236466086816,\"y\":327.0512626584709},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APc42BpjOI2aN7Gw==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":194.93593165602348,\"y\":376.49045195812226},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":194.7359316560235,\"y\":376.2904519581223},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APdLiRhOCE7LqvYw==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":232.08652608823502,\"y\":282.40093246176673},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":231.88652608823503,\"y\":282.20093246176674},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APdbqaj9UKAxBD3Q==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":306.3877149526581,\"y\":302.7608107003486},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":306.1877149526581,\"y\":302.5608107003486},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APdwWe8530Ic660w==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":417.0640683439765,\"y\":327.50954804187774},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":416.8640683439765,\"y\":327.30954804187775},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APeDCX23nyLjpH/A==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":343.15059443221156,\"y\":257.9104805036445},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":342.9505944322116,\"y\":257.71048050364453},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APeSqdDdZFFnd9bA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":269.2371205204466,\"y\":396.8503301967041},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":269.0371205204466,\"y\":396.6503301967041},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APeiiCFvZoyiv0gA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":379.913473911765,\"y\":421.59906753823327},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":379.713473911765,\"y\":421.3990675382333},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APexWV3CJmGjp2nA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044},\"frame\":{\"height\":8,\"width\":8,\"x\":268.84940556778844,\"y\":446.0895194963555},\"geometry\":{\"kind\":\"ellipse\"},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":8.399999999999977,\"width\":8.399999999999977,\"x\":268.64940556778845,\"y\":445.8895194963555},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APe/+HQXdbRZhLLw==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":39,\"width\":535,\"x\":55,\"y\":451},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":39,\"width\":535,\"x\":55,\"y\":451},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AQcSKEnmcEJb4CKw==\",\"text\":\"Центр и 12 соседей. Рисунок — отображение сети.\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":55,\"y\":500},\"geometry\":{\"control\":{\"x\":537.5,\"y\":0},\"end\":{\"x\":1075,\"y\":0},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.9,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":0.8999999999999773,\"width\":1075,\"x\":55,\"y\":499.55},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AQegeTpXp7XsUnug==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":52,\"width\":510,\"x\":55,\"y\":515},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":52,\"width\":510,\"x\":55,\"y\":515},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AQfwmF6dETRSmgcg==\",\"text\":\"3. СКОЛЬКО ЭНЕРГИИ ОСТАЛОСЬ\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":52,\"width\":500,\"x\":630,\"y\":515},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":52,\"width\":500,\"x\":630,\"y\":515},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AReXyBVI79w1bgGw==\",\"text\":\"4. ПРОВЕРЕННЫЙ РЕЗУЛЬТАТ\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":90,\"y\":705},\"geometry\":{\"control\":{\"x\":215,\"y\":0},\"end\":{\"x\":430,\"y\":0},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.9,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":0.900000000000091,\"width\":430,\"x\":90,\"y\":704.55},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AScU+Y5IAy6KUdlQ==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":90,\"y\":705},\"geometry\":{\"control\":{\"x\":0,\"y\":-70},\"end\":{\"x\":0,\"y\":-140},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.9,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.38823530077934265,\"green\":0.4784314036369324,\"red\":0.3137255012989044}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":140,\"width\":0.9000000000000057,\"x\":89.55,\"y\":565},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ASc7qHeudKXSHJsA==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":90,\"y\":705},\"geometry\":{\"control\":{\"x\":215,\"y\":0},\"end\":{\"x\":430,\"y\":0},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":0.40000000000009095,\"width\":430,\"x\":90,\"y\":704.8},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ASde+FlJOW5wipOg==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":31.200000000000003,\"width\":32,\"x\":55,\"y\":695},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":31.200000000000045,\"width\":32,\"x\":55,\"y\":695},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ASe0+cev4pplKNAg==\",\"text\":\"0\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":1,\"width\":1,\"x\":90,\"y\":635},\"geometry\":{\"control\":{\"x\":215,\"y\":0},\"end\":{\"x\":430,\"y\":0},\"kind\":\"line\",\"start\":{\"x\":0,\"y\":0}},\"lineWidth\":0.4,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":{\"alpha\":1,\"blue\":0.800000011920929,\"green\":0.8392156958580017,\"red\":0.800000011920929}},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":0.40000000000009095,\"width\":430,\"x\":90,\"y\":634.8},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ATcvWXHTKBpCRQ8w==\",\"text\":\"\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"},{\"appearance\":{\"endArrow\":false,\"fillColor\":null,\"frame\":{\"height\":31.200000000000003,\"width\":32,\"x\":55,\"y\":625},\"geometry\":{\"cornerRadius\":null,\"kind\":\"rectangle\"},\"lineWidth\":0,\"opacity\":1,\"rotation\":0,\"startArrow\":false,\"strokeColor\":null},\"availableOperations\":[\"move\",\"delete\",\"update_text\",\"update_shape\"],\"bounds\":{\"height\":31.200000000000045,\"width\":32,\"x\":55,\"y\":625},\"kind\":\"shape\",\"ref\":\"shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ATd5WGMD1dXvU8rA==\",\"text\":\"50\",\"textTruncated\":false,\"precondition\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"}],\"text\":\"\\n\\nОБЪЁМНОЕ ТЕЛО ИЗ ПЕРИОДОВ\\nСовместный опыт calc / Maude · 3 ноября 2026\\n\\nОдин местный импульс вовлёк соседей в сохраняющийся общий ход.\\nКаждый участок хранит фазу и направленное продолжение. Форма получается из их взаимодействия.\\n1. ОБЪЁМНАЯ СЕТЬ КОНТАКТОВ\\n2. ЧТО ДЕЛАЕТ КАЖДЫЙ УЧАСТОК\\nХод изменяет фазу, фаза определяет возврат.\\nРазность фаз соседей передаёт воздействие.\\nСильное возбуждение меняет собственный темп.\\nБольшая часть движения остаётся собранной.\\n25 циклов центрального участка за 4000 шагов.\\nПериод: 7,75–7,80 единицы времени модели.\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\nЦентр и 12 соседей. Рисунок — отображение сети.\\n\\n3. СКОЛЬКО ЭНЕРГИИ ОСТАЛОСЬ\\n4. ПРОВЕРЕННЫЙ РЕЗУЛЬТАТ\\n\\n\\n\\n0\\n\\n50\\n\\n100\\n0\\n100\\n200\\nЗелёный: периоды. Коричневый: линейный контроль.\\n99,68% — в центральных 13 участках.\\n98,95% — после дополнительного удара.\\n22,62% — у линейного контроля.\\nБольшая область и меньший шаг сохранили режим.\\nОбщий угловой момент исходного режима: 0.\\nПосле удара максимум остался на прежнем месте.\\nПолучено локализованное колеблющееся образование. Сеть и фазовый закон заданы; инерционная масса и гравитация не выведены.\",\"coverage\":{\"matchingObjects\":88,\"returnedObjects\":72,\"textTruncated\":false,\"imageIncluded\":false,\"missingRefs\":[],\"missingRefsTotal\":0,\"missingRefsTruncated\":false},\"contextKey\":\"b5718e80e7d6340a7cd8fa14544ff90f78c8ba3590282da0117ba69eb4ce75b5\",\"objectOffset\":0,\"textOffset\":0,\"textTotal\":1137,\"nextTextOffset\":null,\"continuationOffset\":72,\"pdfObjects\":[],\"synchronization\":{\"source\":\"replica\",\"deviceAvailable\":true,\"synchronizedAt\":\"2026-11-03T10:45:16.155Z\",\"sourceRevision\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\",\"liveSelectionAvailable\":false,\"textIndexRevision\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\",\"textIndexIsCurrent\":true},\"mutationPreconditionsAvailable\":true,\"imageUnavailable\":true,\"imageUnavailableReason\":\"Request a smaller region to preserve native image detail.\",\"pendingChanges\":[],\"baseSnapshotID\":\"F9316D53-E4BD-43B3-884D-80FBF894ED92\"}",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "baseSnapshotID": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+    "contextKey": "b5718e80e7d6340a7cd8fa14544ff90f78c8ba3590282da0117ba69eb4ce75b5",
+    "continuationOffset": 72,
+    "coverage": {
+      "imageIncluded": false,
+      "matchingObjects": 88,
+      "missingRefs": [],
+      "missingRefsTotal": 0,
+      "missingRefsTruncated": false,
+      "returnedObjects": 72,
+      "textTruncated": false
+    },
+    "geometry": {
+      "heightMM": 297,
+      "widthMM": 420
+    },
+    "imageUnavailable": true,
+    "imageUnavailableReason": "Request a smaller region to preserve native image detail.",
+    "mutationPreconditionsAvailable": true,
+    "nextTextOffset": null,
+    "objectOffset": 0,
+    "objects": [
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 80.60000000000001,
+            "width": 1080,
+            "x": 55,
+            "y": 30
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 80.60000000000001,
+          "width": 1080,
+          "x": 55,
+          "y": 30
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA0/+cO2JV3pgKa+W2g==",
+        "text": "ОБЪЁМНОЕ ТЕЛО ИЗ ПЕРИОДОВ",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 1080,
+            "x": 55,
+            "y": 80
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.2,
+          "width": 1080,
+          "x": 55,
+          "y": 80
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA0//fkySREhh1V6E9g==",
+        "text": "Совместный опыт calc / Maude · 3 ноября 2026",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 55,
+            "y": 120
+          },
+          "geometry": {
+            "control": {
+              "x": 537.5,
+              "y": 0
+            },
+            "end": {
+              "x": 1075,
+              "y": 0
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.9,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 0.9000000000000057,
+          "width": 1075,
+          "x": 55,
+          "y": 119.55
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AAe86WgI+Rx7fV6A==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 57.2,
+            "width": 1080,
+            "x": 55,
+            "y": 135
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 57.19999999999999,
+          "width": 1080,
+          "x": 55,
+          "y": 135
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ABdAyJE652ANuBOA==",
+        "text": "Один местный импульс вовлёк соседей в сохраняющийся общий ход.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 1080,
+            "x": 55,
+            "y": 173
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.19999999999999,
+          "width": 1080,
+          "x": 55,
+          "y": 173
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ACff+Okm5UwbLYVA==",
+        "text": "Каждый участок хранит фазу и направленное продолжение. Форма получается из их взаимодействия.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 52,
+            "width": 510,
+            "x": 55,
+            "y": 222
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 52,
+          "width": 510,
+          "x": 55,
+          "y": 222
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ADf+Kb1jgXV0HD5Q==",
+        "text": "1. ОБЪЁМНАЯ СЕТЬ КОНТАКТОВ",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 52,
+            "width": 500,
+            "x": 630,
+            "y": 222
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 52,
+          "width": 500,
+          "x": 630,
+          "y": 222
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AEfWuNjJFYzBNOSw==",
+        "text": "2. ЧТО ДЕЛАЕТ КАЖДЫЙ УЧАСТОК",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 500,
+            "x": 630,
+            "y": 268
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.19999999999999,
+          "width": 500,
+          "x": 630,
+          "y": 268
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AFegOV4jct+mTVlw==",
+        "text": "Ход изменяет фазу, фаза определяет возврат.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 500,
+            "x": 630,
+            "y": 302
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.19999999999999,
+          "width": 500,
+          "x": 630,
+          "y": 302
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AGdlmefajSzwRNbw==",
+        "text": "Разность фаз соседей передаёт воздействие.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 500,
+            "x": 630,
+            "y": 336
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.19999999999999,
+          "width": 500,
+          "x": 630,
+          "y": 336
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AHcvmPSL/PruK6pA==",
+        "text": "Сильное возбуждение меняет собственный темп.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 500,
+            "x": 630,
+            "y": 370
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.19999999999999,
+          "width": 500,
+          "x": 630,
+          "y": 370
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AHf4CUguid6YhL9g==",
+        "text": "Большая часть движения остаётся собранной.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 500,
+            "x": 630,
+            "y": 415
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.19999999999999,
+          "width": 500,
+          "x": 630,
+          "y": 415
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AIeq+OxD+wfAK6jg==",
+        "text": "25 циклов центрального участка за 4000 шагов.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 44.2,
+            "width": 500,
+            "x": 630,
+            "y": 449
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 44.19999999999999,
+          "width": 500,
+          "x": 630,
+          "y": 449
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AJdnqO2MskPWCh6w==",
+        "text": "Период: 7,75–7,80 единицы времени модели.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 420.6763533913184,
+            "y": 380.74873734152914
+          },
+          "geometry": {
+            "control": {
+              "x": -55.3381766956592,
+              "y": -12.374368670764568
+            },
+            "end": {
+              "x": -110.6763533913184,
+              "y": -24.748737341529136
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.431866403623076,
+          "width": 110.8291103372249,
+          "x": 309.92362152704675,
+          "y": 355.65843546895303
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AJf6CDRPYHKiRLjA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 309.6122850473419,
+            "y": 405.2391892996514
+          },
+          "geometry": {
+            "control": {
+              "x": 0.19385747632904327,
+              "y": -24.6195946498257
+            },
+            "end": {
+              "x": 0.38771495265808653,
+              "y": -49.2391892996514
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 49.24470100805826,
+          "width": 1.0876932530863428,
+          "x": 309.2622958971278,
+          "y": 355.99724414579657
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKcmad89FLQIumkQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 309.6122850473419,
+            "y": 405.2391892996514
+          },
+          "geometry": {
+            "control": {
+              "x": 55.53203417198824,
+              "y": -12.245225979061132
+            },
+            "end": {
+              "x": 111.06406834397649,
+              "y": -24.490451958122264
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.17403021712397,
+          "width": 111.21480242711709,
+          "x": 309.5369180057716,
+          "y": 380.4069482120283
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKdMyXSKNgSYyi2Q==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 346.7628794795534,
+            "y": 311.1496698032959
+          },
+          "geometry": {
+            "control": {
+              "x": -18.38143973977671,
+              "y": 22.42516509835204
+            },
+            "end": {
+              "x": -36.76287947955342,
+              "y": 44.85033019670408
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 45.294082030318634,
+          "width": 37.30425209630056,
+          "x": 309.72931369162643,
+          "y": 310.92779388648864
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKd1+fO/954NfhZA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 346.7628794795534,
+            "y": 311.1496698032959
+          },
+          "geometry": {
+            "control": {
+              "x": 36.95673695588249,
+              "y": 34.79953376911661
+            },
+            "end": {
+              "x": 73.91347391176498,
+              "y": 69.59906753823321
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 70.10869243018459,
+          "width": 74.39335146854751,
+          "x": 346.52294070116216,
+          "y": 310.89485735732023
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKed6PKC23MqNhKw==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 346.7628794795534,
+            "y": 311.1496698032959
+          },
+          "geometry": {
+            "control": {
+              "x": -18.575297216105753,
+              "y": 47.04475974817774
+            },
+            "end": {
+              "x": -37.150594432211506,
+              "y": 94.08951949635548
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 94.34659590717388,
+          "width": 37.8016794642931,
+          "x": 309.2867425313011,
+          "y": 311.0211315978867
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKfDSVbNuCk6y4zg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 199.3236466086816,
+            "y": 331.25126265847086
+          },
+          "geometry": {
+            "control": {
+              "x": 55.3381766956592,
+              "y": 12.374368670764568
+            },
+            "end": {
+              "x": 110.6763533913184,
+              "y": 24.748737341529136
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.431866403623076,
+          "width": 110.8291103372249,
+          "x": 199.24726813572835,
+          "y": 330.9096981274239
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AKfnmJgy/phga2OQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 198.93593165602348,
+            "y": 380.49045195812226
+          },
+          "geometry": {
+            "control": {
+              "x": 55.53203417198826,
+              "y": -12.245225979061132
+            },
+            "end": {
+              "x": 111.06406834397652,
+              "y": -24.490451958122264
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.17403021712397,
+          "width": 111.21480242711712,
+          "x": 198.86056461445318,
+          "y": 355.65821087049915
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALcMyHfLBDtJPsyg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 198.93593165602348,
+            "y": 380.49045195812226
+          },
+          "geometry": {
+            "control": {
+              "x": 55.338176695659214,
+              "y": 12.374368670764568
+            },
+            "end": {
+              "x": 110.67635339131843,
+              "y": 24.748737341529136
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.431866403623076,
+          "width": 110.82911033722493,
+          "x": 198.85955318307023,
+          "y": 380.1488874270753
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALczudlOhw1axivg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 198.93593165602348,
+            "y": 380.49045195812226
+          },
+          "geometry": {
+            "control": {
+              "x": 0.19385747632905748,
+              "y": -24.6195946498257
+            },
+            "end": {
+              "x": 0.38771495265811495,
+              "y": -49.2391892996514
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 49.24470100805826,
+          "width": 1.0876932530863712,
+          "x": 198.58594250580936,
+          "y": 331.24850680426744
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALdZ2Dgt8sWaNXvA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 236.08652608823502,
+            "y": 286.40093246176673
+          },
+          "geometry": {
+            "control": {
+              "x": 36.95673695588249,
+              "y": 34.799533769116636
+            },
+            "end": {
+              "x": 73.91347391176498,
+              "y": 69.59906753823327
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 70.10869243018465,
+          "width": 74.39335146854751,
+          "x": 235.84658730984376,
+          "y": 286.14612001579104
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALeEmQveIOXtVg2g==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 236.08652608823502,
+            "y": 286.40093246176673
+          },
+          "geometry": {
+            "control": {
+              "x": 55.3381766956592,
+              "y": 12.374368670764596
+            },
+            "end": {
+              "x": 110.6763533913184,
+              "y": 24.748737341529193
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.431866403623133,
+          "width": 110.8291103372249,
+          "x": 236.01014761528177,
+          "y": 286.05936793071976
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALelGIxG7ndtgVCA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 236.08652608823502,
+            "y": 286.40093246176673
+          },
+          "geometry": {
+            "control": {
+              "x": -18.38143973977671,
+              "y": 22.425165098352068
+            },
+            "end": {
+              "x": -36.76287947955342,
+              "y": 44.850330196704135
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 45.29408203031869,
+          "width": 37.304252096300615,
+          "x": 199.052960300308,
+          "y": 286.17905654495945
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALfJ6KcyBoc5cNCg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 236.08652608823502,
+            "y": 286.40093246176673
+          },
+          "geometry": {
+            "control": {
+              "x": -18.575297216105767,
+              "y": 47.04475974817777
+            },
+            "end": {
+              "x": -37.150594432211534,
+              "y": 94.08951949635554
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 94.34659590717393,
+          "width": 37.80167946429319,
+          "x": 198.61038913998266,
+          "y": 286.27239425635753
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ALfp6HE9XERx7/Hg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 310.3877149526581,
+            "y": 306.7608107003486
+          },
+          "geometry": {
+            "control": {
+              "x": -0.19385747632904327,
+              "y": 24.6195946498257
+            },
+            "end": {
+              "x": -0.38771495265808653,
+              "y": 49.2391892996514
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 49.24470100805826,
+          "width": 1.0876932530863428,
+          "x": 309.6500108497859,
+          "y": 306.75805484614517
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMcKuDil+EQ6rRVg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 310.3877149526581,
+            "y": 306.7608107003486
+          },
+          "geometry": {
+            "control": {
+              "x": -55.53203417198824,
+              "y": 12.245225979061132
+            },
+            "end": {
+              "x": -111.06406834397649,
+              "y": 24.490451958122264
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.17403021712397,
+          "width": 111.21480242711709,
+          "x": 199.2482795671113,
+          "y": 306.41902157084775
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMcuWNJWRWD7OxlQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 421.0640683439765,
+            "y": 331.50954804187774
+          },
+          "geometry": {
+            "control": {
+              "x": -55.53203417198824,
+              "y": 12.245225979061132
+            },
+            "end": {
+              "x": -111.06406834397649,
+              "y": 24.490451958122264
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.17403021712397,
+          "width": 111.21480242711709,
+          "x": 309.9246329584297,
+          "y": 331.1677589123769
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMdV+UMHbYnWPGxQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 421.0640683439765,
+            "y": 331.50954804187774
+          },
+          "geometry": {
+            "control": {
+              "x": -0.19385747632904327,
+              "y": 24.6195946498257
+            },
+            "end": {
+              "x": -0.38771495265808653,
+              "y": 49.2391892996514
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 49.24470100805826,
+          "width": 1.0876932530863428,
+          "x": 420.3263642411043,
+          "y": 331.5067921876743
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMd5CZBvj/fcxrSA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 421.0640683439765,
+            "y": 331.50954804187774
+          },
+          "geometry": {
+            "control": {
+              "x": -55.3381766956592,
+              "y": -12.374368670764568
+            },
+            "end": {
+              "x": -110.6763533913184,
+              "y": -24.748737341529136
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.431866403623076,
+          "width": 110.8291103372249,
+          "x": 310.31133647970483,
+          "y": 306.41924616930163
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMee6dL8p1mi5ZmQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 347.15059443221156,
+            "y": 261.9104805036445
+          },
+          "geometry": {
+            "control": {
+              "x": -18.57529721610578,
+              "y": 47.04475974817774
+            },
+            "end": {
+              "x": -37.15059443221156,
+              "y": 94.08951949635548
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 94.34659590717388,
+          "width": 37.80167946429316,
+          "x": 309.6744574839592,
+          "y": 261.7819422982353
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMfCSQyy5eU+gZWA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 347.15059443221156,
+            "y": 261.9104805036445
+          },
+          "geometry": {
+            "control": {
+              "x": -0.1938574763290717,
+              "y": 24.6195946498257
+            },
+            "end": {
+              "x": -0.3877149526581434,
+              "y": 49.2391892996514
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 49.24470100805826,
+          "width": 1.0876932530863996,
+          "x": 346.4128903293393,
+          "y": 261.9077246494411
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AMfjiVsutLpohXeg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 347.15059443221156,
+            "y": 261.9104805036445
+          },
+          "geometry": {
+            "control": {
+              "x": -55.53203417198827,
+              "y": 12.245225979061104
+            },
+            "end": {
+              "x": -111.06406834397654,
+              "y": 24.490451958122208
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.174030217123914,
+          "width": 111.21480242711715,
+          "x": 236.01115904666472,
+          "y": 261.56869137414367
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANcBiEWyHBE9dHyg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 347.15059443221156,
+            "y": 261.9104805036445
+          },
+          "geometry": {
+            "control": {
+              "x": -18.381439739776738,
+              "y": 22.42516509835204
+            },
+            "end": {
+              "x": -36.762879479553476,
+              "y": 44.85033019670408
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 45.294082030318634,
+          "width": 37.304252096300615,
+          "x": 310.1170286442845,
+          "y": 261.68860458683724
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANcmabbTVEtPMMNQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 347.15059443221156,
+            "y": 261.9104805036445
+          },
+          "geometry": {
+            "control": {
+              "x": 36.95673695588246,
+              "y": 34.79953376911661
+            },
+            "end": {
+              "x": 73.91347391176492,
+              "y": 69.59906753823321
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 70.10869243018459,
+          "width": 74.39335146854745,
+          "x": 346.9106556538203,
+          "y": 261.65566805766883
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANdG6TfMhrXrvhbA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 273.2371205204466,
+            "y": 400.8503301967041
+          },
+          "geometry": {
+            "control": {
+              "x": 18.38143973977671,
+              "y": -22.42516509835204
+            },
+            "end": {
+              "x": 36.76287947955342,
+              "y": -44.85033019670408
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 45.294082030318634,
+          "width": 37.30425209630056,
+          "x": 272.966434212073,
+          "y": 355.7781240831927
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANdoKTVE0Vem+8uw==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 273.2371205204466,
+            "y": 400.8503301967041
+          },
+          "geometry": {
+            "control": {
+              "x": -36.95673695588249,
+              "y": -34.79953376911661
+            },
+            "end": {
+              "x": -73.91347391176498,
+              "y": -69.59906753823321
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 70.10869243018459,
+          "width": 74.39335146854751,
+          "x": 199.08370783029034,
+          "y": 330.9964502124952
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANeJeY37afUc1XlA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 273.2371205204466,
+            "y": 400.8503301967041
+          },
+          "geometry": {
+            "control": {
+              "x": 18.575297216105753,
+              "y": -47.04475974817774
+            },
+            "end": {
+              "x": 37.150594432211506,
+              "y": -94.08951949635548
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 94.34659590717388,
+          "width": 37.8016794642931,
+          "x": 272.9115780044058,
+          "y": 306.6322724949394
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANen6N8wsbO36QAg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 383.913473911765,
+            "y": 425.59906753823327
+          },
+          "geometry": {
+            "control": {
+              "x": -36.95673695588249,
+              "y": -34.799533769116636
+            },
+            "end": {
+              "x": -73.91347391176498,
+              "y": -69.59906753823327
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 70.10869243018465,
+          "width": 74.39335146854751,
+          "x": 309.76006122160874,
+          "y": 355.7451875540243
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANfFWYkfm+wCawcg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 383.913473911765,
+            "y": 425.59906753823327
+          },
+          "geometry": {
+            "control": {
+              "x": 18.38143973977671,
+              "y": -22.425165098352068
+            },
+            "end": {
+              "x": 36.76287947955342,
+              "y": -44.850330196704135
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 45.29408203031869,
+          "width": 37.30425209630056,
+          "x": 383.6427876033914,
+          "y": 380.52686142472186
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ANfn6MZx2EGrETRA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 383.913473911765,
+            "y": 425.59906753823327
+          },
+          "geometry": {
+            "control": {
+              "x": 18.575297216105753,
+              "y": -47.04475974817777
+            },
+            "end": {
+              "x": 37.150594432211506,
+              "y": -94.08951949635554
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 94.34659590717393,
+          "width": 37.8016794642931,
+          "x": 383.5879313957242,
+          "y": 331.38100983646854
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOcKudn29L2u2yIQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 383.913473911765,
+            "y": 425.59906753823327
+          },
+          "geometry": {
+            "control": {
+              "x": -55.3381766956592,
+              "y": -12.374368670764596
+            },
+            "end": {
+              "x": -110.6763533913184,
+              "y": -24.748737341529193
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.431866403623133,
+          "width": 110.8291103372249,
+          "x": 273.16074204749333,
+          "y": 400.5087656656571
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOcq+FY84G8K/DPQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 272.84940556778844,
+            "y": 450.0895194963555
+          },
+          "geometry": {
+            "control": {
+              "x": 18.57529721610578,
+              "y": -47.04475974817774
+            },
+            "end": {
+              "x": 37.15059443221156,
+              "y": -94.08951949635548
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 94.34659590717388,
+          "width": 37.80167946429316,
+          "x": 272.52386305174764,
+          "y": 355.8714617945908
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOdKeKKLLnEpNdqA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 272.84940556778844,
+            "y": 450.0895194963555
+          },
+          "geometry": {
+            "control": {
+              "x": 18.381439739776738,
+              "y": -22.42516509835204
+            },
+            "end": {
+              "x": 36.762879479553476,
+              "y": -44.85033019670408
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 45.294082030318634,
+          "width": 37.304252096300615,
+          "x": 272.57871925941487,
+          "y": 405.0173133828441
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOdn6QYqHwFmyCAw==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 272.84940556778844,
+            "y": 450.0895194963555
+          },
+          "geometry": {
+            "control": {
+              "x": -36.95673695588248,
+              "y": -34.79953376911661
+            },
+            "end": {
+              "x": -73.91347391176495,
+              "y": -69.59906753823321
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 70.10869243018459,
+          "width": 74.39335146854748,
+          "x": 198.69599287763222,
+          "y": 380.2356395121466
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOeIKEAVM8LHi2aQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 272.84940556778844,
+            "y": 450.0895194963555
+          },
+          "geometry": {
+            "control": {
+              "x": 0.1938574763290717,
+              "y": -24.6195946498257
+            },
+            "end": {
+              "x": 0.3877149526581434,
+              "y": -49.2391892996514
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 49.24470100805826,
+          "width": 1.0876932530863996,
+          "x": 272.4994164175743,
+          "y": 400.84757434250065
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOemGKteMSqno3Wg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 272.84940556778844,
+            "y": 450.0895194963555
+          },
+          "geometry": {
+            "control": {
+              "x": 55.53203417198827,
+              "y": -12.245225979061104
+            },
+            "end": {
+              "x": 111.06406834397654,
+              "y": -24.490451958122208
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.7,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 25.174030217123914,
+          "width": 111.21480242711715,
+          "x": 272.77403852621813,
+          "y": 425.2572784087324
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOfIqJsdm80S4YeA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 16,
+            "width": 16,
+            "x": 302,
+            "y": 348
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 16.399999999999977,
+          "width": 16.399999999999977,
+          "x": 301.8,
+          "y": 347.8
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AOfsOLFuj5nXkKeg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 416.6763533913184,
+            "y": 376.74873734152914
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 416.4763533913184,
+          "y": 376.54873734152915
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APcEGP8Os3rG9gGw==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 305.6122850473419,
+            "y": 401.2391892996514
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 305.4122850473419,
+          "y": 401.0391892996514
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APcVyHxZcIPa323g==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 342.7628794795534,
+            "y": 307.1496698032959
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 342.56287947955343,
+          "y": 306.94966980329593
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APclGcxc+hwYbPjg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 195.3236466086816,
+            "y": 327.25126265847086
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 195.1236466086816,
+          "y": 327.0512626584709
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APc42BpjOI2aN7Gw==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 194.93593165602348,
+            "y": 376.49045195812226
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 194.7359316560235,
+          "y": 376.2904519581223
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APdLiRhOCE7LqvYw==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 232.08652608823502,
+            "y": 282.40093246176673
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 231.88652608823503,
+          "y": 282.20093246176674
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APdbqaj9UKAxBD3Q==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 306.3877149526581,
+            "y": 302.7608107003486
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 306.1877149526581,
+          "y": 302.5608107003486
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APdwWe8530Ic660w==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 417.0640683439765,
+            "y": 327.50954804187774
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 416.8640683439765,
+          "y": 327.30954804187775
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APeDCX23nyLjpH/A==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 343.15059443221156,
+            "y": 257.9104805036445
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 342.9505944322116,
+          "y": 257.71048050364453
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APeSqdDdZFFnd9bA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 269.2371205204466,
+            "y": 396.8503301967041
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 269.0371205204466,
+          "y": 396.6503301967041
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APeiiCFvZoyiv0gA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 379.913473911765,
+            "y": 421.59906753823327
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 379.713473911765,
+          "y": 421.3990675382333
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APexWV3CJmGjp2nA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          },
+          "frame": {
+            "height": 8,
+            "width": 8,
+            "x": 268.84940556778844,
+            "y": 446.0895194963555
+          },
+          "geometry": {
+            "kind": "ellipse"
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 8.399999999999977,
+          "width": 8.399999999999977,
+          "x": 268.64940556778845,
+          "y": 445.8895194963555
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1APe/+HQXdbRZhLLw==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 39,
+            "width": 535,
+            "x": 55,
+            "y": 451
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 39,
+          "width": 535,
+          "x": 55,
+          "y": 451
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AQcSKEnmcEJb4CKw==",
+        "text": "Центр и 12 соседей. Рисунок — отображение сети.",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 55,
+            "y": 500
+          },
+          "geometry": {
+            "control": {
+              "x": 537.5,
+              "y": 0
+            },
+            "end": {
+              "x": 1075,
+              "y": 0
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.9,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 0.8999999999999773,
+          "width": 1075,
+          "x": 55,
+          "y": 499.55
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AQegeTpXp7XsUnug==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 52,
+            "width": 510,
+            "x": 55,
+            "y": 515
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 52,
+          "width": 510,
+          "x": 55,
+          "y": 515
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AQfwmF6dETRSmgcg==",
+        "text": "3. СКОЛЬКО ЭНЕРГИИ ОСТАЛОСЬ",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 52,
+            "width": 500,
+            "x": 630,
+            "y": 515
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 52,
+          "width": 500,
+          "x": 630,
+          "y": 515
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AReXyBVI79w1bgGw==",
+        "text": "4. ПРОВЕРЕННЫЙ РЕЗУЛЬТАТ",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 90,
+            "y": 705
+          },
+          "geometry": {
+            "control": {
+              "x": 215,
+              "y": 0
+            },
+            "end": {
+              "x": 430,
+              "y": 0
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.9,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 0.900000000000091,
+          "width": 430,
+          "x": 90,
+          "y": 704.55
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1AScU+Y5IAy6KUdlQ==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 90,
+            "y": 705
+          },
+          "geometry": {
+            "control": {
+              "x": 0,
+              "y": -70
+            },
+            "end": {
+              "x": 0,
+              "y": -140
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.9,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.38823530077934265,
+            "green": 0.4784314036369324,
+            "red": 0.3137255012989044
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 140,
+          "width": 0.9000000000000057,
+          "x": 89.55,
+          "y": 565
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ASc7qHeudKXSHJsA==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 90,
+            "y": 705
+          },
+          "geometry": {
+            "control": {
+              "x": 215,
+              "y": 0
+            },
+            "end": {
+              "x": 430,
+              "y": 0
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 0.40000000000009095,
+          "width": 430,
+          "x": 90,
+          "y": 704.8
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ASde+FlJOW5wipOg==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 31.200000000000003,
+            "width": 32,
+            "x": 55,
+            "y": 695
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 31.200000000000045,
+          "width": 32,
+          "x": 55,
+          "y": 695
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ASe0+cev4pplKNAg==",
+        "text": "0",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 1,
+            "width": 1,
+            "x": 90,
+            "y": 635
+          },
+          "geometry": {
+            "control": {
+              "x": 215,
+              "y": 0
+            },
+            "end": {
+              "x": 430,
+              "y": 0
+            },
+            "kind": "line",
+            "start": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          "lineWidth": 0.4,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": {
+            "alpha": 1,
+            "blue": 0.800000011920929,
+            "green": 0.8392156958580017,
+            "red": 0.800000011920929
+          }
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 0.40000000000009095,
+          "width": 430,
+          "x": 90,
+          "y": 634.8
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ATcvWXHTKBpCRQ8w==",
+        "text": "",
+        "textTruncated": false
+      },
+      {
+        "appearance": {
+          "endArrow": false,
+          "fillColor": null,
+          "frame": {
+            "height": 31.200000000000003,
+            "width": 32,
+            "x": 55,
+            "y": 625
+          },
+          "geometry": {
+            "cornerRadius": null,
+            "kind": "rectangle"
+          },
+          "lineWidth": 0,
+          "opacity": 1,
+          "rotation": 0,
+          "startArrow": false,
+          "strokeColor": null
+        },
+        "availableOperations": [
+          "move",
+          "delete",
+          "update_text",
+          "update_shape"
+        ],
+        "bounds": {
+          "height": 31.200000000000045,
+          "width": 32,
+          "x": 55,
+          "y": 625
+        },
+        "kind": "shape",
+        "precondition": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+        "ref": "shape:Y3JkdAcAAAASCWIHCAUSA4gBADITGhECAaGhA1ATd5WGMD1dXvU8rA==",
+        "text": "50",
+        "textTruncated": false
+      }
+    ],
+    "pageID": "D4907874-0071-424A-A3CD-85E4AB1F275D",
+    "paperLayout": {
+      "bounds": {
+        "height": 841.8897637795277,
+        "width": 1190.5511811023623,
+        "x": 0,
+        "y": 0
+      },
+      "contentRect": {
+        "height": 841.8897637795277,
+        "width": 1190.5511811023623,
+        "x": 0,
+        "y": 0
+      },
+      "kind": "blank",
+      "spacing": 14.173228346456694
+    },
+    "paperStyle": {
+      "backgroundColor": {
+        "alpha": 1,
+        "blue": 0.969,
+        "green": 0.988,
+        "red": 0.992
+      },
+      "kind": "blank",
+      "lineColor": {
+        "alpha": 0.105,
+        "blue": 0.67,
+        "green": 0.49,
+        "red": 0.31
+      },
+      "lineWidthMM": 0.13,
+      "marginsMM": {
+        "bottom": 0,
+        "leading": 0,
+        "top": 0,
+        "trailing": 0
+      },
+      "spacingMM": 5
+    },
+    "pdfObjects": [],
+    "pendingChanges": [],
+    "region": {
+      "height": 841.8897637795276,
+      "width": 1190.5511811023623,
+      "x": 0,
+      "y": 0
+    },
+    "revision": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+    "synchronization": {
+      "deviceAvailable": true,
+      "liveSelectionAvailable": false,
+      "source": "replica",
+      "sourceRevision": "F9316D53-E4BD-43B3-884D-80FBF894ED92",
+      "synchronizedAt": "2026-11-03T10:45:16.155Z",
+      "textIndexIsCurrent": true,
+      "textIndexRevision": "F9316D53-E4BD-43B3-884D-80FBF894ED92"
+    },
+    "text": "\n\nОБЪЁМНОЕ ТЕЛО ИЗ ПЕРИОДОВ\nСовместный опыт calc / Maude · 3 ноября 2026\n\nОдин местный импульс вовлёк соседей в сохраняющийся общий ход.\nКаждый участок хранит фазу и направленное продолжение. Форма получается из их взаимодействия.\n1. ОБЪЁМНАЯ СЕТЬ КОНТАКТОВ\n2. ЧТО ДЕЛАЕТ КАЖДЫЙ УЧАСТОК\nХод изменяет фазу, фаза определяет возврат.\nРазность фаз соседей передаёт воздействие.\nСильное возбуждение меняет собственный темп.\nБольшая часть движения остаётся собранной.\n25 циклов центрального участка за 4000 шагов.\nПериод: 7,75–7,80 единицы времени модели.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nЦентр и 12 соседей. Рисунок — отображение сети.\n\n3. СКОЛЬКО ЭНЕРГИИ ОСТАЛОСЬ\n4. ПРОВЕРЕННЫЙ РЕЗУЛЬТАТ\n\n\n\n0\n\n50\n\n100\n0\n100\n200\nЗелёный: периоды. Коричневый: линейный контроль.\n99,68% — в центральных 13 участках.\n98,95% — после дополнительного удара.\n22,62% — у линейного контроля.\nБольшая область и меньший шаг сохранили режим.\nОбщий угловой момент исходного режима: 0.\nПосле удара максимум остался на прежнем месте.\nПолучено локализованное колеблющееся образование. Сеть и фазовый закон заданы; инерционная масса и гравитация не выведены.",
+    "textOffset": 0,
+    "textTotal": 1137
+  }
+}

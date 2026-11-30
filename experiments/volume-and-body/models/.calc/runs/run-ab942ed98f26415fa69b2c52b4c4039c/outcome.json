@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.retained-cycle.3b3dc23cfbbc",
+    "source_digest": "sha256:5ac5c45ecef377f55c60abc2def79ff3bef864de6d8b174520b0bd73e76a70e2",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-ab942ed98f26415fa69b2c52b4c4039c",
+    "created_at": "2026-11-03T11:11:39.078637Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"retained-cycle.maude\", line 76 (mod RETAINED-CYCLE): bad token monus.\nsource: retained-cycle.maude:76\n76 | => world(folded,D,H,jump(U,D monus C),at(D,I,J,E))\nhint: check spaces around infix operators and variable declarations in the module that uses them.\nWarning: \"so"
+}

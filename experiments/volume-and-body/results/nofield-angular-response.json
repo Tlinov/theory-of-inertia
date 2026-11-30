@@ -1,0 +1,16 @@
+{
+  "content": [
+    {
+      "text": "{\"commandID\":\"2D5F838B-CA52-421F-AA05-484D7A4EEBE2\",\"status\":\"queued\",\"acceptedAt\":1793702924127,\"updatedAt\":1793702924127,\"delivery\":\"pending\"}",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "acceptedAt": 1793702924127,
+    "commandID": "2D5F838B-CA52-421F-AA05-484D7A4EEBE2",
+    "delivery": "pending",
+    "status": "queued",
+    "updatedAt": 1793702924127
+  }
+}

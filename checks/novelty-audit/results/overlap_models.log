@@ -1,0 +1,2 @@
+overlap-30-s4 variables 56 models 6 I-patterns [(0, 0, 1, 1), (0, 1, 0, 1), (0, 1, 1, 0), (1, 0, 0, 1), (1, 0, 1, 0), (1, 1, 0, 0)] L all true True R all false True
+overlap-80-s4 variables 156 models 6 I-patterns [(0, 0, 1, 1), (0, 1, 0, 1), (0, 1, 1, 0), (1, 0, 0, 1), (1, 0, 1, 0), (1, 1, 0, 0)] L all true True R all false True

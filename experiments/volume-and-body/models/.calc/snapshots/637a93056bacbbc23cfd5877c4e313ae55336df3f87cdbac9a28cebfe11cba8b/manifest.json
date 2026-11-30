@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.localized-body.2175176862a8",
+  "summary": "Direct source localized-body.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "LOCALIZED-BODY",
+  "sources": [
+    "localized-body.maude"
+  ]
+}

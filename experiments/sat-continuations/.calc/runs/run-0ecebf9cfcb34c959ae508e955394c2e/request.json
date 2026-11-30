@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.composition.bda0740c12cc",
+  "source": {
+    "path": "models/composition.maude",
+    "module": "SAT-COMPOSITION"
+  },
+  "operation": "eval",
+  "input": "joint(false)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

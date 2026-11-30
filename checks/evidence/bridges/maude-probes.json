@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "binary",
+      "outcome": {
+        "operation": "eval",
+        "preview": {
+          "term": {
+            "reference": "run-92af7792e43649668b2a36dbfa639f6d",
+            "sort": "Four",
+            "text": "four(4, 0, -4, 0)",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.phase-bridge.75603249724c",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:04131686bd361ff79da25e7cf9f4e7241e030d036b144c76f99f19cb1ea918ba",
+          "transitions_committed": 0
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks/models",
+          "runs",
+          "show",
+          "run-92af7792e43649668b2a36dbfa639f6d",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-92af7792e43649668b2a36dbfa639f6d",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "value",
+        "view": "summary"
+      }
+    },
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "coarse",
+      "outcome": {
+        "operation": "eval",
+        "preview": {
+          "term": {
+            "reference": "run-288744c834024582b9d4da6e0a25470c",
+            "sort": "Four",
+            "text": "four(16, 0, -16, 0)",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.phase-bridge.75603249724c",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:04131686bd361ff79da25e7cf9f4e7241e030d036b144c76f99f19cb1ea918ba",
+          "transitions_committed": 0
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks/models",
+          "runs",
+          "show",
+          "run-288744c834024582b9d4da6e0a25470c",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-288744c834024582b9d4da6e0a25470c",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "value",
+        "view": "summary"
+      }
+    },
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "reverse",
+      "outcome": {
+        "operation": "eval",
+        "preview": {
+          "term": {
+            "reference": "run-dfa47c786b194eb3b27752b18f18ada2",
+            "sort": "State",
+            "text": "state(2, 3)",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.phase-bridge.75603249724c",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:04131686bd361ff79da25e7cf9f4e7241e030d036b144c76f99f19cb1ea918ba",
+          "transitions_committed": 0
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks/models",
+          "runs",
+          "show",
+          "run-dfa47c786b194eb3b27752b18f18ada2",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-dfa47c786b194eb3b27752b18f18ada2",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "value",
+        "view": "summary"
+      }
+    }
+  ],
+  "command": "batch",
+  "not_run": [],
+  "schema_version": 1,
+  "status": "complete",
+  "view": "summary"
+}

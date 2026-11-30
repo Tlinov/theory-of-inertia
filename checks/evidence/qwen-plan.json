@@ -1,0 +1,212 @@
+{
+  "status": "exact model behavior; compact retained member spans; scalar-work locality remains open",
+  "scope": "64 rows x2048 inputs, then actual full Qwen2.5-0.5B input40582 and3 greedy choices; all151936 initial raw Returns, initial trace, final numerical state, ready state and Native learning image compared with previous CPU execution",
+  "source": {
+    "commits": {
+      "Periodic_memory": "ddfa652e14df60e4497493174af039c4beb0fe70",
+      "Qwen2.5-0.5B/periodic_weights": "ee8ac0735e06a7621a208b6063d29abc21f93d4a"
+    },
+    "snapshot": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/nested-plan-source-v3",
+    "build_receipt": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/nested-plan-build-v3.json",
+    "build_receipt_sha256": "3649539b3154479b4001d59c45e78520bbb66f39a8fbc06f4df8636ea47545b8",
+    "source_manifests_sha256": {
+      "Periodic_memory": "aea992e307beb2acb0164737800722c1f079889916423507ee3515ec89454595",
+      "Qwen2.5-0.5B/periodic_weights": "3391cf69df9e0b9b920808a528eec0edad1532753b27fdf4cfa09fda2c050b56"
+    },
+    "build_command": [
+      "cargo",
+      "build",
+      "--release",
+      "--offline",
+      "--manifest-path",
+      "artifacts/nested-plan-source-v3/Qwen2.5-0.5B/periodic_weights/Cargo.toml",
+      "--target-dir",
+      "target/nested-plan-v3",
+      "--features",
+      "gpu",
+      "--bin",
+      "period-stream",
+      "--bin",
+      "period-score",
+      "--bin",
+      "periodic-weights",
+      "--bin",
+      "nested-plan-probe"
+    ],
+    "binaries": {
+      "period-stream": {
+        "path": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/target/nested-plan-v3/release/period-stream",
+        "sha256": "e1037d3881c691309767cdcb13d220a77ff83a2e7fdd4316b6519866b02ac9bc"
+      },
+      "period-score": {
+        "path": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/target/nested-plan-v3/release/period-score",
+        "sha256": "5eb77778ed6d9a9d096bd455629d8fd4eae86127241c31bd6ae6dce31bf3389d"
+      },
+      "periodic-weights": {
+        "path": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/target/nested-plan-v3/release/periodic-weights",
+        "sha256": "943e88033a0678bf0b9386b486d639ffb930dde448de01a85bc0ad18718f1dac"
+      },
+      "nested-plan-probe": {
+        "path": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/target/nested-plan-v3/release/nested-plan-probe",
+        "sha256": "55aad66404ad4fb5fdecb7c66a8dcfc570379d534ffb085621f565058f9a204a"
+      }
+    },
+    "rustc": "rustc 1.94.1 (e408947bf 2026-03-25)\nbinary: rustc\ncommit-hash: e408947bfd200af42db322daf0fadfe7e26d3bd1\ncommit-date: 2026-03-25\nhost: aarch64-apple-darwin\nrelease: 1.94.1\nLLVM version: 21.1.8\n"
+  },
+  "package": {
+    "path": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/relative-stream-discovered",
+    "stream_sha256": "c944a01d0f4198190ca8c43cc5efdfa9dbef197b9f0a7796a84a2024689b880b"
+  },
+  "probe": {
+    "wall_seconds": 0.29971016600029543,
+    "user_seconds": 0.023294,
+    "system_seconds": 0.009382,
+    "maximum_resident_bytes": 11632640,
+    "result": {
+      "changed": {
+        "body_child_returns": 131072,
+        "edges": 64,
+        "internal_deliveries": 131072,
+        "nodes": 64,
+        "plan_bytes": 198640,
+        "preparation_nanos": 170459,
+        "root_deliveries": 64,
+        "span_contributions": 131072
+      },
+      "changed_seconds": 0.000651416,
+      "checkpoint_bytes": 461541,
+      "construct_seconds": 0.000273375,
+      "exact": true,
+      "first": {
+        "body_child_returns": 131072,
+        "edges": 64,
+        "internal_deliveries": 131072,
+        "nodes": 64,
+        "plan_bytes": 198640,
+        "preparation_nanos": 178584,
+        "root_deliveries": 64,
+        "span_contributions": 131072
+      },
+      "first_seconds": 0.001272583,
+      "restore_seconds": 0.008432708,
+      "rows": 64,
+      "save_seconds": 0.005571583,
+      "width": 2048
+    },
+    "build_receipt_sha256": "3649539b3154479b4001d59c45e78520bbb66f39a8fbc06f4df8636ea47545b8",
+    "harness_source": "use periodic_weights::inertia::{Engine, Result, Return, program::Builder};\nuse std::time::Instant;\nfn atom(n: u64) -> Return { Return::with_lanes([n, 0, 0, 0, 0], false) }\nfn metrics(e: &Engine<'_>) -> serde_json::Value {\n    let m = e.metrics();\n    serde_json::json!({\"nodes\":m.nested_plan_nodes,\"edges\":m.nested_plan_edges,\n        \"plan_bytes\":m.nested_plan_bytes,\"preparation_nanos\":m.nested_preparation_nanos,\n        \"span_contributions\":m.nested_span_contributions,\"internal_deliveries\":m.nested_deliveries,\n        \"root_deliveries\":m.nested_root_deliveries,\"body_child_returns\":m.body_child_returns})\n}\nfn main() -> Result<()> {\n    let mut d=Builder::default(); let x=d.input(); let two=d.double(x);\n    let mut b=Builder::default(); const WIDTH:usize=2048; const ROWS:usize=64;\n    let inputs:Vec<_>=(0..WIDTH).map(|i|(i,b.input())).collect();\n    let outputs=(0..ROWS).map(|row| {\n        let body=b.body((0..WIDTH).map(|i|if i==row {two}else{x}).collect());\n        b.bind(body,&inputs,0,x,false)\n    }).collect();\n    let p=b.finish_with_relations(outputs,serde_json::json!({}),d.forms)?;\n    let now=Instant::now();let mut e=Engine::new(&p)?;let construct=now.elapsed().as_secs_f64();\n    let now=Instant::now();for i in 0..WIDTH {e.set_input(i,atom(3))?;} e.settle()?;\n    let first=now.elapsed().as_secs_f64();let first_metrics=metrics(&e);\n    let now=Instant::now();let saved=serde_json::to_vec(&e.checkpoint()?)?;\n    let save=now.elapsed().as_secs_f64(); let now=Instant::now();\n    let mut resumed=Engine::resume(&p,serde_json::from_slice(&saved)?)?;\n    let restore=now.elapsed().as_secs_f64();let now=Instant::now();\n    resumed.set_input(0,atom(4))?;resumed.settle()?;let changed=now.elapsed().as_secs_f64();\n    assert_eq!(resumed.output(0)?,&atom((WIDTH*3+5) as u64));\n    assert_eq!(resumed.output(1)?,&atom((WIDTH*3+4) as u64));\n    println!(\"{}\",serde_json::json!({\"width\":WIDTH,\"rows\":ROWS,\"construct_seconds\":construct,\n        \"first_seconds\":first,\"save_seconds\":save,\"restore_seconds\":restore,\n        \"changed_seconds\":changed,\"checkpoint_bytes\":saved.len(),\"first\":first_metrics,\n        \"changed\":metrics(&resumed),\"exact\":true}));Ok(())\n}\n",
+    "harness_sha256": "4f16622804f339c38d616dcdc54249804f6b8403993ee370d81dc16a21175344",
+    "argv": [
+      "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/target/nested-plan-v3/release/nested-plan-probe"
+    ]
+  },
+  "model": {
+    "argv": [
+      "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/target/nested-plan-v3/release/period-stream",
+      "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/relative-stream-discovered",
+      "--ids",
+      "40582",
+      "--steps",
+      "3",
+      "--trace",
+      "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/nested-plan-compact-model/trace.json",
+      "--logits",
+      "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/nested-plan-compact-model/logits.bin",
+      "--save",
+      "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/nested-plan-compact-model/state.json"
+    ],
+    "wall_seconds": 79.01726162499108,
+    "user_seconds": 94.659861,
+    "system_seconds": 2.8419499999999998,
+    "maximum_resident_bytes": 6146932736,
+    "loaded_seconds": 61.214345083,
+    "first_input_seconds": 7.545753541,
+    "following_step_seconds": [
+      4.699864375,
+      4.6409525
+    ],
+    "tokens": [
+      6020,
+      49593,
+      69859
+    ],
+    "metrics": {
+      "active_call_sites": 2019,
+      "addressed_child_returns": 2683518,
+      "body_child_returns": 1475830454,
+      "closed_relation_effects": 768902,
+      "compound_resolutions": 75,
+      "continuation_hits": 0,
+      "continued_calls": 0,
+      "delta_body_executions": 1152,
+      "established_body_actions": 1029941,
+      "executions": 4700358,
+      "fragment_deliveries": 340764,
+      "fragment_returns": 21690,
+      "gpu_actions": 0,
+      "gpu_child_actions": 0,
+      "gpu_downloaded_bytes": 0,
+      "gpu_resident_bytes": 0,
+      "gpu_returns": 0,
+      "gpu_scratch_bytes": 0,
+      "gpu_uploaded_bytes": 0,
+      "linear_device": null,
+      "nested_deliveries": 1480550952,
+      "nested_plan_bytes": 638404849,
+      "nested_plan_edges": 2406367,
+      "nested_plan_nodes": 2275254,
+      "nested_preparation_nanos": 1711316204,
+      "nested_root_deliveries": 1368186,
+      "nested_span_contributions": 1474700037,
+      "parallel_relation_batches": 72,
+      "prepared_relation_jobs": 350208,
+      "response_pages_allocated": 17605,
+      "response_pages_idle": 17570,
+      "response_pages_reused": 1079403,
+      "series_executions": 8177,
+      "series_hits": 895,
+      "series_retained_rows": 5040,
+      "shared_child_executions": 29746318,
+      "shared_return_deliveries": 2735841,
+      "volume_hits": 0
+    },
+    "checkpoint_bytes": 2635906,
+    "comparisons": {
+      "raw_returns_exact": true,
+      "trace_exact": true,
+      "model_state_exact": true,
+      "ready_exact": true,
+      "learning_image_equal": true
+    },
+    "readout_sha256": "256cedbf2220aa394bd65c5eeab4a64fc44d2aeb42dbef469ea6977095518699",
+    "trace_sha256": "9469cf82dc2eabe54447a422bf1a597865b0f9db20e44cbf6eff0d10bc10a464",
+    "session_sha256": "366df227d635a4a45bd76c4b2de56a438273df23de75722674d984cfa2417761",
+    "full_run_receipt": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/nested-plan-compact-model/report.json",
+    "full_run_receipt_sha256": "75bf98bb6cddcba0583c8570857fdf636257d7c37f3f7b24ef939b72ccb3b107",
+    "baseline_receipt_sha256": "261cd8d9195ebd079f5d29a26f9794627b3bb7e1dcf0d4391f1c45495dede678",
+    "composition_counts": {
+      "compound_calls": 1347,
+      "crossed_observation_boundaries": 23,
+      "eliminated_calls": 48,
+      "eliminated_operations": 0,
+      "source_calls": 1395
+    }
+  },
+  "conditions": "Shared M5 Max, RAYON_NUM_THREADS=8; concurrent external quality and build workloads, warm filesystem cache. Work and storage counters are comparable; timing is not an isolated paired speed test.",
+  "initial_dag_comparison": {
+    "receipt": "results/nested-plan-initial.json",
+    "sha256": "f0026828427ada7b56f5b59af65c0433fa513329cb46b3d50d0e5be8988a9e3f",
+    "initial_retained_plan_bytes": 26594479137,
+    "compact_retained_plan_bytes": 638404849,
+    "initial_nested_preparation_seconds": 115.483348078,
+    "compact_nested_preparation_seconds": 1.711316204,
+    "scope": "storage and setup of selected execution organization; initial run had1 model pass, compact run3; whole-process wall ratio is not reported"
+  },
+  "limitations": [
+    "Changing one input inside a2048-member span still evaluates all2048 contributions for each affected row:131072 contributions in the64-row probe, both before and after restore.",
+    "Arbitrary sparse/permuted roles can still expand into per-coefficient leaves and row edges.",
+    "Model run executes1474700037 scalar span contributions across3 passes; reduced plan nodes do not establish equivalent arithmetic work elimination.",
+    "No fresh full-corpus BF16-quality claim is made by this receipt. Donor restoration has its own result in results/nested-plan-weights.json.",
+    "Current primitive numerical execution has not been established as a complete native runtime::Memory relational-period implementation."
+  ]
+}

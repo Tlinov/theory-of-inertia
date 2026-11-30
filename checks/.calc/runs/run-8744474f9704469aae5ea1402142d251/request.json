@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.scale-closure.363c5d82fbd1",
+  "source": {
+    "path": "models/scale-closure.maude",
+    "module": "SCALE-CLOSURE"
+  },
+  "operation": "run",
+  "input": "world(node(0,token(0,1),1) node(1,token(1,0),0),fly(0,token(2,1),0),noneC)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 6
+  }
+}

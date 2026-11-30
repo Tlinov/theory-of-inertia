@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.return-source.800f291057f9",
+  "source": {
+    "path": "models/return-source.maude",
+    "module": "RETURN-SOURCE"
+  },
+  "operation": "eval",
+  "input": "bodyRate(w8) / bodyRate(w4)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.localized-body.2175176862a8",
+  "source": {
+    "path": "localized-body.maude",
+    "module": "LOCALIZED-BODY"
+  },
+  "operation": "eval",
+  "input": "sine(2097152)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

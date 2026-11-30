@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.retained-cycle.3b3dc23cfbbc",
+    "source_digest": "sha256:cbdef5f9a69998fd2b70a3cab8c0b181ae5fbef3043a824c380f177623555243",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 8,
+      "trace_bytes": 65536
+    },
+    "transitions_committed": 8
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-9fda9e74f45a422bb80b29d1059958d6",
+    "created_at": "2026-11-03T09:59:45.608568Z"
+  },
+  "trace": {
+    "initial": {
+      "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(0, cons(1, cons(7, cons(3, cons(4, cons(5, cons(6, cons(2, nil)))))))))",
+      "sort": "State",
+      "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+    },
+    "steps": [
+      {
+        "id": "sha256:0a0f1f08f84d862a939f5d5f3f175bf1291994fa6ab87c3a9cf49cc7e6a053ec",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(1, cons(7, cons(3, cons(4, cons(5, cons(6, cons(2, cons(0, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      },
+      {
+        "id": "sha256:6281dcdd48968890efb1c4469c886d033a90d13408787fbd4f83e6fb403a2bd1",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(7, cons(3, cons(4, cons(5, cons(6, cons(2, cons(0, cons(1, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      },
+      {
+        "id": "sha256:c3fbd09fe5144f3770039c61bc78d78a86e2b61fdde056afec4d70d54b801957",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(3, cons(4, cons(5, cons(6, cons(2, cons(0, cons(1, cons(7, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      },
+      {
+        "id": "sha256:e0df186c33f2b7181182e503bfd708e57c15d580739c00a4a120b563d7923af8",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(4, cons(5, cons(6, cons(2, cons(0, cons(1, cons(7, cons(3, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      },
+      {
+        "id": "sha256:762b6ee9e3c4b728c9aeef23a3d598ecce56fa08e5c4e1a56cfabff9b82b527f",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(5, cons(6, cons(2, cons(0, cons(1, cons(7, cons(3, cons(4, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      },
+      {
+        "id": "sha256:251d37fe48bb316e37276221edf54e7a8cca1ca6753b29d5ab2285284ba444ab",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(6, cons(2, cons(0, cons(1, cons(7, cons(3, cons(4, cons(5, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      },
+      {
+        "id": "sha256:f6665fc8334efdcd57f2013e3f10883eb2473f1b93f1fc9c744916219df34670",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(2, cons(0, cons(1, cons(7, cons(3, cons(4, cons(5, cons(6, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      },
+      {
+        "id": "sha256:0b9449d0534eb5e6e70f7fc3b14944319a62c2a630b5dd144a0b76de48cc8616",
+        "label": "one-preserved-passage",
+        "substitution": "'R:Row <- (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]) ; 'X:Row <- (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))])",
+        "term": {
+          "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(0, cons(1, cons(7, cons(3, cons(4, cons(5, cons(6, cons(2, nil)))))))))",
+          "sort": "State",
+          "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+        }
+      }
+    ]
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(0, cons(1, cons(7, cons(3, cons(4, cons(5, cons(6, cons(2, nil)))))))))",
+    "sort": "State",
+    "native": "(('memory).Qid[((('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[(('0.Zero).Qid, ('nil.Row).Qid)]))]))]))]))]))]))]))]), (('cons).Qid[(('0.Zero).Qid, (('cons).Qid[((('s_).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^7).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('cons).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('nil.Row).Qid)]))]))]))]))]))]))]))]))])"
+  }
+}

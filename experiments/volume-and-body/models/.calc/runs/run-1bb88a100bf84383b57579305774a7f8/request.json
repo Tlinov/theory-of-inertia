@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.body-analysis.c8d412688c76",
+  "source": {
+    "path": "body-analysis.maude",
+    "module": "BODY-ANALYSIS"
+  },
+  "operation": "eval",
+  "input": "inspect(1,cells(cell(0,1),empty))",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

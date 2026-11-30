@@ -1,0 +1,35 @@
+{
+  "periodic_body_mechanism_used": true,
+  "newton_equations_used_in_this_executor": false,
+  "original_three_body_gravity_goal_complete": false,
+  "correctness": {
+    "formal_receipt_matches_sources": true,
+    "new_lemmas": 8,
+    "named_mechanism_regression_passed": true,
+    "causal_world_cases": 5,
+    "complete_fold_states_compared": 91,
+    "dense_field_crossings": 36,
+    "python_refinement_machine_verified": false
+  },
+  "costs": {
+    "timing_samples_per_configuration": 1,
+    "first_prediction_form_cache_empty": true,
+    "preparation_and_readback_included": true,
+    "fresh_process_and_peak_rss_recorded": true,
+    "timing_variability": "single samples on the shared workstation; no stable coupled-world speedup established",
+    "private_100000_fresh_process_speedup": 18.489467944476097,
+    "large_world_literal_actions": 143060,
+    "large_world_interpreted_actions": 56985,
+    "large_world_fresh_process_speedup_vs_best_native": 0.4590531917556316
+  },
+  "receipts": {
+    "checks/evidence/compiled-returns/results.json": "2280118161975af613f70fde22debc5ce69ef00271aba3705a69b0ca0f8c83a2",
+    "checks/evidence/compiled-returns/cyclic-results.json": "6854402495d97ec70acf658b2a9219f70146ee8ee58563eeab50695b4fe5852b",
+    "checks/evidence/compiled-returns/inputs.json": "42473d1a026f61bfea7c47bb8e6e0a5a8d120a2db710d8f268ad92601459029c",
+    "checks/evidence/compiled-returns/cyclic-inputs.json": "6119853e4c8e4c7ba77249a6804ba4bbe963d9d0e92039dd77aacd46f1f7c378",
+    "checks/evidence/compiled-returns/calc.json": "62484bd048c7e86e9c937c3f28ba202df1d2822f196a2cdd7dcc8791fd4949d0",
+    "checks/evidence/compiled-returns/counterexample.json": "883e8fcd98221c0dadc046ed7d8964483d79d58cd5ceccde15011bdad0b0e09f",
+    "checks/evidence/formal-results.json": "cf7ed581b39f84cc9f7f5adbe599b097a7aa4ab71303410f83fba138ed0b7816",
+    "checks/evidence/incidence-returns/results.json": "a404ebe6a637e93c131b812a4a6c6fb047861a8112f0662998839efdefd5ba1d"
+  }
+}

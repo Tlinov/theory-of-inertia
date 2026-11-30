@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.energy-rebinding.7aa25d39c469",
+  "source": {
+    "path": "models/energy-rebinding.maude",
+    "module": "ENERGY-REBINDING"
+  },
+  "operation": "run",
+  "input": "world(units(0,2),units(2,2),units(4,2),links(0,4))",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 11
+  }
+}

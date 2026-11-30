@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.return-wave.bfc85ed74a4b",
+  "summary": "Direct source return-wave.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "RETURN-WAVE",
+  "sources": [
+    "return-wave.maude"
+  ]
+}

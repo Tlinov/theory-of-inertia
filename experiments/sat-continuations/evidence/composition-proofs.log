@@ -1,0 +1,6 @@
+'Composition.bucket_elimination' does not depend on any axioms
+'Composition.choice_correct' depends on axioms: [propext]
+'Composition.projection_composes' does not depend on any axioms
+'Composition.witness_composes' does not depend on any axioms
+'Composition.xor_bucket' depends on axioms: [propext]
+'Composition.nae_five' depends on axioms: [propext]

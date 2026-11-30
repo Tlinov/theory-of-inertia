@@ -1,0 +1,38 @@
+   Compiling periodic-memory v0.1.0 (/private/var/folders/yx/hdyh02ls1dd_x8fztvp2j1j00000gn/T/periodic-inertia-committed-mzqkaein)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 31.83s
+     Running tests/contact.rs (/var/folders/yx/hdyh02ls1dd_x8fztvp2j1j00000gn/T/periodic-inertia-check-7cp2a3y5/target/debug/deps/contact-6a1af472e5e8fe73)
+
+running 7 tests
+test exact_two_bit_table_and_conserved_meeting ... ok
+test exact_phase_formula_nonzero_origins_and_large_clock ... ok
+test long_repeat_history_has_random_occurrence_access_without_expansion ... ok
+test preview_never_supplies_observed_evidence_or_changes_source ... ok
+test simultaneous_rule_ignores_walker_storage_order ... ok
+test impact_changes_one_part_and_propagates_through_its_shared_node_only ... ok
+test folded_contacts_equal_every_tick_with_owned_debts_and_internal_impact ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.60s
+
+     Running tests/native_core.rs (/var/folders/yx/hdyh02ls1dd_x8fztvp2j1j00000gn/T/periodic-inertia-check-7cp2a3y5/target/debug/deps/native_core-8e7a280aa0e40ee1)
+
+running 17 tests
+test child_running_keeps_its_address_until_the_complete_return ... ok
+test physical_aliases_share_internal_state_and_independent_occurrences_do_not ... ok
+test mmap_poles_are_bit_packed_and_record_offsets_survive_growth_and_reopen ... ok
+test old_spatial_contact_does_not_reexchange_or_teleport_a_new_neighbors_pole ... ok
+test simultaneous_discovered_contact_uses_physical_ports_not_allocation_order ... ok
+test observed_closed_paths_consolidate_and_forecast_cannot_train_the_bank ... ok
+test one_exchange_per_tick_recovers_the_exact_observed_loop_width ... ok
+test dynamic_terminal_contacts_reuse_local_certificates_without_future_expansion ... ok
+test checkpoint_retains_live_phases_debts_aliases_and_compressed_continuations ... ok
+test spatial_contacts_survive_route_changes_parallel_resume_and_checkpoint ... ok
+test long_periodic_surface_motion_and_interrupted_parallel_discovery_are_real ... ok
+test internal_echo_clock_measures_channel_and_conserves_supplied_excitation ... ok
+test declared_and_dynamic_boundary_meetings_match_reference_after_phase_changing_hits ... ok
+test shared_span_bulk_ranges_nonzero_phases_reverse_and_interior_impact_are_exact ... ok
+test new_spatial_contacts_are_discovered_without_declared_pair_and_match_reference ... ok
+test local_summaries_never_wait_for_the_global_lcm_and_hits_keep_other_generations ... ok
+test parallel_local_segments_preserve_contacts_impacts_and_return_order ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.17s
+

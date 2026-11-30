@@ -1,0 +1,17 @@
+{
+ "dtypes": [
+  "BF16"
+ ],
+ "tensors": 290,
+ "elements": 494032768,
+ "source_bytes": 988065536,
+ "unique_bf16_values": 6723,
+ "order0_entropy_bits_per_weight": 10.5541,
+ "order0_limit_bytes": 651756518,
+ "per_tensor_order0_bytes_without_dictionaries": 650042661,
+ "per_tensor_dictionary_symbols": 662491,
+ "project_artifact_bytes": 677150012,
+ "project_bits_per_weight": 10.9653,
+ "project_vs_global_order0": 1.039,
+ "project_vs_per_tensor_order0": 1.0417
+}

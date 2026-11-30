@@ -1,0 +1,1656 @@
+{
+  "status": "passed",
+  "source_sha256_before": {
+    "checks/models/continuation-ownership.maude": "1faa258cb2d31b74c73a3db62ca78126542c0de84b61626de10012e1e9eed172",
+    "checks/models/incidence-cut.maude": "92da0c9737a76fb35a5c31d029f036e243421da86e5510b9a5328ec5cbd94194",
+    "checks/models/oriented-return.maude": "e1f399a72d1f73ec1b462babde2e6ca4acc59522a58fef7d2e2be367d71ef13e",
+    "checks/models/radial-returns.maude": "2a13791bd20aa4f1a178ab0eacbc68a39e9cc0fa32e701ef91134cf5885fccbf",
+    "checks/models/relational-exchange.maude": "11363023a239ff7833d94140f2a4505dd809dbaaa1215bea48bb938749dd92b5",
+    "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
+    "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
+    "formal/Audit.lean": "119cd6e30a0b9de3792df636d93a516f56f23a8e8e7b51bc16d5272b39c4b53a",
+    "formal/Main.lean": "fe5f1a25d1bce33805671756830cf768c40b81c66cd8fd5568e60f6a10eb3ac9",
+    "formal/MutualReturnMain.lean": "dd8db6a3105526fd4635620d831c9d62ac7513680b031ed2f6db6cdb7f039fcc",
+    "formal/PeriodicInertia/ActiveReturns.lean": "8ca822d4e919576e8f0d9a948a79f68c25ba554ce7df46a86983e1b368e98710",
+    "formal/PeriodicInertia/CollectiveWork.lean": "8ad0ff33848e1e63af456944ef9cf3600610231fe1a7a1fe87c23d8f7d7fe083",
+    "formal/PeriodicInertia/Coupling.lean": "56a0494470d20e804eeebe08564c3c7d228849fd749ff81704ee1d7a243b716a",
+    "formal/PeriodicInertia/Dynamics.lean": "4e30cd313eafad6a5ba70b385a1e9b7bb90b92b88f459deb106b474407c57c88",
+    "formal/PeriodicInertia/EnergyClosure.lean": "bbda8d4a629ec4840820c2796038ecf4f466f461f202ea9adae53ac5b81654e8",
+    "formal/PeriodicInertia/Examples.lean": "2c9bf94c5bf2c1117529b27680ccc7ed68342b72eea033481020b7f08f92bc60",
+    "formal/PeriodicInertia/Exchange.lean": "bad13d53064903857fccaed8b99ddea9a2c4d459098f240d32dd1af1d7b4f500",
+    "formal/PeriodicInertia/Finite.lean": "d749d14756abce033a0bddbc4bd101eb27c89bef79c4eaa4f38c0e5b812c84f6",
+    "formal/PeriodicInertia/Hierarchy.lean": "da1bde1f004a4673877605de52e6116d07a78729e1a1b60627a8b53d185618e9",
+    "formal/PeriodicInertia/IncidenceReturns.lean": "e2422addf876fd900ab7d2183cbc00ee214d2a7497b046c2f092754b8ee802a2",
+    "formal/PeriodicInertia/Memory.lean": "09cb8d5b705c4ed870c5f259c96c13233fccc85bcd19ce0074e552992712e76a",
+    "formal/PeriodicInertia/MicroscopicEnergy.lean": "625c35c8e34acbce3a7179227a0adfb99326f29651199e90d80647c32201f988",
+    "formal/PeriodicInertia/MutualReturn.lean": "fc5705d3e972a4101af02495bd4b3f49bf42afff0be23df041b34c40e1cc6a0f",
+    "formal/PeriodicInertia/PhaseBridge.lean": "fe7a213c414efd14cf2978fec3a9c54d566facc5e30e0ac6596ae5d18f63170c",
+    "formal/PeriodicInertia/RadialReturns.lean": "1ee1fe5fd94064115a365da7770ab2252b93736d4bfa70d64de1453db8e6b5d0",
+    "formal/PeriodicInertia/RelationalBody.lean": "a90ac4600d22a1b5ae455b087c0d25da41180bf6a6c5730df00c26b56e1e6e2e",
+    "formal/PeriodicInertia/ReturnFlux.lean": "fe710513c7ba96e76eb9402190b6e51f96fa68fb07b5c60b49d03e1aebd657c5",
+    "formal/PeriodicInertia/ReturnFormation.lean": "9bdd9c2bfbc62c1daf7d6f9ff6991f9a6e1e97ef4188adb3c5d834753c5d889e",
+    "formal/PeriodicInertia/ReturnGeometry.lean": "8e47b41a3bb88ec1f7f60e13fec4fe8fa3e69ae7cadd3850a2b5cb21a33358c6",
+    "formal/PeriodicInertia/ReturnWork.lean": "7a0c95c497dbd63f73ea8b708f5cd77b450f514f605a856827aea97dd20a0903",
+    "formal/PeriodicInertia/ScaleClosure.lean": "7399b16ddd17f9d34aa26c60101b9232ff0829dd79b644970a58fc3580e3ba2e",
+    "formal/PeriodicInertia.lean": "91e25fa0d867dd16ce0d2953d8619c6635611c5000f890f4e6fe94a7f0c71395",
+    "formal/PhaseBridgeMain.lean": "a5d9721bb507a561b967f27cac184f888bd33123cdf7e6aa2f25a13eb6bd65be",
+    "formal/ReturnGeometryMain.lean": "de28aeb1b8ef10a3496cd9dbcc7975b58736e9b615ca215cafd469e1ec6a7ab7",
+    "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
+    "formal/lakefile.toml": "8cc1c254d4002879e12d0a7e9e0c6c5314792c4182ef9b73b2c6863426453caf",
+    "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
+    "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
+    "physics/active_return_forms.py": "5c452d8ad0e8014d8174a7049818691416b259459d3ff00621dc3e2bec95de2b",
+    "physics/active_returns.py": "5c329c0228cac9e341c0a77b72cf0860aeb0efc4db6bfbf9eba76b6777ad4c8f",
+    "physics/clock_comparison.py": "a89aea1dcadc1863e991fcff9db4e27f6f5449f5d8c02ac91642a6cebc9065df",
+    "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
+    "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
+    "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/incidence_body.py": "f21366349064a2d67cdd10cc90bfda695e9af66b43d2d6f99fc2f7ca32fb8fcd",
+    "physics/incidence_experiment.py": "fc291dd7aa74c3a11875c56c0d251e2962604a2deaf0a30587db0d7e2fbbbeb0",
+    "physics/incidence_returns.py": "7b18edb2dedd18962c154e307e4587ac9a29926b6a22016980a88eed22a9404e",
+    "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
+    "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
+    "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
+    "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
+    "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
+    "physics/return_particles.py": "e356f80a6a78e4eaba3dee8c1c737943598a3af11e508c18ec80a18128167b8a",
+    "physics/return_weave.py": "77d524620ae7d13c5cc7db35ac525bf388baa6b89f30d16f893df0dc25c44ed5",
+    "physics/return_work.py": "705d14a2be93963c4c9ec03fdfa1805be08a79fdebfa86590e88e17b20ce3ca3",
+    "physics/run_incidence.py": "9ee793ba428746bc17ce70e7e8eb09c673206c810f04dbbbc25101c0ee05af6d",
+    "physics/spatial_energy.py": "d5c2ed51ff9d20fb419fb7e9507728b7994cc319cae76915360de653e39dc1e3",
+    "tests/test_active_returns.py": "35e1d03754100f7f2001347735cd482da7d76db8af4883e70d5e4f01c45dcd25",
+    "tests/test_energy_returns.py": "ce0d984b9febc44bb55908b3189b6f1346b20c10ea33af1304cc840b2d776c6a",
+    "tests/test_incidence_returns.py": "3c36bd51ee0a89bfc2b32d5e168ff33236fbd602413fcbdcf2f8168fb64db0b7",
+    "tests/test_microscopic_energy.py": "ba64b029a8abd33a95f04096d0998754451cf6f1dee6a71dcb971e6e166e95cf",
+    "tests/test_periodic_executor.py": "aa808df67106f6d1b3d420dcdbc90dd9ae9e5196816306cf692276586abf381f",
+    "tests/test_radial_returns.py": "1385dc8a911451e8325e0cc068d757e7c9720e1cba40776e74f8555998c5dcff",
+    "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
+    "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
+    "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
+    "verify.py": "7c1d39bd490498e5d05c875f8fbcc638971666be2b37af95da41d703aae3810e"
+  },
+  "provenance_regressions": "passed",
+  "proofs": {
+    "toolchain": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "theorems": {
+      "PeriodicInertia.replace_resident_here": [
+        "propext"
+      ],
+      "PeriodicInertia.replace_resident_elsewhere": [
+        "propext"
+      ],
+      "PeriodicInertia.replace_resident_restore": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.oriented_departure_is_resident": [],
+      "PeriodicInertia.oriented_arrival_owns_reached": [
+        "propext"
+      ],
+      "PeriodicInertia.oriented_step_reversible": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.oriented_reverse_reversible": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.oriented_step_injective": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.exchanged_role_involution": [
+        "propext"
+      ],
+      "PeriodicInertia.oriented_inventory_is_role_exchange": [
+        "propext"
+      ],
+      "PeriodicInertia.oriented_unique_ownership": [
+        "propext"
+      ],
+      "PeriodicInertia.iterated_injective": [],
+      "PeriodicInertia.recurrent_injective_returns_to_origin": [],
+      "PeriodicInertia.owned_claims_restore_organization": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.foreign_return_cannot_resume": [
+        "propext"
+      ],
+      "PeriodicInertia.actual_return_selects_continuation": [
+        "propext"
+      ],
+      "PeriodicInertia.returned_side_cannot_be_preselected": [
+        "propext"
+      ],
+      "PeriodicInertia.private_closed_return_preserves_future": [],
+      "PeriodicInertia.two_child_work_decomposition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.relative_return_work_nonnegative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.shared_return_rate_has_no_relative_work": [
+        "propext"
+      ],
+      "PeriodicInertia.opposite_returns_keep_positive_internal_work": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.equal_children_exchange_preserves_work": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.unequal_width_exchange_changes_work": [],
+      "PeriodicInertia.join_two_rings": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.ring_read": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.ring_advance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.ring_returns": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.ring_first_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.joined_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.joined_first_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.coupling_reversible": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.encounter_conserves_occupants": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.run_append": [],
+      "PeriodicInertia.future_refl": [],
+      "PeriodicInertia.future_symm": [],
+      "PeriodicInertia.future_trans": [],
+      "PeriodicInertia.future_observe": [],
+      "PeriodicInertia.future_step": [],
+      "PeriodicInertia.future_trace": [
+        "propext"
+      ],
+      "PeriodicInertia.bisimulation_sound": [],
+      "PeriodicInertia.future_is_greatest_bisimulation": [],
+      "PeriodicInertia.representation_run": [],
+      "PeriodicInertia.representation_observation": [],
+      "PeriodicInertia.safe_merge": [],
+      "PeriodicInertia.diagnostics_erasure": [],
+      "PeriodicInertia.advance_add": [],
+      "PeriodicInertia.fold_blocks": [
+        "propext"
+      ],
+      "PeriodicInertia.periodic_return": [
+        "propext"
+      ],
+      "PeriodicInertia.periodic_remainder": [
+        "propext"
+      ],
+      "PeriodicInertia.folded_intervention": [
+        "propext"
+      ],
+      "PeriodicInertia.changed_law_intervention": [
+        "propext"
+      ],
+      "PeriodicInertia.causal_cone": [],
+      "PeriodicInertia.relative_return_continues": [],
+      "PeriodicInertia.counter_return_rectangle": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.counter_return_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.elastic_rebinding_condition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.return_transfer_energy": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.return_transfer_momentum": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.elastic_return_work": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.two_word_work": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.source_emission_energy": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.source_emission_momentum": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.closed_source_target_balance": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.capture_and_radiation_balance": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.rest_word_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.retained_word_work_factor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.retained_word_cannot_below_rest": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.small_recoil_cohorts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.small_recoil_retains_links": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.small_recoil_word": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.small_recoil_direction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.small_recoil_inertial_estimate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.low_recoil_work_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.return_clock_transport_budget": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.Examples.duplicate_all_futures": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.Examples.hidden_equal_now": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.Examples.hidden_different_future": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.Examples.memory_equal_now": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.Examples.memory_distinguished_by_contact": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.Examples.retained_relation_is_causal": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.Examples.homogeneous_state_returns_early": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.action_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.action_composition": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.exchange_matches_swap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.exchange_conserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.action_power_correct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.compile_correct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.conduct_conserves": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.compiled_power_correct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.action_depends_on": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.vector_function_agree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.action_as_map": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.action_permutation_conserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.compiled_power_conserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.power_composition_bound": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.certificate_sound": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.identity_stable": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.discovered_merge_sound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.quotient_continuation": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.hierarchy_correct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.hierarchical_return_order": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.hierarchy_conserves": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.endpoint_returns_are_unshared": [
+        "propext"
+      ],
+      "PeriodicInertia.orbit_length_from_owned_word": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.sum_orbit_dot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.sum_affine_dot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.sum_orbit_lengths": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.all_orbits_twice_retention": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.parallel_continuation_adds_no_encounter": [
+        "propext"
+      ],
+      "PeriodicInertia.opposed_pair_adds_four": [],
+      "PeriodicInertia.rest_orbit_is_twice_word": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.rest_retention_is_word_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.rest_root_is_word_length": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.incidence_two_halves_restore": [],
+      "PeriodicInertia.incidence_handover_conserves": [],
+      "PeriodicInertia.extend_cut_preserves_prefix": [
+        "propext"
+      ],
+      "PeriodicInertia.release_cut_preserves_obligations": [
+        "propext"
+      ],
+      "PeriodicInertia.even_handover_batch": [
+        "propext"
+      ],
+      "PeriodicInertia.odd_handover_batch_keeps_cut": [
+        "propext"
+      ],
+      "PeriodicInertia.exchange_additive_balance": [
+        "propext"
+      ],
+      "PeriodicInertia.fixed_count_needs_energy_clock_calibration": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.encounter_keeps_routing": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.memory_step_conserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.memory_run_conserves": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.pass_keeps_form": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.pass_many_correct": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.separate_participation": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.weave_handover_conserves": [],
+      "PeriodicInertia.complete_owner_rows": [
+        "propext"
+      ],
+      "PeriodicInertia.closed_weave_preserves_rectangle": [
+        "propext"
+      ],
+      "PeriodicInertia.binary_relay_changes_body_rectangle": [],
+      "PeriodicInertia.binary_relay_rest_invariant_changes": [],
+      "PeriodicInertia.binary_relay_actual_exchange": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.spatial_incidence_induction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.spatial_elastic_work": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.port_inventory_unit": [
+        "propext"
+      ],
+      "PeriodicInertia.unshared_port_returns_nonnegative": [
+        "propext"
+      ],
+      "PeriodicInertia.spatial_word_rest_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.spatial_recoil_five": [],
+      "PeriodicInertia.spatial_recoil_nine": [],
+      "PeriodicInertia.no_fixed_gravity_carrier_price": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.retained_before_execute": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.retained_before_work": [],
+      "PeriodicInertia.more_retention_more_work": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_cut_preserves_work": [
+        "propext"
+      ],
+      "PeriodicInertia.phase_cut_preserves_release": [
+        "propext"
+      ],
+      "PeriodicInertia.return_word_work": [
+        "propext"
+      ],
+      "PeriodicInertia.advance_start_commutes": [],
+      "PeriodicInertia.return_word_releases": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.return_word_phase_independent": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.return_blocks_release": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.return_ratio_positive": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.return_ratio_at_most_one": [
+        "propext"
+      ],
+      "PeriodicInertia.return_ratio_cross_monotone": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.common_burden_phase_independent": [],
+      "PeriodicInertia.common_burden_positive": [],
+      "PeriodicInertia.common_burden_monotone": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.mutual_renewal_balance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.period_burden_local": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.period_burden_causal": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.transfer_ledger_balanced": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.joined_transfer_ledgers_balanced": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.marker_exchange": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_marker_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.marker_walk": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_transfer_commutes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_backward_forward": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_forward_backward": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_indices_decode": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_memory_encoding_injective": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.phase_forward_refines_binary": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.action_preserves_uniform": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.fraction_turn_four": [],
+      "PeriodicInertia.fraction_turn_shift_inward": [],
+      "PeriodicInertia.fraction_turn_shift_outward": [],
+      "PeriodicInertia.fraction_turn_radial_carry": [],
+      "PeriodicInertia.fraction_turn_radial_hold": [],
+      "PeriodicInertia.radial_youngest_front_is_retained": [
+        "propext"
+      ],
+      "PeriodicInertia.radial_return_passes_to_older": [
+        "propext"
+      ],
+      "PeriodicInertia.radial_strike_preserves_rings": [
+        "propext"
+      ],
+      "PeriodicInertia.radial_two_arrivals_close": [
+        "propext"
+      ],
+      "PeriodicInertia.radial_admission_preserves_owners": [
+        "propext"
+      ],
+      "PeriodicInertia.radial_release_preserves_owners": [
+        "propext"
+      ],
+      "PeriodicInertia.radial_circulation_preserves_owners": [
+        "propext"
+      ],
+      "PeriodicInertia.spatial_retention_work": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.radial_absorption_changes_rest_incidence": [],
+      "PeriodicInertia.moved_continuation_future": [
+        "propext"
+      ],
+      "PeriodicInertia.moved_continuation_return": [
+        "propext"
+      ],
+      "PeriodicInertia.moved_resident_keeps_identity": [
+        "propext"
+      ],
+      "PeriodicInertia.two_site_seam_preserves_tagged_body": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.intrinsic_return_closed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.intrinsic_return_preserves_participants": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.intrinsic_return_folded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.independent_exchanges_commute": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.causal_reference_interval": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.opposed_continuations_balance": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.retained_transport_residue": [
+        "propext"
+      ],
+      "PeriodicInertia.retained_transport_next_return": [
+        "propext"
+      ],
+      "PeriodicInertia.exchange_binding_commutes": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.relay_word_inventory": [],
+      "PeriodicInertia.relay_positive_measure": [],
+      "PeriodicInertia.opened_pair_positive_measure": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.returned_member_positive_measure": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.participation_measure_nonnegative": [],
+      "PeriodicInertia.directed_square_increment": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.causal_path_cut_telescopes": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.returned_source_crosses_cut_once": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.route_crossings_telescope": [
+        "propext"
+      ],
+      "PeriodicInertia.outward_route_has_unit_flux": [
+        "propext"
+      ],
+      "PeriodicInertia.closed_route_has_zero_net_flux": [
+        "propext"
+      ],
+      "PeriodicInertia.shell_sign_class_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.cut_sign_class_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.port_flux_holding_identity": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.port_flux_remainder_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.confirmation_requires_owned_closure": [
+        "propext"
+      ],
+      "PeriodicInertia.first_owned_return_is_not_confirmation": [
+        "propext"
+      ],
+      "PeriodicInertia.unfinished_ownership_blocks_formation": [
+        "propext"
+      ],
+      "PeriodicInertia.incomplete_participation_blocks_formation": [
+        "propext"
+      ],
+      "PeriodicInertia.changed_internal_phase_blocks_confirmation": [
+        "propext"
+      ],
+      "PeriodicInertia.different_return_word_blocks_confirmation": [
+        "propext"
+      ],
+      "PeriodicInertia.different_owners_block_confirmation": [
+        "propext"
+      ],
+      "PeriodicInertia.changed_outward_continuation_blocks_confirmation": [
+        "propext"
+      ],
+      "PeriodicInertia.equal_consecutive_closed_returns_confirm": [
+        "propext"
+      ],
+      "PeriodicInertia.formation_preserves_inventory": [
+        "propext"
+      ],
+      "PeriodicInertia.formation_preserves_unique_constituents": [
+        "propext"
+      ],
+      "PeriodicInertia.confirmed_return_preserves_outward_future": [],
+      "PeriodicInertia.two_executed_returns_restore_boundary": [],
+      "PeriodicInertia.mutual_return_contact_count": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.conserved_contact_lift_total": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.conserved_contact_read_lift": [],
+      "PeriodicInertia.conserved_contact_lift_read": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.conserved_contact_unique_coordinates": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.conserved_contact_additive": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_quotient_exact": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_quotient_surjective": [
+        "propext"
+      ],
+      "PeriodicInertia.contact_quotient_read_additive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_quotient_coordinates_section": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_quotient_section_coordinates": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_quotient_add_representatives": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_channels_orthogonal": [],
+      "PeriodicInertia.contact_channel_reconstruction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_orthogonal_channels_not_integer_basis": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.binary_contact_inventory_unit": [],
+      "PeriodicInertia.contact_exchange_difference_conserved": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.contact_exchange_partner_balance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.binary_edge_balance": [],
+      "PeriodicInertia.binary_path_balance": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.closed_binary_path_balances_crossings": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.closed_contact_difference_two_coordinates": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.closed_contact_fixed_population_one_coordinate": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.cycle_shell_two_addresses": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.cycle_shell_addresses_distinct": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.joined_cycle_shell": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.local_return_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.local_return_wavefront": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.cut_flux_cancels_internal": [
+        "propext"
+      ],
+      "PeriodicInertia.discrete_cut_flux": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.paired_return_work_is_square_difference": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.counted_work_path_telescopes": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.closed_momentum_excursion_returns_work": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.impulse_changes_phase_resolved_transport": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.two_half_return_gate_balance": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.relational_velocity_change": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.reciprocal_return_capacity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.no_fixed_work_per_new_open_return": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.two_role_nontrivial_exchange": [
+        "propext",
+        "Quot.sound"
+      ],
+      "PeriodicInertia.relay_composition": [
+        "propext"
+      ],
+      "PeriodicInertia.nested_return_same_rule": [
+        "propext"
+      ],
+      "PeriodicInertia.nested_return_inventory": [
+        "propext"
+      ],
+      "PeriodicInertia.scale_step_commutes": [
+        "propext"
+      ],
+      "PeriodicInertia.scale_all_future_arrivals": [
+        "propext"
+      ],
+      "PeriodicInertia.scale_regrouping_future": [
+        "propext"
+      ],
+      "PeriodicInertia.scale_refold_after_intervention": [
+        "propext"
+      ],
+      "PeriodicInertia.scale_exposed_interruption": [
+        "propext"
+      ],
+      "PeriodicInertia.advance_first": [],
+      "PeriodicInertia.owner_rotation_prefix": [
+        "propext"
+      ],
+      "PeriodicInertia.owner_rotation_closed": [
+        "propext"
+      ],
+      "PeriodicInertia.relay_round_roster": [
+        "propext"
+      ],
+      "PeriodicInertia.return_roster_injective": [
+        "propext"
+      ],
+      "PeriodicInertia.relay_rounds_roster": [
+        "propext"
+      ],
+      "PeriodicInertia.full_tagged_return": [
+        "propext"
+      ],
+      "PeriodicInertia.full_tagged_returns_fold": [
+        "propext"
+      ]
+    },
+    "custom_axioms": [],
+    "native_proof_shortcuts": false,
+    "scope": "The theorem statements in formal/PeriodicInertia; includes helper lemmas and counterexamples"
+  },
+  "native_binary_sha256": "2e618a0c529b09824e62c8496bbaabe7fa145ff9907e61f07d4a94d6ecbf79df",
+  "native": {
+    "status": "passed",
+    "cases": [
+      {
+        "trace": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "representatives": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "reachable_classes": 3,
+        "quotient_trace": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "original_states": 6,
+        "labels": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "kind": "certified-future-quotient",
+        "hidden_future_classes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all_futures": "certificate_sound + quotient_continuation"
+      },
+      {
+        "skipped_impact_changes_future": true,
+        "same_current_observation": [
+          0,
+          0,
+          1
+        ],
+        "response_without_contact": [
+          0,
+          0,
+          1
+        ],
+        "response_with_retained_contact": [
+          1,
+          0,
+          0
+        ],
+        "other_participation_unchanged": true,
+        "kind": "retained-causal-relation",
+        "impact_after_passages": 17,
+        "after_impact": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "structural_first_return": 8,
+        "source_address_visits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ],
+        "reversible": true,
+        "kind": "mutual-link-exchange",
+        "homogeneous_value_period": 1,
+        "homogeneous_address_period": 2,
+        "general_theorem": "join_two_rings + joined_first_return",
+        "before_sources": [
+          1,
+          2,
+          0,
+          4,
+          5,
+          6,
+          7,
+          3
+        ],
+        "before_lengths": [
+          3,
+          5
+        ],
+        "after_sources": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ]
+      },
+      {
+        "output": [
+          23,
+          11,
+          59,
+          31,
+          41,
+          47,
+          17
+        ],
+        "new_input_output": [
+          107,
+          101,
+          131,
+          109,
+          113,
+          127,
+          103
+        ],
+        "kind": "hierarchical-return",
+        "input": [
+          11,
+          17,
+          23,
+          31,
+          41,
+          47,
+          59
+        ],
+        "arity": 7
+      },
+      {
+        "table_compositions": 43,
+        "rounds": 1000000000,
+        "power_levels": 30,
+        "output": [
+          20,
+          30,
+          40,
+          50,
+          60,
+          70,
+          10
+        ],
+        "native_elapsed_ns": 2417,
+        "kind": "compiled-relay",
+        "input": [
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70
+        ],
+        "checksum": 280
+      }
+    ]
+  },
+  "cli_boundaries": [
+    "zero rounds",
+    "singleton",
+    "empty input rejected"
+  ],
+  "maude": {
+    "cases": [
+      {
+        "exit_code": 3,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "zero-diagnostics",
+        "observation": {
+          "outcome": {
+            "operation": "eval",
+            "preview": {
+              "term": {
+                "reference": "run-18befc7230b1426bbcbd370e3975c6c7",
+                "sort": "Physical",
+                "text": "picture(a, b, c, left)",
+                "truncated": false
+              }
+            },
+            "provenance": {
+              "model_id": "source.relational-exchange.342f065caea9",
+              "profile": "explicit-state-v1",
+              "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+              "transitions_committed": 0
+            },
+            "read": [
+              "calc",
+              "--workspace",
+              "/Users/amir/Desktop/Теория периодической инерции/checks",
+              "runs",
+              "show",
+              "run-18befc7230b1426bbcbd370e3975c6c7",
+              "--json"
+            ],
+            "record": {
+              "run_id": "run-18befc7230b1426bbcbd370e3975c6c7",
+              "status": "saved"
+            },
+            "schema_version": 1,
+            "status": "value",
+            "view": "summary"
+          },
+          "status": "observed"
+        },
+        "outcome": {
+          "operation": "run",
+          "preview": {
+            "last_state": {
+              "reference": "run-57ad9f50d01b47a78b9a2967407080a7",
+              "sort": "State",
+              "text": "world(a, b, c, left, 6)",
+              "truncated": false
+            },
+            "phase": "execute",
+            "reason": "transitions"
+          },
+          "provenance": {
+            "limits": {
+              "output_bytes": 1048576,
+              "transitions": 6,
+              "wall_ms": 5000
+            },
+            "model_id": "source.relational-exchange.342f065caea9",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+            "transitions_committed": 6
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-57ad9f50d01b47a78b9a2967407080a7",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-57ad9f50d01b47a78b9a2967407080a7",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "limit",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 3,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "changed-diagnostics",
+        "observation": {
+          "outcome": {
+            "operation": "eval",
+            "preview": {
+              "term": {
+                "reference": "run-cab8f53846774c348c367a9604309f80",
+                "sort": "Physical",
+                "text": "picture(a, b, c, left)",
+                "truncated": false
+              }
+            },
+            "provenance": {
+              "model_id": "source.relational-exchange.342f065caea9",
+              "profile": "explicit-state-v1",
+              "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+              "transitions_committed": 0
+            },
+            "read": [
+              "calc",
+              "--workspace",
+              "/Users/amir/Desktop/Теория периодической инерции/checks",
+              "runs",
+              "show",
+              "run-cab8f53846774c348c367a9604309f80",
+              "--json"
+            ],
+            "record": {
+              "run_id": "run-cab8f53846774c348c367a9604309f80",
+              "status": "saved"
+            },
+            "schema_version": 1,
+            "status": "value",
+            "view": "summary"
+          },
+          "status": "observed"
+        },
+        "outcome": {
+          "operation": "run",
+          "preview": {
+            "last_state": {
+              "reference": "run-51bd890a13e74edc8b3423ebba51ea3b",
+              "sort": "State",
+              "text": "world(a, b, c, left, 1000000006)",
+              "truncated": false
+            },
+            "phase": "execute",
+            "reason": "transitions"
+          },
+          "provenance": {
+            "limits": {
+              "output_bytes": 1048576,
+              "transitions": 6,
+              "wall_ms": 5000
+            },
+            "model_id": "source.relational-exchange.342f065caea9",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+            "transitions_committed": 6
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-51bd890a13e74edc8b3423ebba51ea3b",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-51bd890a13e74edc8b3423ebba51ea3b",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "limit",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 3,
+        "experiment": {
+          "status": "none"
+        },
+        "id": "opposite-phase",
+        "observation": {
+          "outcome": {
+            "operation": "eval",
+            "preview": {
+              "term": {
+                "reference": "run-dffe5e0a6a5e4090888c33aff02101d5",
+                "sort": "Physical",
+                "text": "picture(a, b, c, right)",
+                "truncated": false
+              }
+            },
+            "provenance": {
+              "model_id": "source.relational-exchange.342f065caea9",
+              "profile": "explicit-state-v1",
+              "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+              "transitions_committed": 0
+            },
+            "read": [
+              "calc",
+              "--workspace",
+              "/Users/amir/Desktop/Теория периодической инерции/checks",
+              "runs",
+              "show",
+              "run-dffe5e0a6a5e4090888c33aff02101d5",
+              "--json"
+            ],
+            "record": {
+              "run_id": "run-dffe5e0a6a5e4090888c33aff02101d5",
+              "status": "saved"
+            },
+            "schema_version": 1,
+            "status": "value",
+            "view": "summary"
+          },
+          "status": "observed"
+        },
+        "outcome": {
+          "operation": "run",
+          "preview": {
+            "last_state": {
+              "reference": "run-06d4f77fe36c4863a25342e94cc42362",
+              "sort": "State",
+              "text": "world(a, b, c, right, 6)",
+              "truncated": false
+            },
+            "phase": "execute",
+            "reason": "transitions"
+          },
+          "provenance": {
+            "limits": {
+              "output_bytes": 1048576,
+              "transitions": 6,
+              "wall_ms": 5000
+            },
+            "model_id": "source.relational-exchange.342f065caea9",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+            "transitions_committed": 6
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-06d4f77fe36c4863a25342e94cc42362",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-06d4f77fe36c4863a25342e94cc42362",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "limit",
+          "view": "summary"
+        }
+      }
+    ],
+    "command": "batch",
+    "not_run": [],
+    "schema_version": 1,
+    "status": "complete",
+    "view": "summary"
+  },
+  "source_sha256_after": {
+    "checks/models/continuation-ownership.maude": "1faa258cb2d31b74c73a3db62ca78126542c0de84b61626de10012e1e9eed172",
+    "checks/models/incidence-cut.maude": "92da0c9737a76fb35a5c31d029f036e243421da86e5510b9a5328ec5cbd94194",
+    "checks/models/oriented-return.maude": "e1f399a72d1f73ec1b462babde2e6ca4acc59522a58fef7d2e2be367d71ef13e",
+    "checks/models/radial-returns.maude": "2a13791bd20aa4f1a178ab0eacbc68a39e9cc0fa32e701ef91134cf5885fccbf",
+    "checks/models/relational-exchange.maude": "11363023a239ff7833d94140f2a4505dd809dbaaa1215bea48bb938749dd92b5",
+    "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
+    "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
+    "formal/Audit.lean": "119cd6e30a0b9de3792df636d93a516f56f23a8e8e7b51bc16d5272b39c4b53a",
+    "formal/Main.lean": "fe5f1a25d1bce33805671756830cf768c40b81c66cd8fd5568e60f6a10eb3ac9",
+    "formal/MutualReturnMain.lean": "dd8db6a3105526fd4635620d831c9d62ac7513680b031ed2f6db6cdb7f039fcc",
+    "formal/PeriodicInertia/ActiveReturns.lean": "8ca822d4e919576e8f0d9a948a79f68c25ba554ce7df46a86983e1b368e98710",
+    "formal/PeriodicInertia/CollectiveWork.lean": "8ad0ff33848e1e63af456944ef9cf3600610231fe1a7a1fe87c23d8f7d7fe083",
+    "formal/PeriodicInertia/Coupling.lean": "56a0494470d20e804eeebe08564c3c7d228849fd749ff81704ee1d7a243b716a",
+    "formal/PeriodicInertia/Dynamics.lean": "4e30cd313eafad6a5ba70b385a1e9b7bb90b92b88f459deb106b474407c57c88",
+    "formal/PeriodicInertia/EnergyClosure.lean": "bbda8d4a629ec4840820c2796038ecf4f466f461f202ea9adae53ac5b81654e8",
+    "formal/PeriodicInertia/Examples.lean": "2c9bf94c5bf2c1117529b27680ccc7ed68342b72eea033481020b7f08f92bc60",
+    "formal/PeriodicInertia/Exchange.lean": "bad13d53064903857fccaed8b99ddea9a2c4d459098f240d32dd1af1d7b4f500",
+    "formal/PeriodicInertia/Finite.lean": "d749d14756abce033a0bddbc4bd101eb27c89bef79c4eaa4f38c0e5b812c84f6",
+    "formal/PeriodicInertia/Hierarchy.lean": "da1bde1f004a4673877605de52e6116d07a78729e1a1b60627a8b53d185618e9",
+    "formal/PeriodicInertia/IncidenceReturns.lean": "e2422addf876fd900ab7d2183cbc00ee214d2a7497b046c2f092754b8ee802a2",
+    "formal/PeriodicInertia/Memory.lean": "09cb8d5b705c4ed870c5f259c96c13233fccc85bcd19ce0074e552992712e76a",
+    "formal/PeriodicInertia/MicroscopicEnergy.lean": "625c35c8e34acbce3a7179227a0adfb99326f29651199e90d80647c32201f988",
+    "formal/PeriodicInertia/MutualReturn.lean": "fc5705d3e972a4101af02495bd4b3f49bf42afff0be23df041b34c40e1cc6a0f",
+    "formal/PeriodicInertia/PhaseBridge.lean": "fe7a213c414efd14cf2978fec3a9c54d566facc5e30e0ac6596ae5d18f63170c",
+    "formal/PeriodicInertia/RadialReturns.lean": "1ee1fe5fd94064115a365da7770ab2252b93736d4bfa70d64de1453db8e6b5d0",
+    "formal/PeriodicInertia/RelationalBody.lean": "a90ac4600d22a1b5ae455b087c0d25da41180bf6a6c5730df00c26b56e1e6e2e",
+    "formal/PeriodicInertia/ReturnFlux.lean": "fe710513c7ba96e76eb9402190b6e51f96fa68fb07b5c60b49d03e1aebd657c5",
+    "formal/PeriodicInertia/ReturnFormation.lean": "9bdd9c2bfbc62c1daf7d6f9ff6991f9a6e1e97ef4188adb3c5d834753c5d889e",
+    "formal/PeriodicInertia/ReturnGeometry.lean": "8e47b41a3bb88ec1f7f60e13fec4fe8fa3e69ae7cadd3850a2b5cb21a33358c6",
+    "formal/PeriodicInertia/ReturnWork.lean": "7a0c95c497dbd63f73ea8b708f5cd77b450f514f605a856827aea97dd20a0903",
+    "formal/PeriodicInertia/ScaleClosure.lean": "7399b16ddd17f9d34aa26c60101b9232ff0829dd79b644970a58fc3580e3ba2e",
+    "formal/PeriodicInertia.lean": "91e25fa0d867dd16ce0d2953d8619c6635611c5000f890f4e6fe94a7f0c71395",
+    "formal/PhaseBridgeMain.lean": "a5d9721bb507a561b967f27cac184f888bd33123cdf7e6aa2f25a13eb6bd65be",
+    "formal/ReturnGeometryMain.lean": "de28aeb1b8ef10a3496cd9dbcc7975b58736e9b615ca215cafd469e1ec6a7ab7",
+    "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
+    "formal/lakefile.toml": "8cc1c254d4002879e12d0a7e9e0c6c5314792c4182ef9b73b2c6863426453caf",
+    "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
+    "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
+    "physics/active_return_forms.py": "5c452d8ad0e8014d8174a7049818691416b259459d3ff00621dc3e2bec95de2b",
+    "physics/active_returns.py": "5c329c0228cac9e341c0a77b72cf0860aeb0efc4db6bfbf9eba76b6777ad4c8f",
+    "physics/clock_comparison.py": "a89aea1dcadc1863e991fcff9db4e27f6f5449f5d8c02ac91642a6cebc9065df",
+    "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
+    "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
+    "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/incidence_body.py": "f21366349064a2d67cdd10cc90bfda695e9af66b43d2d6f99fc2f7ca32fb8fcd",
+    "physics/incidence_experiment.py": "fc291dd7aa74c3a11875c56c0d251e2962604a2deaf0a30587db0d7e2fbbbeb0",
+    "physics/incidence_returns.py": "7b18edb2dedd18962c154e307e4587ac9a29926b6a22016980a88eed22a9404e",
+    "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
+    "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
+    "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
+    "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
+    "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
+    "physics/return_particles.py": "e356f80a6a78e4eaba3dee8c1c737943598a3af11e508c18ec80a18128167b8a",
+    "physics/return_weave.py": "77d524620ae7d13c5cc7db35ac525bf388baa6b89f30d16f893df0dc25c44ed5",
+    "physics/return_work.py": "705d14a2be93963c4c9ec03fdfa1805be08a79fdebfa86590e88e17b20ce3ca3",
+    "physics/run_incidence.py": "9ee793ba428746bc17ce70e7e8eb09c673206c810f04dbbbc25101c0ee05af6d",
+    "physics/spatial_energy.py": "d5c2ed51ff9d20fb419fb7e9507728b7994cc319cae76915360de653e39dc1e3",
+    "tests/test_active_returns.py": "35e1d03754100f7f2001347735cd482da7d76db8af4883e70d5e4f01c45dcd25",
+    "tests/test_energy_returns.py": "ce0d984b9febc44bb55908b3189b6f1346b20c10ea33af1304cc840b2d776c6a",
+    "tests/test_incidence_returns.py": "3c36bd51ee0a89bfc2b32d5e168ff33236fbd602413fcbdcf2f8168fb64db0b7",
+    "tests/test_microscopic_energy.py": "ba64b029a8abd33a95f04096d0998754451cf6f1dee6a71dcb971e6e166e95cf",
+    "tests/test_periodic_executor.py": "aa808df67106f6d1b3d420dcdbc90dd9ae9e5196816306cf692276586abf381f",
+    "tests/test_radial_returns.py": "1385dc8a911451e8325e0cc068d757e7c9720e1cba40776e74f8555998c5dcff",
+    "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
+    "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
+    "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
+    "verify.py": "7c1d39bd490498e5d05c875f8fbcc638971666be2b37af95da41d703aae3810e"
+  },
+  "source_sha256": {
+    "checks/models/continuation-ownership.maude": "1faa258cb2d31b74c73a3db62ca78126542c0de84b61626de10012e1e9eed172",
+    "checks/models/incidence-cut.maude": "92da0c9737a76fb35a5c31d029f036e243421da86e5510b9a5328ec5cbd94194",
+    "checks/models/oriented-return.maude": "e1f399a72d1f73ec1b462babde2e6ca4acc59522a58fef7d2e2be367d71ef13e",
+    "checks/models/radial-returns.maude": "2a13791bd20aa4f1a178ab0eacbc68a39e9cc0fa32e701ef91134cf5885fccbf",
+    "checks/models/relational-exchange.maude": "11363023a239ff7833d94140f2a4505dd809dbaaa1215bea48bb938749dd92b5",
+    "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
+    "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
+    "formal/Audit.lean": "119cd6e30a0b9de3792df636d93a516f56f23a8e8e7b51bc16d5272b39c4b53a",
+    "formal/Main.lean": "fe5f1a25d1bce33805671756830cf768c40b81c66cd8fd5568e60f6a10eb3ac9",
+    "formal/MutualReturnMain.lean": "dd8db6a3105526fd4635620d831c9d62ac7513680b031ed2f6db6cdb7f039fcc",
+    "formal/PeriodicInertia/ActiveReturns.lean": "8ca822d4e919576e8f0d9a948a79f68c25ba554ce7df46a86983e1b368e98710",
+    "formal/PeriodicInertia/CollectiveWork.lean": "8ad0ff33848e1e63af456944ef9cf3600610231fe1a7a1fe87c23d8f7d7fe083",
+    "formal/PeriodicInertia/Coupling.lean": "56a0494470d20e804eeebe08564c3c7d228849fd749ff81704ee1d7a243b716a",
+    "formal/PeriodicInertia/Dynamics.lean": "4e30cd313eafad6a5ba70b385a1e9b7bb90b92b88f459deb106b474407c57c88",
+    "formal/PeriodicInertia/EnergyClosure.lean": "bbda8d4a629ec4840820c2796038ecf4f466f461f202ea9adae53ac5b81654e8",
+    "formal/PeriodicInertia/Examples.lean": "2c9bf94c5bf2c1117529b27680ccc7ed68342b72eea033481020b7f08f92bc60",
+    "formal/PeriodicInertia/Exchange.lean": "bad13d53064903857fccaed8b99ddea9a2c4d459098f240d32dd1af1d7b4f500",
+    "formal/PeriodicInertia/Finite.lean": "d749d14756abce033a0bddbc4bd101eb27c89bef79c4eaa4f38c0e5b812c84f6",
+    "formal/PeriodicInertia/Hierarchy.lean": "da1bde1f004a4673877605de52e6116d07a78729e1a1b60627a8b53d185618e9",
+    "formal/PeriodicInertia/IncidenceReturns.lean": "e2422addf876fd900ab7d2183cbc00ee214d2a7497b046c2f092754b8ee802a2",
+    "formal/PeriodicInertia/Memory.lean": "09cb8d5b705c4ed870c5f259c96c13233fccc85bcd19ce0074e552992712e76a",
+    "formal/PeriodicInertia/MicroscopicEnergy.lean": "625c35c8e34acbce3a7179227a0adfb99326f29651199e90d80647c32201f988",
+    "formal/PeriodicInertia/MutualReturn.lean": "fc5705d3e972a4101af02495bd4b3f49bf42afff0be23df041b34c40e1cc6a0f",
+    "formal/PeriodicInertia/PhaseBridge.lean": "fe7a213c414efd14cf2978fec3a9c54d566facc5e30e0ac6596ae5d18f63170c",
+    "formal/PeriodicInertia/RadialReturns.lean": "1ee1fe5fd94064115a365da7770ab2252b93736d4bfa70d64de1453db8e6b5d0",
+    "formal/PeriodicInertia/RelationalBody.lean": "a90ac4600d22a1b5ae455b087c0d25da41180bf6a6c5730df00c26b56e1e6e2e",
+    "formal/PeriodicInertia/ReturnFlux.lean": "fe710513c7ba96e76eb9402190b6e51f96fa68fb07b5c60b49d03e1aebd657c5",
+    "formal/PeriodicInertia/ReturnFormation.lean": "9bdd9c2bfbc62c1daf7d6f9ff6991f9a6e1e97ef4188adb3c5d834753c5d889e",
+    "formal/PeriodicInertia/ReturnGeometry.lean": "8e47b41a3bb88ec1f7f60e13fec4fe8fa3e69ae7cadd3850a2b5cb21a33358c6",
+    "formal/PeriodicInertia/ReturnWork.lean": "7a0c95c497dbd63f73ea8b708f5cd77b450f514f605a856827aea97dd20a0903",
+    "formal/PeriodicInertia/ScaleClosure.lean": "7399b16ddd17f9d34aa26c60101b9232ff0829dd79b644970a58fc3580e3ba2e",
+    "formal/PeriodicInertia.lean": "91e25fa0d867dd16ce0d2953d8619c6635611c5000f890f4e6fe94a7f0c71395",
+    "formal/PhaseBridgeMain.lean": "a5d9721bb507a561b967f27cac184f888bd33123cdf7e6aa2f25a13eb6bd65be",
+    "formal/ReturnGeometryMain.lean": "de28aeb1b8ef10a3496cd9dbcc7975b58736e9b615ca215cafd469e1ec6a7ab7",
+    "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
+    "formal/lakefile.toml": "8cc1c254d4002879e12d0a7e9e0c6c5314792c4182ef9b73b2c6863426453caf",
+    "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
+    "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
+    "physics/active_return_forms.py": "5c452d8ad0e8014d8174a7049818691416b259459d3ff00621dc3e2bec95de2b",
+    "physics/active_returns.py": "5c329c0228cac9e341c0a77b72cf0860aeb0efc4db6bfbf9eba76b6777ad4c8f",
+    "physics/clock_comparison.py": "a89aea1dcadc1863e991fcff9db4e27f6f5449f5d8c02ac91642a6cebc9065df",
+    "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
+    "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
+    "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/incidence_body.py": "f21366349064a2d67cdd10cc90bfda695e9af66b43d2d6f99fc2f7ca32fb8fcd",
+    "physics/incidence_experiment.py": "fc291dd7aa74c3a11875c56c0d251e2962604a2deaf0a30587db0d7e2fbbbeb0",
+    "physics/incidence_returns.py": "7b18edb2dedd18962c154e307e4587ac9a29926b6a22016980a88eed22a9404e",
+    "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
+    "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
+    "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
+    "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
+    "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
+    "physics/return_particles.py": "e356f80a6a78e4eaba3dee8c1c737943598a3af11e508c18ec80a18128167b8a",
+    "physics/return_weave.py": "77d524620ae7d13c5cc7db35ac525bf388baa6b89f30d16f893df0dc25c44ed5",
+    "physics/return_work.py": "705d14a2be93963c4c9ec03fdfa1805be08a79fdebfa86590e88e17b20ce3ca3",
+    "physics/run_incidence.py": "9ee793ba428746bc17ce70e7e8eb09c673206c810f04dbbbc25101c0ee05af6d",
+    "physics/spatial_energy.py": "d5c2ed51ff9d20fb419fb7e9507728b7994cc319cae76915360de653e39dc1e3",
+    "tests/test_active_returns.py": "35e1d03754100f7f2001347735cd482da7d76db8af4883e70d5e4f01c45dcd25",
+    "tests/test_energy_returns.py": "ce0d984b9febc44bb55908b3189b6f1346b20c10ea33af1304cc840b2d776c6a",
+    "tests/test_incidence_returns.py": "3c36bd51ee0a89bfc2b32d5e168ff33236fbd602413fcbdcf2f8168fb64db0b7",
+    "tests/test_microscopic_energy.py": "ba64b029a8abd33a95f04096d0998754451cf6f1dee6a71dcb971e6e166e95cf",
+    "tests/test_periodic_executor.py": "aa808df67106f6d1b3d420dcdbc90dd9ae9e5196816306cf692276586abf381f",
+    "tests/test_radial_returns.py": "1385dc8a911451e8325e0cc068d757e7c9720e1cba40776e74f8555998c5dcff",
+    "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
+    "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
+    "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
+    "verify.py": "7c1d39bd490498e5d05c875f8fbcc638971666be2b37af95da41d703aae3810e"
+  }
+}

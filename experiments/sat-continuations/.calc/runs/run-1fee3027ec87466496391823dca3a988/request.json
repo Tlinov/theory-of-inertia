@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.capacity.254dd1c4a17a",
+  "source": {
+    "path": "models/capacity.maude",
+    "module": "SAT-CAPACITY"
+  },
+  "operation": "eval",
+  "input": "projected(false,false)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

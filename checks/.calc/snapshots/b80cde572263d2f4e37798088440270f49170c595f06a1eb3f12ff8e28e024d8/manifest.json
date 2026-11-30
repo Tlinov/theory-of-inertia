@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.core.dbc8f6716fe4",
+  "summary": "Direct source models/core.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "PERIODIC-INERTIA-CHECKS",
+  "sources": [
+    "core.maude"
+  ]
+}

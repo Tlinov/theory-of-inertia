@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.return-source.800f291057f9",
+  "source": {
+    "path": "models/return-source.maude",
+    "module": "RETURN-SOURCE"
+  },
+  "operation": "eval",
+  "input": "allClosed(w4 p(0,2),w4 p(0,2)) / 2",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

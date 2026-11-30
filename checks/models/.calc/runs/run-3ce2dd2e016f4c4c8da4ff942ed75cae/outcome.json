@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.return-wave.bfc85ed74a4b",
+    "source_digest": "sha256:717c54bc0a5c2545e67b66a4a06e81bf905fb8a38a3da415958ff2e21dc0cece",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-3ce2dd2e016f4c4c8da4ff942ed75cae",
+    "created_at": "2026-11-01T08:01:47.635736Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"return-wave.maude\", line 12 (fmod RETURN-WAVE): didn't expect token +:\nsource: return-wave.maude:12\n12 | + (wave(s(N),X - 1) + wave(s(N),X + 1)) / 2 ."
+}

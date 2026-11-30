@@ -1,0 +1,443 @@
+{
+  "passed": true,
+  "verification_kind": "Archive content check and unchanged executable model from prior fresh installation",
+  "archive_sha256": "e384710b45ba30d1a8cdf8dd7ca788a76f980137dffdd6860975fcbfafd2fd7d",
+  "commit": "2761ca745d83bd40e63482437bf9a6d5935ac2ff",
+  "fresh_install_of_this_archive": false,
+  "runtime_source_unchanged": true,
+  "previous_runtime_validation": {
+    "passed": true,
+    "archive_sha256": "cb4fcd70e331d39374fb7a8a569aeb670e8242b6dfa2a1db2166575082ed5d58",
+    "commit": "ae5bc60eb30c2d35ede14f0c4674cf006c23075b",
+    "bytes": 376827,
+    "fresh_install": true,
+    "new_input": {
+      "family": "general",
+      "masses": [
+        "3/2",
+        "7/4",
+        "5/8"
+      ],
+      "position": [
+        [
+          "-1",
+          "1/5",
+          "3/10"
+        ],
+        [
+          "7/10",
+          "-1/10",
+          "1/5"
+        ],
+        [
+          "1/5",
+          "13/10",
+          "-2/5"
+        ]
+      ],
+      "velocity": [
+        [
+          "1/10",
+          "-1/5",
+          "0"
+        ],
+        [
+          "-1/7",
+          "1/6",
+          "1/13"
+        ],
+        [
+          "0",
+          "-1/9",
+          "1/11"
+        ]
+      ],
+      "times": [
+        "3/100",
+        "11/100"
+      ],
+      "tolerance": "1e-9"
+    },
+    "new_result": {
+      "status": "certified",
+      "request": {
+        "family": "general",
+        "masses": [
+          "3/2",
+          "7/4",
+          "5/8"
+        ],
+        "position": [
+          [
+            "-1",
+            "1/5",
+            "3/10"
+          ],
+          [
+            "7/10",
+            "-1/10",
+            "1/5"
+          ],
+          [
+            "1/5",
+            "13/10",
+            "-2/5"
+          ]
+        ],
+        "velocity": [
+          [
+            "1/10",
+            "-1/5",
+            "0"
+          ],
+          [
+            "-1/7",
+            "1/6",
+            "1/13"
+          ],
+          [
+            "0",
+            "-1/9",
+            "1/11"
+          ]
+        ],
+        "times": [
+          "3/100",
+          "11/100"
+        ],
+        "tolerance": "1e-9"
+      },
+      "values": [
+        [
+          [
+            -0.9966793600925157,
+            0.19401031828452228,
+            0.29994943312988503
+          ],
+          [
+            0.6954572226934568,
+            -0.09486518578649959,
+            0.20227953862828948
+          ],
+          [
+            0.19995024068035883,
+            1.296264422986012,
+            -0.3970725364821234
+          ],
+          [
+            0.12141221578108576,
+            -0.19929824527815246,
+            -0.003369706035325959
+          ],
+          [
+            -0.1600286119140184,
+            0.17565735131425703,
+            0.07503762583118372
+          ],
+          [
+            -0.0033092045153542554,
+            -0.1379692394567982,
+            0.10427564845117421
+          ]
+        ],
+        [
+          [
+            -0.9846462702358744,
+            0.17815419313978456,
+            0.29932118021962517
+          ],
+          [
+            0.6807899149997062,
+            -0.07984944358016002,
+            0.20807329155398185
+          ],
+          [
+            0.1993392865669212,
+            1.2823194896000762,
+            -0.38728374118594183
+          ],
+          [
+            0.17974587732040706,
+            -0.1969956836790101,
+            -0.012335694953172029
+          ],
+          [
+            -0.20695551029781573,
+            0.19978411797966192,
+            0.06973507888095726
+          ],
+          [
+            -0.011914676735092881,
+            -0.21105033395787356,
+            0.14064115331463883
+          ]
+        ]
+      ],
+      "enclosures": [
+        [
+          [
+            {
+              "midpoint_mantissa": "-6256257740860816748932049691684450416565200461191837440877",
+              "midpoint_exponent": -192,
+              "radius_mantissa": "59204073",
+              "radius_exponent": -92
+            },
+            {
+              "midpoint_mantissa": "2435645011173394215095464204857158205783706115322487901159",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "553494581",
+              "radius_exponent": -97
+            },
+            {
+              "midpoint_mantissa": "3765626214455704849039749315724484956933013518091861331321",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "373454821",
+              "radius_exponent": -98
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "2182727869728149250381697089960478411630586705083684539639",
+              "midpoint_exponent": -191,
+              "radius_mantissa": "576583435",
+              "radius_exponent": -95
+            },
+            {
+              "midpoint_mantissa": "-2381913689312866040138919991595474704763051617528597968525",
+              "midpoint_exponent": -194,
+              "radius_mantissa": "18706777",
+              "radius_exponent": -90
+            },
+            {
+              "midpoint_mantissa": "2539458485913705940578373354433194453292494548755662920167",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "922276181",
+              "radius_exponent": -97
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "627554001382832472156207152764419891674276652332132362083",
+              "midpoint_exponent": -191,
+              "radius_mantissa": "288069707",
+              "radius_exponent": -94
+            },
+            {
+              "midpoint_mantissa": "1017097957380688838443923016984710442221380919361048388237",
+              "midpoint_exponent": -189,
+              "radius_mantissa": "718829135",
+              "radius_exponent": -94
+            },
+            {
+              "midpoint_mantissa": "-4984929415652655602157137899467923549632326989193007008881",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "37043319",
+              "radius_exponent": -91
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "1524233660753191040732969944724255584341055840857018688085",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "442536765",
+              "radius_exponent": -90
+            },
+            {
+              "midpoint_mantissa": "-625507680647505617479622853214758719416656010051330731003",
+              "midpoint_exponent": -191,
+              "radius_mantissa": "128159871",
+              "radius_exponent": -90
+            },
+            {
+              "midpoint_mantissa": "-5414908826134412321794684416449889186938963474444878204021",
+              "midpoint_exponent": -200,
+              "radius_mantissa": "685522753",
+              "radius_exponent": -94
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "-4018063510228026478232451043310096274860556591682979066085",
+              "midpoint_exponent": -194,
+              "radius_mantissa": "556146485",
+              "radius_exponent": -90
+            },
+            {
+              "midpoint_mantissa": "2205238129536301321588028762855690684563793209476016123817",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "602345811",
+              "radius_exponent": -90
+            },
+            {
+              "midpoint_mantissa": "1884075245296878802765522869018748533232233637882519192253",
+              "midpoint_exponent": -194,
+              "radius_mantissa": "465841835",
+              "radius_exponent": -91
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "-664710828994548362578384345907841779809025387012441549397",
+              "midpoint_exponent": -197,
+              "radius_mantissa": "290085659",
+              "radius_exponent": -89
+            },
+            {
+              "midpoint_mantissa": "-433023476212124246243641072279031457196720716306571637437",
+              "midpoint_exponent": -191,
+              "radius_mantissa": "364987019",
+              "radius_exponent": -88
+            },
+            {
+              "midpoint_mantissa": "5236390830811496269543202023837173764878149747713495998261",
+              "midpoint_exponent": -195,
+              "radius_mantissa": "300230599",
+              "radius_exponent": -89
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "midpoint_mantissa": "-6180724811639629855523918733404147514949915707861327058103",
+              "midpoint_exponent": -192,
+              "radius_mantissa": "380861601",
+              "radius_exponent": -92
+            },
+            {
+              "midpoint_mantissa": "2236583989848311020184326214997717843174323048109381648105",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "438550367",
+              "radius_exponent": -94
+            },
+            {
+              "midpoint_mantissa": "3757738999589196868056928693166487942767331004847625691945",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "148320827",
+              "radius_exponent": -94
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "4273387556878406650079754659796162203058621682275898199443",
+              "midpoint_exponent": -192,
+              "radius_mantissa": "118426967",
+              "radius_exponent": -90
+            },
+            {
+              "midpoint_mantissa": "-250611540433341651420872789804131401921283830251504112109",
+              "midpoint_exponent": -191,
+              "radius_mantissa": "253420363",
+              "radius_exponent": -91
+            },
+            {
+              "midpoint_mantissa": "1306097219501118267411483344266918276129289096997425407823",
+              "midpoint_exponent": -192,
+              "radius_mantissa": "785730437",
+              "radius_exponent": -94
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "2502545963279928136539985114910513066865068086968563971895",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "490253335",
+              "radius_exponent": -92
+            },
+            {
+              "midpoint_mantissa": "2012312473372200318202773706701361677287708374248401313967",
+              "midpoint_exponent": -190,
+              "radius_mantissa": "307474461",
+              "radius_exponent": -90
+            },
+            {
+              "midpoint_mantissa": "-2431019443885321689432659582736021230306802691734567100129",
+              "midpoint_exponent": -192,
+              "radius_mantissa": "507817403",
+              "radius_exponent": -92
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "4513132633826114198806977149005362573329060889375469923473",
+              "midpoint_exponent": -194,
+              "radius_mantissa": "262889027",
+              "radius_exponent": -88
+            },
+            {
+              "midpoint_mantissa": "-2473123895770399795721169315157808503482014353976023212941",
+              "midpoint_exponent": -193,
+              "radius_mantissa": "605968379",
+              "radius_exponent": -91
+            },
+            {
+              "midpoint_mantissa": "-4955674380656439417894641703821753335641235096141060220207",
+              "midpoint_exponent": -198,
+              "radius_mantissa": "103213035",
+              "radius_exponent": -90
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "-5196323171353020858697967747145962020103229251681990087973",
+              "midpoint_exponent": -194,
+              "radius_mantissa": "660091885",
+              "radius_exponent": -89
+            },
+            {
+              "midpoint_mantissa": "5016260934691332676404455203689770508111730824697499938181",
+              "midpoint_exponent": -194,
+              "radius_mantissa": "717372425",
+              "radius_exponent": -89
+            },
+            {
+              "midpoint_mantissa": "3501873477287871304161587675961860408946696116271965477367",
+              "midpoint_exponent": -195,
+              "radius_mantissa": "557892001",
+              "radius_exponent": -90
+            }
+          ],
+          [
+            {
+              "midpoint_mantissa": "-4786536832667061786197451100845454574731055604086783304329",
+              "midpoint_exponent": -198,
+              "radius_mantissa": "349143381",
+              "radius_exponent": -88
+            },
+            {
+              "midpoint_mantissa": "-331196104385226681195986758941870090681305452968342484647",
+              "midpoint_exponent": -190,
+              "radius_mantissa": "875883981",
+              "radius_exponent": -88
+            },
+            {
+              "midpoint_mantissa": "3531275310152414407305737891479720777308774586401130589487",
+              "midpoint_exponent": -194,
+              "radius_mantissa": "181073577",
+              "radius_exponent": -87
+            }
+          ]
+        ]
+      ],
+      "accuracy": {
+        "passed": true,
+        "position_error_upper": 5.658436471326042e-17,
+        "velocity_error_upper": 1.425768627132742e-17,
+        "scope": "all requested times; Euclidean error per body",
+        "tolerance": "1e-9"
+      },
+      "certificate": {
+        "kind": "interval Picard + Taylor remainder",
+        "restarts": 0,
+        "jet_evaluations": 10,
+        "tube_force_evaluations": 21
+      },
+      "total_seconds": 0.012640708999242634,
+      "steps": 4,
+      "root_evaluations": 0,
+      "matrix_products": 0
+    },
+    "elapsed_seconds": 14.745450042013545,
+    "verification_log": "Using CPython 3.13.12\nCreating virtual environment at: .venv\n   Building threebody-closure @ file:///private/var/folders/yx/hdyh02ls1dd_x8fztvp2j1j00000gn/T/three-body-verify-_5r011bk/three-body-closure\n      Built threebody-closure @ file:///private/var/folders/yx/hdyh02ls1dd_x8fztvp2j1j00000gn/T/three-body-verify-_5r011bk/three-body-closure\nPrepared 1 package in 1.21s\nInstalled 11 packages in 136ms\n + iniconfig==2.3.1\n + mpmath==1.3.0\n + numpy==2.5.4\n + packaging==26.3\n + pluggy==1.7.0\n + pygments==2.21.0\n + pytest==9.2.0\n + python-flint==0.9.0\n + rebound==5.2.2\n + sympy==1.14.0\n + threebody-closure==0.1.0 (from file:///private/var/folders/yx/hdyh02ls1dd_x8fztvp2j1j00000gn/T/three-body-verify-_5r011bk/three-body-closure)\n{\n  \"passed\": true,\n  \"checks\": {\n    \"ellipse_newton\": true,\n    \"ellipse_distance\": true,\n    \"hyperbola_newton\": true,\n    \"hyperbola_distance\": true,\n    \"parabola_newton\": true,\n    \"generic_rotating_characteristic_polynomial\": true,\n    \"force_hessian_bound_factorization\": true,\n    \"three_body_central_force\": true\n  },\n  \"characteristic_polynomial\": \"-l**2*(l**2 + 1)*(-4*l**4 - 4*l**2 + 27*x**2 + 27*x*y - 27*x + 27*y**2 - 27*y)/4\",\n  \"scope\": \"Exact symbolic algebra plus analytic lemmas stated in PROOF.md; not a Lean proof of real analysis\",\n  \"source_sha256\": \"ef315a2433bfd26411772980a56f82f8169afc2eb5f6e014b17d717a8ca7c86a\"\n}\n..............                                                           [100%]\n14 passed in 0.47s\n{\n  \"passed\": true,\n  \"source_sha256\": {\n    \"threebody/__init__.py\": \"43cbe02d1c0bea8ad958ee4b4b51116052991796fa0417b489f2078f92ac8131\",\n    \"threebody/benchmark.py\": \"d85368dc441545cdb68f1cd03a08c7845210ac39a631b01f0ae931c2707c9715\",\n    \"threebody/fold.py\": \"7a824e25c8722dd1e2ba3cd69446631b947ddc3d26ddce6b5baf223d7e23815a\",\n    \"threebody/linearization.py\": \"566a45ceb3d0c478b23892c2fcf4b8cd12c2949ea56709c6e1b98f8e3a0bed3f\",\n    \"threebody/model.py\": \"23e6203090b7862bc6b6242ce0b49ea49d356da9dadfb85b6f667c563f09fd34\",\n    \"threebody/spectral.py\": \"6c293b3349aa7d0a5b962a8caa91b9efb7f2981ec2e4b96ff32d348598a64de9\",\n    \"threebody/validated.py\": \"adc3e010aaf7c0525737ac94cb4f265905e6cf871b8d8e9b7a1e413f84f64c41\",\n    \"counters.c\": \"9f7868a01805b079232550657103d704afa05a79a992ec53bc775be140dabd02\",\n    \"prove.py\": \"ef315a2433bfd26411772980a56f82f8169afc2eb5f6e014b17d717a8ca7c86a\",\n    \"experiment.py\": \"37c0a8e85b7790e5b86b64793ae60eb35b53ad2be2c57fe24d0e89ac119d0c06\"\n  },\n  \"platform\": \"macOS-27.2-arm64-arm-64bit-Mach-O\",\n  \"machine\": \"arm64\",\n  \"python\": \"3.13.12 (main, Mar 25 2026, 02:48:22) [Clang 22.1.1 ]\",\n  \"rebound\": \"5.2.2\",\n  \"python_flint\": \"0.9.0\",\n  \"calc_reexecuted\": true,\n  \"instrumentation_build_seconds\": 0.29917458404088393,\n  \"elapsed_seconds\": 3.0517776670167223,\n  \"benchmark_reexecuted\": false,\n  \"full_general_radical_speedup_established\": false\n}\n"
+  }
+}

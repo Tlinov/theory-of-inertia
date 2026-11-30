@@ -1,0 +1,31 @@
+{
+  "captured_utc": "2026-11-01T04:43:33.414355+00:00",
+  "source_head": "7f908904297a78cccd4fe03e936495841008a5ff",
+  "source_dirty": true,
+  "kind": "readback of saved measurements; no fresh Qwen conversion or inference",
+  "files": [
+    {
+      "source": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/results/qwen.json",
+      "copy": "qwen-storage.json",
+      "sha256": "27c24414f3582d387d27f99590371020eab5f07c2c96d2b8b34d3c669b8f23ee"
+    },
+    {
+      "source": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/results/nested-plan-compact.json",
+      "copy": "qwen-plan.json",
+      "sha256": "c9014ced68e5146ecad4497a35520a084e4e45a7dcf58bed5937e9bca6148152"
+    },
+    {
+      "source": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/results/release-quality.json",
+      "copy": "qwen-quality.json",
+      "sha256": "7ecfe71dc15257680e185275c6399235214ccfd4e4cea4eb9cb2a1713e562839"
+    }
+  ],
+  "linked_receipts": [
+    {
+      "source": "/Users/amir/Desktop/Qwen2.5-0.5B/periodic_weights/artifacts/nested-plan-compact-model/report.json",
+      "expected_sha256": "75bf98bb6cddcba0583c8570857fdf636257d7c37f3f7b24ef939b72ccb3b107",
+      "actual_sha256": "75bf98bb6cddcba0583c8570857fdf636257d7c37f3f7b24ef939b72ccb3b107",
+      "matches": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+fmod SAT-COMPOSITION is
+  protecting BOOL .
+  var S : Bool .
+  op joint : Bool -> Bool .
+  op separate : Bool -> Bool .
+  eq joint(S) = ((false == S) and not (false == S)) or ((true == S) and not (true == S)) .
+  eq separate(S) = ((false == S) or (true == S)) and ((not (false == S)) or (not (true == S))) .
+endfm

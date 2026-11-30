@@ -1,0 +1,29 @@
+fmod CONTACT-WAVE is
+  protecting RAT .
+  vars A B C D : Int . var N : Nat .
+  op delta : Int Int Int Int -> Rat .
+  eq delta(0,0,0,0) = 1 .
+  eq delta(A,B,C,D) = 0 [owise] .
+  --- Exact two-slice impulse response of the existing linear return law.
+  --- u(-1)=u(0)=delta; each state has the same twelve exchange neighbors.
+  --- N is the argument of a response formula; eval advances no live world.
+  op u : Nat Int Int Int Int -> Rat [memo] .
+  op neighborsSum : Nat Int Int Int Int -> Rat .
+  eq u(0,A,B,C,D) = delta(A,B,C,D) .
+  eq u(1,A,B,C,D) = neighborsSum(0,A,B,C,D) / 12 .
+  eq u(s(s(N)),A,B,C,D) =
+    (u(s(N),A,B,C,D) - u(N,A,B,C,D))
+    + (neighborsSum(s(N),A,B,C,D) / 12) .
+  eq neighborsSum(N,A,B,C,D) =
+    u(N,A + 1,B,C,D - 1) + u(N,A - 1,B,C,D + 1)
+    + u(N,A,B + 1,C,D - 1) + u(N,A,B - 1,C,D + 1)
+    + u(N,A,B,C + 1,D - 1) + u(N,A,B,C - 1,D + 1)
+    + u(N,A + 1,B - 1,C,D) + u(N,A - 1,B + 1,C,D)
+    + u(N,A + 1,B,C - 1,D) + u(N,A - 1,B,C + 1,D)
+    + u(N,A,B + 1,C - 1,D) + u(N,A,B - 1,C + 1,D) .
+  sort Reading .
+  op response : Nat Rat Rat Rat -> Reading [ctor] .
+  op sample : Nat -> Reading .
+  eq sample(N) = response(N,u(N,0,0,0,0),u(N,N,0,0,- N),
+    u(N,N + 1,0,0,- (N + 1))) .
+endfm

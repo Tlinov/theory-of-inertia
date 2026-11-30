@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.phase-bridge.75603249724c",
+  "summary": "Direct source phase-bridge.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "PHASE-BRIDGE",
+  "sources": [
+    "phase-bridge.maude"
+  ]
+}

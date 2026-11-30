@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.fraction-figure.3f72fef6c2e8",
+    "source_digest": "sha256:b67cf0e3d3f5788750c50d59a93b10b2015441b83831f5b9e6044f941808256e",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-6f87d3b7e0ce4df385b73ab01e9605a6",
+    "created_at": "2026-11-02T19:01:24.575657Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "A / A",
+    "sort": "Form",
+    "native": "(('_/_).Qid[(('A.Side).Qid, ('A.Side).Qid)])"
+  }
+}

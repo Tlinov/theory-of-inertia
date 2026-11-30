@@ -1,0 +1,56 @@
+mod ENERGY-REBINDING is
+  protecting NAT .
+  sorts Unit Word Link Links Slot Slots World Reading .
+  subsort Unit < Word .
+  subsort Link < Links .
+  subsort Slot < Slots .
+  op u : Nat -> Unit [ctor] .
+  op nil : -> Word [ctor] .
+  op __ : Word Word -> Word [ctor assoc id: nil] .
+  op link : Nat -> Link [ctor] .
+  op noLinks : -> Links [ctor] .
+  op __ : Links Links -> Links [ctor assoc id: noLinks] .
+  op slot : Unit Unit -> Slot [ctor] .
+  op noSlots : -> Slots [ctor] .
+  op __ : Slots Slots -> Slots [ctor assoc id: noSlots] .
+  op units : Nat Nat -> Word .
+  op links : Nat Nat -> Links .
+  op row : Unit Word -> Slots .
+  op rectangle : Word Word -> Slots .
+  op size : Word -> Nat .
+  op count : Links -> Nat .
+  op world : Word Word Word Links -> World [ctor] .
+  op matching : Word Word Word Links Links Slots -> World [ctor] .
+  op closed : Word Word Word Links -> World [ctor] .
+  op picture : Nat Nat Nat Nat -> Reading [ctor] .
+  op physical : World -> Reading .
+  vars I N : Nat .
+  vars X Y : Unit .
+  vars P Q A O : Word .
+  vars L R : Links .
+  var H : Link .
+  var S : Slot .
+  var T : Slots .
+  eq units(I,0)=nil .
+  eq units(I,s N)=u(I) units(s I,N) .
+  eq links(I,0)=noLinks .
+  eq links(I,s N)=link(I) links(s I,N) .
+  eq row(X,nil)=noSlots .
+  eq row(X,Y Q)=slot(X,Y) row(X,Q) .
+  eq rectangle(nil,Q)=noSlots .
+  eq rectangle(X P,Q)=row(X,Q) rectangle(P,Q) .
+  eq size(nil)=0 .
+  eq size(X P)=s size(P) .
+  eq count(noLinks)=0 .
+  eq count(H L)=s count(L) .
+  eq physical(closed(P,Q,O,L))=picture(size(P),size(Q),size(O),count(L)) .
+
+  rl [arrived-participations] : world(P,Q,A,L)
+    => matching(P A,Q,nil,L,L,rectangle(P A,Q)) .
+  rl [one-retained-continuation] : matching(P,Q,O,L,H R,S T)
+    => matching(P,Q,O,L,R,T) .
+  rl [resident-continues] : matching(P,Y Q,O,L,noLinks,S T)
+    => matching(P,Q,O Y,L,L,rectangle(P,Q)) .
+  rl [complete-mutual-rebinding] : matching(P,Q,O,L,noLinks,noSlots)
+    => closed(P,Q,O,L) .
+endm

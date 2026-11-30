@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru-RU" xml:lang="ru-RU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.12.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Амир" />
+  <title>Поимённые взаимные возвраты</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+  <style type="text/css">html { color: #18211d; background: #fafaf7; }
+body { max-width: 790px; margin: 3rem auto; padding: 0 1.4rem 4rem;
+font: 18px/1.6 Georgia, "PT Serif", serif; }
+header { text-align: center; margin-bottom: 3rem; }
+h1,h2,h3 { line-height: 1.25; font-family: "PT Sans", sans-serif; }
+h2 { margin-top: 2.1em; }
+a { color: #155c47; text-decoration-thickness: 1px; }
+pre { font: 13px/1.5 "PT Mono", monospace; padding: .7rem 0; overflow-x: auto; }
+code { font-size: .85em; }
+math[display="block"] { overflow-x: auto; margin: 1.4rem 0; }
+img { max-width: 100%; height: auto; }
+figcaption { font-size: .85em; }
+@media print { body { max-width: none; margin: 0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Поимённые взаимные возвраты</h1>
+<p class="subtitle">Удержание, относительные часы и измеримый инертный
+отклик</p>
+<p class="author">Амир</p>
+<p class="date">2 ноября 2026</p>
+</header>
+<h2 id="аннотация">Аннотация</h2>
+<p>Рассматривается конечная система сохраняемых продолжений между
+четырьмя типами бинарного контакта. Для каждого направленного участия
+строится поимённый обход несовпадающих возвратных инцидентностей
+удерживаемого слова. Доказаны точная длина обхода, её связь с суммарным
+удержанием и изотропное увеличение при присоединении встречной пары. В
+исполняемой конструкции этот обход разрешает перенос и участвует в
+замыкании собственных часов. После поглощения пары слово увеличивается с
+четырёх до шести участий; независимый опыт с одинаковыми воздействиями и
+причинными отметками наблюдателя воспроизводит отношение инертных
+откликов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">3/2</annotation></semantics></math>.
+Незавершённые встречи сохраняются при изменении организации и передаются
+при выходе владельца. Отдельно установлены границы результата:
+положительный инвариант состава ещё не выбирает механическую энергию;
+универсальное притяжение и общий фазовый закон столкновения из этой
+конструкции не получены.</p>
+<h2 id="состояние-и-действующий-переход">1. Состояние и действующий
+переход</h2>
+<p>Контакт имеет один из типов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>11</mn><mo>,</mo><mn>00</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>01</mn></mrow><annotation encoding="application/x-tex">11,00,10,01</annotation></semantics></math>.
+Их механическое прочтение: радиальное раскрытие, радиальное удержание и
+два направления переноса. Поворот дробного отношения задаётся действием
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">turnOver</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mi>/</mi><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>Y</mi><mi>/</mi><mrow><mi mathvariant="normal">flip</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{turnOver}(X/Y)=Y/\operatorname{flip}(X)</annotation></semantics></math>.</p>
+<p>Участие состоит из владельца, ориентированных концов и сохраняемого
+продолжения. Несколько участий могут принадлежать одному периоду; они
+различаются достигнутыми местами его возврата. Программа хранит эти
+различия, исходные контакты и резидентов. Наблюдательные счётчики не
+разрешают переходы.</p>
+<p>Локальная встреча имеет два состояния незавершённости. Приходящий
+занимает достигнутое участие; прежний резидент продолжает обмен.
+Встречный переход восстанавливает владельцев. Только после него
+следующая встреча обхода становится достижимой. Между этими действиями
+возможно внешнее воздействие. Срез в этой точке сохраняется явно.</p>
+<p>Для данной конструкции задаются: начальные контактные циклы; правило
+инцидентностей из раздела 2; общая граница возврата внутренних обходов;
+связывание противоположных продолжений, вышедших из одного полного
+радиального возврата. Это конкретная организация периодической
+системы.</p>
+<h2 id="теорема-обхода">2. Теорема обхода</h2>
+<p>Пусть
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><msub><mi>e</mi><mi>b</mi></msub><mo>−</mo><msub><mi>e</mi><mi>a</mi></msub></mrow><annotation encoding="application/x-tex">p=e_b-e_a</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><msub><mi>e</mi><mi>d</mi></msub><mo>−</mo><msub><mi>e</mi><mi>c</mi></msub></mrow><annotation encoding="application/x-tex">q=e_d-e_c</annotation></semantics></math>,
+где
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≠</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a\ne b</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≠</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">c\ne d</annotation></semantics></math>,
+а индексы принадлежат четырём контактным типам. Слова состоят из
+именованных вхождений: одинаковые направления разных владельцев остаются
+различными участиями.</p>
+<p>Локальная организация требует одну встречу для каждого из условий
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≠</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">a\ne c</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>≠</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">b\ne d</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">a=d</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">b=c</annotation></semantics></math>.
+Поэтому</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mi>a</mi><mo>≠</mo><mi>c</mi><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mo stretchy="false" form="prefix">[</mo><mi>b</mi><mo>≠</mo><mi>d</mi><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mo stretchy="false" form="prefix">[</mo><mi>a</mi><mo>=</mo><mi>d</mi><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mo stretchy="false" form="prefix">[</mo><mi>b</mi><mo>=</mo><mi>c</mi><mo stretchy="false" form="postfix">]</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right; padding-right: 0"></mtd><mtd columnalign="left" style="text-align: left; padding-left: 0"><mo>=</mo><mn>2</mn><mo>−</mo><mi>p</mi><mo>⋅</mo><mi>q</mi><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+\kappa(p,q)
+ &amp;= [a\ne c]+[b\ne d]+[a=d]+[b=c]\\
+ &amp;=2-p\cdot q.
+\end{aligned}</annotation></semantics></math></p>
+<p>Для конечного слова
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+обозначим
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mo>=</mo><msub><mo>∑</mo><mrow><mi>q</mi><mo>∈</mo><mi>W</mi></mrow></msub><mi>q</mi></mrow><annotation encoding="application/x-tex">J=\sum_{q\in W}q</annotation></semantics></math>
+и
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><msub><mo>∑</mo><mrow><mi>i</mi><mo>&lt;</mo><mi>j</mi></mrow></msub><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>q</mi><mi>i</mi></msub><mo>,</mo><msub><mi>q</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">L=\sum_{i&lt;j}\kappa(q_i,q_j)</annotation></semantics></math>.</p>
+<p><strong>Теорема.</strong> Длина поимённого обхода удовлетворяет</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>W</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mo stretchy="false" form="prefix">|</mo><mi>W</mi><mo stretchy="false" form="prefix">|</mo><mi>−</mi><mi>p</mi><mo>⋅</mo><mi>J</mi><mo>,</mo><mspace width="2.0em"></mspace><munder><mo>∑</mo><mrow><mi>p</mi><mo>∈</mo><mi>W</mi></mrow></munder><mi>U</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>W</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>L</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">U(p,W)=2|W|-p\cdot J,
+\qquad
+\sum_{p\in W}U(p,W)=2L.</annotation></semantics></math></p>
+<p><strong>Доказательство.</strong> Первое равенство получается
+суммированием локального числа встреч. Диагональные слагаемые равны
+нулю, поскольку
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>⋅</mo><mi>p</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">p\cdot p=2</annotation></semantics></math>.
+Остальные слагаемые симметричны и встречаются дважды. Отсюда второе
+равенство. В частности,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>W</mi><msup><mo stretchy="false" form="prefix">|</mo><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>J</mi><mo>⋅</mo><mi>J</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">L=|W|^2-\frac12 J\cdot J.</annotation></semantics></math></p>
+<p><strong>Следствия.</strong> Попутное продолжение добавляет ноль
+встреч своему направлению. Пара
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>,</mo><mi>−</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">q,-q</annotation></semantics></math>
+добавляет четыре встречи каждому направлению:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>−</mi><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">\kappa(p,p)=0,\qquad
+\kappa(p,q)+\kappa(p,-q)=4.</annotation></semantics></math></p>
+<p>При
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">J=0</annotation></semantics></math>
+имеем</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>r</mi><mi>e</mi><mi>s</mi><mi>t</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mo stretchy="false" form="prefix">|</mo><msub><mi>W</mi><mrow><mi>r</mi><mi>e</mi><mi>s</mi><mi>t</mi></mrow></msub><mo stretchy="false" form="prefix">|</mo><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>L</mi><mrow><mi>r</mi><mi>e</mi><mi>s</mi><mi>t</mi></mrow></msub><mo>=</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>W</mi><mrow><mi>r</mi><mi>e</mi><mi>s</mi><mi>t</mi></mrow></msub><msup><mo stretchy="false" form="prefix">|</mo><mn>2</mn></msup><mo>,</mo><mspace width="1.0em"></mspace><mi>U</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>r</mi><mi>e</mi><mi>s</mi><mi>t</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><msqrt><msub><mi>L</mi><mrow><mi>r</mi><mi>e</mi><mi>s</mi><mi>t</mi></mrow></msub></msqrt><mi>.</mi></mrow><annotation encoding="application/x-tex">U(p,W_{rest})=2|W_{rest}|,
+\quad L_{rest}=|W_{rest}|^2,
+\quad U(p,W_{rest})=2\sqrt{L_{rest}}.</annotation></semantics></math></p>
+<p>В Lean проверены конечное перечисление концов, общие индукции по
+слову, единственность неотрицательного корня, восстановление владельцев
+двумя полупереходами и сохранение аддитивных мер. Доказательства
+находятся в
+<code>formal/PeriodicInertia/IncidenceReturns.lean</code>.</p>
+<h2 id="действующий-затвор-и-собственные-часы">3. Действующий затвор и
+собственные часы</h2>
+<p>Обход состоит из поимённых встреч, а не из числового таймера.
+Транспортное продолжение получает разрешение после возврата всего
+обхода. Затем оно ждёт действительного прихода тела в следующее участие.
+Только этот приход открывает следующий обход. Одно продолжение не
+накапливает повторные разрешения переноса, пока прежний выход остаётся
+незавершённым.</p>
+<p>Внутренние участия проходят такие же обходы. Собственный тик требует
+возврата всех внутренних участий и исходного контактного цикла. В
+покоящемся слове все обходы имеют одинаковую длину
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>N</mi></mrow><annotation encoding="application/x-tex">2N</annotation></semantics></math>,
+где
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>W</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">N=|W|</annotation></semantics></math>.
+Каждая встреча состоит из двух полупереходов, поэтому глубина
+собственного возврата равна
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>N</mi></mrow><annotation encoding="application/x-tex">4N</annotation></semantics></math>.
+Это глубина зависимости одного обхода. Полный объём совместно
+исполненных обменов тела учитывается отдельно.</p>
+<p>Во время захвата новые встречи включаются перед исходным срезом.
+Выполненный префикс и достигнутый полупереход сохраняются. Если владелец
+выходит, его незавершённые встречи продолжаются удалённо. Подтверждение
+возврата проходит по действительному пути к прежнему участию. Источник
+получает ещё одно подтверждение, прежде чем вновь выпустить вернувшуюся
+пару. Локальное завершение удалённого действия само по себе не открывает
+затвор на другом участии.</p>
+<p>Частная свёртка двух обменов сохраняет промежуточный срез. Свёртка
+полных возвратов допустима после проверки полного состояния и отсутствия
+внешних незавершённых встреч. Живой сетевой исполнитель посещает каждую
+внешнюю встречу. Нечётный остаток пачки остаётся открытым
+полувозвратом.</p>
+<h2 id="причинное-измерение-инертного-отклика">4. Причинное измерение
+инертного отклика</h2>
+<p>Используются исходное тело
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>,
+тело
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>,
+источник
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>,
+наблюдатель
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+и два обычных периода эхо-калибровки.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+поглощает встречную пару через собственные кольца. При общем радиальном
+возврате оба продолжения связываются внутри тела. Затем
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+и
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+получают одинаковые направленные участия. Отдача источника также
+исполняется.</p>
+<p>Наблюдатель посылает начальную и конечную метки с интервалом ровно 64
+своих возврата. Адресаты сохраняют собственные возвраты, положение,
+срезы затворов и возвращают ответы. Скорость распространения измеряется
+по разности двух эхо-путей и по срезам периода
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>.</p>
+<p>Пусть
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+— число реально исполненных полупереходов транспортного обхода между
+полученными метками,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+— число завершённых переносов и
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">\Delta s</annotation></semantics></math>
+— изменение достигнутого среза. Для неизменного слова проверяется</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>2</mn><mi>U</mi><mi>n</mi><mo>+</mo><mi mathvariant="normal">Δ</mi><mi>s</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">h=2Un+\Delta s.</annotation></semantics></math></p>
+<p>При изменении пройденного сигнального пути на
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>ℓ</mi></mrow><annotation encoding="application/x-tex">\Delta\ell</annotation></semantics></math>
+интервал сравнения составляет
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>+</mo><mi mathvariant="normal">Δ</mi><mi>ℓ</mi><mi>/</mi><msub><mi>c</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">K+\Delta\ell/c_C</annotation></semantics></math>
+возвратов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>.
+Поэтому измерение с разрешением среза равно</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>C</mi></msub><mo>=</mo><mfrac><mrow><mi>n</mi><mo>+</mo><mi mathvariant="normal">Δ</mi><mi>s</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>U</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>K</mi><mo>+</mo><mi mathvariant="normal">Δ</mi><mi>ℓ</mi><mi>/</mi><msub><mi>c</mi><mi>C</mi></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">v_C=\frac{n+\Delta s/(2U)}{K+\Delta\ell/c_C}.</annotation></semantics></math></p>
+<p>Это формула обработки доставленных показаний. Положения в исполнителе
+целые; дробная часть остаётся незавершённой встречей. Также публикуется
+оценка только по целым переносам.</p>
+<table>
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 4%" />
+<col style="width: 20%" />
+<col style="width: 7%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>Specimen</th>
+<th>N_rest</th>
+<th>L_rest</th>
+<th>U</th>
+<th>Return depth</th>
+<th>v_C</th>
+<th>Delta P / Delta v_C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>4</td>
+<td>16</td>
+<td>8</td>
+<td>16</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>D</td>
+<td>6</td>
+<td>36</td>
+<td>12</td>
+<td>24</td>
+<td>2/3</td>
+<td>3/2</td>
+</tr>
+</tbody>
+</table>
+<p>Эхо-калибровка даёт
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>C</mi></msub><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">c_C=16</annotation></semantics></math>.
+Полное число обменов собственного покоящегося возврата составляет 72 и
+152. После добавления пробного продолжения полные
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>
+равны 24 и 48. Их нельзя подставлять вместо
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mrow><mi>r</mi><mi>e</mi><mi>s</mi><mi>t</mi></mrow></msub><mo>=</mo><mn>16</mn><mo>,</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">L_{rest}=16,36</annotation></semantics></math>
+в прогноз исходного инертного отклика.</p>
+<p>Между доставленными метками
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+завершает 50 собственных возвратов и 68 переносов;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+— 33 возврата и 45 переносов. По одному целому перемещению скорости
+составляют
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>272</mn><mi>/</mi><mn>273</mn></mrow><annotation encoding="application/x-tex">272/273</annotation></semantics></math>
+и
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>720</mn><mi>/</mi><mn>1069</mn></mrow><annotation encoding="application/x-tex">720/1069</annotation></semantics></math>.
+Учёт сохранённого среза даёт точные значения из таблицы. Приёмные
+интервалы различаются из-за изменения длины пути:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>273</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">273/4</annotation></semantics></math>
+и
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1069</mn><mi>/</mi><mn>16</mn></mrow><annotation encoding="application/x-tex">1069/16</annotation></semantics></math>
+возврата
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+соответственно. Эти величины получены из переданных отметок и
+эхо-калибровки.</p>
+<p>С удвоенным внутренним словом наблюдателя получены
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>C</mi></msub><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">c_C=32</annotation></semantics></math>,
+скорости
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><mn>4</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">2,4/3</annotation></semantics></math>
+и инертные отклики
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">1/2,3/4</annotation></semantics></math>.
+Отношение откликов сохраняется и совпадает с предсказанным отношением
+покоящихся слов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">6/4</annotation></semantics></math>.</p>
+<h2 id="сохраняемая-мера-и-энергетическая-граница">5. Сохраняемая мера и
+энергетическая граница</h2>
+<p>Все локальные перестановки сохраняют поимённых участников. Отсюда
+следует сохранение любой аддитивной меры их владельцев. Положительный
+счёт проверяется для источников, удерживаемых и направленных
+продолжений, посредников, исходящих волн и частично возвращённых пар. В
+массовом опыте сохранены все 1536 участников обменного запаса и нулевой
+суммарный направленный заряд. Начальные внутренние участники тел и
+резиденты посредников проверяются отдельно.</p>
+<p>Три отдельные трассы захвата, освобождения и передачи через
+посредников проверяют этот баланс после каждого из 74580 разрешённых
+локальных действий. Они включают удержание в кольце, направленный выход,
+излучение, частичный возврат пары и доставку удалённых подтверждений.
+Это конечная проверка составных переходов исполнителя; общее
+Lean-доказательство относится к перестановке владельцев и её аддитивной
+мере.</p>
+<p>Присоединение и разборка встречной пары замыкают счёт
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">4+2=6</annotation></semantics></math>
+и возвращают те же имена вместе с незавершёнными долгами. Это ещё не
+устанавливает энергетическую цену работы. В частности, подстановка
+удерживаемого счёта в роль
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mn>0</mn></msub><annotation encoding="application/x-tex">E_0</annotation></semantics></math>
+даёт следующую проверку:</p>
+<table>
+<thead>
+<tr>
+<th>C return depth</th>
+<th>Specimen</th>
+<th>Retained count</th>
+<th>m_C*c_C^2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16</td>
+<td>A</td>
+<td>4</td>
+<td>256</td>
+</tr>
+<tr>
+<td>16</td>
+<td>D</td>
+<td>6</td>
+<td>384</td>
+</tr>
+<tr>
+<td>32</td>
+<td>A</td>
+<td>4</td>
+<td>512</td>
+</tr>
+<tr>
+<td>32</td>
+<td>D</td>
+<td>6</td>
+<td>768</td>
+</tr>
+</tbody>
+</table>
+<p>Необходимы определение энергетической единицы и её независимое
+измерение через работу источника. Сохранение участников допускает разные
+аддитивные веса и не выбирает такую калибровку. В данной работе общий
+энергетический баланс механической работы и вывод
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>0</mn></msub><mo>=</mo><msub><mi>m</mi><mn>0</mn></msub><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E_0=m_0c^2</annotation></semantics></math>
+остаются открытыми. Соответствующий положительный результат одномерной
+модели полного прямоугольника возвратов относится к её собственным
+условиям замыкания и не переносится на эту систему автоматически.</p>
+<h2 id="ансамбль-посредников-и-взаимодействие-тел">6. Ансамбль
+посредников и взаимодействие тел</h2>
+<p>Исполнитель проверяется на двух и трёх телах в полной выбранной
+связности контактных инвентарей A3. Взаимное участие начинается с
+отсутствующего общего отклика и распространяется через фактические
+передачи посредников. Тела перемещаются и доставляют показания
+собственных часов. При встрече сохраняются открытые срезы целых тел.
+Правило их общего фазового захвата и отскока этим затвором ещё не
+определяется.</p>
+<p>Дальние контроли отделяют принятые направленные участия от
+заторможенных разрешений переноса. Их ответы имеют оба знака. На этой
+стадии они не устанавливают универсального притяжения или закона
+ускорения
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/R^2</annotation></semantics></math>.</p>
+<p>Отдельный контроль полной ткани A3 пропускает 32768 поимённых
+продолжений. Суммарный поток через каждый срез сохраняется. Из
+исполнения получены числа пересекаемых рёбер</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>,</mo><mn>84</mn><mo>,</mo><mn>228</mn><mo>,</mo><mn>444</mn><mo>,</mo><mn>732</mn><mo>,</mo><mn>1092</mn><mo>,</mo><mn>1524</mn><mo>,</mo><mn>2028</mn><mo>,</mo><mn>2604</mn><mo>,</mo><mn>3252</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">12,84,228,444,732,1092,1524,2028,2604,3252.</annotation></semantics></math></p>
+<p>В этом диапазоне они совпадают с
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">36R(R+1)+12</annotation></semantics></math>,
+где
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">R=0,\ldots,9</annotation></semantics></math>.
+Оболочки имеют соответственно
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>42</mn><mo>,</mo><mn>92</mn><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">1,12,42,92,\ldots</annotation></semantics></math>
+состояний. Средний поток на ребро равен обратному числу рёбер. На
+оболочках 3–7 удержание хорошо описывается
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>/</mi><mi>R</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a/R+b</annotation></semantics></math>;
+относительный остаток этого сравнения около 0.35%. Такая геометрическая
+проверка относится к выбранной полной ткани и не является выводом силы в
+движущейся системе.</p>
+<h2 id="проверяемость-и-область-результата">7. Проверяемость и область
+результата</h2>
+<p>Единый запуск строит Lean, проверяет все зависимости теорем,
+исполняет тесты и модель Maude, затем повторяет причинные измерения.
+Проверяются подробные и свёрнутые обходы, все срезы частной пачки, выход
+с незакрытым долгом, ожидание транспортного возврата, изменение тела
+перед выходом и несколько порядков независимых сетевых событий. Прежние
+радиальные и прямые стенды сохраняются отдельными сравнениями.</p>
+<p>Исходники, данные и трассы снабжены SHA-256. Архив допускает
+отдельную сборку Lean и повтор эксперимента. Доказанные утверждения
+относятся к описанной организации возвратов. Независимого предметного
+рецензирования и физического эксперимента над материальным носителем в
+данном срезе нет.</p>
+<p>Научный результат состоит в точной теореме поимённого обхода и в
+воспроизводимом механизме, где присоединение встречных участий
+одновременно меняет собственный возврат и измеримый инертный отклик.
+Энергетическая калибровка и общий гравитационный закон остаются задачами
+продолжения этой конструкции.</p>
+</body>
+</html>

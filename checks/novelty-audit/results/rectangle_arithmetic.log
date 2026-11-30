@@ -1,0 +1,26 @@
+M^2 before 4*a*b
+M^2 after  -4*(a + r)*(-b + s)
+elastic s = [b*r/(a + r)]
+rest body s = n*r/(n + r)  1/s-1/r = 1/n  Compton 2/m = 1/n
+(12,12)+6 -> s= 4  series n=k(k+1), r=k+1 -> s= k
+kappa(u,v)=2-r.r' =2(1-cos theta) since cos theta = r.r'/2; L = sum_{u<v} 2 E_u E_v (1-cos theta)
+
+closest-divisor rapidity eta_min(n)=ln(min d'/d):  [window of n] median  frac(eta<0.1)  frac(eta<0.01)  frac(eta<0.001)  frac(prime-like eta>1)
+1000 10000 0.6931 0.1094 0.0 0.0 0.3344
+10000 100000 0.6931 0.134 0.0074 0.0 0.3183
+100000 1000000 0.6931 0.1527 0.014 0.0 0.3087
+1000000 4000000 0.6931 0.1635 0.018 0.00052 0.3033
+n=12 d(n^2)=15 admitted r<=n: 3 fraction=2.50e-01 smallest r=4
+n=360 d(n^2)=105 admitted r<=n: 11 fraction=3.06e-02 smallest r=40
+n=720720 d(n^2)=3645 admitted r<=n: 229 fraction=3.18e-04 smallest r=5040
+n=3603600 d(n^2)=6075 admitted r<=n: 349 fraction=9.68e-05 smallest r=20592
+n=999983 d(n^2)=3 admitted r<=n: 0 fraction=0.00e+00 smallest r=None
+n=1000000 d(n^2)=169 admitted r<=n: 6 fraction=6.00e-06 smallest r=250000
+n=12 min k=1.33333  v/c=0.28000  (dp/dv)/(2n)=1.04167
+n=13 min k=13.00000  v/c=0.98824  (dp/dv)/(2n)=6.53846
+n=30 min k=1.20000  v/c=0.18033  (dp/dv)/(2n)=1.01667
+n=97 min k=97.00000  v/c=0.99979  (dp/dv)/(2n)=48.50515
+n=110 min k=1.10000  v/c=0.09502  (dp/dv)/(2n)=1.00455
+n=1000 min k=1.25000  v/c=0.21951  (dp/dv)/(2n)=1.02500
+n=1009 min k=1009.00000  v/c=1.00000  (dp/dv)/(2n)=504.50050
+n=1001000 min k=1.00100  v/c=0.00100  (dp/dv)/(2n)=1.00000

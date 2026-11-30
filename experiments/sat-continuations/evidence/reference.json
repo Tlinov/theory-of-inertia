@@ -1,0 +1,114 @@
+[
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 71,
+      "size": 20
+    },
+    "prototype": "SAT",
+    "reference": {
+      "status": "SAT",
+      "seconds": 0.0010379590094089508
+    },
+    "passed": true
+  },
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 72,
+      "size": 20
+    },
+    "prototype": "SAT",
+    "reference": {
+      "status": "SAT",
+      "seconds": 0.0006904159963596612
+    },
+    "passed": true
+  },
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 71,
+      "size": 30
+    },
+    "prototype": "SAT",
+    "reference": {
+      "status": "SAT",
+      "seconds": 0.0033454170043114573
+    },
+    "passed": true
+  },
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 72,
+      "size": 30
+    },
+    "prototype": "SAT",
+    "reference": {
+      "status": "SAT",
+      "seconds": 0.002011208009207621
+    },
+    "passed": true
+  },
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 71,
+      "size": 40
+    },
+    "prototype": "SAT",
+    "reference": {
+      "status": "SAT",
+      "seconds": 0.0030549579969374463
+    },
+    "passed": true
+  },
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 72,
+      "size": 40
+    },
+    "prototype": "SAT",
+    "reference": {
+      "status": "SAT",
+      "seconds": 0.009875791991362348
+    },
+    "passed": true
+  },
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 71,
+      "size": 50
+    },
+    "prototype": "UNSAT",
+    "reference": {
+      "status": "UNSAT",
+      "seconds": 0.03553512500366196
+    },
+    "passed": true
+  },
+  {
+    "case": {
+      "family": "random",
+      "method": "relational",
+      "seed": 72,
+      "size": 50
+    },
+    "prototype": "SAT",
+    "reference": {
+      "status": "SAT",
+      "seconds": 0.025384458000189625
+    },
+    "passed": true
+  }
+]

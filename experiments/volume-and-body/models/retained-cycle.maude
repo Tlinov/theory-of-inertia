@@ -1,0 +1,97 @@
+mod RETAINED-CYCLE is
+  protecting NAT .
+  sorts Row State Reading .
+  op nil : -> Row [ctor] .
+  op cons : Nat Row -> Row [ctor] .
+  op memory : Row Row -> State [ctor] .
+  vars I J V W N : Nat . vars R S X : Row .
+  op get : Row Nat -> Nat .
+  eq get(cons(V,R),0) = V .
+  eq get(cons(V,R),s(I)) = get(R,I) .
+  op put : Row Nat Nat -> Row .
+  eq put(cons(V,R),0,W) = cons(W,R) .
+  eq put(cons(V,R),s(I),W) = cons(V,put(R,I,W)) .
+  op exchange : Row Nat Nat -> Row .
+  eq exchange(R,I,J) = put(put(R,I,get(R,J)),J,get(R,I)) .
+  op encounter : State Nat Nat -> State .
+  eq encounter(memory(R,X),I,J) = memory(exchange(R,I,J),exchange(X,I,J)) .
+  op readSources : Row Row -> Row .
+  eq readSources(nil,X) = nil .
+  eq readSources(cons(I,R),X) = cons(get(X,I),readSources(R,X)) .
+  rl [one-preserved-passage] : memory(R,X) => memory(R,readSources(R,X)) .
+  op cycleLength : Row Nat Nat Nat -> Nat .
+  ceq cycleLength(R,I,J,N) = N if I == J .
+  ceq cycleLength(R,I,J,N) = cycleLength(R,I,get(R,J),N + 1) if I =/= J .
+  op periodAt : State Nat -> Nat .
+  eq periodAt(memory(R,X),I) = cycleLength(R,I,get(R,I),1) .
+  op initial : -> State .
+  --- Two disjoint rings of lengths 3 and 5, with distinct participants.
+  eq initial = memory(
+    cons(1,cons(2,cons(0,cons(4,cons(5,cons(6,cons(7,cons(3,nil)))))))),
+    cons(0,cons(1,cons(2,cons(3,cons(4,cons(5,cons(6,cons(7,nil))))))))) .
+  op joined : -> State .
+  eq joined = encounter(initial,2,7) .
+  op same : State State -> Bool .
+  vars U T : State .
+  eq same(U,T) = U == T .
+  op observe : State -> Reading .
+  op returnPeriods : Nat Nat -> Reading [ctor] .
+  eq observe(U) = returnPeriods(periodAt(U,0),periodAt(U,3)) .
+
+  --- A source table describes a passage for every participant assignment.
+  --- Binary composition applies that law without replaying each passage.
+  op identities : Row Nat -> Row .
+  eq identities(nil,I) = nil .
+  eq identities(cons(V,R),I) = cons(I,identities(R,I + 1)) .
+  op power : Row Nat -> Row .
+  op finishPower : Row Row Nat -> Row .
+  eq power(R,0) = identities(R,0) .
+  ceq power(R,N) = finishPower(power(R,N quo 2),R,N rem 2) if N > 0 .
+  eq finishPower(S,R,0) = readSources(S,S) .
+  eq finishPower(S,R,1) = readSources(R,readSources(S,S)) .
+  op jump : State Nat -> State .
+  eq jump(memory(R,X),N) = memory(R,readSources(power(R,N),X)) .
+  op passage : State -> State .
+  eq passage(memory(R,X)) = memory(R,readSources(R,X)) .
+
+  --- Contact times and ports are explicit inputs to this test.
+  --- An event at t happens after t passages, before passage t+1.
+  sorts Mode Events World .
+  ops detailed folded : -> Mode [ctor] .
+  op noEvents : -> Events [ctor] .
+  op at : Nat Nat Nat Events -> Events [ctor] .
+  op world : Mode Nat Nat State Events -> World [ctor] .
+  var M : Mode . vars E ES : Events . vars C D H : Nat .
+  op beforeNext : Nat Events -> Bool .
+  eq beforeNext(C,noEvents) = true .
+  eq beforeNext(C,at(D,I,J,E)) = C < D .
+
+  crl [detailed-passage] : world(detailed,C,H,U,E)
+    => world(detailed,C + 1,H,passage(U),E)
+    if (C < H) /\ beforeNext(C,E) .
+  crl [scheduled-contact] : world(M,C,H,U,at(C,I,J,E))
+    => world(M,C,H,encounter(U,I,J),E)
+    if C <= H .
+  crl [fold-to-contact] : world(folded,C,H,U,at(D,I,J,E))
+    => world(folded,D,H,jump(U,sd(D,C)),at(D,I,J,E))
+    if (C < D) /\ (D <= H) .
+  crl [fold-to-target] : world(folded,C,H,U,E)
+    => world(folded,H,H,jump(U,sd(H,C)),E)
+    if (C < H) /\ beforeNext(H,E) .
+
+  op scenario : Mode Nat -> World .
+  eq scenario(M,H) = world(M,0,H,initial,at(7,2,7,at(23,2,7,noEvents))) .
+  op physical : World -> State .
+  eq physical(world(M,C,H,U,E)) = U .
+  op report : World -> Reading .
+  op checkpoint : Nat Nat Nat State Events -> Reading [ctor] .
+  eq report(world(M,C,H,U,E)) = checkpoint(C,periodAt(U,0),periodAt(U,3),U,E) .
+  op sameWorld : World World -> Bool .
+  var M2 : Mode . vars C2 H2 : Nat . var U2 : State .
+  eq sameWorld(world(M,C,H,U,E),world(M2,C2,H2,U2,ES)) =
+    (C == C2) and (H == H2) and (U == U2) and (E == ES) .
+  op withTarget : World Nat -> World .
+  eq withTarget(world(M,C,H,U,E),N) = world(M,C,N,U,E) .
+  op missedContacts : World -> Bool .
+  eq missedContacts(world(M,C,H,U,E)) = same(U,jump(initial,C)) .
+endm

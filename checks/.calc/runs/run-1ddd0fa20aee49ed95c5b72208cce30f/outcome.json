@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.compiled-incidence.d6813041fb63",
+    "source_digest": "sha256:a3fac1cb5f5cd9b7de994fdb14273ea6cd85b70e2a4744f39863db5bd9f6e3b4",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 12
+    },
+    "transitions_committed": 4
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-1ddd0fa20aee49ed95c5b72208cce30f",
+    "created_at": "2026-11-03T15:44:09.704248Z"
+  },
+  "status": "no_transition",
+  "term": {
+    "text": "work(cut(10 :: 11 :: 12 :: nil, 5, 6), 0)",
+    "sort": "Work",
+    "native": "(('work).Qid[((('cut).Qid[((('_::_).Qid[((('s_^10).Qid[('0.Zero).Qid]), (('_::_).Qid[((('s_^11).Qid[('0.Zero).Qid]), (('_::_).Qid[((('s_^12).Qid[('0.Zero).Qid]), ('nil.Owners).Qid)]))]))]), ((('s_^5).Qid[('0.Zero).Qid]), (('s_^6).Qid[('0.Zero).Qid])))]), ('0.Zero).Qid)])"
+  }
+}

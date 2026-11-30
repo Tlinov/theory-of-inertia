@@ -1,0 +1,18 @@
+fmod SAT-OVERLAP is
+  protecting NAT .
+  vars A I B X : Nat .
+  --- A and B are side counts; I counts the remaining shared variables.
+  op left : Nat Nat Nat -> Bool .
+  op right : Nat Nat Nat -> Bool .
+  eq left(A,I,X) = (A + I + X == 1) .
+  eq right(B,I,X) = (B + I + X == 1) .
+  op joined : Nat Nat Nat -> Bool .
+  eq joined(A,I,B) = (left(A,I,0) and right(B,I,0)) or
+                       (left(A,I,1) and right(B,I,1)) .
+  op separate : Nat Nat Nat -> Bool .
+  eq separate(A,I,B) = (left(A,I,0) or left(A,I,1)) and
+                         (right(B,I,0) or right(B,I,1)) .
+  --- A missing negative triple permits its three ones, not every three ones.
+  op exceptedTriple : Nat Nat -> Bool .
+  eq exceptedTriple(A,B) = ((A + B < 3) or ((A == 3) and (B == 0))) .
+endfm

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "model": "body-quotient",
+  "operation": "eval",
+  "input": "archiveReport(ready(grow(remember(compressed(prepare(5,128,52428,periodic,uniform(125,cell(0,20))))),1000)))",
+  "limits": {
+    "wall_ms": 30000,
+    "output_bytes": 8000000
+  }
+}

@@ -1,0 +1,17 @@
+fmod SAT-ASYMMETRIC is
+  protecting BOOL .
+  vars A B C D E : Bool .
+  op rel : Bool Bool Bool -> Bool .
+  eq rel(A,B,C) = (A or B or not C) and
+                  (A or not B or C) and (not A or B or not C) .
+  op projected : Bool Bool Bool Bool -> Bool .
+  eq projected(A,B,D,E) = (rel(A,B,false) and rel(false,D,E)) or
+                          (rel(A,B,true) and rel(true,D,E)) .
+  op compact : Bool Bool Bool Bool -> Bool .
+  eq compact(A,B,D,E) = ((A or not B) and (D == E)) or (B and (D or not E)) .
+  op separate : Bool Bool Bool Bool -> Bool .
+  eq separate(A,B,D,E) = (rel(A,B,false) or rel(A,B,true)) and
+                         (rel(false,D,E) or rel(true,D,E)) .
+  op agrees : Bool Bool Bool Bool -> Bool .
+  eq agrees(A,B,D,E) = (projected(A,B,D,E) == compact(A,B,D,E)) .
+endfm

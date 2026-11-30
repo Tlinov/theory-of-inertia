@@ -1,0 +1,6 @@
+formal/.lake/
+__pycache__/
+*.pyc
+.venv/
+.native/
+.DS_Store

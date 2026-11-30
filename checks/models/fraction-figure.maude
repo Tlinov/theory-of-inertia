@@ -1,0 +1,151 @@
+mod SELF-PROPORTIONAL-FIGURE is
+  protecting BOOL .
+
+  sorts Side Form Arrow Role Ratio VolumeState .
+  ops A B : -> Side [ctor] .
+  subsort Side < Form .
+  op _/_ : Form Form -> Form [ctor] .
+
+  --- Четыре направления движения без цифр:
+  --- forward (A/B), backward (B/A), inward (B/B яма >-<), outward (A/A выпуклость <->)
+  ops forward backward inward outward : -> Arrow [ctor] .
+  --- Два режима звена: перенос (shift) и радиальное удержание (hold)
+  ops shift hold : -> Role [ctor] .
+  --- Четыре отношения пары звеньев (как Relation в circle/src/lib.rs):
+  --- r2to1 (Lower), r1to2 (Upper), rNode (0), r1to1 (Hold)
+  ops r2to1 r1to2 rNode r1to1 : -> Ratio [ctor] .
+
+  vars S T : Side .
+  vars X Y U V P Q : Form .
+
+  --- Смена стороны при проходе через черту
+  op flip : Form -> Form .
+  eq flip(A) = B .
+  eq flip(B) = A .
+  eq flip(X / Y) = flip(X) / flip(Y) .
+
+  --- Начальная и конечная стороны звена или дуги
+  op left : Form -> Side .
+  eq left(S) = S .
+  eq left(X / Y) = left(X) .
+
+  op right : Form -> Side .
+  eq right(S) = S .
+  eq right(X / Y) = right(Y) .
+
+  --- Единый закон прохода через черту _/_ на любом этаже:
+  --- нижняя опора Y поднимается наверх, верхняя X уходит вниз с переворотом flip(X).
+  --- Никаких таблиц переходов: A/B -> B/B -> B/A -> A/A -> A/B выводится само.
+  op turnOver : Form -> Form .
+  eq turnOver(X / Y) = Y / flip(X) .
+
+  --- Передача хода через главную черту между верхней и нижней полудугами:
+  --- каждое звено принимает состояние следующего звена по замкнутому контуру X <- Y <- U <- V <- X
+  op relay : Form -> Form .
+  eq relay((X / Y) / (U / V)) = (Y / U) / (V / X) .
+
+  --- Шаг фигуры: внутренний поворот на каждом этаже
+  op move : Form -> Form .
+  eq move(S / T) = turnOver(S / T) .
+  eq move((X / Y) / (U / V)) = turnOver(X / Y) / turnOver(U / V) .
+
+  --- Чтение направления и роли звена
+  op arrow : Form -> Arrow .
+  eq arrow(X / Y) =
+    if left(X) == A and right(Y) == B then forward
+    else if left(X) == B and right(Y) == A then backward
+    else if left(X) == B and right(Y) == B then inward
+    else outward fi fi fi .
+
+  op role : Form -> Role .
+  eq role(S / T) = if S == T then hold else shift fi .
+  eq role(X / Y) = if role(X) == role(Y) then hold else shift fi [owise] .
+
+  --- Отношение двух соседних звеньев (прямое соответствие Relation в circle)
+  op ratio : Form Form -> Ratio .
+  eq ratio(X, Y) =
+    if role(X) == shift and role(Y) == hold then r2to1
+    else if role(X) == hold and role(Y) == shift then r1to2
+    else if role(X) == shift and role(Y) == shift and arrow(X) =/= arrow(Y) then rNode
+    else r1to1 fi fi fi .
+
+  --- Замкнутость контура: конец каждого звена является началом следующего по кругу
+  op closedLoop : Form -> Bool .
+  eq closedLoop((X / Y) / (U / V)) =
+    right(X) == left(Y) and
+    right(Y) == left(U) and
+    right(U) == left(V) and
+    right(V) == left(X) .
+  eq closedLoop(X) = false [owise] .
+
+  --- Согласованность этажей: локальный поворот рёбер turnOver(X)/turnOver(Y),
+  --- поворот полудуг turnOver(X/Y) и сквозная эстафета relay через главную черту совпадают
+  op causalMatch : Form -> Bool .
+  eq causalMatch((X / Y) / (U / V)) =
+    move((X / Y) / (U / V)) == ((turnOver(X) / turnOver(Y)) / (turnOver(U) / turnOver(V))) and
+    move((X / Y) / (U / V)) == relay((X / Y) / (U / V)) .
+  eq causalMatch(X) = false [owise] .
+
+  --- Самоподобие:
+  --- 1) шаг меняет отношение полудуги с 2:1 на 1:2;
+  --- 2) два шага младшего этажа в точности переворачивают всю фигуру (верх и низ меняются местами);
+  --- 3) четыре шага возвращают фигуру в себя.
+  op selfProportional : Form -> Bool .
+  eq selfProportional((X / Y) / (U / V)) =
+    causalMatch((X / Y) / (U / V)) and
+    ratio(X, Y) =/= ratio(turnOver(X), turnOver(Y)) and
+    move(move((X / Y) / (U / V))) == ((U / V) / (X / Y)) and
+    move(move(move(move((X / Y) / (U / V))))) == ((X / Y) / (U / V)) .
+  eq selfProportional(X) = false [owise] .
+
+  --- Условие невырожденного объёма:
+  --- замкнутый контур, в котором одновременно живы встречные переносы (A/B и B/A)
+  --- и противоположные радиальные полюса (яма B/B и выпуклость A/A),
+  --- разводящие пути туда и обратно в отношения 2:1 / 1:2.
+  op hasOppositeShifts : Form Form Form Form -> Bool .
+  eq hasOppositeShifts(X, Y, U, V) =
+    (arrow(X) == forward or arrow(Y) == forward or arrow(U) == forward or arrow(V) == forward) and
+    (arrow(X) == backward or arrow(Y) == backward or arrow(U) == backward or arrow(V) == backward) .
+
+  op hasOppositeHolds : Form Form Form Form -> Bool .
+  eq hasOppositeHolds(X, Y, U, V) =
+    (arrow(X) == inward or arrow(Y) == inward or arrow(U) == inward or arrow(V) == inward) and
+    (arrow(X) == outward or arrow(Y) == outward or arrow(U) == outward or arrow(V) == outward) .
+
+  op holdsVolume : Form -> Bool .
+  eq holdsVolume((X / Y) / (U / V)) =
+    closedLoop((X / Y) / (U / V)) and
+    hasOppositeShifts(X, Y, U, V) and
+    hasOppositeHolds(X, Y, U, V) and
+    role(X) =/= role(Y) and
+    role(U) =/= role(V) and
+    arrow(X / Y) =/= arrow(U / V) .
+  eq holdsVolume(X) = false [owise] .
+
+  --- Снимок состояния фигуры на каждом такте
+  op state : Form Ratio Ratio Arrow Bool Bool -> VolumeState [ctor] .
+  op inspectFigure : Form -> VolumeState .
+  eq inspectFigure((X / Y) / (U / V)) = state(
+    (X / Y) / (U / V),
+    ratio(X, Y),
+    ratio(U, V),
+    arrow((X / Y) / (U / V)),
+    holdsVolume((X / Y) / (U / V)),
+    selfProportional((X / Y) / (U / V))
+  ) .
+
+  --- Объёмная фигура из четырёх фаз одного периода:
+  --- верхняя полудуга (A/B)/(B/B) заходит в яму, нижняя (B/A)/(A/A) выходит в выпуклость
+  op seedFigure : -> Form .
+  eq seedFigure = ((A / B) / (B / B)) / ((B / A) / (A / A)) .
+
+  --- Вырожденная плоская фигура (только A/B и B/A без ямы B/B и выпуклости A/A)
+  op flatFigure : -> Form .
+  eq flatFigure = ((A / B) / (B / A)) / ((A / B) / (B / A)) .
+
+  --- Несвязная фигура (есть все 4 стрелки, но порядок разорван: эстафета через черту не сходится)
+  op brokenFigure : -> Form .
+  eq brokenFigure = ((A / B) / (A / A)) / ((B / A) / (B / B)) .
+
+  rl [tick] : ((X / Y) / (U / V)) => move((X / Y) / (U / V)) .
+endm

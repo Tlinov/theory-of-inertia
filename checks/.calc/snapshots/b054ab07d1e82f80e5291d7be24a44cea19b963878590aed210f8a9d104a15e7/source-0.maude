@@ -1,0 +1,12 @@
+mod INCIDENCE-CUT is
+  protecting NAT .
+  sorts Owner Phase State .
+  ops a b : -> Owner [ctor] .
+  ops ready outward remote returning arrived closed : -> Phase [ctor] .
+  op state : Owner Owner Phase -> State [ctor] .
+  rl [local-out] : state(a,b,ready) => state(b,a,outward) .
+  rl [owner-leaves] : state(b,a,outward) => state(b,a,remote) .
+  rl [remote-return] : state(b,a,remote) => state(a,b,returning) .
+  rl [receipt-travels] : state(a,b,returning) => state(a,b,arrived) .
+  rl [caller-receives] : state(a,b,arrived) => state(a,b,closed) .
+endm

@@ -1,0 +1,4 @@
+(12, 12) ([{'after_arrivals': 4, 'state': (16, 9)}, {'after_arrivals': 6, 'state': (18, 8)}, {'after_arrivals': 12, 'state': (24, 6)}, {'after_arrivals': 24, 'state': (36, 4)}], (36, 4))
+(13, 13) ([], (13, 13))
+(30, 30) ([{'after_arrivals': 6, 'state': (36, 25)}, {'after_arrivals': 15, 'state': (45, 20)}, {'after_arrivals': 20, 'state': (50, 18)}, {'after_arrivals': 30, 'state': (60, 15)}], (60, 15))
+(110, 110) ([{'after_arrivals': 11, 'state': (121, 100)}], (121, 100))

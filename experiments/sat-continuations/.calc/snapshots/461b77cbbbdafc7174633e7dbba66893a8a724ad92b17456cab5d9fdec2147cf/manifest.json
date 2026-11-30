@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.circuit-reduction.5a138600d50e",
+  "summary": "Direct source models/circuit-reduction.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "CIRCUIT-REDUCTION",
+  "sources": [
+    "circuit-reduction.maude"
+  ]
+}

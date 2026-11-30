@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "body-quotient",
+  "summary": "Exact quotient and retained continuations of the coupled volume",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "BODY-CONTINUATION",
+  "sources": ["localized-body.maude", "body-quotient.maude", "body-continuation.maude"]
+}

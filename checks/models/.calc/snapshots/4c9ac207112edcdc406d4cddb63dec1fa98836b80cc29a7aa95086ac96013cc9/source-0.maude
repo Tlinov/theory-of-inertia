@@ -1,0 +1,15 @@
+fmod MUTUAL-RETURN is
+  protecting RAT .
+  protecting NAT .
+  op delay : Rat Nat -> Rat .
+  op sharedEnergy : Rat Rat Rat Rat -> Rat .
+  op clockLeft : Rat Rat Rat Rat -> Rat .
+  op clockRight : Rat Rat Rat Rat -> Rat .
+  vars A E F G W : Rat .
+  var K : Nat .
+  eq delay(A, 0) = 0 .
+  eq delay(A, s K) = 1 + A * delay(A, K) .
+  eq sharedEnergy(E, F, G, W) = (E + F) - (G * W * E * F) .
+  eq clockLeft(E, F, G, W) = sharedEnergy(E + 1, F, G, W) - sharedEnergy(E, F, G, W) .
+  eq clockRight(E, F, G, W) = sharedEnergy(E, F + 1, G, W) - sharedEnergy(E, F, G, W) .
+endfm

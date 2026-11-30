@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.circuit-reduction.5a138600d50e",
+  "source": {
+    "path": "models/circuit-reduction.maude",
+    "module": "CIRCUIT-REDUCTION"
+  },
+  "operation": "eval",
+  "input": "carry-throat-decouple(false,false,false) and carry-throat-decouple(false,false,true) and carry-throat-decouple(false,true,false) and carry-throat-decouple(false,true,true) and carry-throat-decouple(true,false,false) and carry-throat-decouple(true,false,true) and carry-throat-decouple(true,true,false) and carry-throat-decouple(true,true,true)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

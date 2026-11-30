@@ -1,0 +1,879 @@
+{
+  "recorded_utc": "2026-11-01T04:52:26.283261+00:00",
+  "scope": "17 concrete Maude evaluations; universal statements are proved in the document",
+  "model_sha256": "5396da41b9a08730f0762a0f5349e6beec6d809b373f23515cfd4ae74ff4a710",
+  "argv": [
+    "/Users/amir/.local/bin/calc",
+    "--workspace",
+    "/Users/amir/Desktop/Теория периодической инерции/checks",
+    "eval",
+    "--source",
+    "models/core.maude",
+    "--case",
+    "clock=split(5, 16, 7)",
+    "--case",
+    "relay=relay(a, cell(b, cell(a, cell(a, nil))))",
+    "--case",
+    "relay-conservation=total(relay(a, cell(b, cell(a, cell(a, nil))))) == 3",
+    "--case",
+    "fold-38=steps(cycle(2, 0), 38) == folded(cycle(2, 0), 38)",
+    "--case",
+    "fold-billion=folded(cycle(2, 0), 1000000000)",
+    "--case",
+    "impact-partition=steps(hit(steps(cycle(2, 0), 7)), 31) == folded(hit(folded(cycle(2, 0), 7)), 31)",
+    "--case",
+    "impact-cannot-skip=steps(hit(steps(cycle(2, 0), 7)), 31) == folded(cycle(2, 0), 38)",
+    "--case",
+    "hidden-observation-returns=visible(hiddenSteps(hidden(0, a), 2)) == visible(hidden(0, a))",
+    "--case",
+    "hidden-continuation-differs=visible(hiddenTick(hiddenSteps(hidden(0, a), 2))) == visible(hiddenTick(hidden(0, a)))",
+    "--case",
+    "crt-zero-phase=meeting(31, 0, 37, 0, 1, 1147)",
+    "--case",
+    "crt-one-phase=meeting(31, 30, 37, 36, 1, 1147)",
+    "--case",
+    "crt-incompatible=meeting(6, 1, 8, 2, 0, 24)",
+    "--case",
+    "impulse-positive=energyChange(1, 1, 1)",
+    "--case",
+    "impulse-zero=energyChange(0, 1, 1)",
+    "--case",
+    "impulse-negative=energyChange(-1, 1, 1)",
+    "--case",
+    "nested-decimal-scale=leading(10 ^ 18)",
+    "--case",
+    "pair-cardinality=cardinality(3)",
+    "--save-dir",
+    "experiments",
+    "--brief"
+  ],
+  "process_exit_code": 0,
+  "checks": [
+    {
+      "id": "clock",
+      "input": "split(5, 16, 7)",
+      "expected": "clock(3, 0)",
+      "actual": "clock(3, 0)",
+      "passed": true
+    },
+    {
+      "id": "relay",
+      "input": "relay(a, cell(b, cell(a, cell(a, nil))))",
+      "expected": "flow(cell(a, cell(b, cell(a, nil))), a)",
+      "actual": "flow(cell(a, cell(b, cell(a, nil))), a)",
+      "passed": true
+    },
+    {
+      "id": "relay-conservation",
+      "input": "total(relay(a, cell(b, cell(a, cell(a, nil))))) == 3",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "fold-38",
+      "input": "steps(cycle(2, 0), 38) == folded(cycle(2, 0), 38)",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "fold-billion",
+      "input": "folded(cycle(2, 0), 1000000000)",
+      "expected": "cycle(2, 3000000000)",
+      "actual": "cycle(2, 3000000000)",
+      "passed": true
+    },
+    {
+      "id": "impact-partition",
+      "input": "steps(hit(steps(cycle(2, 0), 7)), 31) == folded(hit(folded(cycle(2, 0), 7)), 31)",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "impact-cannot-skip",
+      "input": "steps(hit(steps(cycle(2, 0), 7)), 31) == folded(cycle(2, 0), 38)",
+      "expected": "false",
+      "actual": "false",
+      "passed": true
+    },
+    {
+      "id": "hidden-observation-returns",
+      "input": "visible(hiddenSteps(hidden(0, a), 2)) == visible(hidden(0, a))",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "id": "hidden-continuation-differs",
+      "input": "visible(hiddenTick(hiddenSteps(hidden(0, a), 2))) == visible(hiddenTick(hidden(0, a)))",
+      "expected": "false",
+      "actual": "false",
+      "passed": true
+    },
+    {
+      "id": "crt-zero-phase",
+      "input": "meeting(31, 0, 37, 0, 1, 1147)",
+      "expected": "at(1147)",
+      "actual": "at(1147)",
+      "passed": true
+    },
+    {
+      "id": "crt-one-phase",
+      "input": "meeting(31, 30, 37, 36, 1, 1147)",
+      "expected": "at(1146)",
+      "actual": "at(1146)",
+      "passed": true
+    },
+    {
+      "id": "crt-incompatible",
+      "input": "meeting(6, 1, 8, 2, 0, 24)",
+      "expected": "absent",
+      "actual": "absent",
+      "passed": true
+    },
+    {
+      "id": "impulse-positive",
+      "input": "energyChange(1, 1, 1)",
+      "expected": "3/2",
+      "actual": "3/2",
+      "passed": true
+    },
+    {
+      "id": "impulse-zero",
+      "input": "energyChange(0, 1, 1)",
+      "expected": "1/2",
+      "actual": "1/2",
+      "passed": true
+    },
+    {
+      "id": "impulse-negative",
+      "input": "energyChange(-1, 1, 1)",
+      "expected": "-1/2",
+      "actual": "-1/2",
+      "passed": true
+    },
+    {
+      "id": "nested-decimal-scale",
+      "input": "leading(10 ^ 18)",
+      "expected": "1",
+      "actual": "1",
+      "passed": true
+    },
+    {
+      "id": "pair-cardinality",
+      "input": "cardinality(3)",
+      "expected": "256",
+      "actual": "256",
+      "passed": true
+    }
+  ],
+  "calc_response": {
+    "cases": [
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/clock.json",
+          "status": "existing"
+        },
+        "id": "clock",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-8129af7855f14a81803419b6712a2154",
+              "sort": "Clock",
+              "text": "clock(3, 0)",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-8129af7855f14a81803419b6712a2154",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-8129af7855f14a81803419b6712a2154",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/relay.json",
+          "status": "existing"
+        },
+        "id": "relay",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-c9c4d2d4775945e097610e8394a7a5ea",
+              "sort": "Flow",
+              "text": "flow(cell(a, cell(b, cell(a, nil))), a)",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-c9c4d2d4775945e097610e8394a7a5ea",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-c9c4d2d4775945e097610e8394a7a5ea",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/relay-conservation.json",
+          "status": "existing"
+        },
+        "id": "relay-conservation",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-6e039e2f4d904e35b89d028281d0fe41",
+              "sort": "Bool",
+              "text": "true",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-6e039e2f4d904e35b89d028281d0fe41",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-6e039e2f4d904e35b89d028281d0fe41",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/fold-38.json",
+          "status": "existing"
+        },
+        "id": "fold-38",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-a947c4cd454a44a1b39d65b692c302dd",
+              "sort": "Bool",
+              "text": "true",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-a947c4cd454a44a1b39d65b692c302dd",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-a947c4cd454a44a1b39d65b692c302dd",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/fold-billion.json",
+          "status": "existing"
+        },
+        "id": "fold-billion",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-2b91c649912a471cb64bd24870486593",
+              "sort": "Cycle",
+              "text": "cycle(2, 3000000000)",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-2b91c649912a471cb64bd24870486593",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-2b91c649912a471cb64bd24870486593",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/impact-partition.json",
+          "status": "existing"
+        },
+        "id": "impact-partition",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-761c3121e683454dac43ed3ce344c62e",
+              "sort": "Bool",
+              "text": "true",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-761c3121e683454dac43ed3ce344c62e",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-761c3121e683454dac43ed3ce344c62e",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/impact-cannot-skip.json",
+          "status": "existing"
+        },
+        "id": "impact-cannot-skip",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-22cf44bea5d345a68a4bdd37dcf961b9",
+              "sort": "Bool",
+              "text": "false",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-22cf44bea5d345a68a4bdd37dcf961b9",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-22cf44bea5d345a68a4bdd37dcf961b9",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/hidden-observation-returns.json",
+          "status": "existing"
+        },
+        "id": "hidden-observation-returns",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-ee6b62b660254186864770b8af19aa03",
+              "sort": "Bool",
+              "text": "true",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-ee6b62b660254186864770b8af19aa03",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-ee6b62b660254186864770b8af19aa03",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/hidden-continuation-differs.json",
+          "status": "existing"
+        },
+        "id": "hidden-continuation-differs",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-ab412cb48a084f399e19fc79fb51252a",
+              "sort": "Bool",
+              "text": "false",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-ab412cb48a084f399e19fc79fb51252a",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-ab412cb48a084f399e19fc79fb51252a",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/crt-zero-phase.json",
+          "status": "existing"
+        },
+        "id": "crt-zero-phase",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-45158ecda4a24ea4bab5578a503b6692",
+              "sort": "Meeting",
+              "text": "at(1147)",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-45158ecda4a24ea4bab5578a503b6692",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-45158ecda4a24ea4bab5578a503b6692",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/crt-one-phase.json",
+          "status": "existing"
+        },
+        "id": "crt-one-phase",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-6bdc03050a8d4638bf56e67370d85a03",
+              "sort": "Meeting",
+              "text": "at(1146)",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-6bdc03050a8d4638bf56e67370d85a03",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-6bdc03050a8d4638bf56e67370d85a03",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/crt-incompatible.json",
+          "status": "existing"
+        },
+        "id": "crt-incompatible",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-2a4f7b539d4f46fd89226a49627709aa",
+              "sort": "Meeting",
+              "text": "absent",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-2a4f7b539d4f46fd89226a49627709aa",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-2a4f7b539d4f46fd89226a49627709aa",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/impulse-positive.json",
+          "status": "existing"
+        },
+        "id": "impulse-positive",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-081e33c2d6264b1cac68d8bd07b6d3a9",
+              "sort": "PosRat",
+              "text": "3/2",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-081e33c2d6264b1cac68d8bd07b6d3a9",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-081e33c2d6264b1cac68d8bd07b6d3a9",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/impulse-zero.json",
+          "status": "existing"
+        },
+        "id": "impulse-zero",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-846b6bdbf5d746118f342235e9a05698",
+              "sort": "PosRat",
+              "text": "1/2",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-846b6bdbf5d746118f342235e9a05698",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-846b6bdbf5d746118f342235e9a05698",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/impulse-negative.json",
+          "status": "existing"
+        },
+        "id": "impulse-negative",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-1c18f1d6ba3e4b97b4cd7a9e6e61ad13",
+              "sort": "NzRat",
+              "text": "-1/2",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-1c18f1d6ba3e4b97b4cd7a9e6e61ad13",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-1c18f1d6ba3e4b97b4cd7a9e6e61ad13",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/nested-decimal-scale.json",
+          "status": "existing"
+        },
+        "id": "nested-decimal-scale",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-47837c649964473a878f2c317d952aac",
+              "sort": "NzNat",
+              "text": "1",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-47837c649964473a878f2c317d952aac",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-47837c649964473a878f2c317d952aac",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      },
+      {
+        "exit_code": 0,
+        "experiment": {
+          "path": "experiments/pair-cardinality.json",
+          "status": "existing"
+        },
+        "id": "pair-cardinality",
+        "outcome": {
+          "operation": "eval",
+          "preview": {
+            "term": {
+              "reference": "run-46ef1346bb454166b026d365ff6280cb",
+              "sort": "NzNat",
+              "text": "256",
+              "truncated": false
+            }
+          },
+          "provenance": {
+            "model_id": "source.core.dbc8f6716fe4",
+            "profile": "explicit-state-v1",
+            "source_digest": "sha256:b80cde572263d2f4e37798088440270f49170c595f06a1eb3f12ff8e28e024d8",
+            "transitions_committed": 0
+          },
+          "read": [
+            "calc",
+            "--workspace",
+            "/Users/amir/Desktop/Теория периодической инерции/checks",
+            "runs",
+            "show",
+            "run-46ef1346bb454166b026d365ff6280cb",
+            "--json"
+          ],
+          "record": {
+            "run_id": "run-46ef1346bb454166b026d365ff6280cb",
+            "status": "saved"
+          },
+          "schema_version": 1,
+          "status": "value",
+          "view": "summary"
+        }
+      }
+    ],
+    "command": "batch",
+    "not_run": [],
+    "schema_version": 1,
+    "status": "complete",
+    "view": "summary"
+  },
+  "stderr": ""
+}

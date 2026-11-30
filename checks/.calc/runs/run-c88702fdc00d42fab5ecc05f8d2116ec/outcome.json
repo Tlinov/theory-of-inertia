@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.four-contact-rectangle.e23c2cf167bc",
+    "source_digest": "sha256:4ad3dc5afec83ad63e0480b080cc9214ce6a5676a671ca31afdfac3fb59c21af",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 1
+    },
+    "transitions_committed": 1
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-c88702fdc00d42fab5ecc05f8d2116ec",
+    "created_at": "2026-11-02T01:44:48.871162Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "world(token(0, true), token(1, true), token(4, true), token(3, false), token(2, false), done)",
+    "sort": "World",
+    "native": "(('world).Qid[((('token).Qid[(('0.Zero).Qid, ('true.Bool).Qid)]), ((('token).Qid[((('s_).Qid[('0.Zero).Qid]), ('true.Bool).Qid)]), ((('token).Qid[((('s_^4).Qid[('0.Zero).Qid]), ('true.Bool).Qid)]), ((('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('false.Bool).Qid)]), ((('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('false.Bool).Qid)]), ('done.Stage).Qid)))))])"
+  }
+}

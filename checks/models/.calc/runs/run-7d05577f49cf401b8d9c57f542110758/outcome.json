@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.mutual-return.2e0d07de71ea",
+    "source_digest": "sha256:449aeef6aa1a2977e488a61527d2ffa864191eaf95e154c07d64171e62d3a38d",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-7d05577f49cf401b8d9c57f542110758",
+    "created_at": "2026-11-01T07:17:05.292164Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"mutual-return.maude\", line 12 (fmod MUTUAL-RETURN): multiple distinct parses for statement\nsource: mutual-return.maude:12\n12 | eq sharedEnergy(E, F, G, W) = E + F - G * W * E * F .\nhint: parenthesize mixed infix expressions; disambiguate overloaded terms as (term).Sort.\neq sh"
+}

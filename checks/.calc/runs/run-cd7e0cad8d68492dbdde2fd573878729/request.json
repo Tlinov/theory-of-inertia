@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.incidence-cut.8eb7e698ba68",
+  "source": {
+    "path": "models/incidence-cut.maude",
+    "module": "INCIDENCE-CUT"
+  },
+  "operation": "run",
+  "input": "state(a,b,ready)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 9
+  }
+}

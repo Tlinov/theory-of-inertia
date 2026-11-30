@@ -1,0 +1,78 @@
+mod CONTACT-VOLUME is
+  protecting INT .
+  sorts Point Points Kind State Reading .
+  subsort Point < Points .
+  op q : Int Int Int Int -> Point [ctor] .
+  op empty : -> Points [ctor] .
+  op __ : Points Points -> Points [ctor assoc comm id: empty] .
+  --- Set equality removes duplicate reached states, not distinct routes.
+  var Q : Point . vars PS QS : Points .
+  eq Q Q = Q .
+  op member : Point Points -> Bool .
+  eq member(Q,Q PS) = true .
+  eq member(Q,PS) = false [owise] .
+  op difference : Points Points -> Points .
+  eq difference(empty,QS) = empty .
+  eq difference(Q PS,QS) =
+    if member(Q,QS) then difference(PS,QS)
+    else Q difference(PS,QS) fi .
+  op size : Points -> Nat .
+  eq size(empty) = 0 .
+  eq size(Q PS) = 1 + size(PS) .
+  ops line sheet full synchronized independent : -> Kind [ctor] .
+  op ring : Nat -> Kind [ctor] .
+  op neighbors : Kind Point -> Points .
+  vars A B C D : Int . var L : Nat .
+  --- Three controls on independent reachable continuations.
+  eq neighbors(line,q(A,B,C,D)) =
+    q(A + 1,B,C,D - 1) q(A - 1,B,C,D + 1) .
+  eq neighbors(sheet,q(A,B,C,D)) =
+    neighbors(line,q(A,B,C,D))
+    q(A,B + 1,C,D - 1) q(A,B - 1,C,D + 1) .
+  --- Exchange one of four contact types for another. No spatial axes
+  --- or Euclidean distances are assigned to these inventory differences.
+  eq neighbors(full,q(A,B,C,D)) =
+    neighbors(sheet,q(A,B,C,D))
+    q(A,B,C + 1,D - 1) q(A,B,C - 1,D + 1)
+    q(A + 1,B - 1,C,D) q(A - 1,B + 1,C,D)
+    q(A + 1,B,C - 1,D) q(A - 1,B,C + 1,D)
+    q(A,B + 1,C - 1,D) q(A,B - 1,C + 1,D) .
+  --- A ring is the continuation graph after joining two simple cycles.
+  ceq neighbors(ring(L),q(A,0,0,0)) =
+    q((A + 1) rem L,0,0,0) q(((A + L) - 1) rem L,0,0,0)
+    if L > 1 .
+  --- Exactly the same three clocks, periods 17,19,23. Only the allowed
+  --- local changes differ: all advance together, or one may advance alone.
+  eq neighbors(synchronized,q(A,B,C,0)) =
+    q((A + 1) rem 17,(B + 1) rem 19,(C + 1) rem 23,0)
+    q((A + 16) rem 17,(B + 18) rem 19,(C + 22) rem 23,0) .
+  eq neighbors(independent,q(A,B,C,0)) =
+    q((A + 1) rem 17,B,C,0) q((A + 16) rem 17,B,C,0)
+    q(A,(B + 1) rem 19,C,0) q(A,(B + 18) rem 19,C,0)
+    q(A,B,(C + 1) rem 23,0) q(A,B,(C + 22) rem 23,0) .
+  op spread : Kind Points -> Points .
+  var K : Kind .
+  eq spread(K,empty) = empty .
+  eq spread(K,Q PS) = neighbors(K,Q) spread(K,PS) .
+  op world : Kind Nat Points Points -> State [ctor] .
+  op seed : Kind -> State .
+  eq seed(K) = world(K,0,q(0,0,0,0),q(0,0,0,0)) .
+  op advanced : Kind Nat Points Points -> State .
+  var N : Nat .
+  eq advanced(K,N,PS,QS) = world(K,N,PS QS,QS) .
+  rl [one-local-contact-layer] : world(K,N,PS,QS)
+    => advanced(K,N + 1,PS,difference(spread(K,QS),PS)) .
+  op reading : Nat Nat Nat -> Reading [ctor] .
+  op observe : State -> Reading .
+  eq observe(world(K,N,PS,QS)) = reading(N,size(QS),size(PS)) .
+  --- At depth <=6, inventories (16,16,16,16)+q and their partners
+  --- The partner inventory equals base minus q; neither stock is negative.
+  op legal : Points -> Bool .
+  eq legal(empty) = true .
+  eq legal(q(A,B,C,D) PS) =
+    ((A + B + C + D) == 0)
+    and (abs(A) <= 16) and (abs(B) <= 16)
+    and (abs(C) <= 16) and (abs(D) <= 16) and legal(PS) .
+  op auditStock : State -> Bool .
+  eq auditStock(world(full,N,PS,QS)) = legal(PS) .
+endm

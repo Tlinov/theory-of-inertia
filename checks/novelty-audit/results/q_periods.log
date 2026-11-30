@@ -1,0 +1,12 @@
+N=21 bits=5 smallest_factor=3 trial_us=8462.3 pminus1_factor=3@k=2 us=7.0 order(5)=6 walk_us=2.0
+N=35 bits=6 smallest_factor=5 trial_us=7499.3 pminus1_factor=7@k=3 us=7.0 order(3)=12 walk_us=1.9
+N=77 bits=7 smallest_factor=7 trial_us=6602.5 pminus1_factor=7@k=3 us=5.4 order(5)=30 walk_us=3.5
+N=143 bits=8 smallest_factor=11 trial_us=6953.5 pminus1_factor=13@k=4 us=3.1 order(5)=20 walk_us=1.9
+N=221 bits=8 smallest_factor=13 trial_us=7949.4 pminus1_factor=None@k=None us=30.3 order(3)=48 walk_us=4.7
+N=4369 bits=13 smallest_factor=17 trial_us=6706.9 pminus1_factor=17@k=4 us=3.5 order(3)=256 walk_us=22.9
+N=50218199741 bits=36 smallest_factor=1181 trial_us=6734.2 pminus1_factor=1181@k=59 us=39.8 order(3)=40 walk_us=5.5
+N=15750671605240657 bits=54 smallest_factor=17 trial_us=7512.0 pminus1_factor=17@k=4 us=23.5 order(3)=64 walk_us=10.2
+sha-closed-64 {'format': 'explicit-gates-20-v1', 'readout': 'oracle-fourier', 'phase': 8, 'work': 256, 'scratch': 2627, 'modulus': 0, 'base': 0} total_qubits 2891 {'H': 16, 'X': 58370, 'CX': 1331640, 'CCX': 349252, 'SWAP': 36356, 'CPdg': 28}
+sha-expanded-64 {'format': 'explicit-gates-20-v1', 'readout': 'oracle-fourier', 'phase': 8, 'work': 256, 'scratch': 102429, 'modulus': 0, 'base': 0} total_qubits 102693 {'H': 16, 'X': 3212, 'CX': 261640, 'CCX': 72560, 'SWAP': 4, 'CPdg': 28}
+rsa-folded {'format': 'explicit-gates-20-v1', 'readout': 'arithmetic', 'phase': 10, 'work': 54, 'scratch': 938, 'modulus': 54, 'base': 54} total_qubits 1110 {'H': 20, 'X': 191326, 'CX': 2588396, 'CCX': 677508, 'CSWAP': 324, 'SWAP': 34997, 'CPdg': 45, 'ID': 10}
+rsa-expanded {'format': 'explicit-gates-20-v1', 'readout': 'arithmetic', 'phase': 10, 'work': 54, 'scratch': 27668, 'modulus': 54, 'base': 54} total_qubits 27840 {'H': 20, 'X': 32210, 'CX': 583940, 'CCX': 171144, 'CSWAP': 540, 'SWAP': 5, 'CPdg': 45, 'ID': 10}

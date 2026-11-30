@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.asymmetric.175a408a0f5e",
+  "summary": "Direct source models/asymmetric.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "SAT-ASYMMETRIC",
+  "sources": [
+    "asymmetric.maude"
+  ]
+}

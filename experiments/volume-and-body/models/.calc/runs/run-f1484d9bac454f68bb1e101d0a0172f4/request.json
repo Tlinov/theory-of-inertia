@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.retained-cycle.3b3dc23cfbbc",
+  "source": {
+    "path": "retained-cycle.maude",
+    "module": "RETAINED-CYCLE"
+  },
+  "operation": "run",
+  "input": "scenario(folded,1000)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 30000,
+    "output_bytes": 4000000,
+    "transitions": 1100
+  }
+}

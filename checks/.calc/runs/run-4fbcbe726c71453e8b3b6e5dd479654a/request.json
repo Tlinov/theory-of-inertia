@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.motion-returns.7cbf8b814293",
+  "source": {
+    "path": "models/motion-returns.maude",
+    "module": "MOTION-RETURNS"
+  },
+  "operation": "eval",
+  "input": "then(then(first,second),third) == then(first,then(second,third))",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

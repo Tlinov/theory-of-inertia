@@ -1,0 +1,2 @@
+500-qubit wide: my coeff (0, -1, -1, 0) sqrt2_power -490 t_vars 4 ops 10320 seconds 0.0214
+ project coeff ['0', '-1', '-1', '0'] sqrt2_power -490 project seconds 0.629105917

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.localized-body.2175176862a8",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 30000,
+      "output_bytes": 4000000
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-e54519b38f8b4c6495ae533880b1765a",
+    "created_at": "2026-11-03T10:17:52.072251Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "summary(10, nil, row(metric(10, 43370636494665/2199023255552, 205559747/14456673271808, 42099986225053/43370636494665, 43370622119449/43370636494665, 0, 0, 0, 28409569547256/14456878831555, 988485/524288), row(metric(0, 20680437/1048576, 0, 6664103/6893479, 1, 0, 0, 0, 13648968/6893479, 2), noMetrics)))",
+    "sort": "Reading",
+    "native": "(('summary).Qid[((('s_^10).Qid[('0.Zero).Qid]), (('nil.Ints).Qid, (('row).Qid[((('metric).Qid[((('s_^10).Qid[('0.Zero).Qid]), ((('_/_).Qid[((('s_^43370636494665).Qid[('0.Zero).Qid]), (('s_^2199023255552).Qid[('0.Zero).Qid]))]), ((('_/_).Qid[((('s_^205559747).Qid[('0.Zero).Qid]), (('s_^14456673271808).Qid[('0.Zero).Qid]))]), ((('_/_).Qid[((('s_^42099986225053).Qid[('0.Zero).Qid]), (('s_^43370636494665).Qid[('0.Zero).Qid]))]), ((('_/_).Qid[((('s_^43370622119449).Qid[('0.Zero).Qid]), (('s_^43370636494665).Qid[('0.Zero).Qid]))]), (('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ((('_/_).Qid[((('s_^28409569547256).Qid[('0.Zero).Qid]), (('s_^14456878831555).Qid[('0.Zero).Qid]))]), (('_/_).Qid[((('s_^988485).Qid[('0.Zero).Qid]), (('s_^524288).Qid[('0.Zero).Qid]))]))))))))))]), (('row).Qid[((('metric).Qid[(('0.Zero).Qid, ((('_/_).Qid[((('s_^20680437).Qid[('0.Zero).Qid]), (('s_^1048576).Qid[('0.Zero).Qid]))]), (('0.Zero).Qid, ((('_/_).Qid[((('s_^6664103).Qid[('0.Zero).Qid]), (('s_^6893479).Qid[('0.Zero).Qid]))]), ((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ((('_/_).Qid[((('s_^13648968).Qid[('0.Zero).Qid]), (('s_^6893479).Qid[('0.Zero).Qid]))]), (('s_^2).Qid[('0.Zero).Qid]))))))))))]), ('noMetrics.Metrics).Qid)]))])))])"
+  }
+}

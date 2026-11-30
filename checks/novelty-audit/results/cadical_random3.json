@@ -1,0 +1,68 @@
+[
+ {
+  "n": 50,
+  "clauses": 215,
+  "answer": "UNSAT",
+  "seconds": 0.012
+ },
+ {
+  "n": 60,
+  "clauses": 258,
+  "answer": "SAT",
+  "seconds": 0.004
+ },
+ {
+  "n": 80,
+  "clauses": 344,
+  "answer": "UNSAT",
+  "seconds": 0.004
+ },
+ {
+  "n": 100,
+  "clauses": 430,
+  "answer": "SAT",
+  "seconds": 0.004
+ },
+ {
+  "n": 150,
+  "clauses": 645,
+  "answer": "UNSAT",
+  "seconds": 0.025
+ },
+ {
+  "n": 200,
+  "clauses": 859,
+  "answer": "UNSAT",
+  "seconds": 0.217
+ },
+ {
+  "n": 250,
+  "clauses": 1075,
+  "answer": "UNSAT",
+  "seconds": 2.579
+ },
+ {
+  "n": 300,
+  "clauses": 1290,
+  "answer": "SAT",
+  "seconds": 8.456
+ },
+ {
+  "n": 350,
+  "clauses": 1505,
+  "answer": "TIMEOUT",
+  "seconds": 240.007
+ },
+ {
+  "n": 400,
+  "clauses": 1720,
+  "answer": "TIMEOUT",
+  "seconds": 240.005
+ },
+ {
+  "n": 450,
+  "clauses": 1935,
+  "answer": "TIMEOUT",
+  "seconds": 240.007
+ }
+]

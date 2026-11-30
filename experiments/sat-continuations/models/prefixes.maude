@@ -1,0 +1,14 @@
+fmod SAT-PREFIXES is
+  protecting BOOL .
+  sorts Bit Bits .
+  ops a b : -> Bit [ctor] .
+  op nil : -> Bits [ctor] .
+  op cons : Bit Bits -> Bits [ctor] .
+  vars X Y : Bit .
+  vars XS YS : Bits .
+  op accepts : Bits Bits -> Bool .
+  eq accepts(nil, nil) = true .
+  eq accepts(nil, cons(Y, YS)) = false .
+  eq accepts(cons(X, XS), nil) = false .
+  eq accepts(cons(X, XS), cons(Y, YS)) = (X == Y) and accepts(XS, YS) .
+endfm

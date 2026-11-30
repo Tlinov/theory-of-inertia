@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.return-formation.b0d7fd3f00c5",
+    "source_digest": "sha256:ad97a9170ce6936e33e6aff6788e96266a6748be0adf053dcfa14d0acdebef75",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 1
+    },
+    "transitions_committed": 1
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-f1f130d3f2d847168af8e333874610a6",
+    "created_at": "2026-11-02T18:42:07.498181Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "formed(pair(7, 9, 11))",
+    "sort": "State",
+    "native": "(('formed).Qid[(('pair).Qid[((('s_^7).Qid[('0.Zero).Qid]), ((('s_^9).Qid[('0.Zero).Qid]), (('s_^11).Qid[('0.Zero).Qid])))])])"
+  }
+}

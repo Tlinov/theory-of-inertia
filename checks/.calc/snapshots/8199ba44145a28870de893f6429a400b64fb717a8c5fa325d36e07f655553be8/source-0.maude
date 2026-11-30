@@ -1,0 +1,36 @@
+mod RADIAL-RETURNS is
+  protecting NAT .
+  sorts Motion Rings Unit Units Stage State .
+  ops AA AB BB BA : -> Motion [ctor] .
+  op nil : -> Rings [ctor] .
+  op _;_ : Motion Rings -> Rings [ctor] .
+  op u : Nat -> Unit [ctor] .
+  subsort Unit < Units .
+  op none : -> Units [ctor] .
+  op __ : Units Units -> Units [ctor assoc id: none] .
+  ops ready drive front outward carry release : -> Stage [ctor] .
+  op state : Rings Rings Units Units Stage Units -> State [ctor] .
+  vars P R : Rings . var M : Motion . vars H Q O : Units . var U : Unit .
+  op join : Rings Rings -> Rings .
+  eq join(nil,R) = R .
+  eq join(M ; P,R) = M ; join(P,R) .
+  op hasBB : Rings -> Bool .
+  eq hasBB(nil) = false .
+  eq hasBB(BB ; R) = true .
+  eq hasBB(M ; R) = hasBB(R) [owise] .
+
+  rl [arrive-youngest] : state(nil,R,H,U Q,ready,O) => state(nil,R,H U,Q,drive,O) .
+  rl [AA-to-AB] : state(P,AA ; R,H,Q,drive,O) => state(P,AB ; R,H,Q,front,O) .
+  rl [BB-to-BA] : state(P,BB ; R,H,Q,drive,O) => state(P,BA ; R,H,Q,carry,O) .
+  crl [front-held] : state(P,AB ; R,H,Q,front,O) =>
+    state(nil,join(P,BB ; R),H,Q,ready,O) if hasBB(R) .
+  crl [front-uncovered] : state(P,AB ; R,H,Q,front,O) =>
+    state(P,BB ; R,H,Q,outward,O) if not hasBB(R) .
+  rl [free-return] : state(P,BB ; R,H,Q,outward,O) => state(P,BA ; R,H,Q,release,O) .
+  rl [carry-older] : state(P,BA ; M ; R,H,Q,carry,O) =>
+    state(join(P,AA ; nil),M ; R,H,Q,drive,O) .
+  rl [outer-closed] : state(P,BA ; nil,H,Q,carry,O) =>
+    state(nil,join(P,AA ; nil),none,Q,ready,O H) .
+  rl [uncovered-closed] : state(P,BA ; R,H,Q,release,O) =>
+    state(nil,join(P,AA ; R),none,Q,ready,O H) .
+endm

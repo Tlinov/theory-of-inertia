@@ -1,0 +1,39 @@
+contact growth and returned flux {'four_contact_conservation_and_cubic_growth': True, 'exact_inverse_square_shell_flux': True, 'neighbor_difference_converges_to_flux': True, 'holding_inverse_distance_observation': True, 'finite_causal_paths': True, 'branched_source_and_mediator_identities_return': True}
+phase 0 distance 0 returns [59, 59]
+phase 2 distance 12 returns [63, 63]
+phase 4 distance 12 returns [63, 63]
+three bodies [48, 48, 48]
+PASS four_contact_conservation_and_cubic_growth
+PASS exact_inverse_square_shell_flux
+PASS neighbor_difference_converges_to_flux
+PASS holding_inverse_distance_observation
+PASS finite_causal_paths
+PASS branched_source_and_mediator_identities_return
+PASS all_initial_phases_approach
+PASS coherent_capture
+PASS quarter_and_opposite_rebound
+PASS causally_resolved_clock_slowing
+PASS three_interacting_bodies
+PASS three_child_common_return
+PASS no_spontaneous_motion
+PASS literal_and_folded_same_causal_result
+PASS independent_event_orders_agree
+PASS folded_internal_repetitions_removed
+PASS isolated_complete_return_fold
+PASS four_actual_admissions
+PASS impulse_acceleration_from_retained_returns
+PASS actual_gate_and_carried_readouts_agree
+PASS odd_passages_give_quadratic_work
+PASS reverse_impulses_return_work_to_zero
+PASS same_impulse_twice_children_half_work
+PASS work_observer_does_not_drive_physics
+PASS every_work_comparison_exact
+PASS operational_inertia_and_residue
+PASS larger_retained_body_smaller_impulse_response
+PASS ordinary_reference_can_change
+PASS all_causal_protocols_complete
+PASS all_participant_identities_conserved
+PASS positive_participation_balance
+PASS all_directed_exchange_balances
+PASS radiation_reaches_other_participations
+PASS all_signal_paths_are_local

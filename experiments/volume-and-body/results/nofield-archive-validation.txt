@@ -1,0 +1,1 @@
+PASS: NofieldCore import, one A3 landscape page, native CGPDF geometry, text extraction, lossless export

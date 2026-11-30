@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.circle-place.1d7b794e836a",
+  "summary": "Direct source models/circle-place.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "PLACE",
+  "sources": [
+    "circle-place.maude"
+  ]
+}

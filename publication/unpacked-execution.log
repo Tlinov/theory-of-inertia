@@ -1,0 +1,379 @@
+PASS: 41 executor conditions; 250 Lean declarations; 218 current source/receipt hashes
+✔ [2/54] Built PeriodicInertia.Dynamics (2.8s)
+✔ [3/54] Built PeriodicInertia.Dynamics:c.o (234ms)
+✔ [4/54] Built PeriodicInertia.Exchange (659ms)
+✔ [5/54] Built PeriodicInertia.Exchange:c.o (126ms)
+✔ [6/54] Built PeriodicInertia.Memory (550ms)
+✔ [7/54] Built PeriodicInertia.Hierarchy (571ms)
+✔ [8/54] Built PeriodicInertia.PhaseBridge (584ms)
+✔ [9/54] Built PeriodicInertia.Finite (1.4s)
+✔ [10/54] Built PeriodicInertia.Memory:c.o (101ms)
+✔ [11/54] Built PeriodicInertia.Hierarchy:c.o (140ms)
+✔ [12/54] Built PeriodicInertia.PhaseBridge:c.o (114ms)
+✔ [13/54] Built PeriodicInertia.Finite:c.o (259ms)
+✔ [14/54] Built PeriodicInertia.Coupling (621ms)
+✔ [15/54] Built PeriodicInertia.MutualReturn (584ms)
+✔ [16/54] Built PeriodicInertia.RelationalBody (626ms)
+✔ [17/54] Built PeriodicInertia.Coupling:c.o (75ms)
+✔ [18/54] Built PeriodicInertia.MutualReturn:c.o (135ms)
+✔ [19/54] Built PeriodicInertia.RelationalBody:c.o (120ms)
+✔ [20/54] Built PeriodicInertia.Examples (594ms)
+✔ [21/54] Built PeriodicInertia.ReturnWork (611ms)
+✔ [22/54] Built PeriodicInertia.ScaleClosure (654ms)
+✔ [23/54] Built PeriodicInertia.Examples:c.o (87ms)
+✔ [24/54] Built PeriodicInertia.ReturnWork:c.o (78ms)
+✔ [25/54] Built PeriodicInertia.ScaleClosure:c.o (114ms)
+✔ [26/54] Built PeriodicInertia.ReturnGeometry (847ms)
+✔ [27/54] Built PeriodicInertia.ReturnGeometry:c.o (180ms)
+✔ [28/54] Built PeriodicInertia.CollectiveWork (499ms)
+✔ [29/54] Built PeriodicInertia.ActiveReturns (505ms)
+✔ [30/54] Built PeriodicInertia.CollectiveWork:c.o (62ms)
+✔ [31/54] Built PeriodicInertia.ActiveReturns:c.o (95ms)
+✔ [32/54] Built PeriodicInertia.ReturnFlux (476ms)
+✔ [33/54] Built PeriodicInertia.ReturnFlux:c.o (89ms)
+✔ [34/54] Built PeriodicInertia.ReturnFormation (538ms)
+✔ [35/54] Built PeriodicInertia.EnergyClosure (657ms)
+✔ [36/54] Built PeriodicInertia.ReturnFormation:c.o (94ms)
+✔ [37/54] Built PeriodicInertia.EnergyClosure:c.o (66ms)
+✔ [38/54] Built PeriodicInertia.MicroscopicEnergy (670ms)
+✔ [39/54] Built PeriodicInertia.MicroscopicEnergy:c.o (105ms)
+✔ [40/54] Built PeriodicInertia (478ms)
+✔ [42/54] Built PeriodicInertia:c.o (80ms)
+✔ [43/54] Built PhaseBridgeMain (4.2s)
+✔ [44/54] Built MutualReturnMain (4.2s)
+✔ [45/54] Built ReturnGeometryMain (4.2s)
+✔ [46/54] Built Main (4.3s)
+✔ [47/54] Built MutualReturnMain:c.o (171ms)
+✔ [48/54] Built ReturnGeometryMain:c.o (132ms)
+✔ [49/54] Built PhaseBridgeMain:c.o (191ms)
+✔ [50/54] Built Main:c.o (386ms)
+✔ [51/54] Built inertia:exe (1.1s)
+✔ [52/54] Built phase_bridge:exe (1.4s)
+✔ [53/54] Built mutual_return:exe (1.5s)
+✔ [54/54] Built return_geometry:exe (1.5s)
+Build completed successfully (54 jobs).
+'PeriodicInertia.replace_resident_here' depends on axioms: [propext]
+'PeriodicInertia.replace_resident_elsewhere' depends on axioms: [propext]
+'PeriodicInertia.replace_resident_restore' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.oriented_departure_is_resident' does not depend on any axioms
+'PeriodicInertia.oriented_arrival_owns_reached' depends on axioms: [propext]
+'PeriodicInertia.oriented_step_reversible' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.oriented_reverse_reversible' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.oriented_step_injective' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.exchanged_role_involution' depends on axioms: [propext]
+'PeriodicInertia.oriented_inventory_is_role_exchange' depends on axioms: [propext]
+'PeriodicInertia.oriented_unique_ownership' depends on axioms: [propext]
+'PeriodicInertia.iterated_injective' does not depend on any axioms
+'PeriodicInertia.recurrent_injective_returns_to_origin' does not depend on any axioms
+'PeriodicInertia.owned_claims_restore_organization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.foreign_return_cannot_resume' depends on axioms: [propext]
+'PeriodicInertia.actual_return_selects_continuation' depends on axioms: [propext]
+'PeriodicInertia.returned_side_cannot_be_preselected' depends on axioms: [propext]
+'PeriodicInertia.private_closed_return_preserves_future' does not depend on any axioms
+'PeriodicInertia.two_child_work_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.relative_return_work_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.shared_return_rate_has_no_relative_work' depends on axioms: [propext]
+'PeriodicInertia.opposite_returns_keep_positive_internal_work' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PeriodicInertia.equal_children_exchange_preserves_work' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.unequal_width_exchange_changes_work' does not depend on any axioms
+'PeriodicInertia.join_two_rings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.ring_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.ring_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.ring_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.ring_first_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.joined_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.joined_first_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.coupling_reversible' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.encounter_conserves_occupants' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.run_append' does not depend on any axioms
+'PeriodicInertia.future_refl' does not depend on any axioms
+'PeriodicInertia.future_symm' does not depend on any axioms
+'PeriodicInertia.future_trans' does not depend on any axioms
+'PeriodicInertia.future_observe' does not depend on any axioms
+'PeriodicInertia.future_step' does not depend on any axioms
+'PeriodicInertia.future_trace' depends on axioms: [propext]
+'PeriodicInertia.bisimulation_sound' does not depend on any axioms
+'PeriodicInertia.future_is_greatest_bisimulation' does not depend on any axioms
+'PeriodicInertia.representation_run' does not depend on any axioms
+'PeriodicInertia.representation_observation' does not depend on any axioms
+'PeriodicInertia.safe_merge' does not depend on any axioms
+'PeriodicInertia.diagnostics_erasure' does not depend on any axioms
+'PeriodicInertia.advance_add' does not depend on any axioms
+'PeriodicInertia.fold_blocks' depends on axioms: [propext]
+'PeriodicInertia.periodic_return' depends on axioms: [propext]
+'PeriodicInertia.periodic_remainder' depends on axioms: [propext]
+'PeriodicInertia.folded_intervention' depends on axioms: [propext]
+'PeriodicInertia.changed_law_intervention' depends on axioms: [propext]
+'PeriodicInertia.causal_cone' does not depend on any axioms
+'PeriodicInertia.relative_return_continues' does not depend on any axioms
+'PeriodicInertia.counter_return_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.counter_return_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.elastic_rebinding_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.return_transfer_energy' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.return_transfer_momentum' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.elastic_return_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.two_word_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.source_emission_energy' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.source_emission_momentum' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.closed_source_target_balance' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.capture_and_radiation_balance' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.rest_word_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.retained_word_work_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.retained_word_cannot_below_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.small_recoil_cohorts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.small_recoil_retains_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.small_recoil_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.small_recoil_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.small_recoil_inertial_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.low_recoil_work_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.return_clock_transport_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.Examples.duplicate_all_futures' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.Examples.hidden_equal_now' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.Examples.hidden_different_future' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.Examples.memory_equal_now' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.Examples.memory_distinguished_by_contact' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.Examples.retained_relation_is_causal' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.Examples.homogeneous_state_returns_early' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.action_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.action_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.exchange_matches_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.exchange_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.action_power_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.compile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.conduct_conserves' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.compiled_power_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.action_depends_on' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.vector_function_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.action_as_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.action_permutation_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.compiled_power_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.power_composition_bound' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.certificate_sound' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.identity_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.discovered_merge_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.quotient_continuation' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.hierarchy_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.hierarchical_return_order' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.hierarchy_conserves' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.encounter_keeps_routing' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.memory_step_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.memory_run_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.pass_keeps_form' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.pass_many_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.separate_participation' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.weave_handover_conserves' does not depend on any axioms
+'PeriodicInertia.complete_owner_rows' depends on axioms: [propext]
+'PeriodicInertia.closed_weave_preserves_rectangle' depends on axioms: [propext]
+'PeriodicInertia.binary_relay_changes_body_rectangle' does not depend on any axioms
+'PeriodicInertia.binary_relay_rest_invariant_changes' does not depend on any axioms
+'PeriodicInertia.binary_relay_actual_exchange' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.spatial_incidence_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.spatial_elastic_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.port_inventory_unit' depends on axioms: [propext]
+'PeriodicInertia.unshared_port_returns_nonnegative' depends on axioms: [propext]
+'PeriodicInertia.spatial_word_rest_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.spatial_recoil_five' does not depend on any axioms
+'PeriodicInertia.spatial_recoil_nine' does not depend on any axioms
+'PeriodicInertia.no_fixed_gravity_carrier_price' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.retained_before_execute' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.retained_before_work' does not depend on any axioms
+'PeriodicInertia.more_retention_more_work' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.phase_cut_preserves_work' depends on axioms: [propext]
+'PeriodicInertia.phase_cut_preserves_release' depends on axioms: [propext]
+'PeriodicInertia.return_word_work' depends on axioms: [propext]
+'PeriodicInertia.advance_start_commutes' does not depend on any axioms
+'PeriodicInertia.return_word_releases' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.return_word_phase_independent' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.return_blocks_release' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.return_ratio_positive' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.return_ratio_at_most_one' depends on axioms: [propext]
+'PeriodicInertia.return_ratio_cross_monotone' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.common_burden_phase_independent' does not depend on any axioms
+'PeriodicInertia.common_burden_positive' does not depend on any axioms
+'PeriodicInertia.common_burden_monotone' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.mutual_renewal_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.period_burden_local' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.period_burden_causal' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.transfer_ledger_balanced' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.joined_transfer_ledgers_balanced' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.marker_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.phase_marker_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.marker_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.phase_transfer_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.phase_backward_forward' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.phase_forward_backward' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.phase_indices_decode' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.phase_memory_encoding_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.phase_forward_refines_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.action_preserves_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.moved_continuation_future' depends on axioms: [propext]
+'PeriodicInertia.moved_continuation_return' depends on axioms: [propext]
+'PeriodicInertia.moved_resident_keeps_identity' depends on axioms: [propext]
+'PeriodicInertia.two_site_seam_preserves_tagged_body' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.intrinsic_return_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.intrinsic_return_preserves_participants' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.intrinsic_return_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.independent_exchanges_commute' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.causal_reference_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.opposed_continuations_balance' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.retained_transport_residue' depends on axioms: [propext]
+'PeriodicInertia.retained_transport_next_return' depends on axioms: [propext]
+'PeriodicInertia.exchange_binding_commutes' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.relay_word_inventory' does not depend on any axioms
+'PeriodicInertia.relay_positive_measure' does not depend on any axioms
+'PeriodicInertia.opened_pair_positive_measure' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.returned_member_positive_measure' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.participation_measure_nonnegative' does not depend on any axioms
+'PeriodicInertia.directed_square_increment' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.causal_path_cut_telescopes' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.returned_source_crosses_cut_once' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.route_crossings_telescope' depends on axioms: [propext]
+'PeriodicInertia.outward_route_has_unit_flux' depends on axioms: [propext]
+'PeriodicInertia.closed_route_has_zero_net_flux' depends on axioms: [propext]
+'PeriodicInertia.shell_sign_class_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.cut_sign_class_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.port_flux_holding_identity' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.port_flux_remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.confirmation_requires_owned_closure' depends on axioms: [propext]
+'PeriodicInertia.first_owned_return_is_not_confirmation' depends on axioms: [propext]
+'PeriodicInertia.unfinished_ownership_blocks_formation' depends on axioms: [propext]
+'PeriodicInertia.incomplete_participation_blocks_formation' depends on axioms: [propext]
+'PeriodicInertia.changed_internal_phase_blocks_confirmation' depends on axioms: [propext]
+'PeriodicInertia.different_return_word_blocks_confirmation' depends on axioms: [propext]
+'PeriodicInertia.different_owners_block_confirmation' depends on axioms: [propext]
+'PeriodicInertia.changed_outward_continuation_blocks_confirmation' depends on axioms: [propext]
+'PeriodicInertia.equal_consecutive_closed_returns_confirm' depends on axioms: [propext]
+'PeriodicInertia.formation_preserves_inventory' depends on axioms: [propext]
+'PeriodicInertia.formation_preserves_unique_constituents' depends on axioms: [propext]
+'PeriodicInertia.confirmed_return_preserves_outward_future' does not depend on any axioms
+'PeriodicInertia.two_executed_returns_restore_boundary' does not depend on any axioms
+'PeriodicInertia.mutual_return_contact_count' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.conserved_contact_lift_total' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.conserved_contact_read_lift' does not depend on any axioms
+'PeriodicInertia.conserved_contact_lift_read' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.conserved_contact_unique_coordinates' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.conserved_contact_additive' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.contact_quotient_exact' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.contact_quotient_surjective' depends on axioms: [propext]
+'PeriodicInertia.contact_quotient_read_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.contact_quotient_coordinates_section' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.contact_quotient_section_coordinates' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.contact_quotient_add_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.contact_channels_orthogonal' does not depend on any axioms
+'PeriodicInertia.contact_channel_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.contact_orthogonal_channels_not_integer_basis' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.binary_contact_inventory_unit' does not depend on any axioms
+'PeriodicInertia.contact_exchange_difference_conserved' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.contact_exchange_partner_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.binary_edge_balance' does not depend on any axioms
+'PeriodicInertia.binary_path_balance' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.closed_binary_path_balances_crossings' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.closed_contact_difference_two_coordinates' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.closed_contact_fixed_population_one_coordinate' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.cycle_shell_two_addresses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.cycle_shell_addresses_distinct' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.joined_cycle_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.local_return_dependencies' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.local_return_wavefront' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.cut_flux_cancels_internal' depends on axioms: [propext]
+'PeriodicInertia.discrete_cut_flux' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.paired_return_work_is_square_difference' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.counted_work_path_telescopes' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.closed_momentum_excursion_returns_work' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.impulse_changes_phase_resolved_transport' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.two_half_return_gate_balance' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.relational_velocity_change' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.reciprocal_return_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicInertia.no_fixed_work_per_new_open_return' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.two_role_nontrivial_exchange' depends on axioms: [propext, Quot.sound]
+'PeriodicInertia.relay_composition' depends on axioms: [propext]
+'PeriodicInertia.nested_return_same_rule' depends on axioms: [propext]
+'PeriodicInertia.nested_return_inventory' depends on axioms: [propext]
+'PeriodicInertia.scale_step_commutes' depends on axioms: [propext]
+'PeriodicInertia.scale_all_future_arrivals' depends on axioms: [propext]
+'PeriodicInertia.scale_regrouping_future' depends on axioms: [propext]
+'PeriodicInertia.scale_refold_after_intervention' depends on axioms: [propext]
+'PeriodicInertia.scale_exposed_interruption' depends on axioms: [propext]
+'PeriodicInertia.advance_first' does not depend on any axioms
+'PeriodicInertia.owner_rotation_prefix' depends on axioms: [propext]
+'PeriodicInertia.owner_rotation_closed' depends on axioms: [propext]
+'PeriodicInertia.relay_round_roster' depends on axioms: [propext]
+'PeriodicInertia.return_roster_injective' depends on axioms: [propext]
+'PeriodicInertia.relay_rounds_roster' depends on axioms: [propext]
+'PeriodicInertia.full_tagged_return' depends on axioms: [propext]
+'PeriodicInertia.full_tagged_returns_fold' depends on axioms: [propext]
+...................
+----------------------------------------------------------------------
+Ran 19 tests in 1.367s
+
+OK
+.................
+----------------------------------------------------------------------
+Ran 17 tests in 0.073s
+
+OK
+................
+----------------------------------------------------------------------
+Ran 16 tests in 0.082s
+
+OK
+PASS: composed returns, exposed encounters, conserved participants and delivered clock replies
+Active wholes: 12 18 contacts; detailed/folded state and ordered events agree
+Discovered memberships: [(('A', 'B'), 24), ((('return', 'q'), 'C'), 60)]
+Active clocks: [('A', 8, 48), ('B', 8, 32)]
+Active clocks: [('A', 8, 48), ('B', 8, 32), ('D', 8, 48)]
+Pair: [('A', 8, 360), ('B', 8, 400)]
+Three: [('A', 8, 832), ('B', 8, 1040), ('D', 8, 832)]
+contact growth and returned flux {'four_contact_conservation_and_cubic_growth': True, 'exact_inverse_square_shell_flux': True, 'neighbor_difference_converges_to_flux': True, 'holding_inverse_distance_observation': True, 'finite_causal_paths': True, 'branched_source_and_mediator_identities_return': True}
+phase 0 distance 0 returns [59, 59]
+phase 2 distance 12 returns [63, 63]
+phase 4 distance 12 returns [63, 63]
+three bodies [48, 48, 48]
+PASS four_contact_conservation_and_cubic_growth
+PASS exact_inverse_square_shell_flux
+PASS neighbor_difference_converges_to_flux
+PASS holding_inverse_distance_observation
+PASS finite_causal_paths
+PASS branched_source_and_mediator_identities_return
+PASS all_initial_phases_approach
+PASS coherent_capture
+PASS quarter_and_opposite_rebound
+PASS causally_resolved_clock_slowing
+PASS three_interacting_bodies
+PASS three_child_common_return
+PASS no_spontaneous_motion
+PASS literal_and_folded_same_causal_result
+PASS independent_event_orders_agree
+PASS folded_internal_repetitions_removed
+PASS isolated_complete_return_fold
+PASS four_actual_admissions
+PASS impulse_acceleration_from_retained_returns
+PASS actual_gate_and_carried_readouts_agree
+PASS odd_passages_give_quadratic_work
+PASS reverse_impulses_return_work_to_zero
+PASS same_impulse_twice_children_half_work
+PASS work_observer_does_not_drive_physics
+PASS every_work_comparison_exact
+PASS causal_capture_and_clock_replies
+PASS moving_parent_retains_both_children
+PASS whole_work_survives_capture
+PASS center_and_internal_work_separate
+PASS free_parent_work_stays_constant
+PASS all_identified_participants_survive
+PASS directed_exchange_balance
+PASS operational_inertia_and_residue
+PASS larger_retained_body_smaller_impulse_response
+PASS ordinary_reference_can_change
+PASS all_causal_protocols_complete
+PASS all_participant_identities_conserved
+PASS positive_participation_balance
+PASS all_directed_exchange_balances
+PASS radiation_reaches_other_participations
+PASS all_signal_paths_are_local
+PASS: 24 energy and causal-clock conditions
+pair {'before': {'retention': 56, 'movement': 2, 'radiation': 0, 'total': 58}, 'after': {'retention': 52, 'movement': 2, 'radiation': 4, 'total': 58}}
+three {'before': {'retention': 64, 'movement': 4, 'radiation': 0, 'total': 68}, 'after': {'retention': 56, 'movement': 6, 'radiation': 6, 'total': 68}}
+PASS {'each_micro_handover_conserves': True, 'complete_owner_words': True, 'exact_tags': True, 'spatial_identity': True, 'spatial_elastic_work': True, 'actual_internal_returns': True, 'three_dimensional_ensemble': True, 'actual_source_recoil': True, 'incompatible_constant_price_exposed': True, 'unchanged_inputs': True}
+Required field unit prices: ['1/5', '1/3']

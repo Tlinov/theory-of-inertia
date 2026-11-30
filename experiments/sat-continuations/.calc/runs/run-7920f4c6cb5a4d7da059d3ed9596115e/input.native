@@ -1,0 +1,1 @@
+(('agrees).Qid[(('cons).Qid[(('true.Bool).Qid, (('cons).Qid[(('true.Bool).Qid, (('cons).Qid[(('false.Bool).Qid, (('cons).Qid[(('false.Bool).Qid, (('cons).Qid[(('false.Bool).Qid, ('nil.Bits).Qid)]))]))]))]))])])

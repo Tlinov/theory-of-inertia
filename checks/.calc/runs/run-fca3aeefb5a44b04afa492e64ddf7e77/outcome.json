@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.scale-closure.363c5d82fbd1",
+    "source_digest": "sha256:7479630d8359a5154f679021457d75fd4e709459e0a4d72299cce319257228ca",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 1
+    },
+    "transitions_committed": 1
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-fca3aeefb5a44b04afa492e64ddf7e77",
+    "created_at": "2026-11-02T07:57:42.978265Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "world(node(0, token(2, 1), 1) node(1, token(3, 0), 0), fly(0, token(0, 1), 1) fly(1, token(1, 0), 0), noneC)",
+    "sort": "State",
+    "native": "(('world).Qid[((('__).Qid[((('node).Qid[(('0.Zero).Qid, ((('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('s_).Qid[('0.Zero).Qid]))]), (('s_).Qid[('0.Zero).Qid])))]), (('node).Qid[((('s_).Qid[('0.Zero).Qid]), ((('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), ('0.Zero).Qid))]))]), ((('__).Qid[((('fly).Qid[(('0.Zero).Qid, ((('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]), (('s_).Qid[('0.Zero).Qid])))]), (('fly).Qid[((('s_).Qid[('0.Zero).Qid]), ((('token).Qid[((('s_).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), ('0.Zero).Qid))]))]), ('noneC.Claims).Qid))])"
+  }
+}

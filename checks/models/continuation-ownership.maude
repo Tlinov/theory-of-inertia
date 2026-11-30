@@ -1,0 +1,16 @@
+mod CONTINUATION-OWNERSHIP is
+  protecting NAT .
+  sorts Token Cells State .
+  op token : Nat Nat -> Token [ctor] .
+  op empty : -> Cells [ctor] .
+  op cell : Nat Token -> Cells [ctor] .
+  op __ : Cells Cells -> Cells [ctor assoc comm id: empty] .
+  op world : Token Cells -> State [ctor] .
+  vars X Y I J : Nat .
+  var REST : Cells .
+
+  --- Candidate: the unchanged next address travels with the participant.
+  --- This is a negative control, not the retained-return executor.
+  rl [arrive] : world(token(X,I), cell(I,token(Y,J)) REST)
+    => world(token(Y,J), cell(I,token(X,I)) REST) .
+endm

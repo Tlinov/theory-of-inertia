@@ -1,0 +1,14 @@
+{
+  "content": [
+    {
+      "text": "{\"opened\":true,\"pageID\":\"D4907874-0071-424A-A3CD-85E4AB1F275D\",\"recorded\":false}",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "opened": true,
+    "pageID": "D4907874-0071-424A-A3CD-85E4AB1F275D",
+    "recorded": false
+  }
+}

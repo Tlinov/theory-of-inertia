@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "renewal",
+      "outcome": {
+        "operation": "eval",
+        "preview": {
+          "term": {
+            "reference": "run-6c2acb7ca19c4d0f8d3ba6a6aaab39fa",
+            "sort": "PosRat",
+            "text": "21845/16384",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.mutual-return.2e0d07de71ea",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:4c9ac207112edcdc406d4cddb63dec1fa98836b80cc29a7aa95086ac96013cc9",
+          "transitions_committed": 0
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks/models",
+          "runs",
+          "show",
+          "run-6c2acb7ca19c4d0f8d3ba6a6aaab39fa",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-6c2acb7ca19c4d0f8d3ba6a6aaab39fa",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "value",
+        "view": "summary"
+      }
+    },
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "left",
+      "outcome": {
+        "operation": "eval",
+        "preview": {
+          "term": {
+            "reference": "run-04b8a68ac37a4e519dfd992d89a5e3b7",
+            "sort": "PosRat",
+            "text": "49/50",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.mutual-return.2e0d07de71ea",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:4c9ac207112edcdc406d4cddb63dec1fa98836b80cc29a7aa95086ac96013cc9",
+          "transitions_committed": 0
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks/models",
+          "runs",
+          "show",
+          "run-04b8a68ac37a4e519dfd992d89a5e3b7",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-04b8a68ac37a4e519dfd992d89a5e3b7",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "value",
+        "view": "summary"
+      }
+    },
+    {
+      "exit_code": 0,
+      "experiment": {
+        "status": "none"
+      },
+      "id": "right",
+      "outcome": {
+        "operation": "eval",
+        "preview": {
+          "term": {
+            "reference": "run-f12dba002f3b4a6a977349dda9fa848c",
+            "sort": "PosRat",
+            "text": "122/125",
+            "truncated": false
+          }
+        },
+        "provenance": {
+          "model_id": "source.mutual-return.2e0d07de71ea",
+          "profile": "explicit-state-v1",
+          "source_digest": "sha256:4c9ac207112edcdc406d4cddb63dec1fa98836b80cc29a7aa95086ac96013cc9",
+          "transitions_committed": 0
+        },
+        "read": [
+          "calc",
+          "--workspace",
+          "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/checks/models",
+          "runs",
+          "show",
+          "run-f12dba002f3b4a6a977349dda9fa848c",
+          "--json"
+        ],
+        "record": {
+          "run_id": "run-f12dba002f3b4a6a977349dda9fa848c",
+          "status": "saved"
+        },
+        "schema_version": 1,
+        "status": "value",
+        "view": "summary"
+      }
+    }
+  ],
+  "command": "batch",
+  "not_run": [],
+  "schema_version": 1,
+  "status": "complete",
+  "view": "summary"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.paired-return.2b10a537841d",
+  "summary": "Direct source models/paired-return.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "PAIRED-RETURN",
+  "sources": [
+    "paired-return.maude"
+  ]
+}

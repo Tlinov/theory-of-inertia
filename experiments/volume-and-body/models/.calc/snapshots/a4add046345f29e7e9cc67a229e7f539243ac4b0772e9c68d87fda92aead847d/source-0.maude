@@ -1,0 +1,204 @@
+mod LOCALIZED-BODY is
+  protecting RAT .
+  sorts Cell Tree Mode Ints Sample Samples State Reading .
+  ops periodic linear : -> Mode [ctor] .
+  op cell : Int Int -> Cell [ctor] .
+  op leaf : Cell -> Tree [ctor] .
+  op branch : Nat Tree Tree -> Tree [ctor] .
+  op nil : -> Ints [ctor] .
+  op cons : Int Ints -> Ints [ctor] .
+  op noSamples : -> Samples [ctor] .
+  op sample : Nat Int Int Int Int Int Int Int Int -> Sample [ctor] .
+  op keep : Sample Samples -> Samples [ctor] .
+  --- Q is units per radian; H is units of model time per step.
+  op Q : -> Nat . eq Q = 1048576 .
+  op piQ : -> Nat . eq piQ = 3294199 .
+  vars A B P V X Y Z H F E E1 E2 MX MY MZ R2 : Int .
+  vars I J K L N M D T : Nat .
+  vars U W C0 : Cell . vars G G1 G2 FULL : Tree .
+  var MODE : Mode . vars NS NS2 : Ints . vars SS SS2 : Samples .
+  vars S1 S2 : State .
+  op rounded : Int Nat -> Int .
+  ceq rounded(A,D) = (A + (D quo 2)) quo D if A >= 0 .
+  ceq rounded(A,D) = - rounded(- A,D) if A < 0 .
+  op wrap : Int -> Int .
+  ceq wrap(A) = A - (2 * piQ) if A > piQ /\ A <= (3 * piQ) .
+  ceq wrap(A) = A + (2 * piQ) if A < (- piQ) /\ A >= (- (3 * piQ)) .
+  ceq wrap(A) = wrap(A - (2 * piQ)) if A > (3 * piQ) .
+  ceq wrap(A) = wrap(A + (2 * piQ)) if A < (- (3 * piQ)) .
+  eq wrap(A) = A [owise] .
+  --- Integer Taylor evaluation, with each term rounded symmetrically.
+  --- The constitutive law is the sine-Gordon on-site phase law, not a
+  --- consequence of the four contact labels. No oscillator is a body object.
+  op series : Int Int Nat Nat Int -> Int .
+  eq series(A,B,N,0,P) = P .
+  eq series(A,B,N,s(M),P) = seriesNext(A,
+    rounded(- (B * A * A),(Q * Q * (N + 1) * (N + 2))),N + 2,M,P) .
+  op seriesNext : Int Int Nat Nat Int -> Int .
+  eq seriesNext(A,B,N,M,P) = series(A,B,N,M,P + B) .
+  op sine : Int -> Int [memo] .
+  op cosine : Int -> Int [memo] .
+  eq sine(A) = series(wrap(A),wrap(A),1,8,wrap(A)) .
+  eq cosine(A) = series(wrap(A),Q,0,9,Q) .
+  op restoring : Mode Int -> Int .
+  eq restoring(periodic,A) = sine(A) .
+  eq restoring(linear,A) = A .
+  op onsite : Mode Int -> Int .
+  eq onsite(periodic,A) = 2 * Q * (Q - cosine(A)) .
+  eq onsite(linear,A) = A * A .
+
+  op at : Tree Nat -> Cell .
+  eq at(leaf(U),0) = U .
+  ceq at(branch(N,G1,G2),I) = at(G1,I) if I < N .
+  ceq at(branch(N,G1,G2),I) = at(G2,sd(I,N)) if I >= N .
+  op phi : Cell -> Int . eq phi(cell(A,P)) = A .
+  op mom : Cell -> Int . eq mom(cell(A,P)) = P .
+  op shifted : Nat Nat Int Int Int -> Nat [memo] .
+  eq shifted(I,L,X,Y,Z) =
+    ((((I rem L) + L) + X) rem L)
+    + (L * (((((I quo L) rem L) + L) + Y) rem L))
+    + (L * L * (((((I quo (L * L)) rem L) + L) + Z) rem L)) .
+  op shiftPhi : Tree Nat Nat Int Int Int -> Int .
+  eq shiftPhi(G,I,L,X,Y,Z) = phi(at(G,shifted(I,L,X,Y,Z))) .
+  op neighbors : Tree Nat Nat -> Int .
+  eq neighbors(G,I,L) =
+    shiftPhi(G,I,L,1,0,0) + shiftPhi(G,I,L,-1,0,0)
+    + shiftPhi(G,I,L,0,1,0) + shiftPhi(G,I,L,0,-1,0)
+    + shiftPhi(G,I,L,0,0,1) + shiftPhi(G,I,L,0,0,-1)
+    + shiftPhi(G,I,L,1,-1,0) + shiftPhi(G,I,L,-1,1,0)
+    + shiftPhi(G,I,L,1,0,-1) + shiftPhi(G,I,L,-1,0,1)
+    + shiftPhi(G,I,L,0,1,-1) + shiftPhi(G,I,L,0,-1,1) .
+  op kick : Tree Tree Nat Nat Nat Int Mode -> Tree .
+  eq kick(leaf(cell(A,P)),FULL,I,L,K,H,MODE) = leaf(cell(A,
+    P + rounded(H * ((- restoring(MODE,A))
+      + rounded(neighbors(FULL,I,L) - (12 * A),K)),2 * Q))) .
+  eq kick(branch(N,G1,G2),FULL,I,L,K,H,MODE) = branch(N,
+    kick(G1,FULL,I,L,K,H,MODE),kick(G2,FULL,I + N,L,K,H,MODE)) .
+  op drift : Tree Int -> Tree .
+  eq drift(leaf(cell(A,P)),H) = leaf(cell(A + rounded(H * P,Q),P)) .
+  eq drift(branch(N,G1,G2),H) = branch(N,drift(G1,H),drift(G2,H)) .
+  op evolved : Tree Nat Nat Int Mode -> Tree .
+  eq evolved(G,L,K,H,MODE) = secondKick(drift(kick(G,G,0,L,K,H,MODE),H),L,K,H,MODE) .
+  op secondKick : Tree Nat Nat Int Mode -> Tree .
+  eq secondKick(G,L,K,H,MODE) = kick(G,G,0,L,K,H,MODE) .
+
+  op cx : Nat Nat -> Int [memo] .
+  op cy : Nat Nat -> Int [memo] .
+  op cz : Nat Nat -> Int [memo] .
+  eq cx(I,L) = (I rem L) - ((L - 1) quo 2) .
+  eq cy(I,L) = ((I quo L) rem L) - ((L - 1) quo 2) .
+  eq cz(I,L) = ((I quo (L * L)) rem L) - ((L - 1) quo 2) .
+  op radius : Nat Nat -> Nat [memo] .
+  eq radius(I,L) = (abs(cx(I,L)) + abs(cy(I,L)) + abs(cz(I,L))
+    + abs(cx(I,L) + cy(I,L) + cz(I,L))) quo 2 .
+  op center : Nat -> Nat [memo] .
+  eq center(L) = ((L - 1) quo 2) * (1 + L + (L * L)) .
+  op build : Nat Nat Nat Int -> Tree .
+  eq build(I,1,L,A) = leaf(cell(if radius(I,L) <= 1 then A else 0 fi,0)) .
+  ceq build(I,N,L,A) = branch(N quo 2,build(I,N quo 2,L,A),
+    build(I + (N quo 2),sd(N,N quo 2),L,A)) if N > 1 .
+
+  --- Diagnostic energy uses the same local potential, in units 2*Q^2.
+  op bond : Tree Nat Nat Int Int Int Int -> Int .
+  eq bond(G,I,L,A,X,Y,Z) = (A - shiftPhi(G,I,L,X,Y,Z)) ^ 2 .
+  op siteEnergy : Tree Nat Nat Nat Mode -> Int .
+  eq siteEnergy(G,I,L,K,MODE) = localEnergy(G,I,L,K,MODE,at(G,I)) .
+  op localEnergy : Tree Nat Nat Nat Mode Cell -> Int .
+  eq localEnergy(G,I,L,K,MODE,cell(A,P)) = (P * P) + onsite(MODE,A)
+    + rounded(
+      bond(G,I,L,A,1,0,0) + bond(G,I,L,A,-1,0,0)
+      + bond(G,I,L,A,0,1,0) + bond(G,I,L,A,0,-1,0)
+      + bond(G,I,L,A,0,0,1) + bond(G,I,L,A,0,0,-1)
+      + bond(G,I,L,A,1,-1,0) + bond(G,I,L,A,-1,1,0)
+      + bond(G,I,L,A,1,0,-1) + bond(G,I,L,A,-1,0,1)
+      + bond(G,I,L,A,0,1,-1) + bond(G,I,L,A,0,-1,1),2 * K) .
+  sort Totals .
+  op totals : Int Int Int Int Int Int Int -> Totals [ctor] .
+  op addTotals : Totals Totals -> Totals .
+  vars EA EB EC ED EE EF EG : Int .
+  eq addTotals(totals(E,E1,E2,MX,MY,MZ,R2),totals(EA,EB,EC,ED,EE,EF,EG)) =
+    totals(E + EA,E1 + EB,E2 + EC,MX + ED,MY + EE,MZ + EF,R2 + EG) .
+  op contribution : Int Nat Nat -> Totals .
+  eq contribution(E,I,L) = totals(E,
+    if radius(I,L) <= 1 then E else 0 fi,
+    if radius(I,L) <= 2 then E else 0 fi,
+    E * cx(I,L),E * cy(I,L),E * cz(I,L),
+    E * (cx(I,L) ^ 2 + cy(I,L) ^ 2 + cz(I,L) ^ 2
+       + (cx(I,L) + cy(I,L) + cz(I,L)) ^ 2)) .
+  op measure : Tree Tree Nat Nat Nat Mode -> Totals .
+  eq measure(leaf(U),FULL,I,L,K,MODE) = contribution(siteEnergy(FULL,I,L,K,MODE),I,L) .
+  eq measure(branch(N,G1,G2),FULL,I,L,K,MODE) = addTotals(
+    measure(G1,FULL,I,L,K,MODE),measure(G2,FULL,I + N,L,K,MODE)) .
+  op pack : Nat Cell Totals -> Sample .
+  eq pack(N,cell(A,P),totals(E,E1,E2,MX,MY,MZ,R2)) = sample(N,E,E1,E2,MX,MY,MZ,R2,A) .
+
+  op world : Nat Nat Int Mode Nat Tree Ints Samples -> State [ctor] .
+  op start : Nat Nat Int Mode Int -> State .
+  eq start(L,K,H,MODE,A) = prepare(L,K,H,MODE,build(0,L * L * L,L,A)) .
+  op prepare : Nat Nat Int Mode Tree -> State .
+  eq prepare(L,K,H,MODE,G) = world(L,K,H,MODE,0,G,nil,
+    keep(pack(0,at(G,center(L)),measure(G,G,0,L,K,MODE)),noSamples)) .
+  op record : Nat Nat Int Mode Nat Tree Int Ints Samples -> State .
+  eq record(L,K,H,MODE,N,G,A,NS,SS) = world(L,K,H,MODE,N,G,
+    if (A <= 0) and (phi(at(G,center(L))) > 0) then cons(N,NS) else NS fi,
+    if (N rem 100) == 0 then keep(pack(N,at(G,center(L)),measure(G,G,0,L,K,MODE)),SS) else SS fi) .
+  rl [local-phase-contact] : world(L,K,H,MODE,N,G,NS,SS)
+    => record(L,K,H,MODE,N + 1,evolved(G,L,K,H,MODE),phi(at(G,center(L))),NS,SS) .
+  --- Native batched evaluation avoids serializing the complete field after
+  --- every step. Both entry points execute the identical update; compare
+  --- their full fields at the same physical step before using a batch.
+  op advanceMany : State Nat -> State .
+  eq advanceMany(S1,0) = S1 .
+  eq advanceMany(world(L,K,H,MODE,N,G,NS,SS),s(M)) = advanceMany(
+    record(L,K,H,MODE,N + 1,evolved(G,L,K,H,MODE),phi(at(G,center(L))),NS,SS),M) .
+  op batch : Nat State -> State [ctor] .
+  rl [batch-of-local-phase-contacts] : batch(M,world(L,K,H,MODE,N,G,NS,SS))
+    => batch(M,advanceMany(world(L,K,H,MODE,N,G,NS,SS),M)) .
+  op observe : State -> Reading .
+  op readings : Nat Ints Samples -> Reading [ctor] .
+  eq observe(world(L,K,H,MODE,N,G,NS,SS)) = readings(N,NS,
+    keep(pack(N,at(G,center(L)),measure(G,G,0,L,K,MODE)),SS)) .
+  eq observe(batch(M,S1)) = observe(S1) .
+  op backwards : State -> State .
+  eq backwards(world(L,K,H,MODE,N,G,NS,SS)) = world(L,K,- H,MODE,0,G,nil,noSamples) .
+  eq backwards(batch(M,S1)) = batch(M,backwards(S1)) .
+  op samePhysical : State State -> Bool .
+  eq samePhysical(world(L,K,H,MODE,N,G,NS,SS),world(L,K,F,MODE,M,G1,NS2,SS2)) = G == G1 .
+  eq samePhysical(batch(N,S1),S2) = samePhysical(S1,S2) .
+  eq samePhysical(S1,batch(N,S2)) = samePhysical(S1,S2) .
+  op addMomentum : Tree Nat Int -> Tree .
+  eq addMomentum(leaf(cell(A,P)),0,F) = leaf(cell(A,P + F)) .
+  ceq addMomentum(branch(N,G1,G2),I,F) = branch(N,addMomentum(G1,I,F),G2) if I < N .
+  ceq addMomentum(branch(N,G1,G2),I,F) = branch(N,G1,addMomentum(G2,sd(I,N),F)) if I >= N .
+  op tap : State Int -> State .
+  eq tap(world(L,K,H,MODE,N,G,NS,SS),F) = tapped(L,K,H,MODE,N,
+    addMomentum(G,shifted(center(L),L,1,0,0),F)) .
+  eq tap(batch(M,S1),F) = batch(M,tap(S1,F)) .
+  op tapped : Nat Nat Int Mode Nat Tree -> State .
+  eq tapped(L,K,H,MODE,N,G) = world(L,K,H,MODE,N,G,nil,
+    keep(pack(N,at(G,center(L)),measure(G,G,0,L,K,MODE)),noSamples)) .
+  op initialEnergy : Samples -> Int .
+  eq initialEnergy(keep(sample(N,E,E1,E2,MX,MY,MZ,R2,A),noSamples)) = E .
+  eq initialEnergy(keep(sample(N,E,E1,E2,MX,MY,MZ,R2,A),SS)) = initialEnergy(SS) [owise] .
+  sort Metric Metrics .
+  op metric : Nat Rat Rat Rat Rat Rat Rat Rat Rat Rat -> Metric [ctor] .
+  op noMetrics : -> Metrics [ctor] .
+  op row : Metric Metrics -> Metrics [ctor] .
+  op normalize : Samples Int -> Metrics .
+  eq normalize(noSamples,F) = noMetrics .
+  eq normalize(keep(sample(N,E,E1,E2,MX,MY,MZ,R2,A),SS),F) = row(
+    metric(N,E / (2 * Q * Q),(E - F) / F,E1 / E,E2 / E,
+      MX / E,MY / E,MZ / E,R2 / E,A / Q),normalize(SS,F)) .
+  op summary : Nat Ints Metrics -> Reading [ctor] .
+  op report : State -> Reading .
+  eq report(world(L,K,H,MODE,N,G,NS,SS)) = summary(N,NS,
+    normalize(keep(pack(N,at(G,center(L)),measure(G,G,0,L,K,MODE)),SS),initialEnergy(SS))) .
+  eq report(batch(M,S1)) = report(S1) .
+  op volumetric : State -> Bool .
+  eq volumetric(world(L,K,H,MODE,N,G,NS,SS)) =
+    (siteEnergy(G,center(L),L,K,MODE) > 0)
+    and (siteEnergy(G,shifted(center(L),L,1,0,0),L,K,MODE) > 0)
+    and (siteEnergy(G,shifted(center(L),L,0,1,0),L,K,MODE) > 0)
+    and (siteEnergy(G,shifted(center(L),L,0,0,1),L,K,MODE) > 0) .
+  eq volumetric(batch(M,S1)) = volumetric(S1) .
+endm

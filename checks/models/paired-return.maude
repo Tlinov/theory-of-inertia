@@ -1,0 +1,30 @@
+mod PAIRED-RETURN is
+  protecting NAT .
+  sorts Participant Word Phase World Reading .
+  subsort Participant < Word .
+  op unit : Nat -> Participant [ctor] .
+  op nil : -> Word [ctor] .
+  op __ : Word Word -> Word [ctor assoc id: nil] .
+  ops ready emitted encountered forwarded partnerHome released closed : -> Phase [ctor] .
+  --- Source, dormant body pair, directed body, in flight, outward, waiting.
+  op world : Word Word Word Word Word Word Phase -> World [ctor] .
+  op ownership : Word Word Word Word Word Word Phase -> Reading [ctor] .
+  op physical : World -> Reading .
+  vars S B H F O W : Word .
+  vars X Y U V : Participant .
+  var P : Phase .
+  eq physical(world(S,B,H,F,O,W,P)) = ownership(S,B,H,F,O,W,P) .
+
+  rl [release-pair] : world(X Y, U V, nil, nil, nil, nil, ready)
+    => world(nil, U V, nil, X Y, nil, nil, emitted) .
+  rl [resident-continues] : world(nil, U V, nil, X Y, nil, nil, emitted)
+    => world(nil, nil, X, U V, Y, nil, encountered) .
+  rl [resident-pair-returns] : world(nil,nil,X,U V,Y,nil,encountered)
+    => world(U V,nil,X,nil,Y,nil,forwarded) .
+  rl [outward-partner-returns] : world(S,nil,X,nil,Y,nil,forwarded)
+    => world(S,nil,X,nil,nil,Y,partnerHome) .
+  rl [common-closure-releases-held] : world(S,nil,X,nil,nil,Y,partnerHome)
+    => world(S,nil,nil,nil,X,Y,released) .
+  rl [original-pair-returns] : world(S,nil,nil,nil,X,Y,released)
+    => world(S X Y,nil,nil,nil,nil,nil,closed) .
+endm

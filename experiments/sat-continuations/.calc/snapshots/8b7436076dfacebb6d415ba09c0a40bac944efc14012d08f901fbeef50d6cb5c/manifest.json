@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.composition.bda0740c12cc",
+  "summary": "Direct source models/composition.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "SAT-COMPOSITION",
+  "sources": [
+    "composition.maude"
+  ]
+}

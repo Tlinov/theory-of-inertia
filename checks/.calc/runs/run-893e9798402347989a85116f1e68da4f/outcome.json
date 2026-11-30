@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.circle-place.1d7b794e836a",
+    "source_digest": "sha256:66c9e5ebeb2e46bf0ab103f416b1d6770da3211d9ca649b46ef56b884f4daddf",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-893e9798402347989a85116f1e68da4f",
+    "created_at": "2026-11-02T19:01:23.936157Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "< BB ; BB ; nil | false >",
+    "sort": "Result",
+    "native": "(('<_|_>).Qid[((('_;_).Qid[(('BB.Ring).Qid, (('_;_).Qid[(('BB.Ring).Qid, ('nil.Rings).Qid)]))]), ('false.Bool).Qid)])"
+  }
+}

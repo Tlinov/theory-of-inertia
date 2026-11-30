@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.oriented-return.cf67edf94462",
+    "source_digest": "sha256:22a81b24c99cd620ebb4763558fa9ec3160493e96c11cddf9715fc2572490c3a",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 1
+    },
+    "transitions_committed": 1
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-673d50580bcd4538bb54266da3bc564f",
+    "created_at": "2026-11-02T14:27:00.951111Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "leave(41)",
+    "sort": "State",
+    "native": "(('leave).Qid[(('s_^41).Qid[('0.Zero).Qid])])"
+  }
+}

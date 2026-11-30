@@ -1,0 +1,5 @@
+tree DP equals brute-force path sum for n=3,7,15
+{"n": 31, "calc_seconds": 0.174, "equal": true, "calc_bits": [11, 14, 16, 16], "dp_bits": [11, 14, 16, 16]}
+{"n": 63, "calc_seconds": 0.146, "equal": true, "calc_bits": [30, 30, 31, 27], "dp_bits": [30, 30, 31, 27]}
+{"n": 127, "calc_seconds": 0.155, "equal": true, "calc_bits": [61, 60, 61, 58], "dp_bits": [61, 60, 61, 58]}
+{"n": 255, "calc_seconds": 0.18, "equal": true, "calc_bits": [118, 116, 117, 118], "dp_bits": [118, 116, 117, 118]}

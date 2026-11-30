@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.two-half-work.9812e2401603",
+  "source": {
+    "path": "models/two-half-work.maude",
+    "module": "TWO-HALF-WORK"
+  },
+  "operation": "run",
+  "input": "state(token(0) token(1) token(2) token(3),nil,a b c d e f g h,nil,begin,0,0)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 33
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "separation": 2,
+  "reference_returns": 16384,
+  "prepare_reference_returns": 16384,
+  "pair_reservoir_per_body": 32768,
+  "own_returns": 11770,
+  "causal_interval_bounds": [
+    16383,
+    16385
+  ],
+  "pressure_inventory_change": [
+    4210,
+    -4311,
+    50,
+    51
+  ],
+  "inward_pressure_per_reference_return": 0.260040283203125,
+  "clock_count_ratio": 0.7183837890625,
+  "participants_conserved": true,
+  "directed_exchange_charge": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "positive_participation_balance": {
+    "by_ownership": {
+      "source_closed": 146932,
+      "body_directed": 24828,
+      "source_waiting": 24828,
+      "in_transfer": 20
+    },
+    "total": 196608,
+    "initial": 196608,
+    "identities_conserved": true,
+    "directed_charge": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "quadratic_motion_change": "56940243/16",
+  "closed_pair_participation_change": -11558,
+  "received_begin": {
+    "returns": 12267,
+    "contacts": 1045608,
+    "site": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "signature": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "path": [
+      1414,
+      1880,
+      1274,
+      814,
+      480,
+      252,
+      110,
+      34,
+      4
+    ],
+    "gate_residues": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "transport_passages": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "pending_transfers": [],
+    "received_impulse_by_source": {
+      "B": [
+        4574,
+        -4518,
+        -28,
+        -28
+      ],
+      "C": [
+        21,
+        8,
+        -29,
+        0
+      ]
+    },
+    "accepted_boundary_count_by_source": {
+      "B": 16176,
+      "C": 104
+    },
+    "owned_emissions": 12264,
+    "open_charge": [
+      4595,
+      -4510,
+      -57,
+      -28
+    ],
+    "closed_pair_participants": 53010,
+    "directed_participants": 6262,
+    "quadratic_motion_candidate": "20729079/16"
+  },
+  "received_end": {
+    "returns": 24037,
+    "contacts": 2092872,
+    "site": [
+      -1,
+      1,
+      0,
+      0
+    ],
+    "signature": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "path": [
+      1414,
+      1880,
+      1274,
+      814,
+      480,
+      252,
+      110,
+      34,
+      4
+    ],
+    "gate_residues": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "transport_passages": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "pending_transfers": [],
+    "received_impulse_by_source": {
+      "B": [
+        8800,
+        -8822,
+        11,
+        11
+      ],
+      "C": [
+        5,
+        1,
+        -18,
+        12
+      ]
+    },
+    "accepted_boundary_count_by_source": {
+      "B": 34484,
+      "C": 171
+    },
+    "owned_emissions": 24024,
+    "open_charge": [
+      8805,
+      -8821,
+      -7,
+      23
+    ],
+    "closed_pair_participants": 41452,
+    "directed_participants": 12049,
+    "quadratic_motion_candidate": "38834661/8"
+  },
+  "source_begin": {
+    "returns": 12267,
+    "contacts": 1045608,
+    "site": [
+      1,
+      -1,
+      0,
+      0
+    ],
+    "signature": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "path": [
+      1414,
+      1583,
+      1049,
+      651,
+      369,
+      183,
+      73,
+      19,
+      1
+    ],
+    "gate_residues": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "transport_passages": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "pending_transfers": [],
+    "received_impulse_by_source": {
+      "A": [
+        -4518,
+        4574,
+        -28,
+        -28
+      ],
+      "C": [
+        8,
+        21,
+        -29,
+        0
+      ]
+    },
+    "accepted_boundary_count_by_source": {
+      "A": 16176,
+      "C": 104
+    },
+    "owned_emissions": 12264,
+    "open_charge": [
+      -4510,
+      4595,
+      -57,
+      -28
+    ],
+    "closed_pair_participants": 53010,
+    "directed_participants": 6262,
+    "quadratic_motion_candidate": "20729079/16"
+  },
+  "source_end": {
+    "returns": 24037,
+    "contacts": 2092872,
+    "site": [
+      1,
+      -1,
+      0,
+      0
+    ],
+    "signature": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "path": [
+      1414,
+      1583,
+      1049,
+      651,
+      369,
+      183,
+      73,
+      19,
+      1
+    ],
+    "gate_residues": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "transport_passages": {
+      "0>1": 0,
+      "0>2": 0,
+      "0>3": 0,
+      "1>0": 0,
+      "1>2": 0,
+      "1>3": 0,
+      "2>0": 0,
+      "2>1": 0,
+      "2>3": 0,
+      "3>0": 0,
+      "3>1": 0,
+      "3>2": 0
+    },
+    "pending_transfers": [],
+    "received_impulse_by_source": {
+      "A": [
+        -8822,
+        8800,
+        11,
+        11
+      ],
+      "C": [
+        1,
+        5,
+        -18,
+        12
+      ]
+    },
+    "accepted_boundary_count_by_source": {
+      "A": 34484,
+      "C": 171
+    },
+    "owned_emissions": 24024,
+    "open_charge": [
+      -8821,
+      8805,
+      -7,
+      23
+    ],
+    "closed_pair_participants": 41452,
+    "directed_participants": 12049,
+    "quadratic_motion_candidate": "38834661/8"
+  },
+  "events": 543772063,
+  "impulse_change_by_source": {
+    "B": [
+      4226,
+      -4304,
+      39,
+      39
+    ],
+    "C": [
+      -16,
+      -7,
+      11,
+      12
+    ]
+  },
+  "received_source_emission_count": 11760,
+  "inward_B_per_source_emission": "853/2352",
+  "source_sha256": {
+    "physics/period_body.py": "d2d0f3038ba381e1210aa25ea96d14e74f46ddacbcd66a6dd4a3f1033e30c201",
+    "physics/causal_ports.py": "b75436704a9ef6d0489ddcf549efa159e0f9e6f13695a7b91cf13af1e58e2e9f",
+    "physics/clock_comparison.py": "23aa45fb57b5234e7e0873bac42111de54a3380a656ddf3579db107aef07fdb0",
+    "physics/return_particles.py": "51415ef2bc4c010b8d56fce8a4b4961eb19afdbd7711b13957b90065570a1605",
+    "physics/return_geometry.py": "53b95d47661a20e5acce4e94acc5bdc6ad95b891b7bf98c075a274218691b552",
+    "physics/period_fabric.py": "8b443e8f8e34377277169251005792ca852636d35159dd07c586a83c10498ca3",
+    "physics/native_ports.py": "3af70f63e375d73be01ef71e7669b52d650985cebcf0d455770822e589fdc185",
+    "physics/native_ports.c": "306c7188c0124dc2525f648310a0eb71cae204f48be0b728f9199ba66ddf41bf",
+    "physics/return_work.py": "434b7fccf460ceea84e5994da2f53bdf900ea1a7691872b04e5ed272865dc480",
+    "physics/work_experiment.py": "1838723ec5a25a190a6822629ddbe4cae127a9921291447cffbdeee33b1b384a",
+    "physics/run_contact_gravity.py": "bb21f7407a68cbfc36e0e7485db5511d9b79e163a4a431f7c069f175ca9f0bdc"
+  },
+  "observer_sources": {
+    "checks/measure_source_pressure.py": "8838861c9f0e617937ba0601a46737c9c429ac6b94317e6c83b62fa3f1b7c6db",
+    "checks/measure_return_scaling.py": "bbd7bcc2cea20e366fefdc6665f341f0ab6117cc46aa260aee45f985d7fab1f0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.capacity.254dd1c4a17a",
+  "source": {
+    "path": "models/capacity.maude",
+    "module": "SAT-CAPACITY"
+  },
+  "operation": "eval",
+  "input": "fits(false,false,false) or fits(false,false,true) or fits(false,true,false) or fits(false,true,true) or fits(true,false,false) or fits(true,false,true) or fits(true,true,false) or fits(true,true,true)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

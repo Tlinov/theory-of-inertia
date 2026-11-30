@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.return-wave.bfc85ed74a4b",
+  "source": {
+    "path": "return-wave.maude",
+    "module": "RETURN-WAVE"
+  },
+  "operation": "eval",
+  "input": "wave(7,8)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

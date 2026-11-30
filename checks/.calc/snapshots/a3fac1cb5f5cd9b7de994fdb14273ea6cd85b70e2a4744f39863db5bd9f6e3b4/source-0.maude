@@ -1,0 +1,29 @@
+mod COMPILED-INCIDENCE is
+  protecting NAT .
+  sorts Owners Cut Work .
+  op nil : -> Owners [ctor] .
+  op _::_ : Nat Owners -> Owners [ctor] .
+  op size : Owners -> Nat .
+  vars I C B N : Nat .
+  var W : Owners .
+  eq size(nil) = 0 .
+  eq size(I :: W) = 1 + size(W) .
+  --- W retains the encounter owners in order. C is the reached half-cut.
+  --- B is the first undelivered external half-cut, or 2*size(W).
+  op cut : Owners Nat Nat -> Cut [ctor] .
+  op work : Cut Nat -> Work [ctor] .
+  crl [private-handover] : work(cut(W,C,B),N) =>
+    work(cut(W,C + 1,B),sd(N,1))
+    if N > 0 /\ C < min(B,2 * size(W)) .
+  op literal : Cut Nat -> Cut .
+  eq literal(cut(W,C,B),0) = cut(W,C,B) .
+  ceq literal(cut(W,C,B),N) =
+    literal(cut(W,C + 1,B),sd(N,1))
+    if N > 0 /\ C < min(B,2 * size(W)) .
+  ceq literal(cut(W,C,B),N) = cut(W,C,B)
+    if N > 0 /\ C >= min(B,2 * size(W)) .
+  op folded : Cut Nat -> Cut .
+  eq folded(cut(W,C,B),N) = cut(W,max(C,min(C + N,min(B,2 * size(W)))),B) .
+  op withoutReceipt : Cut Nat -> Cut .
+  eq withoutReceipt(cut(W,C,B),N) = cut(W,min(C + N,2 * size(W)),B) .
+endm

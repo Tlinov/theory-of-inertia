@@ -1,0 +1,88 @@
+{
+ "rows": [
+  {
+   "qubits": 31,
+   "tree_dp_python_exact_seconds": 2.6416004402562976e-05,
+   "calc_median_seconds": 0.8743237500020768,
+   "aer_mps_median_seconds": 0.020592749991919845,
+   "calc_over_dp": 33098,
+   "mps_over_dp": 780,
+   "exact_coefficient_bits": 16,
+   "stored_coefficient_bits": 57,
+   "coefficients": [
+    "-1152",
+    "-14208",
+    "-50304",
+    "62080"
+   ]
+  },
+  {
+   "qubits": 63,
+   "tree_dp_python_exact_seconds": 5.474998033605516e-05,
+   "calc_median_seconds": 0.9678877500118688,
+   "aer_mps_median_seconds": 0.24474116599594709,
+   "calc_over_dp": 17678,
+   "mps_over_dp": 4470,
+   "exact_coefficient_bits": 31,
+   "stored_coefficient_bits": 118,
+   "coefficients": [
+    "-780173312",
+    "-953843712",
+    "1287094272",
+    "-93028352"
+   ]
+  },
+  {
+   "qubits": 127,
+   "tree_dp_python_exact_seconds": 0.00011175000690855086,
+   "calc_median_seconds": 1.339045291999355,
+   "aer_mps_median_seconds": 3.7783070000004955,
+   "calc_over_dp": 11983,
+   "mps_over_dp": 33810,
+   "exact_coefficient_bits": 61,
+   "stored_coefficient_bits": 240,
+   "coefficients": null
+  },
+  {
+   "qubits": 255,
+   "tree_dp_python_exact_seconds": 0.00022612500470131636,
+   "calc_median_seconds": 1.1522603329940466,
+   "aer_mps_median_seconds": 37.36511874999269,
+   "calc_over_dp": 5096,
+   "mps_over_dp": 165241,
+   "exact_coefficient_bits": 118,
+   "stored_coefficient_bits": 469,
+   "coefficients": null
+  },
+  {
+   "qubits": 1023,
+   "tree_dp_python_exact_seconds": 0.0010569999867584556,
+   "exact_coefficient_bits": 463
+  },
+  {
+   "qubits": 4095,
+   "tree_dp_python_exact_seconds": 0.004560790985124186,
+   "exact_coefficient_bits": 1925
+  },
+  {
+   "qubits": 16383,
+   "tree_dp_python_exact_seconds": 0.018859540985431522,
+   "exact_coefficient_bits": 7646
+  },
+  {
+   "qubits": 65535,
+   "tree_dp_python_exact_seconds": 0.07842037500813603,
+   "exact_coefficient_bits": 30494
+  },
+  {
+   "qubits": 131071,
+   "tree_dp_python_exact_seconds": 0.16350575000979006,
+   "exact_coefficient_bits": 61027
+  },
+  {
+   "qubits": 1048575,
+   "tree_dp_python_exact_seconds": 1.5900655000004917,
+   "exact_coefficient_bits": 488037
+  }
+ ]
+}

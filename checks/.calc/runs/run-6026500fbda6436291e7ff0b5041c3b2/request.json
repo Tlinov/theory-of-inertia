@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.oriented-return.cf67edf94462",
+  "source": {
+    "path": "models/oriented-return.maude",
+    "module": "ORIENTED-RETURN"
+  },
+  "operation": "run",
+  "input": "wait(held(7,41,83),received(7,0))",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 1
+  }
+}

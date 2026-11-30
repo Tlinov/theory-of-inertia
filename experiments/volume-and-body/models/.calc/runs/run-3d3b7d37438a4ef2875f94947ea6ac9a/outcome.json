@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.contact-volume.fd51bcf026a9",
+    "source_digest": "sha256:478210cf78d1a4d5523d81fdecb0c6b8a90eba707d7ab6c6150c13398f19332b",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 30000,
+      "output_bytes": 4000000,
+      "transitions": 6,
+      "trace_bytes": 4000000
+    },
+    "transitions_committed": 6
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-3d3b7d37438a4ef2875f94947ea6ac9a",
+    "created_at": "2026-11-03T09:56:51.457682Z"
+  },
+  "trace": {
+    "initial": {
+      "text": "world(ring(68), 0, q(0, 0, 0, 0), q(0, 0, 0, 0))",
+      "sort": "State",
+      "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), (('0.Zero).Qid, ((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))))])"
+    },
+    "steps": [
+      {
+        "id": "sha256:56f8884637b799156da488eb3e2b992af559ac3f1e46fb9bf68fb90d88570745",
+        "label": "one-local-contact-layer",
+        "substitution": "'K:Kind <- (('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]) ; 'N:Nat <- ('0.Zero).Qid ; 'PS:Points <- (('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]) ; 'QS:Points <- (('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])",
+        "term": {
+          "text": "world(ring(68), 1, q(0, 0, 0, 0) q(1, 0, 0, 0) q(67, 0, 0, 0), q(1, 0, 0, 0) q(67, 0, 0, 0))",
+          "sort": "State",
+          "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))]), (('__).Qid[((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])"
+        }
+      },
+      {
+        "id": "sha256:67f338dc1ebcec15fc3c9404916a3ee72b7cdcb243d72a042940ae795b8ed755",
+        "label": "one-local-contact-layer",
+        "substitution": "'K:Kind <- (('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]) ; 'N:Nat <- (('s_).Qid[('0.Zero).Qid]) ; 'PS:Points <- (('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))]) ; 'QS:Points <- (('__).Qid[((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))])",
+        "term": {
+          "text": "world(ring(68), 2, q(0, 0, 0, 0) q(1, 0, 0, 0) q(2, 0, 0, 0) q(66, 0, 0, 0) q(67, 0, 0, 0), q(2, 0, 0, 0) q(66, 0, 0, 0))",
+          "sort": "State",
+          "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_^2).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))]), (('__).Qid[((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])"
+        }
+      },
+      {
+        "id": "sha256:262770bd6df7b7c547e61c7abf4740ff9e6820142f1cbbec2c0be78ded58d9d7",
+        "label": "one-local-contact-layer",
+        "substitution": "'K:Kind <- (('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]) ; 'N:Nat <- (('s_^2).Qid[('0.Zero).Qid]) ; 'PS:Points <- (('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))]) ; 'QS:Points <- (('__).Qid[((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))])",
+        "term": {
+          "text": "world(ring(68), 3, q(0, 0, 0, 0) q(1, 0, 0, 0) q(2, 0, 0, 0) q(3, 0, 0, 0) q(65, 0, 0, 0) q(66, 0, 0, 0) q(67, 0, 0, 0), q(3, 0, 0, 0) q(65, 0, 0, 0))",
+          "sort": "State",
+          "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_^3).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))]), (('__).Qid[((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])"
+        }
+      },
+      {
+        "id": "sha256:a81c53b800b0d604665dc680c20de44fbea12cba62ebdb0a8558247b348f1fea",
+        "label": "one-local-contact-layer",
+        "substitution": "'K:Kind <- (('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]) ; 'N:Nat <- (('s_^3).Qid[('0.Zero).Qid]) ; 'PS:Points <- (('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))]) ; 'QS:Points <- (('__).Qid[((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))])",
+        "term": {
+          "text": "world(ring(68), 4, q(0, 0, 0, 0) q(1, 0, 0, 0) q(2, 0, 0, 0) q(3, 0, 0, 0) q(4, 0, 0, 0) q(64, 0, 0, 0) q(65, 0, 0, 0) q(66, 0, 0, 0) q(67, 0, 0, 0), q(4, 0, 0, 0) q(64, 0, 0, 0))",
+          "sort": "State",
+          "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_^4).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))))]), (('__).Qid[((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])"
+        }
+      },
+      {
+        "id": "sha256:824cc870d7a635f322f3a55ca0e3ad108ff7d4452acf4dbfb9cc9184a4e1ed23",
+        "label": "one-local-contact-layer",
+        "substitution": "'K:Kind <- (('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]) ; 'N:Nat <- (('s_^4).Qid[('0.Zero).Qid]) ; 'PS:Points <- (('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))))]) ; 'QS:Points <- (('__).Qid[((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))])",
+        "term": {
+          "text": "world(ring(68), 5, q(0, 0, 0, 0) q(1, 0, 0, 0) q(2, 0, 0, 0) q(3, 0, 0, 0) q(4, 0, 0, 0) q(5, 0, 0, 0) q(63, 0, 0, 0) q(64, 0, 0, 0) q(65, 0, 0, 0) q(66, 0, 0, 0) q(67, 0, 0, 0), q(5, 0, 0, 0) q(63, 0, 0, 0))",
+          "sort": "State",
+          "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_^5).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))))))]), (('__).Qid[((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])"
+        }
+      },
+      {
+        "id": "sha256:38408c19999bea1fd311f80eddf8496f1dc107105f2ec19fbdb960fe0d6a9514",
+        "label": "one-local-contact-layer",
+        "substitution": "'K:Kind <- (('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]) ; 'N:Nat <- (('s_^5).Qid[('0.Zero).Qid]) ; 'PS:Points <- (('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))))))]) ; 'QS:Points <- (('__).Qid[((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))])",
+        "term": {
+          "text": "world(ring(68), 6, q(0, 0, 0, 0) q(1, 0, 0, 0) q(2, 0, 0, 0) q(3, 0, 0, 0) q(4, 0, 0, 0) q(5, 0, 0, 0) q(6, 0, 0, 0) q(62, 0, 0, 0) q(63, 0, 0, 0) q(64, 0, 0, 0) q(65, 0, 0, 0) q(66, 0, 0, 0) q(67, 0, 0, 0), q(6, 0, 0, 0) q(62, 0, 0, 0))",
+          "sort": "State",
+          "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_^6).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^62).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))))))))]), (('__).Qid[((('q).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^62).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])"
+        }
+      }
+    ]
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "world(ring(68), 6, q(0, 0, 0, 0) q(1, 0, 0, 0) q(2, 0, 0, 0) q(3, 0, 0, 0) q(4, 0, 0, 0) q(5, 0, 0, 0) q(6, 0, 0, 0) q(62, 0, 0, 0) q(63, 0, 0, 0) q(64, 0, 0, 0) q(65, 0, 0, 0) q(66, 0, 0, 0) q(67, 0, 0, 0), q(6, 0, 0, 0) q(62, 0, 0, 0))",
+    "sort": "State",
+    "native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_^6).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^62).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))))))))]), (('__).Qid[((('q).Qid[((('s_^6).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^62).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])"
+  }
+}

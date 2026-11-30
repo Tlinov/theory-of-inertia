@@ -1,0 +1,7 @@
+('11', '00') value 2 modulus 4 overflow after 2 release pattern [0, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] final ('11', '11')
+('11', '11', '00') value 4 modulus 8 overflow after 4 release pattern [0, 0, 0, 4, 1, 1, 1, 1, 1, 1, 1, 1] final ('11', '11', '11')
+('00', '00') value 3 modulus 4 overflow after 1 release pattern [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] final ('11', '11')
+('11', '00', '00') value 6 modulus 8 overflow after 2 release pattern [0, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] final ('11', '11', '11')
+('11', '11', '11', '00') value 8 modulus 16 overflow after 8 release pattern [0, 0, 0, 0, 0, 0, 0, 8, 1, 1, 1, 1] final ('11', '11', '11', '11')
+('00', '11', '00') value 5 modulus 8 overflow after 3 release pattern [0, 0, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1] final ('11', '11', '11')
+('11', '11') value 0 modulus 4 overflow after 4 release pattern [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] final ('11', '11')

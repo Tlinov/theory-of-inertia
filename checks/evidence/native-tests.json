@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-11-01T04:41:10.457842+00:00",
+  "finished_utc": "2026-11-01T04:41:25.316081+00:00",
+  "argv": [
+    "cargo",
+    "test",
+    "--offline",
+    "--locked",
+    "--test",
+    "contact",
+    "--test",
+    "native_core"
+  ],
+  "source_file_set_sha256": "df1b8fe5a7dbd7e9cd161183e99f910b6931204cc665da0a6f1b2f530dcc1ef1",
+  "source_archive": "native-source.tar.gz",
+  "exit_code": 101,
+  "log": "native-tests.log"
+}

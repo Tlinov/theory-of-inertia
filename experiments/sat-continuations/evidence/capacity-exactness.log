@@ -1,0 +1,15 @@
+allocation_cases=8704 arbitrary_cases=500 projection_valuations=1532
+test_arbitrary_cnf_against_independent_solver (__main__.CapacityExactness.test_arbitrary_cnf_against_independent_solver) ... ok
+test_deficient_subset_with_enough_total_slots (__main__.CapacityExactness.test_deficient_subset_with_enough_total_slots) ... ok
+test_every_small_bipartite_relation (__main__.CapacityExactness.test_every_small_bipartite_relation) ... ok
+test_matching_uses_augmenting_paths (__main__.CapacityExactness.test_matching_uses_augmenting_paths) ... ok
+test_mutated_certificates_are_rejected (__main__.CapacityExactness.test_mutated_certificates_are_rejected) ... ok
+test_overlapping_requirements_are_not_counted_twice (__main__.CapacityExactness.test_overlapping_requirements_are_not_counted_twice) ... ok
+test_partial_relaxation_never_becomes_a_false_sat_answer (__main__.CapacityExactness.test_partial_relaxation_never_becomes_a_false_sat_answer) ... ok
+test_projection_and_reconstruction_on_every_remaining_assignment (__main__.CapacityExactness.test_projection_and_reconstruction_on_every_remaining_assignment) ... ok
+test_variable_names_and_clause_order_do_not_supply_the_structure (__main__.CapacityExactness.test_variable_names_and_clause_order_do_not_supply_the_structure) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.767s
+
+OK

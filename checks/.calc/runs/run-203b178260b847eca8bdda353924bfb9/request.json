@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.paired-return.2b10a537841d",
+  "source": {
+    "path": "models/paired-return.maude",
+    "module": "PAIRED-RETURN"
+  },
+  "operation": "run",
+  "input": "world(unit(0) unit(1),unit(2) unit(3),nil,nil,nil,nil,ready)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 6
+  }
+}

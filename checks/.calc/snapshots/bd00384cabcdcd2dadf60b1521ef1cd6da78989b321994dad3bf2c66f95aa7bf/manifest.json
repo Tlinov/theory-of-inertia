@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.three-body-mixed-return.44897440d116",
+  "summary": "Direct source models/three-body-mixed-return.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "THREE-BODY-MIXED-RETURN",
+  "sources": [
+    "three-body-mixed-return.maude"
+  ]
+}

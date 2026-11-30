@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.energy-rebinding.7aa25d39c469",
+  "summary": "Direct source models/energy-rebinding.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "ENERGY-REBINDING",
+  "sources": [
+    "energy-rebinding.maude"
+  ]
+}

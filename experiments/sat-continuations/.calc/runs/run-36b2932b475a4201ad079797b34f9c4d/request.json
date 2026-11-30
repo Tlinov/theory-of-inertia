@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.circuit-reduction.5a138600d50e",
+  "source": {
+    "path": "models/circuit-reduction.maude",
+    "module": "CIRCUIT-REDUCTION"
+  },
+  "operation": "eval",
+  "input": "carry-throat-dual(false,false,false) and carry-throat-dual(false,false,true) and carry-throat-dual(false,true,false) and carry-throat-dual(false,true,true) and carry-throat-dual(true,false,false) and carry-throat-dual(true,false,true) and carry-throat-dual(true,true,false) and carry-throat-dual(true,true,true)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

@@ -1,0 +1,1 @@
+{"stem": "sparse-100000-1000", "th": 0.0, "chi": 64, "build_s": 0.874, "aer_run_s": 4.391, "contract_s": 0.212, "max_bond": 4, "log2_abs_amp": -49915.449848, "exact": -49915.449848, "log2_error": 4.48198989033699e-09, "phase_err": 3.718105537512804e-09}

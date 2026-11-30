@@ -1,0 +1,28 @@
+fmod CONTACT-RANK is
+  protecting INT .
+  sorts Four Three Side Path .
+  ops a b : -> Side [ctor] .
+  op nil : -> Path [ctor] .
+  op cons : Side Path -> Path [ctor] .
+  op four : Int Int Int Int -> Four [ctor] .
+  op three : Int Int Int -> Three [ctor] .
+  op lift : Three -> Four .
+  op total : Four -> Int .
+  op channels : Four -> Three .
+  op path : Side Path -> Four .
+  op add : Four Four -> Four .
+  op edge : Side Side -> Four .
+  vars X Y Z T U V W S : Int .
+  vars I J : Side .
+  var P : Path .
+  eq lift(three(X,Y,Z)) = four(X,Y,Z, - X - Y - Z) .
+  eq total(four(X,Y,Z,T)) = X + Y + Z + T .
+  eq channels(four(X,Y,Z,T)) = three(X - Y,Z - T,X + Y - Z - T) .
+  eq add(four(X,Y,Z,T),four(U,V,W,S)) = four(X + U,Y + V,Z + W,T + S) .
+  eq edge(a,a) = four(1,0,0,0) .
+  eq edge(b,b) = four(0,1,0,0) .
+  eq edge(a,b) = four(0,0,1,0) .
+  eq edge(b,a) = four(0,0,0,1) .
+  eq path(I,nil) = four(0,0,0,0) .
+  eq path(I,cons(J,P)) = add(edge(I,J),path(J,P)) .
+endfm

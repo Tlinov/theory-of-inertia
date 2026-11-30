@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.four-contact-rectangle.e23c2cf167bc",
+    "source_digest": "sha256:e9b40033eb74264e45040efb6a810a0e584802d4ac91ca0144b84442d3f32097",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 1
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-12fed4d65f49458886305fe00bfcf438",
+    "created_at": "2026-11-02T01:41:36.671729Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"four-contact-rectangle.maude\", line 17 (mod FOUR-CONTACT-RECTANGLE): bad token +side.\nsource: four-contact-rectangle.maude:17\n17 | picture(side(X)+side(Y)+side(Z)+side(V),side(Q)) .\nsource: four-contact-rectangle.maude:16\n16 | eq physical(world(X,Y,Z,V,Q,S)) =\nhint: check spaces around infix operators and variable declarations in the module that uses them.\nWarning: \"four-contact-rectangle.maude\", line 16 (mod FOUR-CONTACT-RECTANGLE): no parse for statement\neq physical (world ("
+}

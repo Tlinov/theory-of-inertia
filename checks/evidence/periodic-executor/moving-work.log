@@ -1,0 +1,1 @@
+{'accepted_delayed_encounters': True, 'both_bodies_transfer': True, 'first_pair_transfers_reduce_separation': True, 'all_counted_work_comparisons_exact': True, 'impulse_acceleration': True, 'all_participants_conserved': True} {'A:B': 4, 'A:C': 9, 'B:C': 9} {'C': '0', 'A': '19/1024', 'B': '19/1024'}

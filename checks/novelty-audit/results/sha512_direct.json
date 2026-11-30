@@ -1,0 +1,130 @@
+{
+  "constants_match_hashlib": true,
+  "r80_from_hints_only": {
+    "recovered_equal": true,
+    "digest_used": false,
+    "hint_words_used": 8,
+    "hint_bits_project_supplies": 4096,
+    "hidden_bits": 512,
+    "seconds": 1.6833975678309798e-05,
+    "project_seconds": 1.6825
+  },
+  "zero_hint_ladder": [
+    {
+      "case": "R1_W0_64b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 7.2
+    },
+    {
+      "case": "R2_W0_W1_128b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 7.3
+    },
+    {
+      "case": "R4_W0_W3_256b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 8.6
+    },
+    {
+      "case": "R8_W0_W7_512b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 23.2
+    },
+    {
+      "case": "R12_text_W0_W7_512b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 25.6
+    },
+    {
+      "case": "R16_text_W0_W7_512b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 33.6
+    },
+    {
+      "case": "R16_tail_W8_W15_512b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 31.0
+    },
+    {
+      "case": "R18_coupled_384b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 29.8
+    },
+    {
+      "case": "R19_coupled_320b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 28.4
+    },
+    {
+      "case": "R20_coupled_256b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 28.9
+    },
+    {
+      "case": "R21_coupled_192b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 27.5
+    },
+    {
+      "case": "R22_coupled_128b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 29.6
+    },
+    {
+      "case": "R23_coupled_64b",
+      "hidden_words_in_schedule": [],
+      "recovered": true,
+      "microseconds": 32.0
+    }
+  ],
+  "r17_top_bits_of_w9": [
+    {
+      "k": 1,
+      "candidates_tried": 2,
+      "solutions": 1,
+      "recovered": [
+        true
+      ],
+      "microseconds": 76.5
+    },
+    {
+      "k": 2,
+      "candidates_tried": 4,
+      "solutions": 1,
+      "recovered": [
+        true
+      ],
+      "microseconds": 382.1
+    },
+    {
+      "k": 3,
+      "candidates_tried": 8,
+      "solutions": 1,
+      "recovered": [
+        true
+      ],
+      "microseconds": 262.8
+    },
+    {
+      "k": 4,
+      "candidates_tried": 16,
+      "solutions": 1,
+      "recovered": [
+        true
+      ],
+      "microseconds": 660.2
+    }
+  ]
+}

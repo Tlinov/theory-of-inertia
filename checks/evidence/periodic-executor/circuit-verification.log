@@ -1,0 +1,4 @@
+PASS circuit-exactness
+PASS circuit-proofs
+PASS circuit-maude
+PASS circuit-reductions

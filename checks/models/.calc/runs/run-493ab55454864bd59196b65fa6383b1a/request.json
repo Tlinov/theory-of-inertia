@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.phase-bridge.75603249724c",
+  "source": {
+    "path": "phase-bridge.maude",
+    "module": "PHASE-BRIDGE"
+  },
+  "operation": "eval",
+  "input": "correlation(four(1,1,-1,-1))",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

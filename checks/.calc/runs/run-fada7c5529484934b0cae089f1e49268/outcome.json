@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.contact-rank.900c458f7dbc",
+    "source_digest": "sha256:188722dbba6b3809b7c06d870a0f64ea9725eb3a05ffb30449f3359a29c7fd11",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-fada7c5529484934b0cae089f1e49268",
+    "created_at": "2026-11-01T09:14:46.288204Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"contact-rank.maude\", line 20 (fmod CONTACT-RANK): multiple distinct parses for statement\nsource: contact-rank.maude:20\n20 | eq channels(four(X,Y,Z,T)) = three(X - Y,Z - T,X + Y - Z - T) .\nhint: parenthesize mixed infix expressions; disambiguate overloaded terms as (term).Sort.\ne"
+}

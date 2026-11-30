@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.cardinality.aa5b3fa798dd",
+  "summary": "Direct source models/cardinality.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "SAT-CARDINALITY",
+  "sources": [
+    "cardinality.maude"
+  ]
+}

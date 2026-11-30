@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model": "source.relational-exchange.342f065caea9",
+  "source": {
+    "path": "models/relational-exchange.maude",
+    "module": "RELATIONAL-EXCHANGE"
+  },
+  "operation": "eval",
+  "input_native": "(('world).Qid[(('a.Carrier).Qid, (('b.Carrier).Qid, (('c.Carrier).Qid, (('right.Place).Qid, (('s_^6).Qid[('0.Zero).Qid])))))])",
+  "apply": "physical",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

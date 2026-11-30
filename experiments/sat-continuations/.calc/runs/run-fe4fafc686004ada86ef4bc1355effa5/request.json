@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.circuit-reduction.5a138600d50e",
+  "source": {
+    "path": "models/circuit-reduction.maude",
+    "module": "CIRCUIT-REDUCTION"
+  },
+  "operation": "eval",
+  "input": "distribution-agrees(false,false,false,false) and distribution-agrees(false,false,false,true) and distribution-agrees(false,false,true,false) and distribution-agrees(false,false,true,true) and distribution-agrees(false,true,false,false) and distribution-agrees(false,true,false,true) and distribution-agrees(false,true,true,false) and distribution-agrees(false,true,true,true) and distribution-agrees(true,false,false,false) and distribution-agrees(true,false,false,true) and distribution-agrees(true,false,true,false) and distribution-agrees(true,false,true,true) and distribution-agrees(true,true,false,false) and distribution-agrees(true,true,false,true) and distribution-agrees(true,true,true,false) and distribution-agrees(true,true,true,true)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

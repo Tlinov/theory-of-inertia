@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model": "source.contact-volume.fd51bcf026a9",
+  "source": {
+    "path": "contact-volume.maude",
+    "module": "CONTACT-VOLUME"
+  },
+  "operation": "eval",
+  "input_native": "(('world).Qid[((('ring).Qid[(('s_^68).Qid[('0.Zero).Qid])]), ((('s_^5).Qid[('0.Zero).Qid]), ((('__).Qid[((('q).Qid[(('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^3).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^4).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^64).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^65).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), ((('q).Qid[((('s_^66).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^67).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))])))))))))))]), (('__).Qid[((('q).Qid[((('s_^5).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]), (('q).Qid[((('s_^63).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid)))]))]))))])",
+  "apply": "observe",
+  "limits": {
+    "wall_ms": 30000,
+    "output_bytes": 4000000
+  }
+}

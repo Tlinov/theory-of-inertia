@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.circuit-reduction.5a138600d50e",
+    "source_digest": "sha256:4bec90eb21e07363de4dffd2882aae1156ad553dd16f53479f48dbf19531f75a",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-d2b2682c4edb449a883f321546086632",
+    "created_at": "2026-11-01T15:54:30.780768Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "true",
+    "sort": "Bool",
+    "native": "('true.Bool).Qid"
+  }
+}

@@ -1,0 +1,6 @@
+PASS: 24 energy and causal-clock conditions
+pair {'before': {'retention': 56, 'movement': 2, 'radiation': 0, 'total': 58}, 'after': {'retention': 52, 'movement': 2, 'radiation': 4, 'total': 58}}
+three {'before': {'retention': 64, 'movement': 4, 'radiation': 0, 'total': 68}, 'after': {'retention': 56, 'movement': 6, 'radiation': 6, 'total': 68}}
+PASS {'each_micro_handover_conserves': True, 'complete_owner_words': True, 'exact_tags': True, 'spatial_identity': True, 'spatial_elastic_work': True, 'actual_internal_returns': True, 'three_dimensional_ensemble': True, 'actual_source_recoil': True, 'incompatible_constant_price_exposed': True, 'unchanged_inputs': True}
+Required field unit prices: ['1/5', '1/3']
+PASS: conservative counter-returns, recoil inertia, radiation and causal radar clocks

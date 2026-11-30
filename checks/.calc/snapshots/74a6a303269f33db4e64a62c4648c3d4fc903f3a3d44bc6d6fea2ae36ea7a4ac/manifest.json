@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.motion-returns.7cbf8b814293",
+  "summary": "Direct source models/motion-returns.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "MOTION-RETURNS",
+  "sources": [
+    "motion-returns.maude"
+  ]
+}

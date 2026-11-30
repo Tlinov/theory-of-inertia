@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.phase-bridge.75603249724c",
+    "source_digest": "sha256:d0c01f7eefb2d1ea2c1800fc07837e28494d9522e327dc12d177e90a948db676",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-4aec930f74c04ed58f3292dd7625c503",
+    "created_at": "2026-11-01T06:33:27.325401Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"phase-bridge.maude\", line 12 (mod PHASE-BRIDGE): bad token 2*A.\nsource: phase-bridge.maude:12\n12 | four(D + 2*A + B, A + 2*B + C, B + 2*C + D, C + 2*D + A) .\nsource: phase-bridge.maude:11\n11 | eq mixNumerator(four(A,B,C,D)) =\nsource: phase-bridge.maude:14\n14 | four(A*A+B*B+C*C+D*D, A*B+B*C+C*D+D*A,\nhint: check spaces around infix operators and variable declarations in the module that uses them.\nWarning: \"phase-bridge.maude\", line 11 (mod PHASE-BRIDGE): no parse for statement\neq mixNumerator (four (A, B, C, D)) = four (D + 2*A + B, A + 2*B + C, B + 2*C + D, C + 2*D + A) .\nWarning: \"phase-bridge.maude\", line 14 (mod PHASE-BRIDGE): bad token A*A+B*B+C*C+D*D.\nWarning: \"phase-bridge.maude\", line 13 (mod PHASE-BRIDGE): no parse for statement\neq correlation (four (A, B, C, D)) = four (A*A+B*B+C*C+D*D, A*B+B*C+C*D+D*A, 2*A*C+2*B*D, A*D+B*A+C*B+D*C) .\nWarning: \"phase-bridge.maude\", line 17 (mod PHASE-BRIDGE): bad token 2*P-Q+kick.\nWarning: \"phase-bridge.maude\", line 17 (mod PHASE-BRIDGE): no parse for statement\neq reverse (state (P, Q)) = state (2*P-Q+kick (P), P) .\nWarning: \"phase-bridge.maude\", line 18 (mod PHASE-BRIDGE): bad token 2*Q-P+kick.\nWarning: \"phase-bridge.maude\", line 18 (mod PHASE-BRIDGE): no parse for statement\nrl [retained-phase-step] : state (P, Q) => state (Q, 2*Q-P+kick (Q)) ."
+}

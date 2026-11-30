@@ -1,0 +1,12 @@
+fmod CIRCUIT-REDUCTION is
+  protecting BOOL .
+  vars P A B C D : Bool .
+  op nested : Bool Bool Bool Bool -> Bool .
+  op context-agrees : Bool Bool Bool Bool -> Bool .
+  op distribution-agrees : Bool Bool Bool Bool -> Bool .
+  eq nested(P, A, B, C) = P and ((not P and A) or (B and ((not P and A) or C))) .
+  eq context-agrees(P, A, B, C) = (nested(P, A, B, C) == (P and B and C)) .
+  eq distribution-agrees(A, B, C, D) =
+    (((A and B) or (C and D)) ==
+     ((A or C) and (A or D) and (B or C) and (B or D))) .
+endfm

@@ -1,0 +1,25 @@
+name = "periodic-inertia"
+version = "0.1.0"
+defaultTargets = ["PeriodicInertia", "inertia", "phase_bridge", "mutual_return", "return_geometry"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "PeriodicInertia"
+
+[[lean_exe]]
+name = "inertia"
+root = "Main"
+
+[[lean_exe]]
+name = "phase_bridge"
+root = "PhaseBridgeMain"
+
+[[lean_exe]]
+name = "mutual_return"
+root = "MutualReturnMain"
+
+[[lean_exe]]
+name = "return_geometry"
+root = "ReturnGeometryMain"

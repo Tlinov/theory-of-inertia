@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model": "source.return-seam.01ab89f48006",
+  "source": {
+    "path": "models/return-seam.maude",
+    "module": "RETURN-SEAM"
+  },
+  "operation": "eval",
+  "input_native": "(('world).Qid[((('token).Qid[((('s_).Qid[('0.Zero).Qid]), ('b.Side).Qid)]), ((('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('b.Side).Qid)]), ((('token).Qid[(('0.Zero).Qid, ('a.Side).Qid)]), (('0.Zero).Qid, ((('s_).Qid[('0.Zero).Qid]), ((('s_^2).Qid[('0.Zero).Qid]), ('closed.Phase).Qid))))))])",
+  "apply": "physical",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

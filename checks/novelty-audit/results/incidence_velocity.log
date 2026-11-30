@@ -1,0 +1,12 @@
+{"n": 1, "J_begin": 1, "J_end": 1, "W": 5, "L": 24, "dx": 34, "bounds": [28, 40], "v_sites_per_C": 1.0, "beta": 0.0625, "word_reading_D_over_W": 0.2, "SR_with_same_slope": 0.0624, "newton": 0.0625, "own": 25, "done": true, "budget": false}
+{"n": 2, "J_begin": 2, "J_end": 2, "W": 6, "L": 32, "dx": 73, "bounds": [20, 53], "v_sites_per_C": 2.0, "beta": 0.125, "word_reading_D_over_W": 0.3333, "SR_with_same_slope": 0.124, "newton": 0.125, "own": 21, "done": true, "budget": false}
+{"n": 4, "J_begin": 4, "J_end": 4, "W": 8, "L": 48, "dx": 170, "bounds": [-2, 87], "v_sites_per_C": 4.0, "beta": 0.25, "word_reading_D_over_W": 0.5, "SR_with_same_slope": 0.2425, "newton": 0.25, "own": 17, "done": true, "budget": false}
+{"n": 6, "J_begin": 6, "J_end": 6, "W": 10, "L": 64, "dx": 308, "bounds": [-59, 161], "v_sites_per_C": 6.039, "beta": 0.3775, "word_reading_D_over_W": 0.6, "SR_with_same_slope": 0.3511, "newton": 0.375, "own": 16, "done": true, "budget": false}
+{"n": 8, "J_begin": 8, "J_end": 8, "W": 12, "L": 80, "dx": 455, "bounds": [-146, 267], "v_sites_per_C": 7.521, "beta": 0.47, "word_reading_D_over_W": 0.6667, "SR_with_same_slope": 0.4472, "newton": 0.5, "own": 14, "done": true, "budget": false}
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-amir-Desktop-----------------------------/10304b3d-a52f-4c6e-8f40-209113f909f7/scratchpad/physics-review/sandbox/incidence_velocity2.py", line 29, in <module>
+    print(json.dumps(trial(n,prep)),flush=True)
+                     ~~~~~^^^^^^^^
+  File "/private/tmp/claude-501/-Users-amir-Desktop-----------------------------/10304b3d-a52f-4c6e-8f40-209113f909f7/scratchpad/physics-review/sandbox/incidence_velocity2.py", line 15, in trial
+    r=next(x for x in rep['clocks']['readings'] if x['period']=='A')
+StopIteration

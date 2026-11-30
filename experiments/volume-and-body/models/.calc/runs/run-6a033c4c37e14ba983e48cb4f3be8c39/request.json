@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.localized-body.2175176862a8",
+  "source": {
+    "path": "localized-body.maude",
+    "module": "LOCALIZED-BODY"
+  },
+  "operation": "run",
+  "input": "start(5,128,52428,periodic,2097152)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 30000,
+    "output_bytes": 4000000,
+    "transitions": 10
+  }
+}

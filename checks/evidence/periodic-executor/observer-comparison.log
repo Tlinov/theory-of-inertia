@@ -1,0 +1,1 @@
+{'ratio_A_over_C_from_C': [0.8939393939393939, 0.9365079365079365], 'ratio_A_over_C_from_A': [0.9, 0.9285714285714286], 'causal_ranges_overlap': True, 'observer_source_sha256': '98ba1a66744226e52fc3a5df581c352c45b2f3f173ab504609f57c12633aa482', 'scope': 'Different finite causal windows in two runs of the same interacting organization; no assertion of a shared time coordinate'}

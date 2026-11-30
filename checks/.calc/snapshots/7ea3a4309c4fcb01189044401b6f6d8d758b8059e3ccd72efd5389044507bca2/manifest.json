@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.scale-closure.363c5d82fbd1",
+  "summary": "Direct source models/scale-closure.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "SCALE-CLOSURE",
+  "sources": [
+    "scale-closure.maude"
+  ]
+}

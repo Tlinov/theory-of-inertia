@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "completed": true,
+  "stages": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "verify_physics.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 18.894,
+      "log": "checks/evidence/scale-closure/verify_physics.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "verify_bridges.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 69.822,
+      "log": "checks/evidence/scale-closure/verify_bridges.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "verify_returns.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 35.087,
+      "log": "checks/evidence/scale-closure/verify_returns.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "verify_geometry.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 32.654,
+      "log": "checks/evidence/scale-closure/verify_geometry.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "verify_coupled.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 162.743,
+      "log": "checks/evidence/scale-closure/verify_coupled.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "verify_continuum_gravity.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 105.776,
+      "log": "checks/evidence/scale-closure/verify_continuum_gravity.log"
+    },
+    {
+      "command": [
+        "python3",
+        "verify_contact_gravity.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 85.609,
+      "log": "checks/evidence/scale-closure/verify_contact_gravity.log"
+    },
+    {
+      "command": [
+        "python3",
+        "verify_energy_returns.py",
+        "--reuse-formal"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_seconds": 6.501,
+      "log": "checks/evidence/scale-closure/verify_energy_returns.log"
+    }
+  ]
+}

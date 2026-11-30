@@ -1,0 +1,92 @@
+fmod BODY-ANALYSIS is
+  protecting RAT .
+  sorts Cell Cells Trio Reading Ints Metric Metrics Summary .
+  op cell : Int Int -> Cell [ctor] .
+  op empty : -> Cells [ctor] .
+  op cells : Cell Cells -> Cells [ctor] .
+  op nil : -> Ints [ctor] .
+  op cons : Int Ints -> Ints [ctor] .
+  op metric : Nat Rat Rat Rat Rat Rat Rat Rat Rat Rat -> Metric [ctor] .
+  op noMetrics : -> Metrics [ctor] .
+  op row : Metric Metrics -> Metrics [ctor] .
+  op summary : Nat Ints Metrics -> Summary [ctor] .
+  vars I J K L N M H : Nat . vars A B P V X Y Z : Int .
+  vars C D : Cell . vars CS DS : Cells . vars NS : Ints .
+  vars Q R S T U W F G E : Rat . var MS : Metrics .
+  op get : Cells Nat -> Cell .
+  eq get(cells(C,CS),0) = C .
+  eq get(cells(C,CS),s(N)) = get(CS,N) .
+  op phase : Cell -> Int . eq phase(cell(A,P)) = A .
+  op momentum : Cell -> Int . eq momentum(cell(A,P)) = P .
+  op amplitude2 : Cell -> Int . eq amplitude2(cell(A,P)) = (A * A) + (P * P) .
+  op count : Cells -> Nat .
+  eq count(empty) = 0 . eq count(cells(C,CS)) = 1 + count(CS) .
+  op active : Cells -> Nat .
+  eq active(empty) = 0 .
+  eq active(cells(C,CS)) = (if amplitude2(C) > 109951162 then 1 else 0 fi) + active(CS) .
+  op x : Nat Nat -> Int . eq x(I,L) = (I rem L) - ((L - 1) quo 2) .
+  op y : Nat Nat -> Int . eq y(I,L) = ((I quo L) rem L) - ((L - 1) quo 2) .
+  op z : Nat Nat -> Int . eq z(I,L) = ((I quo (L * L)) rem L) - ((L - 1) quo 2) .
+  op center : Nat -> Nat . eq center(L) = ((L - 1) quo 2) * (1 + L + (L * L)) .
+  op index : Nat Nat Int Int Int -> Nat .
+  eq index(I,L,X,Y,Z) =
+    ((((I rem L) + L) + X) rem L)
+    + (L * (((((I quo L) rem L) + L) + Y) rem L))
+    + (L * L * (((((I quo (L * L)) rem L) + L) + Z) rem L)) .
+  op ph : Cells Nat Nat Int Int Int -> Int .
+  eq ph(CS,I,L,X,Y,Z) = phase(get(CS,index(I,L,X,Y,Z))) .
+  --- Ambient A3 gradient numerator: sum of opposite contact differences.
+  --- Eight times the tangent gradient in the continuum approximation.
+  op g1 : Cells Nat Nat -> Int .
+  op g2 : Cells Nat Nat -> Int .
+  op g3 : Cells Nat Nat -> Int .
+  eq g1(CS,I,L) = ((ph(CS,I,L,1,0,0) - ph(CS,I,L,-1,0,0))
+    + (ph(CS,I,L,1,-1,0) - ph(CS,I,L,-1,1,0)))
+    + (ph(CS,I,L,1,0,-1) - ph(CS,I,L,-1,0,1)) .
+  eq g2(CS,I,L) = ((ph(CS,I,L,0,1,0) - ph(CS,I,L,0,-1,0))
+    + (ph(CS,I,L,-1,1,0) - ph(CS,I,L,1,-1,0)))
+    + (ph(CS,I,L,0,1,-1) - ph(CS,I,L,0,-1,1)) .
+  eq g3(CS,I,L) = ((ph(CS,I,L,0,0,1) - ph(CS,I,L,0,0,-1))
+    + (ph(CS,I,L,-1,0,1) - ph(CS,I,L,1,0,-1)))
+    + (ph(CS,I,L,0,-1,1) - ph(CS,I,L,0,1,-1)) .
+  op trio : Rat Rat Rat -> Trio [ctor] .
+  op plus : Trio Trio -> Trio .
+  eq plus(trio(Q,R,S),trio(T,U,W)) = trio(Q + T,R + U,S + W) .
+  op angular : Cells Cells Nat Nat -> Trio .
+  eq angular(empty,DS,I,L) = trio(0,0,0) .
+  eq angular(cells(cell(A,P),CS),DS,I,L) = plus(
+    trio((P * ((x(I,L) * g2(DS,I,L)) - (y(I,L) * g1(DS,I,L)))) / 8796093022208,
+         (P * ((x(I,L) * g3(DS,I,L)) - (z(I,L) * g1(DS,I,L)))) / 8796093022208,
+         (P * ((y(I,L) * g3(DS,I,L)) - (z(I,L) * g2(DS,I,L)))) / 8796093022208),
+    angular(CS,DS,I + 1,L)) .
+  op peak : Cells Nat Int Nat -> Nat .
+  eq peak(empty,I,A,J) = J .
+  eq peak(cells(C,CS),I,A,J) = if amplitude2(C) > A
+    then peak(CS,I + 1,amplitude2(C),I) else peak(CS,I + 1,A,J) fi .
+  op inspect : Nat Cells -> Reading .
+  op field : Nat Nat Bool Trio Nat Nat Bool -> Reading [ctor] .
+  eq inspect(L,CS) = field(count(CS),active(CS),count(CS) == (L * L * L),
+    angular(CS,CS,0,L),peak(CS,0,-1,0),center(L),
+    (amplitude2(get(CS,center(L))) > 109951162)
+    and (amplitude2(get(CS,index(center(L),L,1,0,0))) > 109951162)
+    and (amplitude2(get(CS,index(center(L),L,0,1,0))) > 109951162)
+    and (amplitude2(get(CS,index(center(L),L,0,0,1))) > 109951162)) .
+  op length : Ints -> Nat . eq length(nil) = 0 . eq length(cons(A,NS)) = 1 + length(NS) .
+  op gapMin : Ints -> Int .
+  eq gapMin(cons(A,nil)) = 1000000000 .
+  eq gapMin(cons(A,cons(B,NS))) = min(A - B,gapMin(cons(B,NS))) .
+  op gapMax : Ints -> Int .
+  eq gapMax(cons(A,nil)) = 0 .
+  eq gapMax(cons(A,cons(B,NS))) = max(A - B,gapMax(cons(B,NS))) .
+  op driftMax : Metrics -> Rat . eq driftMax(noMetrics) = 0 .
+  eq driftMax(row(metric(N,E,Q,R,S,T,U,W,F,G),MS)) = max(abs(Q),driftMax(MS)) .
+  op core1Min : Metrics -> Rat . eq core1Min(noMetrics) = 1 .
+  eq core1Min(row(metric(N,E,Q,R,S,T,U,W,F,G),MS)) = min(R,core1Min(MS)) .
+  op core2Min : Metrics -> Rat . eq core2Min(noMetrics) = 1 .
+  eq core2Min(row(metric(N,E,Q,R,S,T,U,W,F,G),MS)) = min(S,core2Min(MS)) .
+  op stats : Nat Rat Nat Rat Rat Rat Rat Rat -> Reading [ctor] .
+  op analyze : Summary Nat -> Reading .
+  eq analyze(summary(N,NS,MS),H) = stats(N,(N * H) / 1048576,
+    sd(length(NS),1),(gapMin(NS) * H) / 1048576,(gapMax(NS) * H) / 1048576,
+    driftMax(MS),core1Min(MS),core2Min(MS)) .
+endfm

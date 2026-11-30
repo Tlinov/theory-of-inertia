@@ -1,0 +1,22 @@
+mod ORIENTED-RETURN is
+  protecting NAT .
+  sorts Token Nodes State Gate Receipt .
+  op token : Nat Nat -> Token [ctor] .
+  op none : -> Nodes [ctor] .
+  op node : Nat Token Nat Nat -> Nodes [ctor] .
+  op __ : Nodes Nodes -> Nodes [ctor assoc comm id: none] .
+  op world : Token Nat Nodes -> State [ctor] .
+  op held : Nat Nat Nat -> Gate [ctor] .
+  op received : Nat Nat -> Receipt [ctor] .
+  op wait : Gate Receipt -> State [ctor] .
+  op leave : Nat -> State [ctor] .
+  vars I J K A B H S : Nat . var NS : Nodes .
+  --- A continuation belongs to the displaced side. All four contacts
+  --- occur through these two root rules; the incoming side is preserved.
+  rl [leave-B] : world(token(H,S),I,node(I,token(A,0),J,K) NS)
+    => world(token(A,0),J,node(I,token(H,S),J,K) NS) .
+  rl [leave-A] : world(token(H,S),I,node(I,token(A,1),J,K) NS)
+    => world(token(A,1),K,node(I,token(H,S),J,K) NS) .
+  rl [returned-B] : wait(held(I,J,K),received(I,0)) => leave(J) .
+  rl [returned-A] : wait(held(I,J,K),received(I,1)) => leave(K) .
+endm

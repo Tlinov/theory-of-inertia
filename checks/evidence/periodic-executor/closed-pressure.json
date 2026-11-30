@@ -1,0 +1,174 @@
+{
+  "cases": [
+    {
+      "cut_radius": 8,
+      "separation": 2,
+      "neighbor_inventory": [
+        23710,
+        -23712,
+        3,
+        -1
+      ],
+      "inward_per_returned_participant": "23711/65536",
+      "scaled_by_separation_squared": "23711/16384",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 5285996,
+      "evaluated_handoffs": 180642
+    },
+    {
+      "cut_radius": 8,
+      "separation": 4,
+      "neighbor_inventory": [
+        5028,
+        -5029,
+        8,
+        -7
+      ],
+      "inward_per_returned_participant": "10057/131072",
+      "scaled_by_separation_squared": "10057/8192",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 4897690,
+      "evaluated_handoffs": 175984
+    },
+    {
+      "cut_radius": 8,
+      "separation": 6,
+      "neighbor_inventory": [
+        1783,
+        -1784,
+        0,
+        1
+      ],
+      "inward_per_returned_participant": "3567/131072",
+      "scaled_by_separation_squared": "32103/32768",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 4262908,
+      "evaluated_handoffs": 165398
+    },
+    {
+      "cut_radius": 16,
+      "separation": 2,
+      "neighbor_inventory": [
+        23996,
+        -23986,
+        -6,
+        -4
+      ],
+      "inward_per_returned_participant": "23991/65536",
+      "scaled_by_separation_squared": "23991/16384",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 21485390,
+      "evaluated_handoffs": 3436510
+    },
+    {
+      "cut_radius": 16,
+      "separation": 4,
+      "neighbor_inventory": [
+        5529,
+        -5523,
+        -13,
+        7
+      ],
+      "inward_per_returned_participant": "2763/32768",
+      "scaled_by_separation_squared": "2763/2048",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 21095824,
+      "evaluated_handoffs": 3388544
+    },
+    {
+      "cut_radius": 16,
+      "separation": 6,
+      "neighbor_inventory": [
+        2359,
+        -2358,
+        -2,
+        1
+      ],
+      "inward_per_returned_participant": "4717/131072",
+      "scaled_by_separation_squared": "42453/32768",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 20438462,
+      "evaluated_handoffs": 3297052
+    },
+    {
+      "cut_radius": 24,
+      "separation": 2,
+      "neighbor_inventory": [
+        24018,
+        -24029,
+        3,
+        8
+      ],
+      "inward_per_returned_participant": "48047/131072",
+      "scaled_by_separation_squared": "48047/32768",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 48468226,
+      "evaluated_handoffs": 15662368
+    },
+    {
+      "cut_radius": 24,
+      "separation": 4,
+      "neighbor_inventory": [
+        5571,
+        -5579,
+        5,
+        3
+      ],
+      "inward_per_returned_participant": "5575/65536",
+      "scaled_by_separation_squared": "5575/4096",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 48089654,
+      "evaluated_handoffs": 15551158
+    },
+    {
+      "cut_radius": 24,
+      "separation": 6,
+      "neighbor_inventory": [
+        2437,
+        -2439,
+        3,
+        -1
+      ],
+      "inward_per_returned_participant": "1219/32768",
+      "scaled_by_separation_squared": "10971/8192",
+      "source_participants": 65536,
+      "source_closed": true,
+      "participants_conserved": true,
+      "literal_handoffs": 47423194,
+      "evaluated_handoffs": 15323286
+    }
+  ],
+  "source_sha256": {
+    "physics/period_body.py": "d2d0f3038ba381e1210aa25ea96d14e74f46ddacbcd66a6dd4a3f1033e30c201",
+    "physics/causal_ports.py": "b75436704a9ef6d0489ddcf549efa159e0f9e6f13695a7b91cf13af1e58e2e9f",
+    "physics/clock_comparison.py": "23aa45fb57b5234e7e0873bac42111de54a3380a656ddf3579db107aef07fdb0",
+    "physics/return_particles.py": "6182d54260be1ee93f81cf253c3ed59a56b89941b792b0e80536029ddec8789b",
+    "physics/return_geometry.py": "53b95d47661a20e5acce4e94acc5bdc6ad95b891b7bf98c075a274218691b552",
+    "physics/period_fabric.py": "3c118d7d61e6d1839100ba263d99c5d58fb46201576d84d168f1eb532872ee49",
+    "physics/native_ports.py": "3af70f63e375d73be01ef71e7669b52d650985cebcf0d455770822e589fdc185",
+    "physics/native_ports.c": "306c7188c0124dc2525f648310a0eb71cae204f48be0b728f9199ba66ddf41bf",
+    "physics/return_work.py": "434b7fccf460ceea84e5994da2f53bdf900ea1a7691872b04e5ed272865dc480",
+    "physics/collective_period.py": "58c3d3e5abee83613cd3ebf0f92e0e7060e28712966edca691fe9cfc940f4941",
+    "physics/collective_experiment.py": "7421535b944777f29999ca3699c82609290097e7b382b2cb90fc8c4a682ef373",
+    "physics/work_experiment.py": "1838723ec5a25a190a6822629ddbe4cae127a9921291447cffbdeee33b1b384a",
+    "physics/run_contact_gravity.py": "6d3c473dd668a0064b9af29bcb81503104a74667be93c31a51bbfa316bc197d3"
+  },
+  "observer_source_sha256": "76f7b56de31f285c717f81205ab01541d708b88494b95b2a71652b632a234cd7",
+  "scope": "Measure the neighbor imbalance of fully returned mediator excursions.\n\nThis control completes every source continuation. It isolates the finite cut\nand residual port phase from the finite-window live-body pressure experiment.\nThe sampled target is a readout of neighbor visits, not a moving body.\n"
+}

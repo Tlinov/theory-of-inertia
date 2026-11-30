@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.incidence-cut.8eb7e698ba68",
+    "source_digest": "sha256:b054ab07d1e82f80e5291d7be24a44cea19b963878590aed210f8a9d104a15e7",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 9
+    },
+    "transitions_committed": 5
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-feb84721c6734e98944ab6878adf7338",
+    "created_at": "2026-11-02T18:32:52.513818Z"
+  },
+  "status": "no_transition",
+  "term": {
+    "text": "state(a, b, closed)",
+    "sort": "State",
+    "native": "(('state).Qid[(('a.Owner).Qid, (('b.Owner).Qid, ('closed.Phase).Qid))])"
+  }
+}

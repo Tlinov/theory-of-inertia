@@ -1,0 +1,8 @@
+
+----------------------------------------------------------------------
+Ran 120 tests in 48.359s
+
+FAILED (errors=1)
+python3 -B -m unittest discover -s tests  45.96s user 1.00s system 96% cpu 48.493 total
+
+test_verification отдельно, после добавления verify.py в копию: Ran 2 tests, OK

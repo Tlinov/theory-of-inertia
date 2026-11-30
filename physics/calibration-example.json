@@ -1,0 +1,9 @@
+{
+  "provenance": "Illustrative coefficients, not measurements of a built device",
+  "line": {
+    "capacitance_F_per_m": 1e-8,
+    "inductance_H_per_m": 1e-6,
+    "critical_current_A_per_m": 1.0
+  },
+  "frequency_ratio": 0.6
+}

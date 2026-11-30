@@ -1,0 +1,122 @@
+[
+  {
+    "case": "point",
+    "source_file": "results/body/point-007.json",
+    "source_file_sha256": "bdc02e3a669d32e87055d6b2989a3890685c3e3ae61c26b47af50e9a57bdeb20",
+    "source_run": "run-493b2866892d4966916862f5b5c7a0d5",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "5",
+    "step": "52428",
+    "mode": "periodic",
+    "ticks": "4000",
+    "readings": {
+      "statistics": "stats(4000, 1638375/8192, 25, 2031585/262144, 511173/65536, 2064213440/3562418428969, 1774811333710/1782157994291, 3553395191467/3564413984585)",
+      "field": "field(125, 27, true, trio(0, 0, 0), 62, 62, true)"
+    }
+  },
+  {
+    "case": "point-larger",
+    "source_file": "results/body/point-larger-007.json",
+    "source_file_sha256": "2df338705622cb35d16b60736baf08243d4b2f6530d37694ee37c46ca98f2f99",
+    "source_run": "run-828fb47e8f8e43c0a3d954f18955a194",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "7",
+    "step": "52428",
+    "mode": "periodic",
+    "ticks": "4000",
+    "readings": {
+      "statistics": "stats(4000, 1638375/8192, 25, 2031585/262144, 511173/65536, 2003626487/3562418428969, 3549246615819/3564326701423, 1775611824871/1781799657765)",
+      "field": "field(343, 39, true, trio(0, 0, 0), 171, 171, true)"
+    }
+  },
+  {
+    "case": "point-linear",
+    "source_file": "results/body/point-linear-007.json",
+    "source_file_sha256": "0a2ee8cfb55b715102a3fa69c24b6980174ab4874d3b1f0e3f5393e898e6e800",
+    "source_run": "run-defaafeabbae4ee2b98c5210c2816e0c",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "5",
+    "step": "52428",
+    "mode": "linear",
+    "ticks": "4000",
+    "readings": {
+      "statistics": "stats(4000, 1638375/8192, 33, 773313/131072, 196605/32768, 1844114953/3562418428969, 389131397209/1781810189743, 911667884473/1781836369283)",
+      "field": "field(125, 125, true, trio(0, 0, 0), 62, 62, true)"
+    }
+  },
+  {
+    "case": "point-fine",
+    "source_file": "results/body/point-fine-015.json",
+    "source_file_sha256": "40176ac7b8fb05fa5e9d2581154f0a8c423de43fafc1252d8efa7beb20259d52",
+    "source_run": "run-7bb586828aa84c9aa82a9b645a7d0d44",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "5",
+    "step": "26214",
+    "mode": "periodic",
+    "ticks": "8000",
+    "readings": {
+      "statistics": "stats(8000, 1638375/8192, 25, 4050063/524288, 4076277/524288, 754961637/3562418428969, 887091339602/890790382351, 3551565300809/3562654744871)",
+      "field": "field(125, 27, true, trio(0, 0, 0), 62, 62, true)"
+    }
+  },
+  {
+    "case": "point-tapped",
+    "source_file": "results/body/point-tapped-003.json",
+    "source_file_sha256": "125df4182857a4af374e0f491fdb6ad1b1d295d61c9c1c7bbf983ad688b44320",
+    "source_run": "run-00a20a9735ca4fd68809b8b50739acc1",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "5",
+    "step": "52428",
+    "mode": "periodic",
+    "ticks": "4000",
+    "readings": {
+      "statistics": "stats(4000, 1638375/8192, 12, 2031585/262144, 511173/65536, 280499699/724172448567, 3582946126056/3621293935727, 1800568662654/1810660802647)",
+      "field": "field(125, 82, true, trio(-3127641145/4398046511104, -3127641145/4398046511104, 0), 62, 62, true)"
+    }
+  },
+  {
+    "case": "retained",
+    "source_file": "results/body/retained-008.json",
+    "source_file_sha256": "a9c613857604bbd7dec65396c3734dd54e318ae2618378d515c7eda19b87689b",
+    "source_run": "run-0dcc358bc444458f9b25a5558887608e",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "7",
+    "step": "52428",
+    "mode": "periodic",
+    "ticks": "4450",
+    "readings": {
+      "statistics": "stats(4450, 29163075/131072, 11, 1428663/262144, 11652123/262144, 2448498955/5421252476928, 41347503730973/43370496997111, 3919968082967/3942748889349)",
+      "field": "field(343, 343, true, trio(0, 0, 0), 171, 171, true)"
+    }
+  },
+  {
+    "case": "linear",
+    "source_file": "results/body/linear-007.json",
+    "source_file_sha256": "131e356aa8003f7e94254a6787a4e638310036a7d0ed0adfb54e8e4ab1bfb0d3",
+    "source_run": "run-4b3e0f7b9a614d259c2d63596768d625",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "7",
+    "step": "52428",
+    "mode": "linear",
+    "ticks": "4000",
+    "readings": {
+      "statistics": "stats(4000, 1638375/8192, 32, 773313/131072, 1638375/262144, 4439215193/7507602833408, 5081106108217/60036020481687, 14352498740015/60034647247813)",
+      "field": "field(343, 343, true, trio(0, 0, 0), 171, 171, true)"
+    }
+  },
+  {
+    "case": "larger",
+    "source_file": "results/body/larger-012.json",
+    "source_file_sha256": "138c8132fb0393bd2d53fd49486c115284ae0ee846b0462d28227dedf2f03377",
+    "source_run": "run-faf26d566fe144daa95c442632b1ef03",
+    "source_digest": "sha256:a4add046345f29e7e9cc67a229e7f539243ac4b0772e9c68d87fda92aead847d",
+    "size": "9",
+    "step": "52428",
+    "mode": "periodic",
+    "ticks": "4000",
+    "readings": {
+      "statistics": "stats(4000, 1638375/8192, 8, 1481091/262144, 17235705/262144, 3220859503/7228336635904, 20673776155731/21685064707837, 21549507210315/21678571716583)",
+      "field": "field(729, 681, true, trio(0, 0, 0), 364, 364, true)"
+    }
+  }
+]

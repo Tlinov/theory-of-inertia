@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.oriented-return.cf67edf94462",
+  "summary": "Direct source models/oriented-return.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "ORIENTED-RETURN",
+  "sources": [
+    "oriented-return.maude"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.localized-body.2175176862a8",
+    "source_digest": "sha256:637a93056bacbbc23cfd5877c4e313ae55336df3f87cdbac9a28cebfe11cba8b",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 30000,
+      "output_bytes": 4000000
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-1e26f3c2926d42b28544a8c1ce2fab10",
+    "created_at": "2026-11-03T10:15:51.124501Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "readings(90, nil, keep(sample(90, 43370681513008, 41863322303728, 43366594693432, 0, 0, 0, 85819295514792, -2105502), keep(sample(0, 43370019815424, 41926910803968, 43370019815424, 0, 0, 0, 85871881617408, 2097152), noSamples)))",
+    "sort": "Reading",
+    "native": "(('readings).Qid[((('s_^90).Qid[('0.Zero).Qid]), (('nil.Ints).Qid, (('keep).Qid[((('sample).Qid[((('s_^90).Qid[('0.Zero).Qid]), ((('s_^43370681513008).Qid[('0.Zero).Qid]), ((('s_^41863322303728).Qid[('0.Zero).Qid]), ((('s_^43366594693432).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ((('s_^85819295514792).Qid[('0.Zero).Qid]), (('-_).Qid[(('s_^2105502).Qid[('0.Zero).Qid])])))))))))]), (('keep).Qid[((('sample).Qid[(('0.Zero).Qid, ((('s_^43370019815424).Qid[('0.Zero).Qid]), ((('s_^41926910803968).Qid[('0.Zero).Qid]), ((('s_^43370019815424).Qid[('0.Zero).Qid]), (('0.Zero).Qid, (('0.Zero).Qid, (('0.Zero).Qid, ((('s_^85871881617408).Qid[('0.Zero).Qid]), (('s_^2097152).Qid[('0.Zero).Qid])))))))))]), ('noSamples.Samples).Qid)]))])))])"
+  }
+}

@@ -1,0 +1,12 @@
+P1 linear oscillator T=1: energy maxima at dt= [1. 2. 3. 4. 5.]  minima at dt= [0.5 1.5 2.5 3.5 4.5 5.5]
+   contrast E_max/E_min near dt~1:  6245.9
+P2a linear coupling: oscillator-2 energy varies continuously; dominant slow period 187.3 (|f1-f2|^-1 = 191.2 ), not a burst every 1147
+P2b pulse-train coincidences (31,37, phases 30,36): [1146, 2293]
+    (6,9) phases (0,1): []  phases (0,3): [12, 30, 48]
+P3 conical helix torsion: h*omega*(omega**2*tt**2 + 6)/(h**2*omega**2*tt**2 + 4*h**2 + omega**4*tt**4 + 4*omega**2*tt**2 + 4)
+   t= -3.0 torsion=0.11194
+   t= -1.0 torsion=0.50000
+   t= -0.2 torsion=0.73644
+   t=  0.2 torsion=0.73644
+   t=  1.0 torsion=0.50000
+   t=  3.0 torsion=0.11194

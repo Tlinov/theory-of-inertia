@@ -1,0 +1,17 @@
+formulas=749 full_valuation_comparisons=43257
+test_all_three_variable_three_literal_formulas (__main__.Exactness.test_all_three_variable_three_literal_formulas) ... ok
+test_component_bindings_and_shared_form (__main__.Exactness.test_component_bindings_and_shared_form) ... ok
+test_diagnostics_independence (__main__.Exactness.test_diagnostics_independence) ... ok
+test_dimacs (__main__.Exactness.test_dimacs) ... ok
+test_empty_conflict_tautology_and_aliases (__main__.Exactness.test_empty_conflict_tautology_and_aliases) ... ok
+test_exact_exponential_frontier (__main__.Exactness.test_exact_exponential_frontier) ... ok
+test_parity_and_pigeonhole_controls (__main__.Exactness.test_parity_and_pigeonhole_controls) ... ok
+test_partial_parity_is_not_promoted_to_complete_relation (__main__.Exactness.test_partial_parity_is_not_promoted_to_complete_relation) ... ok
+test_random_three_sat (__main__.Exactness.test_random_three_sat) ... ok
+test_residual_semantics (__main__.Exactness.test_residual_semantics) ... ok
+test_small_mixed_clauses (__main__.Exactness.test_small_mixed_clauses) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.729s
+
+OK

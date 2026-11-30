@@ -1,0 +1,336 @@
+[
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit edges 3002610 exceeds limit 3000000",
+  "case": "R17_W0-W7_no_hints",
+  "rounds": 17,
+  "hidden_bits": 512,
+  "wall_seconds": 14.09
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit edges 3000073 exceeds limit 3000000",
+  "case": "R24_W0-W7_no_hints",
+  "rounds": 24,
+  "hidden_bits": 512,
+  "wall_seconds": 11.01
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R32_W0-W7_no_hints",
+  "rounds": 32,
+  "hidden_bits": 512,
+  "wall_seconds": 3.91
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R48_W0-W7_no_hints",
+  "rounds": 48,
+  "hidden_bits": 512,
+  "wall_seconds": 3.97
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R64_W0-W7_no_hints",
+  "rounds": 64,
+  "hidden_bits": 512,
+  "wall_seconds": 4.19
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_W0-W7_no_hints",
+  "rounds": 80,
+  "hidden_bits": 512,
+  "wall_seconds": 4.61
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W0_only_no_hints",
+  "rounds": 17,
+  "hidden_bits": 64,
+  "wall_seconds": 6.37
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R18_W0_only_no_hints",
+  "rounds": 18,
+  "hidden_bits": 64,
+  "wall_seconds": 6.36
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R20_W0_only_no_hints",
+  "rounds": 20,
+  "hidden_bits": 64,
+  "wall_seconds": 6.59
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R24_W0_only_no_hints",
+  "rounds": 24,
+  "hidden_bits": 64,
+  "wall_seconds": 6.73
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_W0_only_no_hints",
+  "rounds": 80,
+  "hidden_bits": 64,
+  "wall_seconds": 6.08
+ },
+ {
+  "status": "recovered",
+  "seconds": 0.1051,
+  "nodes": 1,
+  "open_schedule_bits": 0,
+  "case": "R17_W2-W8_plus_top1_of_W9",
+  "rounds": 17,
+  "hidden_bits": 449,
+  "wall_seconds": 0.19
+ },
+ {
+  "status": "recovered",
+  "seconds": 0.1615,
+  "nodes": 280,
+  "open_schedule_bits": 0,
+  "case": "R17_W2-W8_plus_top2_of_W9",
+  "rounds": 17,
+  "hidden_bits": 450,
+  "wall_seconds": 0.21
+ },
+ {
+  "status": "recovered",
+  "seconds": 0.3027,
+  "nodes": 255,
+  "open_schedule_bits": 0,
+  "case": "R17_W2-W8_plus_top3_of_W9",
+  "rounds": 17,
+  "hidden_bits": 451,
+  "wall_seconds": 0.34
+ },
+ {
+  "status": "recovered",
+  "seconds": 0.6351,
+  "nodes": 151,
+  "open_schedule_bits": 0,
+  "case": "R17_W2-W8_plus_top4_of_W9",
+  "rounds": 17,
+  "hidden_bits": 452,
+  "wall_seconds": 0.68
+ },
+ {
+  "status": "recovered",
+  "seconds": 4.1846,
+  "nodes": 127,
+  "open_schedule_bits": 0,
+  "case": "R17_W2-W8_plus_top5_of_W9",
+  "rounds": 17,
+  "hidden_bits": 453,
+  "wall_seconds": 4.23
+ },
+ {
+  "status": "recovered",
+  "seconds": 11.4559,
+  "nodes": 127,
+  "open_schedule_bits": 0,
+  "case": "R17_W2-W8_plus_top6_of_W9",
+  "rounds": 17,
+  "hidden_bits": 454,
+  "wall_seconds": 11.5
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top7_of_W9",
+  "rounds": 17,
+  "hidden_bits": 455,
+  "wall_seconds": 5.45
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top8_of_W9",
+  "rounds": 17,
+  "hidden_bits": 456,
+  "wall_seconds": 5.81
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top9_of_W9",
+  "rounds": 17,
+  "hidden_bits": 457,
+  "wall_seconds": 5.93
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top10_of_W9",
+  "rounds": 17,
+  "hidden_bits": 458,
+  "wall_seconds": 7.43
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top11_of_W9",
+  "rounds": 17,
+  "hidden_bits": 459,
+  "wall_seconds": 12.77
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top12_of_W9",
+  "rounds": 17,
+  "hidden_bits": 460,
+  "wall_seconds": 21.53
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top13_of_W9",
+  "rounds": 17,
+  "hidden_bits": 461,
+  "wall_seconds": 5.5
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top14_of_W9",
+  "rounds": 17,
+  "hidden_bits": 462,
+  "wall_seconds": 5.71
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top15_of_W9",
+  "rounds": 17,
+  "hidden_bits": 463,
+  "wall_seconds": 5.68
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top16_of_W9",
+  "rounds": 17,
+  "hidden_bits": 464,
+  "wall_seconds": 5.38
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top20_of_W9",
+  "rounds": 17,
+  "hidden_bits": 468,
+  "wall_seconds": 6.25
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit edges 3000172 exceeds limit 3000000",
+  "case": "R17_W2-W8_plus_top24_of_W9",
+  "rounds": 17,
+  "hidden_bits": 472,
+  "wall_seconds": 15.25
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit edges 3000208 exceeds limit 3000000",
+  "case": "R17_W2-W8_plus_top32_of_W9",
+  "rounds": 17,
+  "hidden_bits": 480,
+  "wall_seconds": 13.48
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R17_W2-W8_plus_top64_of_W9",
+  "rounds": 17,
+  "hidden_bits": 512,
+  "wall_seconds": 5.13
+ },
+ {
+  "status": "recovered",
+  "seconds": 9.2325,
+  "nodes": 2,
+  "open_schedule_bits": 0,
+  "case": "R80_top1_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 1,
+  "wall_seconds": 9.3
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top2_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 2,
+  "wall_seconds": 5.15
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top4_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 4,
+  "wall_seconds": 16.72
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top8_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 8,
+  "wall_seconds": 7.0
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top12_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 12,
+  "wall_seconds": 13.86
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top16_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 16,
+  "wall_seconds": 7.1
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top20_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 20,
+  "wall_seconds": 7.07
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top24_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 24,
+  "wall_seconds": 6.98
+ },
+ {
+  "status": "CircuitLimit",
+  "detail": "Circuit nodes 300001 exceeds limit 300000",
+  "case": "R80_top32_of_W0_no_hints",
+  "rounds": 80,
+  "hidden_bits": 32,
+  "wall_seconds": 6.83
+ }
+]

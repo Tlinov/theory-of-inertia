@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "body-quotient",
+    "source_digest": "sha256:92e94ba57722acd913a5eaf7c13a02fad24e87141e81a5e5ced8f18dbb15668d",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 30000,
+      "output_bytes": 64000000
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-bd8fa24695bc4fa59309d2ae4a6d459b",
+    "created_at": "2026-11-03T11:48:45.386273Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "retainedReading(0, 0, 500, 10, 500, 5000, 0, 0)",
+    "sort": "Reading",
+    "native": "(('retainedReading).Qid[(('0.Zero).Qid, (('0.Zero).Qid, ((('s_^500).Qid[('0.Zero).Qid]), ((('s_^10).Qid[('0.Zero).Qid]), ((('s_^500).Qid[('0.Zero).Qid]), ((('s_^5000).Qid[('0.Zero).Qid]), (('0.Zero).Qid, ('0.Zero).Qid)))))))])"
+  }
+}

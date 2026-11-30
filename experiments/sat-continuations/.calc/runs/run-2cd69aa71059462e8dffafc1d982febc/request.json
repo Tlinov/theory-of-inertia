@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.asymmetric.175a408a0f5e",
+  "source": {
+    "path": "models/asymmetric.maude",
+    "module": "SAT-ASYMMETRIC"
+  },
+  "operation": "eval",
+  "input": "separate(false,false,true,false)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

@@ -1,0 +1,172 @@
+mod BODY-QUOTIENT is
+  including LOCALIZED-BODY .
+  sorts Ids Signature Dictionary Found Painting Adjacency Form Compact .
+  op emptyIds : -> Ids [ctor] .
+  op id : Nat Ids -> Ids [ctor] .
+  op sig : Cell Nat Ids -> Signature [ctor] .
+  op emptyDictionary : -> Dictionary [ctor] .
+  op binding : Signature Nat Dictionary -> Dictionary [ctor] .
+  op missing : -> Found [ctor] .
+  op found : Nat -> Found [ctor] .
+  op painting : Ids Ids Nat -> Painting [ctor] .
+  op emptyAdjacency : -> Adjacency [ctor] .
+  op adjacent : Ids Adjacency -> Adjacency [ctor] .
+  op form : Nat Tree Ids Adjacency -> Form [ctor] .
+  op compact : Form Nat Int Mode Nat Tree -> Compact [ctor] .
+  vars I J K L N M C D T : Nat .
+  vars A P H F : Int . vars B : Bool .
+  vars G G1 G2 FULL COLORS VALUES : Tree .
+  vars IS JS RS : Ids . vars SG SG2 : Signature .
+  var DICT : Dictionary . var ADJ : Adjacency . var FM : Form .
+  var MODE : Mode . vars SS : Samples . var NS : Ints .
+  vars CS CS2 : Compact .
+  var S : State .
+
+  op countIds : Ids -> Nat .
+  eq countIds(emptyIds) = 0 .
+  eq countIds(id(I,IS)) = 1 + countIds(IS) .
+  op indexId : Ids Nat -> Nat .
+  eq indexId(id(I,IS),0) = I .
+  eq indexId(id(I,IS),s(J)) = indexId(IS,J) .
+  op insertId : Nat Ids -> Ids .
+  eq insertId(I,emptyIds) = id(I,emptyIds) .
+  eq insertId(I,id(J,IS)) = if I <= J then id(I,id(J,IS)) else id(J,insertId(I,IS)) fi .
+  op sortIds : Ids -> Ids .
+  eq sortIds(emptyIds) = emptyIds .
+  eq sortIds(id(I,IS)) = insertId(I,sortIds(IS)) .
+  op color : Tree Nat -> Nat .
+  eq color(leaf(cell(N,0)),0) = N .
+  ceq color(branch(N,G1,G2),I) = color(G1,I) if I < N .
+  ceq color(branch(N,G1,G2),I) = color(G2,sd(I,N)) if I >= N .
+  op neighborColors : Tree Nat Nat -> Ids .
+  eq neighborColors(COLORS,I,L) = sortIds(
+    id(color(COLORS,shifted(I,L,1,0,0)),id(color(COLORS,shifted(I,L,-1,0,0)),
+    id(color(COLORS,shifted(I,L,0,1,0)),id(color(COLORS,shifted(I,L,0,-1,0)),
+    id(color(COLORS,shifted(I,L,0,0,1)),id(color(COLORS,shifted(I,L,0,0,-1)),
+    id(color(COLORS,shifted(I,L,1,-1,0)),id(color(COLORS,shifted(I,L,-1,1,0)),
+    id(color(COLORS,shifted(I,L,1,0,-1)),id(color(COLORS,shifted(I,L,-1,0,1)),
+    id(color(COLORS,shifted(I,L,0,1,-1)),id(color(COLORS,shifted(I,L,0,-1,1)),emptyIds))))))))))))) .
+  op findSignature : Signature Dictionary -> Found .
+  eq findSignature(SG,emptyDictionary) = missing .
+  eq findSignature(SG,binding(SG2,N,DICT)) =
+    if SG == SG2 then found(N) else findSignature(SG,DICT) fi .
+
+  --- Refinement keeps both local state and the multiset of neighbor classes.
+  --- Including the old class makes every iteration a refinement, never a merge.
+  op paint : Nat Nat Nat Tree Tree Dictionary Nat -> Painting .
+  eq paint(N,N,L,FULL,COLORS,DICT,C) = painting(emptyIds,emptyIds,C) .
+  ceq paint(I,N,L,FULL,COLORS,DICT,C) = chooseColor(
+    sig(at(FULL,I),color(COLORS,I),neighborColors(COLORS,I,L)),
+    I,N,L,FULL,COLORS,DICT,C) if I < N .
+  op chooseColor : Signature Nat Nat Nat Tree Tree Dictionary Nat -> Painting .
+  eq chooseColor(SG,I,N,L,FULL,COLORS,DICT,C) = assigned(
+    findSignature(SG,DICT),SG,I,N,L,FULL,COLORS,DICT,C) .
+  op assigned : Found Signature Nat Nat Nat Tree Tree Dictionary Nat -> Painting .
+  eq assigned(found(J),SG,I,N,L,FULL,COLORS,DICT,C) =
+    prefixColor(J,false,I,paint(I + 1,N,L,FULL,COLORS,DICT,C)) .
+  eq assigned(missing,SG,I,N,L,FULL,COLORS,DICT,C) =
+    prefixColor(C,true,I,paint(I + 1,N,L,FULL,COLORS,binding(SG,C,DICT),C + 1)) .
+  op prefixColor : Nat Bool Nat Painting -> Painting .
+  eq prefixColor(J,B,I,painting(IS,RS,C)) =
+    painting(id(J,IS),if B then id(I,RS) else RS fi,C) .
+  op labelsTree : Ids Nat Nat -> Tree .
+  eq labelsTree(IS,I,1) = leaf(cell(indexId(IS,I),0)) .
+  ceq labelsTree(IS,I,N) = branch(N quo 2,labelsTree(IS,I,N quo 2),
+    labelsTree(IS,I + (N quo 2),sd(N,N quo 2))) if N > 1 .
+  op refine : Tree Tree Nat -> Form .
+  eq refine(FULL,COLORS,L) = finishPaint(
+    paint(0,L * L * L,L,FULL,COLORS,emptyDictionary,0),FULL,COLORS,L) .
+  op finishPaint : Painting Tree Tree Nat -> Form .
+  eq finishPaint(painting(IS,RS,C),FULL,COLORS,L) =
+    stablePartition(labelsTree(IS,0,L * L * L),RS,FULL,COLORS,L) .
+  op stablePartition : Tree Ids Tree Tree Nat -> Form .
+  eq stablePartition(VALUES,RS,FULL,COLORS,L) =
+    if VALUES == COLORS then form(L,VALUES,RS,buildAdjacency(RS,VALUES,L))
+    else refine(FULL,VALUES,L) fi .
+  op buildAdjacency : Ids Tree Nat -> Adjacency .
+  eq buildAdjacency(emptyIds,COLORS,L) = emptyAdjacency .
+  eq buildAdjacency(id(I,RS),COLORS,L) =
+    adjacent(neighborColors(COLORS,I,L),buildAdjacency(RS,COLORS,L)) .
+  op memberValues : Tree Ids Nat Nat -> Tree .
+  eq memberValues(FULL,RS,I,1) = leaf(at(FULL,indexId(RS,I))) .
+  ceq memberValues(FULL,RS,I,N) = branch(N quo 2,
+    memberValues(FULL,RS,I,N quo 2),
+    memberValues(FULL,RS,I + (N quo 2),sd(N,N quo 2))) if N > 1 .
+  op compressed : State -> Compact .
+  eq compressed(world(L,K,H,MODE,T,G,NS,SS)) = withForm(
+    refine(G,build(0,L * L * L,L,0),L),K,H,MODE,T,G) .
+  eq compressed(batch(N,S)) = compressed(S) .
+  op withForm : Form Nat Int Mode Nat Tree -> Compact .
+  eq withForm(form(L,COLORS,RS,ADJ),K,H,MODE,T,G) =
+    compact(form(L,COLORS,RS,ADJ),K,H,MODE,T,memberValues(G,RS,0,countIds(RS))) .
+
+  --- Every retained address expands to exactly one group state.
+  op expanded : Tree Tree -> Tree .
+  eq expanded(leaf(cell(N,0)),VALUES) = leaf(at(VALUES,N)) .
+  eq expanded(branch(N,G1,G2),VALUES) = branch(N,expanded(G1,VALUES),expanded(G2,VALUES)) .
+  op materialize : Compact -> State .
+  eq materialize(compact(form(L,COLORS,RS,ADJ),K,H,MODE,T,VALUES)) =
+    world(L,K,H,MODE,T,expanded(COLORS,VALUES),nil,noSamples) .
+  op matches : Compact State -> Bool .
+  eq matches(compact(form(L,COLORS,RS,ADJ),K,H,MODE,T,VALUES),
+    world(L,K,H,MODE,T,G,NS,SS)) = expanded(COLORS,VALUES) == G .
+  eq matches(CS,batch(N,S)) = matches(CS,S) .
+  eq matches(CS,S) = false [owise] .
+  op adjacencyAt : Adjacency Nat -> Ids .
+  eq adjacencyAt(adjacent(IS,ADJ),0) = IS .
+  eq adjacencyAt(adjacent(IS,ADJ),s(I)) = adjacencyAt(ADJ,I) .
+  op neighborSum : Tree Ids -> Int .
+  eq neighborSum(VALUES,emptyIds) = 0 .
+  eq neighborSum(VALUES,id(I,IS)) = phi(at(VALUES,I)) + neighborSum(VALUES,IS) .
+  op groupKick : Tree Tree Adjacency Nat Nat Int Mode -> Tree .
+  eq groupKick(leaf(cell(A,P)),VALUES,ADJ,I,K,H,MODE) = leaf(cell(A,
+    P + rounded(H * ((- restoring(MODE,A))
+      + rounded(neighborSum(VALUES,adjacencyAt(ADJ,I)) - (12 * A),K)),2 * Q))) .
+  eq groupKick(branch(N,G1,G2),VALUES,ADJ,I,K,H,MODE) = branch(N,
+    groupKick(G1,VALUES,ADJ,I,K,H,MODE),groupKick(G2,VALUES,ADJ,I + N,K,H,MODE)) .
+  op groupEvolution : Tree Adjacency Nat Int Mode -> Tree .
+  eq groupEvolution(VALUES,ADJ,K,H,MODE) = groupSecondKick(
+    drift(groupKick(VALUES,VALUES,ADJ,0,K,H,MODE),H),ADJ,K,H,MODE) .
+  op groupSecondKick : Tree Adjacency Nat Int Mode -> Tree .
+  eq groupSecondKick(VALUES,ADJ,K,H,MODE) = groupKick(VALUES,VALUES,ADJ,0,K,H,MODE) .
+  op nextCompact : Compact -> Compact .
+  eq nextCompact(compact(form(L,COLORS,RS,ADJ),K,H,MODE,T,VALUES)) =
+    compact(form(L,COLORS,RS,ADJ),K,H,MODE,T + 1,groupEvolution(VALUES,ADJ,K,H,MODE)) .
+  rl [coupled-group-passage] : CS => nextCompact(CS) .
+  op compactMany : Compact Nat -> Compact .
+  eq compactMany(CS,0) = CS .
+  eq compactMany(CS,s(N)) = compactMany(nextCompact(CS),N) .
+  op groupedBatch : Nat Compact -> Compact [ctor] .
+  eq nextCompact(groupedBatch(N,CS)) = groupedBatch(N,compactMany(CS,N)) .
+  eq materialize(groupedBatch(N,CS)) = materialize(CS) .
+  eq matches(groupedBatch(N,CS),S) = matches(CS,S) .
+  op hitCompact : Compact Nat Int -> Compact .
+  eq hitCompact(compact(form(L,COLORS,RS,ADJ),K,H,MODE,T,VALUES),I,F) =
+    compressed(world(L,K,H,MODE,T,addMomentum(expanded(COLORS,VALUES),I,F),nil,noSamples)) .
+  op briefCompact : Compact -> Reading .
+  op compactReading : Nat Nat Nat Cell -> Reading [ctor] .
+  eq briefCompact(compact(form(L,COLORS,RS,ADJ),K,H,MODE,T,VALUES)) =
+    compactReading(T,L * L * L,countIds(RS),at(VALUES,color(COLORS,center(L)))) .
+  eq briefCompact(groupedBatch(N,CS)) = briefCompact(CS) .
+
+  --- Verification of the partition condition independently of its constructor.
+  op validMembers : Nat Nat Tree Tree Ids Nat -> Bool .
+  eq validMembers(N,N,FULL,COLORS,RS,L) = true .
+  ceq validMembers(I,N,FULL,COLORS,RS,L) =
+    (at(FULL,I) == at(FULL,indexId(RS,color(COLORS,I))))
+    and (neighborColors(COLORS,I,L) == neighborColors(COLORS,indexId(RS,color(COLORS,I)),L))
+    and validMembers(I + 1,N,FULL,COLORS,RS,L) if I < N .
+  op validCompact : Compact -> Bool .
+  eq validCompact(compact(form(L,COLORS,RS,ADJ),K,H,MODE,T,VALUES)) =
+    validMembers(0,L * L * L,expanded(COLORS,VALUES),COLORS,RS,L)
+    and (ADJ == buildAdjacency(RS,COLORS,L)) .
+
+  --- Dense reference omits diagnostics, retaining the original field update.
+  op denseMany : State Nat -> State .
+  eq denseMany(S,0) = S .
+  eq denseMany(world(L,K,H,MODE,T,G,NS,SS),s(N)) =
+    denseMany(world(L,K,H,MODE,T + 1,evolved(G,L,K,H,MODE),nil,noSamples),N) .
+  op hitDense : State Nat Int -> State .
+  eq hitDense(world(L,K,H,MODE,T,G,NS,SS),I,F) =
+    world(L,K,H,MODE,T,addMomentum(G,I,F),nil,noSamples) .
+endm

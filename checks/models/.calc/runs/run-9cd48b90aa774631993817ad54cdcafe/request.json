@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.mutual-return.2e0d07de71ea",
+  "source": {
+    "path": "mutual-return.maude",
+    "module": "MUTUAL-RETURN"
+  },
+  "operation": "eval",
+  "input": "clockLeft(12,10,1/100,1/5)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

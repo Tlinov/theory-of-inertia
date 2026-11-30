@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.four-contact-rectangle.e23c2cf167bc",
+  "summary": "Direct source models/four-contact-rectangle.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "FOUR-CONTACT-RECTANGLE",
+  "sources": [
+    "four-contact-rectangle.maude"
+  ]
+}

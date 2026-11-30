@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.continuation-ownership.ebb7cb60f0fe",
+    "source_digest": "sha256:5dc760f20585719f6d5ce26d5d09381b4555abd674b34f75a345152b03ba8b4d",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 6,
+      "trace_bytes": 32768
+    },
+    "transitions_committed": 6
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-7edd4e10eaf54910b6f418675bcdea03",
+    "created_at": "2026-11-02T06:35:14.989337Z"
+  },
+  "trace": {
+    "initial": {
+      "text": "world(token(3, 0), cell(0, token(0, 1)) cell(1, token(1, 2)) cell(2, token(2, 0)))",
+      "sort": "State",
+      "native": "(('world).Qid[((('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))])))]))])"
+    },
+    "steps": [
+      {
+        "id": "sha256:b385c91210a44f15c10c6a4833317a5d25621d8b8de227cd1a0690853ce7d201",
+        "label": "arrive",
+        "substitution": "'I:Nat <- ('0.Zero).Qid ; 'J:Nat <- (('s_).Qid[('0.Zero).Qid]) ; 'REST:Cells <- (('__).Qid[((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]))]) ; 'X:Nat <- (('s_^3).Qid[('0.Zero).Qid]) ; 'Y:Nat <- ('0.Zero).Qid",
+        "term": {
+          "text": "world(token(0, 1), cell(0, token(3, 0)) cell(1, token(1, 2)) cell(2, token(2, 0)))",
+          "sort": "State",
+          "native": "(('world).Qid[((('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))])))]))])"
+        }
+      },
+      {
+        "id": "sha256:be8724d29a4a327141ab5b1a041e1e1b69e86f96ea56b24bbdc4d031b2d5042c",
+        "label": "arrive",
+        "substitution": "'I:Nat <- (('s_).Qid[('0.Zero).Qid]) ; 'J:Nat <- (('s_^2).Qid[('0.Zero).Qid]) ; 'REST:Cells <- (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]))]) ; 'X:Nat <- ('0.Zero).Qid ; 'Y:Nat <- (('s_).Qid[('0.Zero).Qid])",
+        "term": {
+          "text": "world(token(1, 2), cell(0, token(3, 0)) cell(1, token(0, 1)) cell(2, token(2, 0)))",
+          "sort": "State",
+          "native": "(('world).Qid[((('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))])))]))])"
+        }
+      },
+      {
+        "id": "sha256:5b8348e85e4db55f2b94436de30e7004ed2791e517e6d6124d1594b1ad5831d2",
+        "label": "arrive",
+        "substitution": "'I:Nat <- (('s_^2).Qid[('0.Zero).Qid]) ; 'J:Nat <- ('0.Zero).Qid ; 'REST:Cells <- (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), (('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]))]) ; 'X:Nat <- (('s_).Qid[('0.Zero).Qid]) ; 'Y:Nat <- (('s_^2).Qid[('0.Zero).Qid])",
+        "term": {
+          "text": "world(token(2, 0), cell(0, token(3, 0)) cell(1, token(0, 1)) cell(2, token(1, 2)))",
+          "sort": "State",
+          "native": "(('world).Qid[((('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))])))]))])"
+        }
+      },
+      {
+        "id": "sha256:c01a096dc9b7646baeeb48c7f6c90d0576d5016a2b7e7dc81589c9b504417216",
+        "label": "arrive",
+        "substitution": "'I:Nat <- ('0.Zero).Qid ; 'J:Nat <- ('0.Zero).Qid ; 'REST:Cells <- (('__).Qid[((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))]))]) ; 'X:Nat <- (('s_^2).Qid[('0.Zero).Qid]) ; 'Y:Nat <- (('s_^3).Qid[('0.Zero).Qid])",
+        "term": {
+          "text": "world(token(3, 0), cell(0, token(2, 0)) cell(1, token(0, 1)) cell(2, token(1, 2)))",
+          "sort": "State",
+          "native": "(('world).Qid[((('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))])))]))])"
+        }
+      },
+      {
+        "id": "sha256:9baf61257d9a7efea14b5124db5377195d0d41b8507a7e5ed4e254747b2c94f6",
+        "label": "arrive",
+        "substitution": "'I:Nat <- ('0.Zero).Qid ; 'J:Nat <- ('0.Zero).Qid ; 'REST:Cells <- (('__).Qid[((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))]))]) ; 'X:Nat <- (('s_^3).Qid[('0.Zero).Qid]) ; 'Y:Nat <- (('s_^2).Qid[('0.Zero).Qid])",
+        "term": {
+          "text": "world(token(2, 0), cell(0, token(3, 0)) cell(1, token(0, 1)) cell(2, token(1, 2)))",
+          "sort": "State",
+          "native": "(('world).Qid[((('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))])))]))])"
+        }
+      },
+      {
+        "id": "sha256:c01a096dc9b7646baeeb48c7f6c90d0576d5016a2b7e7dc81589c9b504417216",
+        "label": "arrive",
+        "substitution": "'I:Nat <- ('0.Zero).Qid ; 'J:Nat <- ('0.Zero).Qid ; 'REST:Cells <- (('__).Qid[((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))]))]) ; 'X:Nat <- (('s_^2).Qid[('0.Zero).Qid]) ; 'Y:Nat <- (('s_^3).Qid[('0.Zero).Qid])",
+        "term": {
+          "text": "world(token(3, 0), cell(0, token(2, 0)) cell(1, token(0, 1)) cell(2, token(1, 2)))",
+          "sort": "State",
+          "native": "(('world).Qid[((('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))])))]))])"
+        }
+      }
+    ]
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "world(token(3, 0), cell(0, token(2, 0)) cell(1, token(0, 1)) cell(2, token(1, 2)))",
+    "sort": "State",
+    "native": "(('world).Qid[((('token).Qid[((('s_^3).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]), (('__).Qid[((('cell).Qid[(('0.Zero).Qid, (('token).Qid[((('s_^2).Qid[('0.Zero).Qid]), ('0.Zero).Qid)]))]), ((('cell).Qid[((('s_).Qid[('0.Zero).Qid]), (('token).Qid[(('0.Zero).Qid, (('s_).Qid[('0.Zero).Qid]))]))]), (('cell).Qid[((('s_^2).Qid[('0.Zero).Qid]), (('token).Qid[((('s_).Qid[('0.Zero).Qid]), (('s_^2).Qid[('0.Zero).Qid]))]))])))]))])"
+  }
+}

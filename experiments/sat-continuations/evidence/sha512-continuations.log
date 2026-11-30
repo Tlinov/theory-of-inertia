@@ -1,0 +1,12 @@
+test_80_round_forward_continuation_network_discharges_all_throats (__main__.Sha512ContinuationsTest.test_80_round_forward_continuation_network_discharges_all_throats) ... ok
+test_carry_throat_dual_and_sum_carry_rules (__main__.Sha512ContinuationsTest.test_carry_throat_dual_and_sum_carry_rules) ... ok
+test_fips180_4_matches_hashlib_sha512 (__main__.Sha512ContinuationsTest.test_fips180_4_matches_hashlib_sha512) ... ok
+test_full_80_round_hashlib_sha512_recovery (__main__.Sha512ContinuationsTest.test_full_80_round_hashlib_sha512_recovery) ... ok
+test_pure_input_sha512_recovery_ladder (__main__.Sha512ContinuationsTest.test_pure_input_sha512_recovery_ladder) ... ok
+test_stitch_adder64_forward_and_backward_carry_throat_decoupling (__main__.Sha512ContinuationsTest.test_stitch_adder64_forward_and_backward_carry_throat_decoupling) ... ok
+test_symbolic_dag_carry_throat_recovery_r17 (__main__.Sha512ContinuationsTest.test_symbolic_dag_carry_throat_recovery_r17) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.494s
+
+OK

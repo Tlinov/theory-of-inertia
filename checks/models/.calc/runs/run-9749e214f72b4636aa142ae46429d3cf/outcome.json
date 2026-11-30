@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.phase-bridge.75603249724c",
+    "source_digest": "sha256:04131686bd361ff79da25e7cf9f4e7241e030d036b144c76f99f19cb1ea918ba",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-9749e214f72b4636aa142ae46429d3cf",
+    "created_at": "2026-11-02T14:31:35.954486Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "four(16, 0, -16, 0)",
+    "sort": "Four",
+    "native": "(('four).Qid[((('s_^16).Qid[('0.Zero).Qid]), (('0.Zero).Qid, ((('-_).Qid[(('s_^16).Qid[('0.Zero).Qid])]), ('0.Zero).Qid)))])"
+  }
+}

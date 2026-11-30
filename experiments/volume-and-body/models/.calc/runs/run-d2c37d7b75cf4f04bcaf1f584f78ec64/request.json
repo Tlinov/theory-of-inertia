@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "model": "source.contact-volume.fd51bcf026a9",
+  "source": {
+    "path": "contact-volume.maude",
+    "module": "CONTACT-VOLUME"
+  },
+  "operation": "run",
+  "input": "seed(full)",
+  "strategy": "unique",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576,
+    "transitions": 2
+  }
+}

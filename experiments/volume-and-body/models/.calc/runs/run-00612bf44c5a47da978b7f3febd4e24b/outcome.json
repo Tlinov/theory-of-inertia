@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.body-analysis.c8d412688c76",
+    "source_digest": "sha256:81bf9ae4ae24e0b2561643e75164c222e6a47f5b752d75038d783018fb22f34e",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 30000,
+      "output_bytes": 4000000
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-00612bf44c5a47da978b7f3febd4e24b",
+    "created_at": "2026-11-03T10:31:02.308256Z"
+  },
+  "status": "value",
+  "term": {
+    "text": "field(125, 27, true, trio(0, 0, 0), 62, 62, true)",
+    "sort": "Reading",
+    "native": "(('field).Qid[((('s_^125).Qid[('0.Zero).Qid]), ((('s_^27).Qid[('0.Zero).Qid]), (('true.Bool).Qid, ((('trio).Qid[(('0.Zero).Qid, (('0.Zero).Qid, ('0.Zero).Qid))]), ((('s_^62).Qid[('0.Zero).Qid]), ((('s_^62).Qid[('0.Zero).Qid]), ('true.Bool).Qid))))))])"
+  }
+}

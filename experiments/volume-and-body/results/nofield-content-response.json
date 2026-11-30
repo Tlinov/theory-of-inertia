@@ -1,0 +1,16 @@
+{
+  "content": [
+    {
+      "text": "{\"commandID\":\"E37D62B9-2A3D-4FD4-898F-17C80A18EDB3\",\"status\":\"queued\",\"acceptedAt\":1793702710894,\"updatedAt\":1793702710894,\"delivery\":\"pending\"}",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "acceptedAt": 1793702710894,
+    "commandID": "E37D62B9-2A3D-4FD4-898F-17C80A18EDB3",
+    "delivery": "pending",
+    "status": "queued",
+    "updatedAt": 1793702710894
+  }
+}

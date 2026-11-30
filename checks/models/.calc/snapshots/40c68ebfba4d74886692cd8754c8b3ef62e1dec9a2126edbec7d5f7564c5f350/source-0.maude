@@ -1,0 +1,13 @@
+fmod RETURN-WAVE is
+  protecting RAT .
+  op delta : Int -> Rat .
+  op wave : Nat Int -> Rat .
+  var N : Nat .
+  var X : Int .
+  eq delta(0) = 1 .
+  eq delta(X) = 0 [owise] .
+  eq wave(0,X) = delta(X) .
+  eq wave(1,X) = (delta(X - 1) + delta(X + 1)) / 2 .
+  eq wave(s(s(N)),X) = (wave(s(N),X) - wave(N,X))
+      + (wave(s(N),X - 1) + wave(s(N),X + 1)) / 2 .
+endfm

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "source.radial-returns.a76eab631e99",
+  "summary": "Direct source models/radial-returns.maude",
+  "engine": "maude",
+  "profile": "explicit-state-v1",
+  "module": "RADIAL-RETURNS",
+  "sources": [
+    "radial-returns.maude"
+  ]
+}

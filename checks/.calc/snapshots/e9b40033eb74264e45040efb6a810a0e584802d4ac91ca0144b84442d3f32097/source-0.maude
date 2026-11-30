@@ -1,0 +1,20 @@
+mod FOUR-CONTACT-RECTANGLE is
+  protecting NAT .
+  protecting BOOL .
+  sorts Token Stage World Reading .
+  op token : Nat Bool -> Token [ctor] .
+  ops ready done : -> Stage [ctor] .
+  op world : Token Token Token Token Token Stage -> World [ctor] .
+  op side : Token -> Nat .
+  op picture : Nat Nat -> Reading [ctor] .
+  op physical : World -> Reading .
+  vars X Y Z V Q : Token .
+  var N : Nat .
+  var S : Stage .
+  eq side(token(N,true)) = 1 .
+  eq side(token(N,false)) = 0 .
+  eq physical(world(X,Y,Z,V,Q,S)) =
+    picture(side(X)+side(Y)+side(Z)+side(V),side(Q)) .
+  rl [arrived-occupies-resident-continues] : world(X,Y,Z,V,Q,ready)
+    => world(X,Y,Q,V,Z,done) .
+endm

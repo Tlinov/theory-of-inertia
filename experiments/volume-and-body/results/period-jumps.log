@@ -1,0 +1,17 @@
+detailed 1002 checkpoint(1000, 3, 5, memory(cons(1, cons(2, cons(0, cons(4, cons(5, cons(6, cons(7, cons(3, nil)))))))), cons(0, cons(1, cons(2, cons(7, cons(3, cons(4, cons(5, cons(6, nil))))))))), noEvents)
+folded 5 checkpoint(1000, 3, 5, memory(cons(1, cons(2, cons(0, cons(4, cons(5, cons(6, cons(7, cons(3, nil)))))))), cons(0, cons(1, cons(2, cons(7, cons(3, cons(4, cons(5, cons(6, nil))))))))), noEvents)
+billion 5 checkpoint(1000000000, 3, 5, memory(cons(1, cons(2, cons(0, cons(4, cons(5, cons(6, cons(7, cons(3, nil)))))))), cons(0, cons(1, cons(2, cons(7, cons(3, cons(4, cons(5, cons(6, nil))))))))), noEvents)
+detailed-at-join 8 checkpoint(7, 8, 8, memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(1, cons(2, cons(4, cons(5, cons(6, cons(7, cons(3, cons(0, nil))))))))), at(23, 2, 7, noEvents))
+folded-at-join 2 checkpoint(7, 8, 8, memory(cons(1, cons(2, cons(3, cons(4, cons(5, cons(6, cons(7, cons(0, nil)))))))), cons(1, cons(2, cons(4, cons(5, cons(6, cons(7, cons(3, cons(0, nil))))))))), at(23, 2, 7, noEvents))
+detailed-at-split 25 checkpoint(23, 3, 5, memory(cons(1, cons(2, cons(0, cons(4, cons(5, cons(6, cons(7, cons(3, nil)))))))), cons(1, cons(2, cons(0, cons(5, cons(6, cons(7, cons(3, cons(4, nil))))))))), noEvents)
+folded-at-split 4 checkpoint(23, 3, 5, memory(cons(1, cons(2, cons(0, cons(4, cons(5, cons(6, cons(7, cons(3, nil)))))))), cons(1, cons(2, cons(0, cons(5, cons(6, cons(7, cons(3, cons(4, nil))))))))), noEvents)
+equal-final true
+equal-at-join true
+equal-at-split true
+missed-contacts agrees: false
+identity true
+passage true
+separate-return true
+joined-return true
+large-composition true
+relative-phases cons(1, cons(0, cons(0, nil)))

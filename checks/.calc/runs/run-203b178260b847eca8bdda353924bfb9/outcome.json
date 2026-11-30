@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.paired-return.2b10a537841d",
+    "source_digest": "sha256:642b7ce6098b78a205343b65d27d4a17ade17ac8bb4a60b54074995cbc6303fc",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 6
+    },
+    "transitions_committed": 6
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-203b178260b847eca8bdda353924bfb9",
+    "created_at": "2026-11-02T01:47:00.229332Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "world(unit(2) unit(3) unit(0) unit(1), nil, nil, nil, nil, nil, closed)",
+    "sort": "World",
+    "native": "(('world).Qid[((('__).Qid[((('unit).Qid[(('s_^2).Qid[('0.Zero).Qid])]), ((('unit).Qid[(('s_^3).Qid[('0.Zero).Qid])]), ((('unit).Qid[('0.Zero).Qid]), (('unit).Qid[(('s_).Qid[('0.Zero).Qid])]))))]), (('nil.Word).Qid, (('nil.Word).Qid, (('nil.Word).Qid, (('nil.Word).Qid, (('nil.Word).Qid, ('closed.Phase).Qid))))))])"
+  }
+}

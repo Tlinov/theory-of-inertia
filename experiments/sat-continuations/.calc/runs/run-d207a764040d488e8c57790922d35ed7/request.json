@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.cardinality.aa5b3fa798dd",
+  "source": {
+    "path": "models/cardinality.maude",
+    "module": "SAT-CARDINALITY"
+  },
+  "operation": "eval",
+  "input": "agrees(cons(true,cons(true,cons(false,cons(false,cons(false,nil))))))",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

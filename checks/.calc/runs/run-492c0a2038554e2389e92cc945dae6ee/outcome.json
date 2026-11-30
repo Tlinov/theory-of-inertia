@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.energy-rebinding.7aa25d39c469",
+    "source_digest": "sha256:46fd8a52ea29aa60f03da227aed84e1a47d9016ec4a8d718e5490273b1823479",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 726
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-492c0a2038554e2389e92cc945dae6ee",
+    "created_at": "2026-11-01T18:23:20.00527Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"energy-rebinding.maude\", line 27 (mod ENERGY-REBINDING): syntax error\nsource: energy-rebinding.maude:27\n27 | vars(I) N : Nat ."
+}

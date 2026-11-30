@@ -1,0 +1,252 @@
+{
+  "cnf": [
+    [
+      -3,
+      4,
+      -5
+    ],
+    [
+      -1,
+      2,
+      -3
+    ],
+    [
+      1,
+      -2,
+      3
+    ],
+    [
+      1,
+      2,
+      -3
+    ],
+    [
+      3,
+      -4,
+      5
+    ],
+    [
+      3,
+      4,
+      -5
+    ]
+  ],
+  "keep": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "root": 46,
+  "witnesses": [
+    [
+      3,
+      48
+    ]
+  ],
+  "coordinate_symmetries": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "stats": {
+    "intern_requests": 28,
+    "intern_hits": 4,
+    "cofactor_visits": 16,
+    "cofactor_hits": 0,
+    "factorizations": 1,
+    "and_calls": 29,
+    "context_restrictions": 0,
+    "context_changes": 0,
+    "context_conflicts": 0,
+    "context_discharged": 0,
+    "subsumption_tests": 0,
+    "subsumed_factors": 0,
+    "distributions": 0,
+    "distribution_pairs": 0,
+    "distribution_skipped": 0,
+    "allocated_nodes": 24,
+    "allocated_edges": 52,
+    "cofactor_cache_entries": 16,
+    "support_bits": 92,
+    "variable_bindings": 5,
+    "boundary_nodes": 13,
+    "boundary_edges": 18,
+    "retained_nodes": 14,
+    "retained_edges": 22,
+    "witness_roots": 1,
+    "eliminations": 1,
+    "maximum_bucket_variables": 5
+  },
+  "gates": {
+    "1": {
+      "kind": "variable",
+      "data": 1
+    },
+    "2": {
+      "kind": "variable",
+      "data": 2
+    },
+    "3": {
+      "kind": "variable",
+      "data": 3
+    },
+    "4": {
+      "kind": "variable",
+      "data": 4
+    },
+    "5": {
+      "kind": "variable",
+      "data": 5
+    },
+    "6": {
+      "kind": "and",
+      "data": [
+        6,
+        9,
+        10
+      ]
+    },
+    "7": {
+      "kind": "and",
+      "data": [
+        2,
+        5,
+        6
+      ]
+    },
+    "8": {
+      "kind": "and",
+      "data": [
+        3,
+        4,
+        7
+      ]
+    },
+    "9": {
+      "kind": "and",
+      "data": [
+        3,
+        5,
+        6
+      ]
+    },
+    "10": {
+      "kind": "and",
+      "data": [
+        7,
+        8,
+        11
+      ]
+    },
+    "11": {
+      "kind": "and",
+      "data": [
+        7,
+        9,
+        10
+      ]
+    },
+    "12": {
+      "kind": "and",
+      "data": [
+        13,
+        15,
+        17,
+        19,
+        21,
+        23
+      ]
+    },
+    "13": {
+      "kind": "and",
+      "data": [
+        3,
+        4
+      ]
+    },
+    "14": {
+      "kind": "and",
+      "data": [
+        8,
+        11
+      ]
+    },
+    "15": {
+      "kind": "and",
+      "data": [
+        9,
+        10
+      ]
+    },
+    "16": {
+      "kind": "and",
+      "data": [
+        27,
+        29,
+        31
+      ]
+    },
+    "17": {
+      "kind": "and",
+      "data": [
+        2,
+        5
+      ]
+    },
+    "18": {
+      "kind": "and",
+      "data": [
+        3,
+        5
+      ]
+    },
+    "19": {
+      "kind": "and",
+      "data": [
+        31,
+        35,
+        37
+      ]
+    },
+    "20": {
+      "kind": "and",
+      "data": [
+        27,
+        29
+      ]
+    },
+    "21": {
+      "kind": "and",
+      "data": [
+        35,
+        37
+      ]
+    },
+    "22": {
+      "kind": "and",
+      "data": [
+        41,
+        43
+      ]
+    },
+    "23": {
+      "kind": "and",
+      "data": [
+        31,
+        45
+      ]
+    },
+    "24": {
+      "kind": "and",
+      "data": [
+        31,
+        35,
+        37,
+        41
+      ]
+    }
+  }
+}

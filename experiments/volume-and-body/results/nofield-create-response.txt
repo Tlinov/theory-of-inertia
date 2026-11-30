@@ -1,0 +1,22 @@
+{
+  "content": [
+    {
+      "text": "{\"commandID\":\"3AB20C20-1839-4AAC-AD2D-8DBA4B78635E\",\"status\":\"queued\",\"acceptedAt\":1793702466614,\"updatedAt\":1793702466614,\"delivery\":\"pending\",\"reservations\":{\"notebookID\":\"AFF07E8D-FB85-4D77-94E6-6C8A70677B35\",\"pageIDs\":[\"D4907874-0071-424A-A3CD-85E4AB1F275D\"]}}",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "acceptedAt": 1793702466614,
+    "commandID": "3AB20C20-1839-4AAC-AD2D-8DBA4B78635E",
+    "delivery": "pending",
+    "reservations": {
+      "notebookID": "AFF07E8D-FB85-4D77-94E6-6C8A70677B35",
+      "pageIDs": [
+        "D4907874-0071-424A-A3CD-85E4AB1F275D"
+      ]
+    },
+    "status": "queued",
+    "updatedAt": 1793702466614
+  }
+}

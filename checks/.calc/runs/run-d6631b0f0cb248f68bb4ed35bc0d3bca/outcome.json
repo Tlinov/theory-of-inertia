@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.relational-exchange.342f065caea9",
+    "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 6
+    },
+    "transitions_committed": 6
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-d6631b0f0cb248f68bb4ed35bc0d3bca",
+    "created_at": "2026-11-02T16:12:47.099581Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "world(a, b, c, right, 6)",
+    "sort": "State",
+    "native": "(('world).Qid[(('a.Carrier).Qid, (('b.Carrier).Qid, (('c.Carrier).Qid, (('right.Place).Qid, (('s_^6).Qid[('0.Zero).Qid])))))])"
+  }
+}

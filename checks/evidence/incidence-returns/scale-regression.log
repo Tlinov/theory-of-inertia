@@ -1,0 +1,15 @@
+Building the proved executor...
+Checking the complete theorem dependency audit...
+PASS: 283 theorem declarations; no domain axioms or admitted proofs
+Running contact, retention, quotient, hierarchy and billion-round examples...
+PASS: native end-to-end examples and negative controls
+Replaying independent Maude root transitions...
+PASS: diagnostic changes leave the causal state unchanged
+PASS: composed returns, exposed encounters, conserved participants and delivered clock replies
+Active wholes: 12 18 contacts; detailed/folded state and ordered events agree
+Discovered memberships: [(('A', 'B'), 24), ((('return', 'q'), 'C'), 60)]
+Active clocks: [('A', 8, 48), ('B', 8, 32)]
+Active clocks: [('A', 8, 48), ('B', 8, 32), ('D', 8, 48)]
+Pair: [('A', 8, 360), ('B', 8, 400)]
+Three: [('A', 8, 832), ('B', 8, 1040), ('D', 8, 832)]
+PASS: exact scale closure, native contact controls and causal comparison in one system

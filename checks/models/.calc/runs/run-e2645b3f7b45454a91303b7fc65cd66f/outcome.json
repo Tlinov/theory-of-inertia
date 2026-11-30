@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.phase-bridge.75603249724c",
+    "source_digest": "sha256:4e758c77eae427e0562e15d9fa5274025833b903cf2ec49903df5652ca20797d",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-e2645b3f7b45454a91303b7fc65cd66f",
+    "created_at": "2026-11-01T06:34:59.202151Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"phase-bridge.maude\", line 17 (mod PHASE-BRIDGE): didn't expect token +:\nsource: phase-bridge.maude:17\n17 | eq reverse(state(P,Q)) = state(2 * P - Q + kick(P),P) ."
+}

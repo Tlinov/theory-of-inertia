@@ -1,0 +1,26 @@
+mod RETURN-SEAM is
+  protecting NAT .
+  sorts Side Token Phase State Readout .
+  ops a b : -> Side [ctor] .
+  op token : Nat Side -> Token [ctor] .
+  ops ready captured pass0 pass1 pass2 passed joined return0 return1 closed : -> Phase [ctor] .
+  op world : Token Token Token Token Nat Nat Nat Phase -> State [ctor] .
+  op picture : Token Token Token Token Nat Nat Nat -> Readout [ctor] .
+  op physical : State -> Readout .
+  vars X Y Z H : Token .
+  vars I J K : Nat .
+  eq physical(world(X,Y,Z,H,I,J,K,closed)) = picture(X,Y,Z,H,I,J,K) .
+
+  --- Capture swaps both residents and the continuation rows.
+  rl [capture] : world(X,Y,Z,H,I,J,K,ready) => world(Z,Y,X,H,K,J,I,captured) .
+  --- Literal inverse traversal of the merged cycle: 0,1,2,0.
+  rl [pass-0] : world(X,Y,Z,H,I,J,K,captured) => world(H,Y,Z,X,I,J,K,pass0) .
+  rl [pass-1] : world(X,Y,Z,H,I,J,K,pass0) => world(X,H,Z,Y,I,J,K,pass1) .
+  rl [pass-2] : world(X,Y,Z,H,I,J,K,pass1) => world(X,Y,H,Z,I,J,K,pass2) .
+  rl [pass-close] : world(X,Y,Z,H,I,J,K,pass2) => world(H,Y,Z,X,I,J,K,passed) .
+  rl [seam-close] : world(X,Y,Z,H,I,J,K,passed) => world(Y,X,Z,H,J,I,K,joined) .
+  --- Return along the retained two-site body: 2,1,2. Helper returns too.
+  rl [return-2] : world(X,Y,Z,H,I,J,K,joined) => world(X,Y,H,Z,I,J,K,return0) .
+  rl [return-1] : world(X,Y,Z,H,I,J,K,return0) => world(X,H,Z,Y,I,J,K,return1) .
+  rl [return-close] : world(X,Y,Z,H,I,J,K,return1) => world(X,Y,H,Z,I,J,K,closed) .
+endm

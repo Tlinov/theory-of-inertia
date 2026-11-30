@@ -1,0 +1,54 @@
+[
+  {
+    "id": "fixed-r4-late",
+    "distance": 4,
+    "window": 1024,
+    "source_rule": "body_return"
+  },
+  {
+    "id": "fixed-r6-late",
+    "distance": 6,
+    "window": 1024,
+    "source_rule": "body_return",
+    "event_budget": 75000000
+  },
+  {
+    "id": "named-r2",
+    "distance": 2,
+    "window": 32,
+    "source_rule": "named_return"
+  },
+  {
+    "id": "named-r3",
+    "distance": 3,
+    "window": 32,
+    "source_rule": "named_return"
+  },
+  {
+    "id": "named-source-double",
+    "distance": 2,
+    "window": 32,
+    "source_rule": "named_return",
+    "cores": {
+      "B": 2
+    }
+  },
+  {
+    "id": "named-receiver-double",
+    "distance": 2,
+    "window": 32,
+    "source_rule": "named_return",
+    "cores": {
+      "A": 2
+    }
+  },
+  {
+    "id": "named-phase",
+    "distance": 2,
+    "window": 32,
+    "source_rule": "named_return",
+    "phases": {
+      "B": 2
+    }
+  }
+]

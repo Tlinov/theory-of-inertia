@@ -1,0 +1,16 @@
+{
+  "content": [
+    {
+      "text": "{\"commandID\":\"FB60FF1E-22E2-4C10-B40C-C47AC860E902\",\"status\":\"queued\",\"acceptedAt\":1793702593796,\"updatedAt\":1793702593796,\"delivery\":\"pending\"}",
+      "type": "text"
+    }
+  ],
+  "isError": false,
+  "structuredContent": {
+    "acceptedAt": 1793702593796,
+    "commandID": "FB60FF1E-22E2-4C10-B40C-C47AC860E902",
+    "delivery": "pending",
+    "status": "queued",
+    "updatedAt": 1793702593796
+  }
+}

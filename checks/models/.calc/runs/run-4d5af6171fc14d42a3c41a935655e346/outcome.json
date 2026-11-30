@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "operation": "eval",
+  "provenance": {
+    "model_id": "source.phase-bridge.75603249724c",
+    "source_digest": "sha256:d0c01f7eefb2d1ea2c1800fc07837e28494d9522e327dc12d177e90a948db676",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:074314ba1082ef86682c285a4cc47421b6b99d036f76d2039682fb832779295a",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576
+    },
+    "transitions_committed": 0
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-4d5af6171fc14d42a3c41a935655e346",
+    "created_at": "2026-11-01T06:33:27.425232Z"
+  },
+  "status": "error",
+  "code": "invalid_model",
+  "detail": "Warning: \"phase-bridge.maude\", line 12 (mod PHASE-BRIDGE): bad token 2*A.\nsource: phase-bridge.maude:12\n12 | four(D + 2*A + B, A + 2*B + C, B + 2*C + D, C + 2*D + A) .\nsource: phase-bridge.maude:11\n11 | eq mixNumerator(four(A,B,C,D)) =\nhint: check spaces around infix operators and variable declarations in the module that uses them.\nWarning: \"phase-bridge.maude\", line 11 (mod PHASE-BRIDGE): no parse for statement"
+}

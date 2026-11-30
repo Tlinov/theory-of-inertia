@@ -1,0 +1,14 @@
+formulas=421 boundary_checks=9936
+test_diagnostic_independence_and_reused_compiler (__main__.CompositionExactness.test_diagnostic_independence_and_reused_compiler) ... ok
+test_every_ternary_truth_table_and_binding (__main__.CompositionExactness.test_every_ternary_truth_table_and_binding) ... ok
+test_every_three_literal_formula_on_three_variables (__main__.CompositionExactness.test_every_three_literal_formula_on_three_variables) ... ok
+test_independent_reference (__main__.CompositionExactness.test_independent_reference) ... ok
+test_limits_and_invalid_orders (__main__.CompositionExactness.test_limits_and_invalid_orders) ... ok
+test_long_parity_stays_symbolic_at_a_wide_boundary (__main__.CompositionExactness.test_long_parity_stays_symbolic_at_a_wide_boundary) ... ok
+test_random_mixed_relations (__main__.CompositionExactness.test_random_mixed_relations) ... ok
+test_shared_composition_keeps_separate_owners (__main__.CompositionExactness.test_shared_composition_keeps_separate_owners) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.868s
+
+OK

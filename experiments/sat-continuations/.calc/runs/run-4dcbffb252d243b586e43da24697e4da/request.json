@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.asymmetric.175a408a0f5e",
+  "source": {
+    "path": "models/asymmetric.maude",
+    "module": "SAT-ASYMMETRIC"
+  },
+  "operation": "eval",
+  "input": "agrees(false,false,false,false) and agrees(false,false,false,true) and agrees(false,false,true,false) and agrees(false,false,true,true) and agrees(false,true,false,false) and agrees(false,true,false,true) and agrees(false,true,true,false) and agrees(false,true,true,true) and agrees(true,false,false,false) and agrees(true,false,false,true) and agrees(true,false,true,false) and agrees(true,false,true,true) and agrees(true,true,false,false) and agrees(true,true,false,true) and agrees(true,true,true,false) and agrees(true,true,true,true)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

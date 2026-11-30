@@ -1,0 +1,23 @@
+mod RETURN-SEAM is
+  protecting NAT .
+  sorts Side Token Phase State Readout .
+  ops a b : -> Side [ctor] .
+  op token : Nat Side -> Token [ctor] .
+  ops ready captured outward inward returned closed : -> Phase [ctor] .
+  op world : Token Token Token Nat Nat Nat Phase -> State [ctor] .
+  op picture : Token Token Token Phase -> Readout [ctor] .
+  op physical : State -> Readout .
+  vars X Y Z : Token .
+  vars I J K : Nat .
+  eq physical(world(X,Y,Z,I,J,K,closed)) = picture(Z,Y,X,closed) .
+  eq physical(world(X,Y,Z,I,J,K,ready)) = picture(X,Y,Z,ready) .
+
+  --- The body is left--previous; outside is a singleton of the same side
+  --- as previous. Two marker exchanges and their inverses form the child.
+  rl [capture] : world(X,token(I,b),token(J,b),0,1,2,ready)
+    => world(token(J,b),token(I,b),X,0,1,2,captured) .
+  rl [child-out] : world(X,Y,Z,I,J,K,captured) => world(X,Y,Z,K,J,I,outward) .
+  rl [child-tip] : world(X,Y,Z,I,J,K,outward) => world(X,Y,Z,I,K,J,inward) .
+  rl [child-back] : world(X,Y,Z,I,J,K,inward) => world(X,Y,Z,I,K,J,returned) .
+  rl [child-close] : world(X,Y,Z,I,J,K,returned) => world(Y,X,Z,K,J,I,closed) .
+endm

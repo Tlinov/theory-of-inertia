@@ -1,0 +1,314 @@
+{
+  "recorded_utc": "2026-11-01T15:54:43.471589+00:00",
+  "stages": [
+    {
+      "name": "python-exactness",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_solver.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "capacity-exactness",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_capacity.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "composition-exactness",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_composition.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cardinality-exactness",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_cardinality.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "overlap-exactness",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_overlap.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "throat-exactness",
+      "argv": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "test_throat.py"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "lean-proofs",
+      "argv": [
+        "lean",
+        "Proof.lean"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "capacity-proofs",
+      "argv": [
+        "lean",
+        "CapacityProof.lean"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "composition-proofs",
+      "argv": [
+        "lean",
+        "CompositionProof.lean"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cardinality-proofs",
+      "argv": [
+        "lean",
+        "CardinalityProof.lean"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "overlap-proofs",
+      "argv": [
+        "lean",
+        "OverlapProof.lean"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "maude-controls",
+      "argv": [
+        "/Users/amir/.local/bin/calc",
+        "--workspace",
+        ".",
+        "eval",
+        "--source",
+        "models/prefixes.maude",
+        "--case",
+        "own-return=accepts(cons(a,cons(b,nil)),cons(a,cons(b,nil)))",
+        "--case",
+        "foreign-return=accepts(cons(b,cons(a,nil)),cons(a,cons(b,nil)))",
+        "--case",
+        "other-own-return=accepts(cons(b,cons(a,nil)),cons(b,cons(a,nil)))",
+        "--brief"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "composition-maude",
+      "argv": [
+        "/Users/amir/.local/bin/calc",
+        "--workspace",
+        ".",
+        "eval",
+        "--source",
+        "models/composition.maude",
+        "--case",
+        "shared=joint(false)",
+        "--case",
+        "shared-other=joint(true)",
+        "--case",
+        "separate=separate(false)",
+        "--brief"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "cardinality-maude",
+      "argv": [
+        "/Users/amir/.local/bin/calc",
+        "--workspace",
+        ".",
+        "eval",
+        "--source",
+        "models/cardinality.maude",
+        "--case",
+        "four=allowed(4,3,2)",
+        "--case",
+        "five-two=allowed(5,3,2)",
+        "--case",
+        "five-three=allowed(5,3,3)",
+        "--case",
+        "native-four=allTriples(cons(true,cons(true,cons(false,cons(false,nil)))))",
+        "--case",
+        "native-five=allTriples(cons(true,cons(true,cons(false,cons(false,cons(false,nil))))))",
+        "--case",
+        "agreement=agrees(cons(true,cons(true,cons(false,cons(false,cons(false,nil))))))",
+        "--brief"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "capacity-maude",
+      "argv": [
+        "/Users/amir/.local/bin/calc",
+        "--workspace",
+        ".",
+        "eval",
+        "--source",
+        "models/capacity.maude",
+        "--case",
+        "eliminate-false=projected(false,false)",
+        "--case",
+        "eliminate-true=projected(false,true)",
+        "--case",
+        "three-in-two=fits(false,false,false) or fits(false,false,true) or fits(false,true,false) or fits(false,true,true) or fits(true,false,false) or fits(true,false,true) or fits(true,true,false) or fits(true,true,true)",
+        "--brief"
+      ],
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "overlap-maude",
+      "argv": [
+        "/Users/amir/.local/bin/calc",
+        "--workspace",
+        ".",
+        "eval",
+        "--source",
+        "models/overlap.maude",
+        "--case",
+        "joint-impossible=joined(0,0,1)",
+        "--case",
+        "independent-wrong=separate(0,0,1)",
+        "--case",
+        "same-total-allowed=joined(1,0,1)",
+        "--case",
+        "same-total-forbidden=joined(2,0,0)",
+        "--case",
+        "exception=exceptedTriple(3,0)",
+        "--case",
+        "other-triple=exceptedTriple(2,1)",
+        "--brief"
+      ],
+      "exit_code": 0,
+      "passed": true
+    }
+  ],
+  "sources": {
+    "CapacityProof.lean": "e311fd65d9363c38947687f4eb2c16139eeec76beb7c79dfbe34c038c1912991",
+    "CardinalityProof.lean": "b19874bb98b53fe5c5ad08edc16ea5a2d970fa1b919563501b4fd3c067b3ad04",
+    "CircuitProof.lean": "6235c7372bdaf89d9f9f6064b66e658d0d65240d6b222be3e4a022af9973a189",
+    "CompositionProof.lean": "046577cd089eb0e55c954bd3878767490392b88307c2f691c8b56149678780a5",
+    "OverlapProof.lean": "30c173f35a59cd3a3172b9d3b10be26eded462099c462aeaa7dbde84bf2604c4",
+    "Proof.lean": "b9ff9027e3284f4b0655fdea3ba1215ce4a98df26ed16f842bc73dd40095cca8",
+    "asymmetric_families.py": "1761f2b96dc221ef6e94559a7a92d2bbf13dcfd5d003321369fed5d84b3a2385",
+    "bdd.py": "ed599346747684fefb747591aae13d6655c3e653de1383fdeb5c4ea59ea60512",
+    "benchmark.py": "c64ab1e82e2b8abaedaeb17ea4eac32d9dd15d5274a612a22c23544ed99165aa",
+    "capacity.py": "9747fd842ccb7224ee2458501208472d20aaf9d993fb16b7acf54f58715e71ab",
+    "capacity_benchmark.py": "e0f6297e53135d3e491b2873b79268c67389a32f8237667897d8fd77a625da85",
+    "cardinality.py": "87ab1f7adb570e99e6a2f0a2c875c154813b34e1e2a3681ca8d95bcdca788948",
+    "cardinality_benchmark.py": "5eec868b3480fcb8a2fe685182c49c7549169a225522415393ab110470be77f1",
+    "circuit_ablations.py": "48f2b68bf15ba5b69108649c518846bcf8d943986a7f7ff35b5261ba84e23470",
+    "circuit_benchmark.py": "b8309670bed052013b9a1bc610565a9f4bfcc1280777e078588f199fe3978ec2",
+    "circuit_compiler.py": "3c478169c2cd6ea3750e6d5caf07b5ad6a98223a9d8fa9c7b9d781cdef000181",
+    "circuits.py": "1b74b27c9caf5b5272acdd24d89d7988b0d45f042347a1b33fc7d55a56d976b9",
+    "cnf.py": "77bfb6f003659aa6f52eb6fab6310e3bc3237afa5a223b2050c9b345b946018c",
+    "composition.py": "ce734ef05f8c4d6c067c541b1d7864f86292931f6b01e71fd1a1c752c1c1ec76",
+    "composition_benchmark.py": "8eb141075cc74179ca85a4c5efe80b48d75b9b8b4adb14ace56294d43904036c",
+    "families.py": "d58cb95b73116a82ed2b3d1935a342876c261ae0e7b7411f6a2f3dda55c52399",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "models/asymmetric.maude": "3dc74162bee1a63291bc0fbfa140ddaa2589c77c27c965aac65e4ab546a09707",
+    "models/capacity.maude": "b14d308402dfd3c436b972e1bc018831e5710b1d820fa7ed4193195cf615f81b",
+    "models/cardinality.maude": "868eef9eac81f80e9292eca027fc6abd7b8c192555201a56867e33e85994112b",
+    "models/circuit-reduction.maude": "4df6ac3bdf1bff75be5cabedb2b7a8034e955a4a30c5ad13028b634089a52bae",
+    "models/composition.maude": "11d3c7bbd7e99f7b504c3de676f05da442b0972f12bf5e9a007d75e55e0f2c5b",
+    "models/overlap.maude": "ea6f9a3eed903f1b05c9c9e679aeb3234fe64a901be4f4a5156a9213bffad2c7",
+    "models/prefixes.maude": "fc58153fcdc0a679b13d116e69b223851b53dd6ca6a0b805f73b20e3ca8f2a30",
+    "overlap.py": "6528c9df069b63e4b1ec020db2659b1e07845e4646a948a236008f8300e458db",
+    "overlap_benchmark.py": "764e7a5e252db0a010b8c3e3e656ee7b4b194b628ee7dfae15df2318d1d2a139",
+    "profiles.py": "810ee09243b10fe6c84689c409e657a901985b4995567a8076d7b60c077b4158",
+    "reference.py": "0e28407546d2943ca50855133688bbd982add76a840731e31bbc9ad2d80ce90e",
+    "relations.py": "f7ccfe25db67bfa778a6d16fc4c07c1303015e95c307eab0bfe2eb8f13228240",
+    "sha512_continuations.py": "e71b09ebd4571f7f5319a6aaa5cdc83611d3a8e6f1eab80008745e102454416f",
+    "solver.py": "d2d62a788ad2ba4b172f1fe88c707ccca3b0ab38c8fe33bcb043162adbab42dc",
+    "test_capacity.py": "984a9927ec382608aed2eb4a15c540b6f7ec41688cd2aea41f68f1fad91091fa",
+    "test_cardinality.py": "ecd0eb8b54cc139aaf9176c60dacc0bc41ba61a79abb42e2f7e047b73bff0df3",
+    "test_circuits.py": "3dc977c0e0a45187b61853a23a1019ec96325bd732df5cb786a3ef8e3482a037",
+    "test_composition.py": "636c3d8c7e3a221c15e13e1b223d5244e32dd0f7ad202dbdd3197e728cf43894",
+    "test_overlap.py": "caa09b240aa8505a1ff36edcabb1f0abac490482b7d3fb5ce949102571c9d467",
+    "test_sha512.py": "0cff179ce40c73a890195cebd42df052b686664e56b9f8e6f21609a785af40e1",
+    "test_solver.py": "a7bf65bde0794acf2e21a510141abe8297e13aa9699c9d113e86f1857f16157e",
+    "test_throat.py": "ca672e1dfdc11450f1e6119f263a64b27bce1c29a371319c4e1078c71a359b13",
+    "throat_benchmark.py": "acec219efb360ba8fafb832ad87e64eb278aada29875893d4a32b82fe7c2c39e",
+    "verify.py": "5abfb988e923ebec184a629f4127eff97ffde10db38acefdffec484d3fb69462",
+    "verify_circuits.py": "e4f25213f5f6031c5270c6f5a749432b3be0e9a75778c6ce66998cff18de91b6"
+  },
+  "sources_after": {
+    "CapacityProof.lean": "e311fd65d9363c38947687f4eb2c16139eeec76beb7c79dfbe34c038c1912991",
+    "CardinalityProof.lean": "b19874bb98b53fe5c5ad08edc16ea5a2d970fa1b919563501b4fd3c067b3ad04",
+    "CircuitProof.lean": "6235c7372bdaf89d9f9f6064b66e658d0d65240d6b222be3e4a022af9973a189",
+    "CompositionProof.lean": "046577cd089eb0e55c954bd3878767490392b88307c2f691c8b56149678780a5",
+    "OverlapProof.lean": "30c173f35a59cd3a3172b9d3b10be26eded462099c462aeaa7dbde84bf2604c4",
+    "Proof.lean": "b9ff9027e3284f4b0655fdea3ba1215ce4a98df26ed16f842bc73dd40095cca8",
+    "asymmetric_families.py": "1761f2b96dc221ef6e94559a7a92d2bbf13dcfd5d003321369fed5d84b3a2385",
+    "bdd.py": "ed599346747684fefb747591aae13d6655c3e653de1383fdeb5c4ea59ea60512",
+    "benchmark.py": "c64ab1e82e2b8abaedaeb17ea4eac32d9dd15d5274a612a22c23544ed99165aa",
+    "capacity.py": "9747fd842ccb7224ee2458501208472d20aaf9d993fb16b7acf54f58715e71ab",
+    "capacity_benchmark.py": "e0f6297e53135d3e491b2873b79268c67389a32f8237667897d8fd77a625da85",
+    "cardinality.py": "87ab1f7adb570e99e6a2f0a2c875c154813b34e1e2a3681ca8d95bcdca788948",
+    "cardinality_benchmark.py": "5eec868b3480fcb8a2fe685182c49c7549169a225522415393ab110470be77f1",
+    "circuit_ablations.py": "48f2b68bf15ba5b69108649c518846bcf8d943986a7f7ff35b5261ba84e23470",
+    "circuit_benchmark.py": "b8309670bed052013b9a1bc610565a9f4bfcc1280777e078588f199fe3978ec2",
+    "circuit_compiler.py": "3c478169c2cd6ea3750e6d5caf07b5ad6a98223a9d8fa9c7b9d781cdef000181",
+    "circuits.py": "1b74b27c9caf5b5272acdd24d89d7988b0d45f042347a1b33fc7d55a56d976b9",
+    "cnf.py": "77bfb6f003659aa6f52eb6fab6310e3bc3237afa5a223b2050c9b345b946018c",
+    "composition.py": "ce734ef05f8c4d6c067c541b1d7864f86292931f6b01e71fd1a1c752c1c1ec76",
+    "composition_benchmark.py": "8eb141075cc74179ca85a4c5efe80b48d75b9b8b4adb14ace56294d43904036c",
+    "families.py": "d58cb95b73116a82ed2b3d1935a342876c261ae0e7b7411f6a2f3dda55c52399",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "models/asymmetric.maude": "3dc74162bee1a63291bc0fbfa140ddaa2589c77c27c965aac65e4ab546a09707",
+    "models/capacity.maude": "b14d308402dfd3c436b972e1bc018831e5710b1d820fa7ed4193195cf615f81b",
+    "models/cardinality.maude": "868eef9eac81f80e9292eca027fc6abd7b8c192555201a56867e33e85994112b",
+    "models/circuit-reduction.maude": "4df6ac3bdf1bff75be5cabedb2b7a8034e955a4a30c5ad13028b634089a52bae",
+    "models/composition.maude": "11d3c7bbd7e99f7b504c3de676f05da442b0972f12bf5e9a007d75e55e0f2c5b",
+    "models/overlap.maude": "ea6f9a3eed903f1b05c9c9e679aeb3234fe64a901be4f4a5156a9213bffad2c7",
+    "models/prefixes.maude": "fc58153fcdc0a679b13d116e69b223851b53dd6ca6a0b805f73b20e3ca8f2a30",
+    "overlap.py": "6528c9df069b63e4b1ec020db2659b1e07845e4646a948a236008f8300e458db",
+    "overlap_benchmark.py": "764e7a5e252db0a010b8c3e3e656ee7b4b194b628ee7dfae15df2318d1d2a139",
+    "profiles.py": "810ee09243b10fe6c84689c409e657a901985b4995567a8076d7b60c077b4158",
+    "reference.py": "0e28407546d2943ca50855133688bbd982add76a840731e31bbc9ad2d80ce90e",
+    "relations.py": "f7ccfe25db67bfa778a6d16fc4c07c1303015e95c307eab0bfe2eb8f13228240",
+    "sha512_continuations.py": "e71b09ebd4571f7f5319a6aaa5cdc83611d3a8e6f1eab80008745e102454416f",
+    "solver.py": "d2d62a788ad2ba4b172f1fe88c707ccca3b0ab38c8fe33bcb043162adbab42dc",
+    "test_capacity.py": "984a9927ec382608aed2eb4a15c540b6f7ec41688cd2aea41f68f1fad91091fa",
+    "test_cardinality.py": "ecd0eb8b54cc139aaf9176c60dacc0bc41ba61a79abb42e2f7e047b73bff0df3",
+    "test_circuits.py": "3dc977c0e0a45187b61853a23a1019ec96325bd732df5cb786a3ef8e3482a037",
+    "test_composition.py": "636c3d8c7e3a221c15e13e1b223d5244e32dd0f7ad202dbdd3197e728cf43894",
+    "test_overlap.py": "caa09b240aa8505a1ff36edcabb1f0abac490482b7d3fb5ce949102571c9d467",
+    "test_sha512.py": "0cff179ce40c73a890195cebd42df052b686664e56b9f8e6f21609a785af40e1",
+    "test_solver.py": "a7bf65bde0794acf2e21a510141abe8297e13aa9699c9d113e86f1857f16157e",
+    "test_throat.py": "ca672e1dfdc11450f1e6119f263a64b27bce1c29a371319c4e1078c71a359b13",
+    "throat_benchmark.py": "acec219efb360ba8fafb832ad87e64eb278aada29875893d4a32b82fe7c2c39e",
+    "verify.py": "5abfb988e923ebec184a629f4127eff97ffde10db38acefdffec484d3fb69462",
+    "verify_circuits.py": "e4f25213f5f6031c5270c6f5a749432b3be0e9a75778c6ce66998cff18de91b6"
+  }
+}

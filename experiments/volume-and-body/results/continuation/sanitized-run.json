@@ -1,0 +1,1 @@
+{"setup_ms":0.885292,"queries":[{"tick":300,"sites":343,"groups":343,"period":0,"new_steps":300,"new_group_updates":82761,"ms":28.0429,"retained_payload_bytes":1436176,"dense_equal":true,"dense_ms":30.9519},{"tick":136,"sites":343,"groups":196,"period":0,"new_steps":0,"new_group_updates":0,"ms":0.026667,"retained_payload_bytes":1436176,"dense_equal":true,"dense_ms":12.3368}]}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.fraction-figure.3f72fef6c2e8",
+  "source": {
+    "path": "models/fraction-figure.maude",
+    "module": "SELF-PROPORTIONAL-FIGURE"
+  },
+  "operation": "eval",
+  "input": "turnOver(A / A)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

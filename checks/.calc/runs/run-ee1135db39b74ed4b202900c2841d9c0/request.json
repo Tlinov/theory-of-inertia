@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.compiled-incidence.d6813041fb63",
+  "source": {
+    "path": "models/compiled-incidence.maude",
+    "module": "COMPILED-INCIDENCE"
+  },
+  "operation": "eval",
+  "input": "folded(cut(10 :: 11 :: 12 :: nil,3,3),1000000000)",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

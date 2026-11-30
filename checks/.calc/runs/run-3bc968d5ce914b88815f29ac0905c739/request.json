@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model": "source.two-half-work.9812e2401603",
+  "source": {
+    "path": "models/two-half-work.maude",
+    "module": "TWO-HALF-WORK"
+  },
+  "operation": "eval",
+  "input_native": "(('state).Qid[(('nil.Word).Qid, ((('__).Qid[((('token).Qid[('0.Zero).Qid]), ((('token).Qid[(('s_).Qid[('0.Zero).Qid])]), ((('token).Qid[(('s_^2).Qid[('0.Zero).Qid])]), (('token).Qid[(('s_^3).Qid[('0.Zero).Qid])]))))]), ((('__).Qid[(('a.Participant).Qid, (('b.Participant).Qid, (('c.Participant).Qid, (('d.Participant).Qid, (('e.Participant).Qid, (('f.Participant).Qid, (('g.Participant).Qid, ('h.Participant).Qid)))))))]), (('nil.Word).Qid, (('closed.Phase).Qid, ((('s_^16).Qid[('0.Zero).Qid]), (('s_^4).Qid[('0.Zero).Qid])))))))])",
+  "apply": "physical",
+  "limits": {
+    "wall_ms": 5000,
+    "output_bytes": 1048576
+  }
+}

@@ -1,0 +1,7 @@
+'SatContinuations.shannon_complete' depends on axioms: [propext, Quot.sound]
+'SatContinuations.distinct_future' does not depend on any axioms
+'SatContinuations.exact_encoding_injective' does not depend on any axioms
+'SatContinuations.parameterized_form_exact' depends on axioms: [Quot.sound]
+'SatContinuations.independent_components' does not depend on any axioms
+'SatContinuations.strict_three_equality' does not depend on any axioms
+'SatContinuations.xor_row_operation' does not depend on any axioms

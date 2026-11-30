@@ -1,0 +1,33 @@
+{
+ "is_fcc": true,
+ "first_shells": [
+  1,
+  12,
+  42,
+  92,
+  162,
+  252,
+  362,
+  492,
+  642
+ ],
+ "shell_formula_10R2_plus_2": true,
+ "balls_first": [
+  1,
+  13,
+  55,
+  147,
+  309,
+  561
+ ],
+ "outgoing_first": [
+  12,
+  84,
+  228,
+  444,
+  732,
+  1092
+ ],
+ "outgoing_formula": true,
+ "hex_numbers_times_12": true
+}

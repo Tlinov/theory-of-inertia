@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "bundle_sha256": "be9a81a8f16385450ae5b3dee37123e573b3598977dc2a9fc1630456a9cde894",
+  "archive_hashes_match": true,
+  "clean_lean_build": true,
+  "clean_native_build": true,
+  "full_execution_matches": true,
+  "changed_source_rejected": true,
+  "independent_subject_review": false,
+  "requested_physical_program_complete": false
+}

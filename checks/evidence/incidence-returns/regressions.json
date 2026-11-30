@@ -1,0 +1,145 @@
+{
+  "started": "2026-11-02T18:37:56.547608+00:00",
+  "stages": [
+    {
+      "name": "incidence",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "verify_incidence_returns.py",
+        "--reuse-formal"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/incidence-regression.log",
+      "sha256": "5960754b31770df2351540463635464addd0af27bba1c49d3e67f72817c768c0",
+      "refreshed": "2026-11-02T19:02:30.029988+00:00"
+    },
+    {
+      "name": "contact",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "verify_contact_gravity.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/contact-regression.log",
+      "sha256": "3efbcf4e67771ea03ad307791cd575d5176f7636e341062db92ce9dcde26ea30"
+    },
+    {
+      "name": "energy",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "verify_energy_returns.py",
+        "--reuse-formal"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/energy-regression.log",
+      "sha256": "d7dae082629028de9ae575f344f54dcb018ab707583f682cf67995f6c53923f8"
+    },
+    {
+      "name": "scale",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "verify_scale_closure.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/scale-regression.log",
+      "sha256": "ddaedbf8cb6ef62870c7261f2d1289260bcce75c1c0f520004677f9570dd4f04"
+    },
+    {
+      "name": "physics",
+      "command": [
+        "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/.venv/bin/python",
+        "verify_physics.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/physics-regression.log",
+      "sha256": "4c7b2198c8ca5acbc15323b9fbc20d0c024a50c52bb93e28b1e63b8252b31d5f"
+    },
+    {
+      "name": "bridges",
+      "command": [
+        "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/.venv/bin/python",
+        "verify_bridges.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/bridges-regression.log",
+      "sha256": "4eb7e5f4f7d4a5ceabda01b9b6b68e23529dad06a246dd651796e96a55931b34"
+    },
+    {
+      "name": "returns",
+      "command": [
+        "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/.venv/bin/python",
+        "verify_returns.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/returns-regression.log",
+      "sha256": "933f1b68555441453f37c2e6b730fa6884e7e8cff5f331989bb47038a37df1e7"
+    },
+    {
+      "name": "geometry",
+      "command": [
+        "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/.venv/bin/python",
+        "verify_geometry.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/geometry-regression.log",
+      "sha256": "2b1aa73fd84b4c9c963bf46dbf4fc71312577912cca29e047b9c0394f715e1e5"
+    },
+    {
+      "name": "coupled",
+      "command": [
+        "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/.venv/bin/python",
+        "verify_coupled.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/coupled-regression.log",
+      "sha256": "3778b11ac5e02d3516a94c3d6c7fef7961d9a7def2526b98b33ada5e85abdab7"
+    },
+    {
+      "name": "continuum",
+      "command": [
+        "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/.venv/bin/python",
+        "verify_continuum_gravity.py"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/continuum-regression.log",
+      "sha256": "f095c6adde48e6bf5a9178cc42bdfb645163d55ac3036ca5283fe24241413b9f"
+    },
+    {
+      "name": "radial",
+      "command": [
+        "/Users/amir/Desktop/\u0422\u0435\u043e\u0440\u0438\u044f \u043f\u0435\u0440\u0438\u043e\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0438\u0306 \u0438\u043d\u0435\u0440\u0446\u0438\u0438/.venv/bin/python",
+        "verify_radial_returns.py",
+        "--reuse-formal"
+      ],
+      "passed": true,
+      "exit_code": 0,
+      "log": "checks/evidence/incidence-returns/radial-regression.log",
+      "sha256": "f588b46c20332e48a21bf6917edfdf4ea848c26faf255d2eecbef781b06cfd52"
+    }
+  ],
+  "complete": true,
+  "passed": true,
+  "previous_attempts": [
+    {
+      "name": "physics",
+      "command": [
+        "/opt/homebrew/opt/python@3.15/bin/python3.15",
+        "verify_physics.py"
+      ],
+      "passed": false,
+      "exit_code": 1,
+      "reason": "Global Python lacked numpy; repeated using the existing project virtual environment."
+    }
+  ],
+  "finished": "2026-11-02T19:01:42.644982+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "source.contact-wave.5b4a8f8b328e",
+  "source": {
+    "path": "contact-wave.maude",
+    "module": "CONTACT-WAVE"
+  },
+  "operation": "eval",
+  "input": "sample(3)",
+  "limits": {
+    "wall_ms": 30000,
+    "output_bytes": 1048576
+  }
+}
