@@ -1,0 +1,28 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Theory of Time: Space, Matter, and Memory as the Organization of Return Periods (Теория времени: пространство, материя и память как организация периодов возврата)",
+  "creators": [
+    {
+      "name": "Tlinov, Amir",
+      "orcid": "0009-0009-0745-9141"
+    }
+  ],
+  "description": "Paper I of the Theory of Time research trilogy. Formulates the foundational framework in which time—the self-continuation of a differentiating process through return—is primary, while space, matter, inertia, memory, computation, consciousness, and intelligence arise as stages in the organization of nested return periods without external world clocks or pre-assigned spatial coordinates. Separates four strict epistemic layers: (I) primary definitions and interaction primitives with explicit derivability boundaries; (II) discrete mathematical consequences formally verified in Lean 4 (33 modules in the TheoryOfTime package, 879 theorems with zero Float, sorry, or custom axioms); (III) computational execution methods including phase-return folding G^k, mod-2q spinor teleportation, clock-free CRT meeting arithmetic, and variable resolution depth under conserved capacity C_total(t) = C_initial; and (IV) an open research program of ten falsifiable physical and cognitive hypotheses, including a Frozen Material Protocol and a four-stage architecture of the cybernetic brain.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "Theory of Time",
+    "return periods",
+    "discrete foundations of physics",
+    "emergent space",
+    "computing memory",
+    "cybernetic brain",
+    "quaternion group Q8",
+    "signed zero",
+    "Lean 4 formal verification",
+    "Теория времени"
+  ],
+  "notes": "Includes bilingual manuscripts (English: theory-of-time-en.pdf; Russian: theory-of-time-ru.pdf) and the complete reproducible Lean 4 + Python verification archive (theory-of-time-source.tar.gz, 33 Lean 4 modules, 879 verified theorems)."
+}

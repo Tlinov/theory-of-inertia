@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.12.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Amir Tlinov (ORCID: 0009-0009-0745-9141)" />
+  <title>Theory of Time</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+
+div.csl-bib-body { }
+div.csl-entry {
+clear: both;
+}
+.hanging-indent div.csl-entry {
+margin-left:2em;
+text-indent:-2em;
+}
+div.csl-left-margin {
+min-width:2em;
+float:left;
+}
+div.csl-right-inline {
+margin-left:2em;
+padding-left:1em;
+}
+div.csl-indent {
+margin-left: 2em;
+} </style>
+  <style type="text/css">html { color: #18211d; background: #fafaf7; }
+body { max-width: 790px; margin: 3rem auto; padding: 0 1.4rem 4rem;
+font: 18px/1.6 Georgia, "PT Serif", serif; }
+header { text-align: center; margin-bottom: 3rem; }
+h1,h2,h3 { line-height: 1.25; font-family: "PT Sans", sans-serif; }
+h2 { margin-top: 2.1em; }
+a { color: #155c47; text-decoration-thickness: 1px; }
+pre { font: 13px/1.5 "PT Mono", monospace; padding: .7rem 0; overflow-x: auto; }
+code { font-size: .85em; }
+math[display="block"] { overflow-x: auto; margin: 1.4rem 0; }
+img { max-width: 100%; height: auto; }
+figcaption { font-size: .85em; }
+@media print { body { max-width: none; margin: 0; font-size: 11pt; } }
+</style>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Theory of Time</h1>
+<p class="subtitle">Space, Matter, and Memory as the Organization of
+Return Periods (Research Preprint · Version 1.0)</p>
+<p class="author">Amir Tlinov (ORCID: 0009-0009-0745-9141)</p>
+<p class="date">November 2026</p>
+</header>
+<h2 id="abstract">Abstract</h2>
+<p>This paper introduces the <strong>Theory of Time</strong> as an
+independent research program—not as a finished “theory of everything,”
+but as a formally grounded discrete framework accompanied by executable
+computational models and explicitly stated open problems. The program is
+organized around five foundational propositions: (1) <strong>time is
+primary</strong> and requires neither external world clocks nor a
+pre-assigned spatial container; (2) <strong>a period is a continuing
+organization itself</strong>, rather than a scalar repetition interval
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>⇏</mo><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T(P_1) = T(P_2) \not\Rightarrow P_1 = P_2</annotation></semantics></math>);
+(3) <strong>space is formed by interactions among periods</strong> and
+is probed through reachability and mutual returns; (4) <strong>memory is
+the continuing organization of the past</strong>, characterized by the
+spectrum of admissible future continuations; and (5)
+<strong>intelligence is the capacity of past and future to jointly form
+the present</strong> by reorganizing continuation itself.</p>
+<p>To prevent spatial curves, rest mass, or reward heuristics from being
+tacitly smuggled into the axioms, the apparatus is divided into four
+strict epistemic layers: (I) primary definitions and derivability
+boundaries of primitives—highlighting the origin of encounterability
+itself as the deepest open problem; (II) discrete mathematical
+consequences mechanically verified in <code>Lean 4</code>
+(<code>33</code> modules in the <code>TheoryOfTime</code> package,
+<code>879</code> theorems with zero <code>Float</code>,
+<code>sorry</code>, or custom axioms); (III) computational execution
+methods—unambiguous phase-return folding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mo>′</mo></msup><mo>=</mo><msub><mi>R</mi><mrow><mi>ϕ</mi><mo>,</mo><mi>r</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">u&#39; = R_{\phi, r}(G_\phi^k(u))</annotation></semantics></math>,
+spinor teleportation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>n</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>⋅</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mrow><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mn>2</mn></mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">r_n = (n \cdot p) \bmod 2q</annotation></semantics></math>
+of full period
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>q</mi><mi>/</mi><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mn>2</mn><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2q / \gcd(p, 2q)</annotation></semantics></math>,
+clock-free CRT meeting arithmetic, and variable computation depth under
+conserved physical capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>;
+and (IV) ten falsifiable physical and cognitive hypotheses. Released
+under <code>CC BY 4.0</code>.</p>
+<h2 id="five-core-propositions-and-program-architecture">1. Five Core
+Propositions and Program Architecture</h2>
+<p>Classical dynamics and contemporary neural architectures place
+processes inside an externally supplied stage: physical trajectories
+evolve over pre-assigned coordinates under a global time parameter,
+while neural models store static floating-point arrays recomputed at
+every external tick. The <strong>Theory of Time</strong> investigates
+the inverse construction:</p>
+<blockquote>
+<p>Time does not exist inside the world; the world is the organization
+of time.<br />
+Time forms organization. Organization preserves itself as memory. Memory
+continues itself as computation. Intelligence transforms the
+organization of continuation itself.</p>
+</blockquote>
+<p>The program is structured around five propositions:</p>
+<ol type="1">
+<li><strong>Time is primary.</strong> Time is the self-continuation of a
+differentiating process; no external universal clock exists, so
+processes measure one another directly through mutual coupling and
+return counts.</li>
+<li><strong>A period is an organization, not a number.</strong> The
+return duration
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>
+is only one measurable scalar attribute of a period
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>;
+distinct organizations of equal duration exhibit distinct interactions
+and future continuations.</li>
+<li><strong>Space is formed by interactions among periods.</strong>
+Spatial geometry and dimensionality are not postulated in advance; they
+must arise from reachability and mutual return times.</li>
+<li><strong>Memory is the continuing organization of the past.</strong>
+Past interactions persist within the present as saved coordination among
+periods, governing which continuations remain admissible.</li>
+<li><strong>Intelligence is the capacity of past and future to form the
+present.</strong> The present is the meeting place of established
+periods from the past and unclosed continuations of a possible future,
+reorganizing internal structure without a privileged external
+dispatcher.</li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 75%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Conceptual Stage</th>
+<th style="text-align: left;">Meaning within the Research Program</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Time</strong></td>
+<td style="text-align: left;">Self-continuation of a differentiating
+process</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Period
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>)</strong></td>
+<td style="text-align: left;">Continuation with return as an integral
+organization
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>⇏</mo><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T(P_1)=T(P_2) \not\Rightarrow P_1=P_2</annotation></semantics></math>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Nesting</strong></td>
+<td style="text-align: left;">Continuation of integrities within a
+higher-order integrity at variable resolution depth</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Space</strong></td>
+<td style="text-align: left;">Emergent geometry of interactions,
+reachability, and mutual returns
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">h</mi><mi mathvariant="normal">o</mi></mrow></msub><annotation encoding="application/x-tex">T_{\mathrm{echo}}</annotation></semantics></math>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Matter</strong></td>
+<td style="text-align: left;">Persistent self-sustaining organization of
+coupled return periods</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Memory</strong></td>
+<td style="text-align: left;">Continuing past (saved coordination and
+admissible continuation spectrum)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Computation</strong></td>
+<td style="text-align: left;">Transformation of relations across phase
+returns and targeted unfolding</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Consciousness</strong></td>
+<td style="text-align: left;">Multi-scale periods living within a single
+encompassing period</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Intelligence</strong></td>
+<td style="text-align: left;">Capacity of future and past together to
+form and reorganize the present</td>
+</tr>
+</tbody>
+</table>
+<p>The table above represents a <strong>map of authorial
+intent</strong>, not a chain of already established physical theorems.
+Methodologically, the program combines <strong>maximal freedom of
+hypothesis, maximal rigor of verification, and minimal complexity of the
+fundamental law</strong>: every step is judged both by what phenomenon
+is obtained and by how many independent rules had to be introduced to
+obtain it.</p>
+<h2 id="related-work-and-scope-of-contribution">2. Related Work and
+Scope of Contribution</h2>
+<p>Relational conceptions of time, discrete causal order, algebraic
+machine decomposition, and oscillatory brain hierarchies have rich
+scientific lineages upon which the present work builds without claiming
+priority over those general ideas:</p>
+<ul>
+<li><strong>Relational time and discrete spacetime geometry.</strong>
+Viewing space and time as orders of coexistence and succession dates
+back to Leibniz’s correspondence with Clarke <span class="citation" data-cites="leibniz1717">(Leibniz and Clarke 1717)</span>. In
+relativistic kinematics, Bondi’s
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>-calculus
+derived Lorentz transformations directly from ratios of signal reception
+and emission periods without coordinate grids <span class="citation" data-cites="bondi1964">(Bondi 1964)</span>. Penrose derived
+three-dimensional angular directions from combinatorial
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>U</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">SU(2)</annotation></semantics></math>
+spin networks <span class="citation" data-cites="penrose1971">(Penrose
+1971)</span>; Bombelli, Lee, Meyer, and Sorkin modeled spacetime as a
+locally finite causal poset <span class="citation" data-cites="bombelli1987">(Bombelli et al. 1987)</span>; Connes and
+Rovelli developed thermal time and relational quantum mechanics <span class="citation" data-cites="connes1994 rovelli1996">(Connes and Rovelli
+1994; Rovelli 1996)</span>; and hypergraph rewriting models explored
+discrete causal graph evolution <span class="citation" data-cites="gorard2020">(Gorard 2020)</span>.</li>
+<li><strong>Automata decomposition, recurrence, and compressed
+evolution.</strong> Algebraic decomposition of finite automata into
+group and flip-flop cascades was established by Krohn and Rhodes <span class="citation" data-cites="krohn1965">(Krohn and Rhodes 1965)</span>.
+Gosper’s <code>HashLife</code> demonstrated logarithmic acceleration of
+recurrent cellular structures via canonical macro-step reuse <span class="citation" data-cites="gosper1984">(Gosper 1984)</span>, while
+Kac’s lemma linked mean recurrence time in discrete ergodic processes to
+inverse stationary probability <span class="citation" data-cites="kac1947">(Kac 1947)</span>.</li>
+<li><strong>Temporal organization of memory and hippocampal
+replay.</strong> Cell assemblies were proposed by Hebb <span class="citation" data-cites="hebb1949">(Hebb 1949)</span>,
+cross-frequency nesting of neural rhythms was synthesized by Buzsáki
+<span class="citation" data-cites="buzsaki2006">(Buzsáki 2006)</span>,
+and hippocampal recordings revealed reverse replay of experienced paths
+<span class="citation" data-cites="foster2006">(Foster and Wilson
+2006)</span>, forward preplay and reverse postplay <span class="citation" data-cites="diba2007">(Diba and Buzsáki 2007)</span>,
+and constructive trajectories toward novel goal locations <span class="citation" data-cites="pfeiffer2013">(Pfeiffer and Foster
+2013)</span>.</li>
+</ul>
+<p><strong>Specific contribution of the present program.</strong> What
+is introduced here is a <strong>unified, float-free, clock-free discrete
+architecture of nested return periods</strong> verified at the
+foundational level in <code>Lean 4</code> <span class="citation" data-cites="moura2021">(<span class="nocase">de Moura and Ullrich</span>
+2021)</span>:</p>
+<ol type="1">
+<li>Explicit separation between a period as an executable organization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+and its return duration
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>,
+between full return and phase (partial) return
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><annotation encoding="application/x-tex">G_\phi^k</annotation></semantics></math>),
+and between variable resolution depth and conserved physical berth
+capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>.</li>
+<li>Purely finite derivation of double return
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>)
+and non-commutative path states
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn><mi>/</mi><mo>−</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">+0 / -0</annotation></semantics></math>
+from cyclic three-step order on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mn>4</mn></msub><annotation encoding="application/x-tex">V_4</annotation></semantics></math>
+without postulating
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">X^2 = -1</annotation></semantics></math>
+or trigonometry, rigorously separating local node channels from
+coexisting period rank and from macroscopic echo-time geometry.</li>
+<li>Formulation of computing memory and a four-stage cybernetic brain
+(<code>pm</code>, <code>prn-core</code>) in which memory, imagination,
+and goal-directed reorganization emerge from bidirectional period
+coupling without an external controller or scalar reward function.</li>
+</ol>
+<h2 id="layer-i.-primary-definitions-and-status-of-primitives">3. Layer
+I. Primary Definitions and Status of Primitives</h2>
+<h3 id="foundational-dependencies-and-the-deepest-open-problem">3.1.
+Foundational Dependencies and the Deepest Open Problem</h3>
+<p>Consider the foundational sequence:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="center" style="text-align: center"><mrow><mtext mathvariant="normal">Elementary Difference </mtext><mspace width="0.333em"></mspace></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>≠</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mtext mathvariant="normal">Interaction</mtext><mo>→</mo><mtext mathvariant="normal">Return</mtext></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mo>→</mo><mrow><mtext mathvariant="normal">Period </mtext><mspace width="0.333em"></mspace></mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mtext mathvariant="normal">Nested Period</mtext><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{gathered}
+\text{Elementary Difference } (A \neq B) \longrightarrow \text{Interaction} \longrightarrow \text{Return} \\
+\longrightarrow \text{Period } (P) \longrightarrow \text{Nested Period}.
+\end{gathered}</annotation></semantics></math></p>
+<p>The logical status of each arrow is fixed explicitly:</p>
+<ul>
+<li><strong>Difference and pair combinatorics.</strong> Two poles
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>B</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A = 1,\; B = 0</annotation></semantics></math>)
+yield four directed pairs: <code>11</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>A</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>+</mo><mn>1</mn><mo>:</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">A \to A,\; +1:1</annotation></semantics></math>),
+<code>00</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>→</mo><mi>B</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>−</mo><mn>1</mn><mo>:</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">B \to B,\; -1:1</annotation></semantics></math>),
+<code>10</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>+</mo><mn>1</mn><mo>:</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">A \to B,\; +1:2</annotation></semantics></math>),
+and <code>01</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>→</mo><mi>A</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>−</mo><mn>1</mn><mo>:</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">B \to A,\; -1:2</annotation></semantics></math>).
+Iterated pairing produces combinatorial upper bounds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>→</mo><mn>4</mn><mo>→</mo><mn>16</mn><mo>→</mo><mn>256</mn><mo>→</mo><msup><mn>2</mn><msup><mn>2</mn><mi>k</mi></msup></msup></mrow><annotation encoding="application/x-tex">2 \to 4 \to 16 \to 256 \to 2^{2^k}</annotation></semantics></math>,
+which count mathematical combinations rather than physically realized
+states.</li>
+<li><strong>Primary interaction rule.</strong> Conservative single-entry
+relay exchange
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub><mo>→</mo><mo stretchy="false" form="prefix">[</mo><mi>b</mi><mo stretchy="false" form="postfix">]</mo><mo>⟹</mo><mo stretchy="false" form="prefix">[</mo><msub><mi>q</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>→</mo><msub><mi>b</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">q_{\mathrm{in}} \to [b] \implies [q_{\mathrm{in}}] \to b_{\mathrm{out}}</annotation></semantics></math>)
+and addressed closure of an open half-step <code>10</code> by
+<code>01</code> are postulated rules that conserve participant
+multisets.</li>
+<li><strong>Origin of encounterability itself (the deepest open
+problem).</strong> Current discrete models contain no pre-assigned
+Euclidean space, yet they still specify an initial topology of
+admissible contacts (berths, ports, or initial links). If time is
+genuinely primary, the interaction medium itself must also emerge:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="center" style="text-align: center"><mtext mathvariant="normal">Temporal Difference</mtext><mo>→</mo><mtext mathvariant="normal">Possibility of Encounter</mtext><mo>→</mo><mtext mathvariant="normal">Interaction</mtext></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mo>→</mo><mtext mathvariant="normal">Persistent Coupling</mtext><mo>→</mo><mtext mathvariant="normal">Space</mtext><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{gathered}
+\text{Temporal Difference} \longrightarrow \text{Possibility of Encounter} \longrightarrow \text{Interaction} \\
+\longrightarrow \text{Persistent Coupling} \longrightarrow \text{Space}.
+\end{gathered}</annotation></semantics></math> Whether the possibility
+of encounter can arise purely from coincidence of temporal continuations
+without a pre-specified adjacency topology stands as the deepest
+unsolved problem in the physical branch of the theory.</li>
+<li><strong>Return theorem vs. saturated collective shift
+primitive.</strong> In any finite closed system of injective
+transitions, recurrence is strictly proved in
+<code>Dynamics.lean</code>. Conversely, on a fully saturated system with
+zero vacancies and zero transit latches,
+<code>CollectiveTransitionAndHistoryMonoid.lean</code> proves that
+single-carrier moves produce zero motion
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">t</mi></mrow><mo>≤</mo><mn>1</mn><mo>⟹</mo><msup><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow><mo>′</mo></msup><mo>=</mo><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">\mathrm{movedCount} \le 1 \implies \mathrm{loc}&#39; = \mathrm{loc}</annotation></semantics></math>);
+therefore, leaderless cyclic shifting with individual participant epochs
+is honestly recorded as an <strong>independent composite-transition
+primitive</strong>.</li>
+</ul>
+<h3 id="period-organization-p-phase-return-and-conserved-capacity">3.2.
+Period Organization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+Phase Return, and Conserved Capacity</h3>
+<p>Throughout the apparatus we distinguish: <strong>the period as an
+organization</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mo stretchy="false" form="prefix">[</mo><msub><mi>e</mi><mn>0</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>e</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">P = [e_0, \dots, e_{n-1}]</annotation></semantics></math>
+of natural length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n \ge 1</annotation></semantics></math>
+(unconstrained to powers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mi>k</mi></msup><annotation encoding="application/x-tex">2^k</annotation></semantics></math>),
+<strong>its return duration</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msubsup><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>e</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P) = \sum_{i=0}^{n-1} T(e_i)</annotation></semantics></math>
+on sequential relay trees), <strong>its current phase</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\phi(P)</annotation></semantics></math>,
+and <strong>the period relation</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>:</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">P_1 : P_2</annotation></semantics></math>
+capturing coupling structure as well as duration ratio. Equal duration
+never implies identical organization:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>⇏</mo><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T(P_1) = T(P_2) \not\Rightarrow P_1 = P_2</annotation></semantics></math>.</p>
+<p>A parent organization
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+advances only upon actual completion of its live child participation
+(<code>child-return</code>), with no numeric countdown timer. Crucially,
+<strong>return of a whole relative to one scale does not imply return of
+all its constituents relative to another</strong>: under a <strong>full
+return</strong> both the outer boundary and all internal constituents
+return, whereas under a <strong>phase (partial, observable)
+return</strong> the outer phase repeats while internal state continues
+transforming. Two states with identical immediate observation remain
+distinct whenever they admit distinct future continuations
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∼</mo><mi>t</mi><mo>⇔</mo><mo>∀</mo><mi>w</mi><mo>,</mo><mspace width="0.278em"></mspace><mi>O</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">n</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo>,</mo><mi>w</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>O</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">n</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>w</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">s \sim t \iff \forall w,\; O(\mathrm{run}(s, w)) = O(\mathrm{run}(t, w))</annotation></semantics></math>,
+<code>Memory.lean</code>).</p>
+<p>Birth and cascade dissolution of composite periods reassign ownership
+of existing berths while strictly conserving total physical capacity
+(the four-attribute berth pool in
+<code>SavedAgreementAndFixedCapacity.lean</code>): each berth
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">u \in \{0, \dots, C_{\mathrm{initial}} - 1\}</annotation></semantics></math>
+separates its immutable <code>primaryHome</code>, current
+<code>orgOwner</code>, and <code>resident</code> carrier so that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>
+for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+and abandoned trial forms reclaim without age timers
+(<code>Active</code>, <code>Latent</code>,
+<code>Reclaimable</code>).</p>
+<h2 id="layer-ii.-machine-checked-consequences-in-lean-4">4. Layer II.
+Machine-Checked Consequences in <code>Lean 4</code></h2>
+<p>The package <code>formal/TheoryOfTime/</code>
+(<code>leanprover/lean4:v4.35.0</code>, <code>33</code> modules,
+<code>879</code> theorems audited in <code>formal/Audit.lean</code>) is
+verified in <code>Lean 4</code> with zero <code>Float</code>,
+<code>sorry</code>, <code>unsafe</code>, custom <code>axiom</code>, or
+<code>native_decide</code> (establishing exact properties of the
+discrete model over <code>Nat</code>, <code>Int</code>,
+<code>Bool</code> without claiming automatic equivalence to bounded
+<code>u64</code> registers or physical nature).</p>
+<h3 id="four-regimes-of-t-x-4pq-and-non-commutative-0--0">4.1. Four
+Regimes of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>,</mo><mi>X</mi><mo>,</mo><mn>4</mn><mi>p</mi><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(T, X, 4pq)</annotation></semantics></math>
+and Non-Commutative
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn><mi>/</mi><mo>−</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">+0 / -0</annotation></semantics></math></h3>
+<p>For signed directed contributions
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>,</mo><mi>v</mi><mo>∈</mo><mi mathvariant="double-struck">ℤ</mi></mrow><annotation encoding="application/x-tex">u, v \in \mathbb{Z}</annotation></semantics></math>
+(<code>CollectiveWork.lean</code>) and non-negative forward/backward
+step budgets
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi><mo>∈</mo><mi mathvariant="double-struck">ℕ</mi></mrow><annotation encoding="application/x-tex">p, q \in \mathbb{N}</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>+</mi><mi>p</mi><mo>,</mo><mspace width="0.278em"></mspace><mi>v</mi><mo>=</mo><mi>−</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">u = +p,\; v = -q</annotation></semantics></math>,
+<code>RelayGenesisAndCausalTime.lean</code>), exact integer identities
+hold:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>−</mo><mi>v</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>T</mi><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>X</mi><mo>=</mo><mi>p</mi><mo>−</mo><mi>q</mi><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>T</mi><mn>2</mn></msup><mo>−</mo><msup><mi>X</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn><mi>p</mi><mi>q</mi><mo>≥</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">2(u^2 + v^2) = (u + v)^2 + (u - v)^2, \qquad T = p + q, \qquad X = p - q, \qquad T^2 - X^2 = 4pq \ge 0.</annotation></semantics></math></p>
+<p>Ordinary arithmetic zero
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>∈</mo><mi mathvariant="double-struck">ℤ</mi></mrow><annotation encoding="application/x-tex">0 \in \mathbb{Z}</annotation></semantics></math>
+retains its standard meaning. Because one-way continuation
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>5</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p = 5,\; q = 0</annotation></semantics></math>)
+has non-zero participation despite
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4pq = 0</annotation></semantics></math>,
+complete classification requires the pair
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>,</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(T, X)</annotation></semantics></math>:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 14%" />
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 31%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Regime
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi><mo>∈</mo><mi mathvariant="double-struck">ℕ</mi></mrow><annotation encoding="application/x-tex">p, q \in \mathbb{N}</annotation></semantics></math>)</th>
+<th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">T = p + q</annotation></semantics></math></th>
+<th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mi>p</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">X = p - q</annotation></semantics></math></th>
+<th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup><mo>−</mo><msup><mi>X</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4pq = T^2 - X^2</annotation></semantics></math></th>
+<th style="text-align: left;">Example
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>,</mo><mi>X</mi><mo>,</mo><mn>4</mn><mi>p</mi><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(T, X, 4pq)</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. No participation
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>)</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>0</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=0,\; q=0 \implies (0, 0, 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. One-way
+continuation</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mi>T</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\pm T \neq 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>5</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>0</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>,</mo><mi>+</mi><mn>5</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=5,\; q=0 \implies (5, +5, 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. Counter-flow with
+drift</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mo stretchy="false" form="prefix">|</mo><mi>X</mi><mo stretchy="false" form="postfix">|</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; \lvert X \rvert &gt; 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\neq 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; 0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>4</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>2</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>,</mo><mi>+</mi><mn>2</mn><mo>,</mo><mn>32</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=4,\; q=2 \implies (6, +2, 32)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. Closed counter-flow
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn><mi>/</mi><mo>−</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">+0 / -0</annotation></semantics></math>)</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>T</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T^2 &gt; 0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>3</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>3</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>36</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=3,\; q=3 \implies (6, 0, 36)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table>
+<p>Swapping
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">p \leftrightarrow q</annotation></semantics></math>
+leaves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">4pq</annotation></semantics></math>
+invariant while flipping the sign of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>↦</mo><mi>−</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">X \mapsto -X</annotation></semantics></math>),
+which vanishes at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">p = q</annotation></semantics></math>.
+Hence in Regime 4
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><mn>4</mn><mi>p</mi><mi>q</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">X = 0,\; 4pq &gt; 0</annotation></semantics></math>)
+scalar invariants cannot distinguish
+<strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">+0</annotation></semantics></math></strong>
+from
+<strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">-0</annotation></semantics></math></strong>;
+that distinction is carried by <strong>non-commutative return-path
+history</strong> (<code>ReturnSpaceAndSignedZero.lean</code>):
+palindromic backtracking
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><msup><mi>B</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><mi>+</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">A B B^{-1} A^{-1} = +1</annotation></semantics></math>
+yields the home sheet
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">+0</annotation></semantics></math>,
+whereas traversing a closed square of two non-commuting channels
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>B</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">A B A^{-1} B^{-1} = -1</annotation></semantics></math>
+produces zero external shift while inverting the internal branch to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">-0</annotation></semantics></math>
+(restored on even traversals).</p>
+<p>Across multi-segment counter-histories,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>P</mi><mo>,</mo><mi>Q</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>J</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle P, Q, S, J\rangle</annotation></semantics></math>
+forms a non-commutative monoid with product
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>P</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>Q</mi><mn>1</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>2</mn></msub><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>S</mi><mn>1</mn></msub><mo>+</mo><msub><mi>S</mi><mn>2</mn></msub><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>J</mi><mn>1</mn></msub><mo>+</mo><msub><mi>J</mi><mn>2</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><msub><mi>Q</mi><mn>2</mn></msub><mo>−</mo><msub><mi>Q</mi><mn>1</mn></msub><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle P_1 + P_2,\; Q_1 + Q_2,\; S_1 + S_2,\; J_1 + J_2 + (P_1 Q_2 - Q_1 P_2)\rangle</annotation></semantics></math>
+and Lagrange deficit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>4</mn><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>Q</mi><mo>−</mo><msup><mi>S</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><msub><mo>∑</mo><mrow><mi>i</mi><mo>&lt;</mo><mi>j</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>b</mi><mi>j</mi></msub><mo>−</mo><msub><mi>a</mi><mi>j</mi></msub><msub><mi>b</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 4(PQ - S^2) = 4\sum_{i&lt;j}(a_i b_j - a_j b_i)^2 \ge 0</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math>
+iff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>:</mo><msub><mi>q</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">p_i : q_i</annotation></semantics></math>
+stays constant; at length <code>5</code>, mirror trees
+<code>AABBA</code> and <code>ABAAB</code> share
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mn>3</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mi>+</mi><mn>2</mn><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle 3, 2, 0, +2\rangle</annotation></semantics></math>,
+demonstrating that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>J</mi><annotation encoding="application/x-tex">J</annotation></semantics></math>
+does not exhaust nested tree structure
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>).</p>
+<h3 id="cyclic-derivation-of-q_8-and-separation-of-four-dimensional-quantities">4.2.
+Cyclic Derivation of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>
+and Separation of Four Dimensional Quantities</h3>
+<p>On
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mn>4</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>C</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">V_4 = \{0, A, B, C\}</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">C = A \oplus B</annotation></semantics></math>),
+normalized 2-cocycle associativity, pairwise antisymmetry on distinct
+non-zero elements, and cyclic
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="double-struck">ℤ</mi><mn>3</mn></msub><annotation encoding="application/x-tex">\mathbb{Z}_3</annotation></semantics></math>
+symmetry
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>C</mi><mo>→</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">A \to B \to C \to A</annotation></semantics></math>—<strong>without
+assuming
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">X^2 = -1</annotation></semantics></math></strong>—select
+exactly <code>2</code> tables out of <code>512</code>, both forcing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>,</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ω</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>,</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ω</mi><mo stretchy="false" form="prefix">(</mo><mi>C</mi><mo>,</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\omega(A,A)=\omega(B,B)=\omega(C,C)=1</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>),
+while any
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="double-struck">𝔽</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\mathbb{F}_2</annotation></semantics></math>-bilinear
+form with universal double return obeys
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">dim</mi><mo>⁡</mo></mrow><msub><mi mathvariant="double-struck">𝔽</mi><mn>2</mn></msub></msub><mi>E</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\dim_{\mathbb{F}_2} E \le 2</annotation></semantics></math>
+(<code>CyclicPhaseAndRingPacket.lean</code>). For the shift-invariant
+ring law
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ω</mi><mi>N</mi></msub><annotation encoding="application/x-tex">\omega_N</annotation></semantics></math>,
+length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">N = 3</annotation></semantics></math>
+is unique among all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N \ge 2</annotation></semantics></math>;
+the minimal transferable
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>
+packet with positive volume
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">CM</mi><mo>⁡</mo></mrow><mn>4</mn></msub><mo>=</mo><mn>32</mn><mi>a</mi><mi>b</mi><mi>c</mi><mo>=</mo><mn>96</mn></mrow><annotation encoding="application/x-tex">\operatorname{CM}_4 = 32abc = 96</annotation></semantics></math>)
+occupies <code>5</code> active positions in a <code>6</code>-step window
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">N \ge 7</annotation></semantics></math>,
+and two approaching packets compress their joint Gram determinant across
+steps
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>144</mn><mo>→</mo><mn>128</mn><mo>→</mo><mn>96</mn><mo>→</mo><mn>80</mn><mo>→</mo><mn>48</mn><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">144 \to 128 \to 96 \to 80 \to 48 \to 0</annotation></semantics></math>,
+locking at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d = 1</annotation></semantics></math>
+into a fully commuting rank-<code>5</code> pair.</p>
+<p>Four distinct quantities must never be conflated:</p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 25%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Quantity</th>
+<th style="text-align: left;">Formal Object</th>
+<th style="text-align: left;">True Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. Node generators</strong></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k \le 2</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">dim</mi><mo>⁡</mo></mrow><msub><mi mathvariant="double-struck">𝔽</mi><mn>2</mn></msub></msub><mi>E</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\dim_{\mathbb{F}_2} E \le 2</annotation></semantics></math>)</td>
+<td style="text-align: left;">Algebraic generating basis of one local
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>
+node</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. Local node
+channels</strong></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>k</mi></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2^k - 1 = 3</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mi>i</mi><mo>,</mo><mi>±</mi><mi>j</mi><mo>,</mo><mi>±</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">\pm i, \pm j, \pm k</annotation></semantics></math>)</td>
+<td style="text-align: left;">Non-central anticommuting directions of
+one node up to sign</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. Network spatial
+dimension</strong></td>
+<td style="text-align: left;">Echo-ball growth
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mo>∼</mo><msup><mi>r</mi><mi>D</mi></msup></mrow><annotation encoding="application/x-tex">M(r) \sim r^D</annotation></semantics></math></td>
+<td style="text-align: left;">Macroscopic geometry of the coupled period
+network</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. Coexisting period
+count</strong></td>
+<td style="text-align: left;">Rank
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≤</mo><msup><mn>2</mn><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">\le 2^m</annotation></semantics></math>
+bit states)</td>
+<td style="text-align: left;">Organizational complexity, matter density,
+and memory capacity</td>
+</tr>
+</tbody>
+</table>
+<p>Having <code>3</code> channels in a single
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>
+node does not by itself imply three-dimensionality of the global network
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>3</mn></msub><mo>∼</mo><msup><mn>5</mn><mi>r</mi></msup></mrow><annotation encoding="application/x-tex">F_3 \sim 5^r</annotation></semantics></math>,
+Heisenberg group
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∼</mo><msup><mi>r</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">\sim r^4</annotation></semantics></math>,
+commuting
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="double-struck">ℤ</mi><mn>3</mn></msup><annotation encoding="application/x-tex">\mathbb{Z}^3</annotation></semantics></math>
+lattice
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>,</mo><mspace width="0.278em"></mspace><msup><mi mathvariant="normal">Δ</mi><mn>3</mn></msup><mi>M</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">S(r) = 4r^2 + 2,\; \Delta^3 M = 8</annotation></semantics></math>),
+whereas high rank
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+of coexisting periods is required for state richness (global rank
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">D = 3</annotation></semantics></math>
+caps bit-tapes at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2^3 = 8</annotation></semantics></math>
+states).</p>
+<h2 id="layer-iii.-computational-execution-methods">5. Layer III.
+Computational Execution Methods</h2>
+<ol type="1">
+<li><strong>Unambiguous phase-return folding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><annotation encoding="application/x-tex">G_\phi^k</annotation></semantics></math>.</strong>
+Starting at phase
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>W</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\phi \in \{0, \dots, W - 1\}</annotation></semantics></math>
+with internal state
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mi mathvariant="script">𝒰</mi></mrow><annotation encoding="application/x-tex">u \in \mathcal{U}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n \ge 0</annotation></semantics></math>
+agreed contour-advancement steps:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mi>k</mi><mi>W</mi><mo>+</mo><mi>r</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>k</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">⌊</mo><mfrac><mi>n</mi><mi>W</mi></mfrac><mo stretchy="true" form="postfix">⌋</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mn>0</mn><mo>≤</mo><mi>r</mi><mo>&lt;</mo><mi>W</mi><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>u</mi><mo>′</mo></msup><mo>=</mo><msub><mi>R</mi><mrow><mi>ϕ</mi><mo>,</mo><mi>r</mi></mrow></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">n = k W + r, \qquad k = \left\lfloor \frac{n}{W} \right\rfloor, \qquad 0 \le r &lt; W, \qquad u&#39; = R_{\phi, r}\bigl(G_\phi^k(u)\bigr),</annotation></semantics></math>
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>G</mi><mi>ϕ</mi></msub><annotation encoding="application/x-tex">G_\phi</annotation></semantics></math>
+is one full phase turn of length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+starting at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>ϕ</mi><mo>,</mo><mi>r</mi></mrow></msub><annotation encoding="application/x-tex">R_{\phi, r}</annotation></semantics></math>
+advances the remaining
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+steps. Under full return,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>ϕ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">G_\phi(u) = u</annotation></semantics></math>
+along the cycle (not necessarily across all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="script">𝒰</mi><annotation encoding="application/x-tex">\mathcal{U}</annotation></semantics></math>);
+under phase return,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>ϕ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>≠</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">G_\phi(u) \neq u</annotation></semantics></math>.
+Genuine computational speedup holds precisely when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>G</mi><mi>ϕ</mi></msub><annotation encoding="application/x-tex">G_\phi</annotation></semantics></math>
+admits compact composition without state-description blowup in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+(finite-order operators, finite port permutations in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">log</mi><mo>⁡</mo></mrow><mi>k</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">O(\log k)</annotation></semantics></math>,
+or doubling towers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>d</mi></msub><mo>=</mo><msup><mn>2</mn><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">T_d = 2^d</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">2d</annotation></semantics></math>
+references evaluated by <code>fastTowerStand</code> in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+steps).</li>
+<li><strong>Spinor teleportation and residence-time
+probability.</strong> The remainder
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>n</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>⋅</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mrow><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo></mrow><mn>2</mn><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">r_n = (n \cdot p) \bmod (2q)</annotation></semantics></math>
+yields fractional phase and sheet with exact period
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mn>2</mn><mi>q</mi></mrow></msub><mo>=</mo><mn>2</mn><mi>q</mi><mi>/</mi><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mn>2</mn><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T_{2q} = 2q / \gcd(p, 2q)</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>q</mi></mrow><annotation encoding="application/x-tex">2q</annotation></semantics></math>
+with true sheet inversion at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">n = q</annotation></semantics></math>
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gcd(p, q) = 1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+is odd;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+with no sheet flip when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+is even). Under uniform phase, an event occupying
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+phases of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>
+has exact residence fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>/</mi><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">m / T(P)</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1 / T(P)</annotation></semantics></math>
+for one phase) without <code>Softmax</code> or random number
+generators.</li>
+<li><strong>Clock-free meeting arithmetic and partial-return
+divisors.</strong> Two coupled contours meet iff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>≡</mo><msub><mi>r</mi><mn>2</mn></msub><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>W</mi><mn>1</mn></msub><mo>,</mo><msub><mi>W</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_1 \equiv r_2 \pmod{\gcd(W_1, W_2)}</annotation></semantics></math>,
+with first encounter found directly by CRT
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≡</mo><mn>30</mn><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mn>31</mn><mo stretchy="false" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.278em"></mspace><mi>n</mi><mo>≡</mo><mn>36</mn><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mn>37</mn><mo stretchy="false" form="postfix">)</mo></mrow><mo>⟹</mo><mi>n</mi><mo>=</mo><mn>1146</mn></mrow><annotation encoding="application/x-tex">n \equiv 30 \pmod{31},\; n \equiv 36 \pmod{37} \implies n = 1146</annotation></semantics></math>).
+Conversely, partial return in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">N = pq</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≡</mo><mi>y</mi><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.278em"></mspace><mi>x</mi><mo>≢</mo><mi>y</mi><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x \equiv y \pmod p,\; x \not\equiv y \pmod q</annotation></semantics></math>)
+exposes a nontrivial proper divisor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>&lt;</mo><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy="false" form="prefix">|</mo><mo>,</mo><mi>N</mi><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">1 &lt; \gcd(|x - y|, N) &lt; N</annotation></semantics></math>
+(proved in <code>SavedAgreementAndFixedCapacity.lean</code>; the divisor
+lies in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{p, q\}</annotation></semantics></math>
+for distinct primes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">p, q</annotation></semantics></math>,
+whereas
+e.g. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>3</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>4</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>x</mi><mo>=</mo><mn>7</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>y</mi><mo>=</mo><mn>1</mn><mo>⟹</mo><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">p = 3,\; q = 4,\; x = 7,\; y = 1 \implies \gcd(6, 12) = 6</annotation></semantics></math>).</li>
+<li><strong>Variable resolution depth.</strong> An intact composite
+contour whose essential couplings remain unchanged
+(<code>EssentialRelationsIntact</code>) steps as a single unit, while
+perturbations on <code>touched</code> berths affect at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">h</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi></mrow><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|\mathrm{touched}|</annotation></semantics></math>
+disjoint contours. Whether saved coordination achieves net causal-work
+savings under fixed capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>
+is the empirical target of <code>GENESIS III.5</code> in
+<code>pm</code>. <em>(Separately, archived <code>Qwen2.5-0.5B</code>
+receipts record a bit-exact <code>31.5%</code> storage reduction from
+<code>988.10 MB</code> to <code>677.15 MB</code> over <code>4,784</code>
+scalar value forms with deterministic <code>f64</code>-reference
+fidelity, explicitly distinguishing slow cold-path execution from fast
+recalled-context retrieval.)</em></li>
+</ol>
+<h2 id="layer-iv.-ten-open-hypotheses-physical-protocol-and-cybernetic-brain">6.
+Layer IV. Ten Open Hypotheses, Physical Protocol, and Cybernetic
+Brain</h2>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 29%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">#</th>
+<th style="text-align: left;">Hypothesis</th>
+<th style="text-align: left;">Core Open Verification Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;"><strong>Primacy of Time</strong></td>
+<td style="text-align: left;">Emergence of encounterability itself from
+temporal continuations without pre-given adjacency</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;"><strong>Nature of
+Dimensionality</strong></td>
+<td style="text-align: left;">Self-assembly of an extended commuting
+echo fabric
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mo>∼</mo><msup><mi>r</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">M(r) \sim r^3</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">Δ</mi><mn>3</mn></msup><mi>M</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\Delta^3 M = 8</annotation></semantics></math>)
+from local
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>
+nodes</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;"><strong>Nature of Matter</strong></td>
+<td style="text-align: left;">Matter as persistent coupling of
+coexisting periods; particle as an indivisible transferable return
+node</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;"><strong>Mass, Momentum, and
+Charge</strong></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4pq &gt; 0</annotation></semantics></math>
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">X = 0</annotation></semantics></math>
+as rest mass,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">X \neq 0</annotation></semantics></math>
+as momentum, and an organizational invariant for electric charge</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;"><strong>Nature of Inertia</strong></td>
+<td style="text-align: left;">Preservation of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>:</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">P_1 : P_2</annotation></semantics></math>
+without recoordination
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math>)
+and deficit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>4</mn><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>Q</mi><mo>−</mo><msup><mi>S</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 4(PQ - S^2) &gt; 0</annotation></semantics></math>
+at turns</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;"><strong>Nature of Memory</strong></td>
+<td style="text-align: left;">Net causal-work reduction under conserved
+berth capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>
+(<code>GENESIS III.5</code>)</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;"><strong>Nature of
+Intelligence</strong></td>
+<td style="text-align: left;">Reorganization of continuing past by
+possible future
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℳ</mi><mn>1</mn></msub><mo>→</mo><msub><mi mathvariant="script">ℳ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\mathcal{M}_1 \to \mathcal{M}_2</annotation></semantics></math>)
+without an external dispatcher</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;"><strong>Nature of
+Consciousness</strong></td>
+<td style="text-align: left;">Organizational criterion distinguishing
+unified multi-period subjectivity from clock synchronization</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: left;"><strong>Inverse Arithmetic</strong></td>
+<td style="text-align: left;">Coupled-period dynamics drawing phases
+toward partial-return points faster than classical search</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;"><strong>Recursive
+Universality</strong></td>
+<td style="text-align: left;">Invariance of the closure and return law
+across elementary nodes, memory, and goal-directed thought</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Separating momentum from charge and the
+<code>Frozen Material Protocol</code>.</strong> Because a resting
+electron carries electric charge at zero momentum whereas a photon
+carries momentum
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><mo stretchy="false" form="prefix">|</mo><mi>X</mi><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mi>T</mi><mo>,</mo><mspace width="0.278em"></mspace><mn>4</mn><mi>p</mi><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T &gt; 0,\; \lvert X\rvert = T,\; 4pq = 0</annotation></semantics></math>)
+with zero charge,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mi>p</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">X = p - q</annotation></semantics></math>
+represents kinematic external transport (momentum), while electric
+charge must be governed by a motion-invariant property of internal node
+orientation or return-path topology. Against smooth continuum baselines,
+three falsifiable predictions are fixed: (1) discrete step modulation of
+double-impact response in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi><mrow><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mi>T</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Delta t \bmod T(P)</annotation></semantics></math>,
+(2) quantized ejection of non-commensurate residue upon <code>1:1</code>
+phase capture, and (3) zero energy transfer outside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>W</mi><mn>1</mn></msub><mo>,</mo><msub><mi>W</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\gcd(W_1, W_2)</annotation></semantics></math>
+windows with helicity inversion across a <code>[0]</code> coherence
+throat.</p>
+<p><strong>Four stages of the cybernetic brain (<code>GENESIS IV</code>
+and <code>prn-core</code>).</strong> A senior period
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+holds no privileged dispatcher authority and carries no scalar reward;
+practical advantage over static-vector neural networks must be measured
+across four sequential stages: <strong>(1) Memory</strong> (reproduce
+experienced organization)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<strong>(2) Imagination</strong> (compose unexperienced
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖠</mi><mo>→</mo><mi mathvariant="sans-serif">𝖡</mi><mo>→</mo><mi mathvariant="sans-serif">𝖢</mi><mo>→</mo><mi mathvariant="sans-serif">𝖣</mi></mrow><annotation encoding="application/x-tex">\mathsf{A} \to \mathsf{B} \to \mathsf{C} \to \mathsf{D}</annotation></semantics></math>
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖠</mi><mo>→</mo><mi mathvariant="sans-serif">𝖡</mi></mrow><annotation encoding="application/x-tex">\mathsf{A} \to \mathsf{B}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖡</mi><mo>→</mo><mi mathvariant="sans-serif">𝖢</mi></mrow><annotation encoding="application/x-tex">\mathsf{B} \to \mathsf{C}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖢</mi><mo>→</mo><mi mathvariant="sans-serif">𝖣</mi></mrow><annotation encoding="application/x-tex">\mathsf{C} \to \mathsf{D}</annotation></semantics></math>)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<strong>(3) Intelligence</strong> (reorganize identical past memory into
+distinct
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℳ</mi><mn>1</mn></msub><mo>,</mo><msub><mi mathvariant="script">ℳ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\mathcal{M}_1, \mathcal{M}_2</annotation></semantics></math>
+under distinct possible futures
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>,</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">P_1, P_2</annotation></semantics></math>,
+avoiding trivial dark-room shutdown)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<strong>(4) Autonomous Goal-Directedness</strong> (generate causal goals
+from unclosed internal relations without infinite looping on unsolvable
+contradictions).</p>
+<h2 id="reproducibility-and-subsequent-trilogy-papers">7.
+Reproducibility and Subsequent Trilogy Papers</h2>
+<p>The formal <code>TheoryOfTime</code> kernel (<code>33</code>
+<code>Lean 4</code> modules, <code>879</code> theorems) and exact
+integer checks run offline via:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> formal</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">lake</span> <span class="at">--wfail</span> build</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">lake</span> env lean <span class="at">-DwarningAsError</span><span class="op">=</span>true Audit.lean</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ..</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> verify_phase_dimension.py</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> verify.py</span></code></pre></div>
+<p>This preprint (Paper I) will be followed by <strong>Paper II</strong>
+(<em>Computing Memory from Return Periods: Self-Organization, Local
+Coordination, and Inertial Continuation</em>, upon completion of
+<code>GENESIS III.5</code> in <code>pm</code>) and <strong>Paper
+III</strong> (<em>The Cybernetic Brain: The Formation of the Present
+through Past and Future</em>, developing <code>GENESIS IV</code> and
+<code>prn-core</code>).</p>
+<h2 class="unnumbered" id="references">References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bombelli1987" class="csl-entry" role="listitem">
+Bombelli, Luca, Joohan Lee, David Meyer, and Rafael D. Sorkin. 1987.
+<span>“Space-Time as a Causal Set.”</span> <em>Physical Review
+Letters</em> 59 (5): 521–24. <a href="https://doi.org/10.1103/PhysRevLett.59.521">https://doi.org/10.1103/PhysRevLett.59.521</a>.
+</div>
+<div id="ref-bondi1964" class="csl-entry" role="listitem">
+Bondi, Hermann. 1964. <em>Relativity and Common Sense: A New Approach to
+Einstein</em>. Doubleday.
+</div>
+<div id="ref-buzsaki2006" class="csl-entry" role="listitem">
+Buzsáki, György. 2006. <em>Rhythms of the Brain</em>. Oxford University
+Press.
+</div>
+<div id="ref-connes1994" class="csl-entry" role="listitem">
+Connes, Alain, and Carlo Rovelli. 1994. <span>“Von Neumann Algebra
+Automorphisms and Time-Thermodynamics Relation in Generally Covariant
+Quantum Theories.”</span> <em>Classical and Quantum Gravity</em> 11
+(12): 2899–917. <a href="https://doi.org/10.1088/0264-9381/11/12/007">https://doi.org/10.1088/0264-9381/11/12/007</a>.
+</div>
+<div id="ref-moura2021" class="csl-entry" role="listitem">
+<span class="nocase">de Moura, Leonardo, and Sebastian Ullrich</span>.
+2021. <span>“The <span>Lean</span> 4 Theorem Prover and Programming
+Language.”</span> <em>Automated Deduction – CADE 28</em>, Lecture notes
+in computer science, vol. 12699: 625–35. <a href="https://doi.org/10.1007/978-3-030-79876-5_37">https://doi.org/10.1007/978-3-030-79876-5_37</a>.
+</div>
+<div id="ref-diba2007" class="csl-entry" role="listitem">
+Diba, Kamran, and György Buzsáki. 2007. <span>“Forward and Reverse
+Hippocampal Place-Cell Sequences During Ripples.”</span> <em>Nature
+Neuroscience</em> 10 (10): 1241–42. <a href="https://doi.org/10.1038/nn1961">https://doi.org/10.1038/nn1961</a>.
+</div>
+<div id="ref-foster2006" class="csl-entry" role="listitem">
+Foster, David J., and Matthew A. Wilson. 2006. <span>“Reverse Replay of
+Behavioural Sequences in Hippocampal Place Cells During the Awake
+State.”</span> <em>Nature</em> 440: 680–83. <a href="https://doi.org/10.1038/nature04587">https://doi.org/10.1038/nature04587</a>.
+</div>
+<div id="ref-gorard2020" class="csl-entry" role="listitem">
+Gorard, Jonathan. 2020. <span>“Some Relativistic and Gravitational
+Properties of the Wolfram Model.”</span> <em>Complex Systems</em> 29
+(2): 599–654. <a href="https://doi.org/10.25088/ComplexSystems.29.2.599">https://doi.org/10.25088/ComplexSystems.29.2.599</a>.
+</div>
+<div id="ref-gosper1984" class="csl-entry" role="listitem">
+Gosper, R. William. 1984. <span>“Exploiting Regularities in Large
+Cellular Spaces.”</span> <em>Physica D: Nonlinear Phenomena</em> 10
+(1–2): 75–80. <a href="https://doi.org/10.1016/0167-2789(84)90251-3">https://doi.org/10.1016/0167-2789(84)90251-3</a>.
+</div>
+<div id="ref-hebb1949" class="csl-entry" role="listitem">
+Hebb, Donald O. 1949. <em>The Organization of Behavior: A
+Neuropsychological Theory</em>. Wiley.
+</div>
+<div id="ref-kac1947" class="csl-entry" role="listitem">
+Kac, Mark. 1947. <span>“On the Notion of Recurrence in Discrete
+Stochastic Processes.”</span> <em>Bulletin of the American Mathematical
+Society</em> 53 (10): 1002–10. <a href="https://doi.org/10.1090/S0002-9904-1947-08927-8">https://doi.org/10.1090/S0002-9904-1947-08927-8</a>.
+</div>
+<div id="ref-krohn1965" class="csl-entry" role="listitem">
+Krohn, Kenneth, and John Rhodes. 1965. <span>“Algebraic Theory of
+Machines. I. Prime Decomposition Theorem for Finite Semigroups and
+Machines.”</span> <em>Transactions of the American Mathematical
+Society</em> 116: 450–64. <a href="https://doi.org/10.1090/S0002-9947-1965-0188316-1">https://doi.org/10.1090/S0002-9947-1965-0188316-1</a>.
+</div>
+<div id="ref-leibniz1717" class="csl-entry" role="listitem">
+Leibniz, Gottfried Wilhelm, and Samuel Clarke. 1717. <em>A Collection of
+Papers, Which Passed Between the Late Learned Mr. Leibnitz, and Dr.
+Clarke, in the Years 1715 and 1716</em>. James Knapton.
+</div>
+<div id="ref-penrose1971" class="csl-entry" role="listitem">
+Penrose, Roger. 1971. <span>“Angular Momentum: An Approach to
+Combinatorial Space-Time.”</span> In <em>Quantum Theory and Beyond</em>,
+edited by Ted Bastin. Cambridge University Press.
+</div>
+<div id="ref-pfeiffer2013" class="csl-entry" role="listitem">
+Pfeiffer, Brad E., and David J. Foster. 2013. <span>“Hippocampal
+Place-Cell Sequences Depict Future Paths to Remembered Goals.”</span>
+<em>Nature</em> 497: 74–79. <a href="https://doi.org/10.1038/nature12112">https://doi.org/10.1038/nature12112</a>.
+</div>
+<div id="ref-rovelli1996" class="csl-entry" role="listitem">
+Rovelli, Carlo. 1996. <span>“Relational Quantum Mechanics.”</span>
+<em>International Journal of Theoretical Physics</em> 35 (8): 1637–78.
+<a href="https://doi.org/10.1007/BF02302261">https://doi.org/10.1007/BF02302261</a>.
+</div>
+</div>
+</body>
+</html>

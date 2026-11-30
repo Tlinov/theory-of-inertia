@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru-RU" xml:lang="ru-RU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.12.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Тлинов Амир Муратович (ORCID: 0009-0009-0745-9141)" />
+  <title>Теория времени</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+
+div.csl-bib-body { }
+div.csl-entry {
+clear: both;
+}
+.hanging-indent div.csl-entry {
+margin-left:2em;
+text-indent:-2em;
+}
+div.csl-left-margin {
+min-width:2em;
+float:left;
+}
+div.csl-right-inline {
+margin-left:2em;
+padding-left:1em;
+}
+div.csl-indent {
+margin-left: 2em;
+} </style>
+  <style type="text/css">html { color: #18211d; background: #fafaf7; }
+body { max-width: 790px; margin: 3rem auto; padding: 0 1.4rem 4rem;
+font: 18px/1.6 Georgia, "PT Serif", serif; }
+header { text-align: center; margin-bottom: 3rem; }
+h1,h2,h3 { line-height: 1.25; font-family: "PT Sans", sans-serif; }
+h2 { margin-top: 2.1em; }
+a { color: #155c47; text-decoration-thickness: 1px; }
+pre { font: 13px/1.5 "PT Mono", monospace; padding: .7rem 0; overflow-x: auto; }
+code { font-size: .85em; }
+math[display="block"] { overflow-x: auto; margin: 1.4rem 0; }
+img { max-width: 100%; height: auto; }
+figcaption { font-size: .85em; }
+@media print { body { max-width: none; margin: 0; font-size: 11pt; } }
+</style>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Теория времени</h1>
+<p class="subtitle">Пространство, материя и память как организация
+периодов возврата (Научный препринт · Версия 1.0)</p>
+<p class="author">Тлинов Амир Муратович (ORCID: 0009-0009-0745-9141)</p>
+<p class="date">Ноябрь 2026</p>
+</header>
+<h2 id="аннотация">Аннотация</h2>
+<p>Настоящая работа представляет самостоятельную исследовательскую
+программу <strong>Теории времени</strong> — не как завершённую «теорию
+всего», а как формализованное математическое основание с действующими
+вычислительными моделями и явно очерченными открытыми задачами. В основе
+программы лежат пять авторских положений: (1) <strong>время
+первично</strong> и не требует внешних мировых часов или готового
+пространственного вместилища; (2) <strong>период есть сама
+продолжающаяся организация</strong>, а не скалярный интервал повторения
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>⇏</mo><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T(P_1) = T(P_2) \not\Rightarrow P_1 = P_2</annotation></semantics></math>);
+(3) <strong>пространство образуется взаимодействиями периодов</strong> и
+измеряется достижимостью и взаимными возвратами; (4) <strong>память
+является продолжающейся организацией прошлого</strong>, определяемой
+спектром допустимых будущих продолжений; (5) <strong>интеллект есть
+способность прошлого и будущего формировать настоящее</strong>,
+перестраивая внутреннюю организацию продолжения.</p>
+<p>Чтобы исключить незаметное внесение готовой геометрии, массы или
+функции награды в аксиомы, аппарат построен на четырёх строго
+разделённых уровнях: (I) первичные определения и границы выводимости
+примитивов (включая открытую задачу происхождения самой возможности
+встречи); (II) строгие дискретные теоремы, машинно проверенные в
+<code>Lean 4</code> (<code>33</code> модуля пакета
+<code>TheoryOfTime</code>, <code>879</code> теорем без
+<code>Float</code>, <code>sorry</code> и пользовательских аксиом); (III)
+вычислительные методы — фазовая свёртка
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>u</mi><mo>′</mo></msup><mo>=</mo><msub><mi>R</mi><mrow><mi>ϕ</mi><mo>,</mo><mi>r</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">u&#39; = R_{\phi, r}(G_\phi^k(u))</annotation></semantics></math>,
+спинорный телепорт
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>n</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>⋅</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mrow><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mn>2</mn></mrow><mi>q</mi></mrow><annotation encoding="application/x-tex">r_n = (n \cdot p) \bmod 2q</annotation></semantics></math>
+с периодом
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>q</mi><mi>/</mi><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mn>2</mn><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2q / \gcd(p, 2q)</annotation></semantics></math>,
+расчёт встреч без мировых часов и переменная глубина разрешения при
+сохранении вместимости
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>;
+(IV) десять проверяемых физических и когнитивных гипотез с условиями
+фальсификации. Препринт открыт по лицензии <code>CC BY 4.0</code>.</p>
+<h2 id="пять-опорных-положений-и-архитектура-программы">1. Пять опорных
+положений и архитектура программы</h2>
+<p>Классическая динамика и современные нейросетевые архитектуры
+опираются на внешнюю сцену: физические состояния задаются на готовом
+многообразии координат с глобальным параметром времени, а знания
+нейросети — статическим массивом чисел с плавающей точкой,
+пересчитываемым на каждом внешнем такте. <strong>Теория времени</strong>
+исследует обратную конструкцию:</p>
+<blockquote>
+<p>Не время существует внутри мира. Мир представляет собой организацию
+времени.<br />
+Время образует организацию. Организация сохраняет себя как память.
+Память продолжает себя как вычисление. Интеллект преобразовывает саму
+организацию продолжения.</p>
+</blockquote>
+<p>Исследование строится вокруг пяти центральных положений:</p>
+<ol type="1">
+<li><strong>Время первично.</strong> Время понимается как
+самопродолжение различающегося процесса; отдельных внешних мировых часов
+не существует, поэтому процессы соизмеряются непосредственно своим
+взаимным сцеплением и числом возвратов.</li>
+<li><strong>Период — организация, а не числовая величина.</strong> Число
+шагов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>
+есть лишь внешняя измеряемая характеристика периода
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>;
+две организации равной длительности могут иметь разное внутреннее
+устройство и разные будущие продолжения.</li>
+<li><strong>Пространство образуется взаимодействиями периодов.</strong>
+Пространственные отношения и размерность не назначаются заранее, а
+должны возникать из достижимости и взаимных возвратов периодов.</li>
+<li><strong>Память является продолжающейся организацией
+прошлого.</strong> Прошлое не исчезает в архив, а продолжает действовать
+внутри настоящего как сохранённое согласование периодов, определяющее
+доступные продолжения.</li>
+<li><strong>Интеллект — способность прошлого и будущего формировать
+настоящее.</strong> Настоящее выступает местом встречи сложившихся
+периодов прошлого и незамкнутых продолжений возможного будущего;
+интеллект преобразовывает эту организацию без привилегированного
+внешнего диспетчера.</li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 75%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Ступень замысла</th>
+<th style="text-align: left;">Содержание понятия в программе
+исследования</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Время</strong></td>
+<td style="text-align: left;">Самопродолжение различающегося
+процесса</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Период
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>)</strong></td>
+<td style="text-align: left;">Продолжение с возвратом как целостная
+организация
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>⇏</mo><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T(P_1)=T(P_2) \not\Rightarrow P_1=P_2</annotation></semantics></math>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Вложенность</strong></td>
+<td style="text-align: left;">Продолжение целостностей внутри
+целостности с переменной глубиной разрешения</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Пространство</strong></td>
+<td style="text-align: left;">Геометрия взаимодействий, достижимости и
+взаимных возвратов
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">h</mi><mi mathvariant="normal">o</mi></mrow></msub><annotation encoding="application/x-tex">T_{\mathrm{echo}}</annotation></semantics></math>)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Материя</strong></td>
+<td style="text-align: left;">Устойчивая самоподдерживающаяся
+организация сцепленных периодов</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Память</strong></td>
+<td style="text-align: left;">Продолжающееся прошлое (сохранённое
+согласование и спектр продолжений)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Вычисление</strong></td>
+<td style="text-align: left;">Преобразование отношений на фазовых
+возвратах и раскрытие затронутых долей</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Сознание</strong></td>
+<td style="text-align: left;">Жизнь множества разномасштабных периодов в
+едином охватывающем периоде</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Интеллект</strong></td>
+<td style="text-align: left;">Способность будущего вместе с прошлым
+формировать и преобразовывать настоящее</td>
+</tr>
+</tbody>
+</table>
+<p>Последовательность в таблице выше является <strong>картой авторского
+замысла</strong>, а не списком уже доказанных физических следствий.
+Методологическое правило программы соединяет <strong>максимальную
+свободу гипотез, максимальную строгость проверки и минимальную сложность
+фундаментального закона</strong>: оценивается не только то, какое
+явление удалось воспроизвести, но и сколько самостоятельных правил
+пришлось ввести ради этого.</p>
+<h2 id="предшествующие-исследования-и-границы-авторского-вклада">2.
+Предшествующие исследования и границы авторского вклада</h2>
+<p>Отдельные мотивы реляционного времени, дискретной причинности,
+алгебраического сжатия автоматов и ритмической организации мозга имеют
+глубокую научную историю. Настоящая работа не претендует на первенство
+этих общих идей и опирается на результаты предшественников:</p>
+<ul>
+<li><strong>Реляционное время и дискретная геометрия
+пространства-времени.</strong> Идея пространства и времени как порядка
+сосуществований и смен восходит к полемике Лейбница с Кларком <span class="citation" data-cites="leibniz1717">(Leibniz и Clarke 1717
+г.)</span>. В релятивистской кинематике Бонди показал в
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>-исчислении,
+что лоренцевы соотношения выводятся напрямую из отношения периодов
+приёма и испускания сигналов без координатной сетки <span class="citation" data-cites="bondi1964">(Bondi 1964 г.)</span>. Пенроуз
+вывел направления трёхмерного пространства из комбинаторики спиновых
+сетей
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>U</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">SU(2)</annotation></semantics></math>
+<span class="citation" data-cites="penrose1971">(Penrose 1971
+г.)</span>, Бомбелли, Ли, Мейер и Соркин определили пространство-время
+через локально конечные причинные множества <span class="citation" data-cites="bombelli1987">(Bombelli и др. 1987 г.)</span>, Конн и
+Ровелли сформулировали концепцию термического времени и реляционной
+квантовой механики <span class="citation" data-cites="connes1994 rovelli1996">(Connes и Rovelli 1994 г.; Rovelli
+1996 г.)</span>, а модели переписывания гиперграфов исследовали
+дискретное порождение причинных графов <span class="citation" data-cites="gorard2020">(Gorard 2020 г.)</span>.</li>
+<li><strong>Теория автоматов, возвратность и сжатие эволюции.</strong>
+Алгебраическая декомпозиция конечных автоматов в каскады групп и
+триггеров установлена теоремой Крона — Роудза <span class="citation" data-cites="krohn1965">(Krohn и Rhodes 1965 г.)</span>. Алгоритм
+<code>HashLife</code> Госпера продемонстрировал логарифмическое
+ускорение повторяющихся клеточных конфигураций за счёт канонического
+переиспользования макрошагов <span class="citation" data-cites="gosper1984">(Gosper 1984 г.)</span>, а лемма Каца связала
+среднее время возвращения в дискретном эргодическом процессе с обратной
+вероятностью состояния <span class="citation" data-cites="kac1947">(Kac
+1947 г.)</span>.</li>
+<li><strong>Временна́я организация памяти и встречное воспроизведение в
+нейробиологии.</strong> Понятие клеточного ансамбля введено Хеббом <span class="citation" data-cites="hebb1949">(Hebb 1949 г.)</span>,
+иерархическое сопряжение разночастотных осцилляций мозга
+систематизировано Бужаки <span class="citation" data-cites="buzsaki2006">(Buzsáki 2006 г.)</span>, а в экспериментах на
+гиппокампе открыты обратное воспроизведение пережитых траекторий <span class="citation" data-cites="foster2006">(Foster и Wilson 2006
+г.)</span>, встречное прямое и обратное проигрывание <span class="citation" data-cites="diba2007">(Diba и Buzsáki 2007 г.)</span> и
+конструирование маршрутов к цели из ранее не соединявшихся участков
+опыта <span class="citation" data-cites="pfeiffer2013">(Pfeiffer и
+Foster 2013 г.)</span>.</li>
+</ul>
+<p><strong>Собственный вклад настоящей программы</strong> состоит в
+построении <strong>единой конструктивной дискретной архитектуры
+вложенных периодов возврата без чисел с плавающей точкой и без внешних
+мировых часов</strong>, объединяющей физическую и вычислительную ветви
+на одном формальном основании <span class="citation" data-cites="moura2021">(<span class="nocase">de Moura и Ullrich</span>
+2021 г.)</span>:</p>
+<ol type="1">
+<li>Разделение периода как исполняемой организации
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+его длительности
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>,
+полного и фазового возврата
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><annotation encoding="application/x-tex">G_\phi^k</annotation></semantics></math>),
+переменной глубины разрешения вычисления и четырёхчастного закона
+сохранения физической вместимости
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>.</li>
+<li>Строгий конечный вывод двойного возврата
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>)
+и некоммутативных состояний пути
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn><mi>/</mi><mo>−</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">+0 / -0</annotation></semantics></math>
+из циклического трёхтактного порядка на
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mn>4</mn></msub><annotation encoding="application/x-tex">V_4</annotation></semantics></math>
+без постулирования
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">X^2 = -1</annotation></semantics></math>
+и без тригонометрии, с явным отделением локальных каналов узла от ранга
+сосуществующих периодов и от макроскопической геометрии времени
+взаимного эха.</li>
+<li>Постановка проверяемой модели вычисляющей памяти и кибернетического
+мозга (<code>pm</code>, <code>prn-core</code>), в которой память,
+воображение и целенаправленная перестройка организации возникают из
+двустороннего сцепления периодов без внешнего диспетчера и функции
+награды.</li>
+</ol>
+<h2 id="уровень-i.-первичные-определения-и-статус-примитивов">3. Уровень
+I. Первичные определения и статус примитивов</h2>
+<h3 id="зависимости-основания-и-самая-глубокая-открытая-задача">3.1.
+Зависимости основания и самая глубокая открытая задача</h3>
+<p>Рассмотрим базовую последовательность понятий:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="center" style="text-align: center"><mrow><mtext mathvariant="normal">Элементарное различие </mtext><mspace width="0.333em"></mspace></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>≠</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mtext mathvariant="normal">Взаимодействие</mtext><mo>→</mo><mtext mathvariant="normal">Возврат</mtext></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mo>→</mo><mrow><mtext mathvariant="normal">Период </mtext><mspace width="0.333em"></mspace></mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mtext mathvariant="normal">Вложенный период</mtext><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{gathered}
+\text{Элементарное различие } (A \neq B) \longrightarrow \text{Взаимодействие} \longrightarrow \text{Возврат} \\
+\longrightarrow \text{Период } (P) \longrightarrow \text{Вложенный период}.
+\end{gathered}</annotation></semantics></math></p>
+<p>Точный логический статус каждого шага таков:</p>
+<ul>
+<li><strong>Различие и комбинаторика пар.</strong> Носитель различает
+стороны
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+и
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>B</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A = 1,\; B = 0</annotation></semantics></math>),
+порождающие четыре направленные пары: <code>11</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>A</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>+</mo><mn>1</mn><mo>:</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">A \to A,\; +1:1</annotation></semantics></math>),
+<code>00</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>→</mo><mi>B</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>−</mo><mn>1</mn><mo>:</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">B \to B,\; -1:1</annotation></semantics></math>),
+<code>10</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>+</mo><mn>1</mn><mo>:</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">A \to B,\; +1:2</annotation></semantics></math>)
+и <code>01</code>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>→</mo><mi>A</mi><mo>,</mo><mspace width="0.278em"></mspace><mo>−</mo><mn>1</mn><mo>:</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">B \to A,\; -1:2</annotation></semantics></math>).
+Итерация спаривания даёт верхнюю комбинаторную оценку мощностей
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>→</mo><mn>4</mn><mo>→</mo><mn>16</mn><mo>→</mo><mn>256</mn><mo>→</mo><msup><mn>2</mn><msup><mn>2</mn><mi>k</mi></msup></msup></mrow><annotation encoding="application/x-tex">2 \to 4 \to 16 \to 256 \to 2^{2^k}</annotation></semantics></math>,
+которая описывает пространство комбинаторных возможностей, но ещё не
+выделяет физически существующих периодов.</li>
+<li><strong>Первичное правило взаимодействия.</strong> Консервативный
+обмен при одиночном входе
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mtext mathvariant="normal">вход</mtext></msub><mo>→</mo><mo stretchy="false" form="prefix">[</mo><mi>b</mi><mo stretchy="false" form="postfix">]</mo><mo>⟹</mo><mo stretchy="false" form="prefix">[</mo><msub><mi>q</mi><mtext mathvariant="normal">вход</mtext></msub><mo stretchy="false" form="postfix">]</mo><mo>→</mo><msub><mi>b</mi><mtext mathvariant="normal">выход</mtext></msub></mrow><annotation encoding="application/x-tex">q_{\text{вход}} \to [b] \implies [q_{\text{вход}}] \to b_{\text{выход}}</annotation></semantics></math>)
+и адресное закрытие открытого полутакта <code>10</code> ответным
+полутактом <code>01</code> задаются первичным законом, сохраняющим
+мультимножество участников.</li>
+<li><strong>Происхождение самой возможности встречи (главный открытый
+вопрос основания).</strong> Действующие дискретные модели не содержат
+готового евклидова пространства, но задают первичную топологию
+допустимых контактов (стоянки, порты или начальные связи). Однако если
+время действительно первично, из него должна возникать и сама среда
+взаимодействий:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="center" style="text-align: center"><mtext mathvariant="normal">Временное различие</mtext><mo>→</mo><mtext mathvariant="normal">Возможность встречи</mtext><mo>→</mo><mtext mathvariant="normal">Взаимодействие</mtext></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mo>→</mo><mtext mathvariant="normal">Устойчивое сопряжение</mtext><mo>→</mo><mtext mathvariant="normal">Пространство</mtext><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{gathered}
+\text{Временное различие} \longrightarrow \text{Возможность встречи} \longrightarrow \text{Взаимодействие} \\
+\longrightarrow \text{Устойчивое сопряжение} \longrightarrow \text{Пространство}.
+\end{gathered}</annotation></semantics></math> Вопрос о том, может ли
+сама возможность встречи возникать исключительно из совпадения временны́х
+продолжений без предзаданной топологии соседства, остаётся наиболее
+фундаментальной нерешённой задачей физической части теории.</li>
+<li><strong>Возврат и коллективный примитив насыщенных колец.</strong> В
+конечной замкнутой обратимой системе существование возврата строго
+доказано в модуле <code>Dynamics.lean</code>. Напротив, для полностью
+насыщенного контура без вакансий и шлюзов в модуле
+<code>CollectiveTransitionAndHistoryMonoid.lean</code> доказано, что
+одноместные перестановки дают нуль перемещений
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">t</mi></mrow><mo>≤</mo><mn>1</mn><mo>⟹</mo><msup><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow><mo>′</mo></msup><mo>=</mo><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">c</mi></mrow></mrow><annotation encoding="application/x-tex">\mathrm{movedCount} \le 1 \implies \mathrm{loc}&#39; = \mathrm{loc}</annotation></semantics></math>);
+поэтому безлидерный циклический сдвиг с индивидуальными эпохами
+участников честно фиксируется как <strong>самостоятельный примитив
+составного перехода</strong>.</li>
+</ul>
+<h3 id="период-p-фазовый-возврат-и-сохранение-физической-вместимости">3.2.
+Период
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+фазовый возврат и сохранение физической вместимости</h3>
+<p>Последовательно различаются: <strong>период как организация</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mo stretchy="false" form="prefix">[</mo><msub><mi>e</mi><mn>0</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>e</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">P = [e_0, \dots, e_{n-1}]</annotation></semantics></math>
+естественной длины
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n \ge 1</annotation></semantics></math>
+(без привязки к
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mi>k</mi></msup><annotation encoding="application/x-tex">2^k</annotation></semantics></math>),
+<strong>длительность его возврата</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msubsup><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>e</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P) = \sum_{i=0}^{n-1} T(e_i)</annotation></semantics></math>
+на последовательном эстафетном дереве), <strong>текущая фаза</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\phi(P)</annotation></semantics></math>
+и <strong>соотношение периодов</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>:</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">P_1 : P_2</annotation></semantics></math>,
+включающее устройство их сцепления. Одинаковая длительность не означает
+одинаковой организации:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>⇏</mo><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T(P_1) = T(P_2) \not\Rightarrow P_1 = P_2</annotation></semantics></math>.</p>
+<p>Родительская организация
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+переходит к следующей доле по фактическому завершению живого дочернего
+участия (<code>child-return</code>), без числового таймера. Различаются
+<strong>полный возврат</strong> (возвратились и внешняя граница
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>,
+и все внутренние составляющие) и <strong>фазовый (частичный,
+наблюдаемый) возврат</strong> (внешняя фаза
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+вернулась, но внутреннее состояние изменилось): <strong>возврат целого
+относительно одного масштаба не означает возврата всех его составляющих
+относительно другого</strong>. Два состояния с одинаковым текущим
+проявлением остаются различимыми, если допускают разные будущие
+продолжения
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>∼</mo><mi>t</mi><mo>⇔</mo><mo>∀</mo><mi>w</mi><mo>,</mo><mspace width="0.278em"></mspace><mi>O</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">n</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo>,</mo><mi>w</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>O</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">n</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>w</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">s \sim t \iff \forall w,\; O(\mathrm{run}(s, w)) = O(\mathrm{run}(t, w))</annotation></semantics></math>,
+модуль <code>Memory.lean</code>).</p>
+<p>При рождении и каскадном распаде составных форм сохраняется полное
+число уникальных физических стоянок (четырёхчастный пул в
+<code>SavedAgreementAndFixedCapacity.lean</code>): у каждой стоянки
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">u \in \{0, \dots, C_{\mathrm{initial}} - 1\}</annotation></semantics></math>
+разделены неизменный первичный дом (<code>primaryHome</code>), текущая
+организация-владелец (<code>orgOwner</code>) и стоящий на ней носитель
+(<code>resident</code>), так что
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>
+при всех
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+а покинутые формы освобождаются без таймеров давности
+(<code>Active</code>, <code>Latent</code>,
+<code>Reclaimable</code>).</p>
+<h2 id="уровень-ii.-машинно-проверенные-следствия-в-lean-4">4. Уровень
+II. Машинно-проверенные следствия в <code>Lean 4</code></h2>
+<p>Пакет <code>formal/TheoryOfTime/</code>
+(<code>leanprover/lean4:v4.35.0</code>, <code>33</code> модуля,
+<code>879</code> теорем в <code>formal/Audit.lean</code>) проверен ядром
+<code>Lean 4</code> без <code>Float</code>, <code>sorry</code>,
+<code>unsafe</code>, пользовательских <code>axiom</code> и
+<code>native_decide</code> (доказывая точные свойства дискретной модели
+на <code>Nat</code>, <code>Int</code>, <code>Bool</code> без
+приписывания им автоматической эквивалентности конечным регистрам
+<code>u64</code> или физическому опыту).</p>
+<h3 id="режимы-t-x-4pq-и-некоммутативная-природа-0--0">4.1. Режимы
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>,</mo><mi>X</mi><mo>,</mo><mn>4</mn><mi>p</mi><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(T, X, 4pq)</annotation></semantics></math>
+и некоммутативная природа
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn><mi>/</mi><mo>−</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">+0 / -0</annotation></semantics></math></h3>
+<p>Для знаковых направленных вкладов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>,</mo><mi>v</mi><mo>∈</mo><mi mathvariant="double-struck">ℤ</mi></mrow><annotation encoding="application/x-tex">u, v \in \mathbb{Z}</annotation></semantics></math>
+(модуль <code>CollectiveWork.lean</code>) и неотрицательных встречных
+бюджетов шагов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi><mo>∈</mo><mi mathvariant="double-struck">ℕ</mi></mrow><annotation encoding="application/x-tex">p, q \in \mathbb{N}</annotation></semantics></math>
+при
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>+</mi><mi>p</mi><mo>,</mo><mspace width="0.278em"></mspace><mi>v</mi><mo>=</mo><mi>−</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">u = +p,\; v = -q</annotation></semantics></math>
+(<code>RelayGenesisAndCausalTime.lean</code>) выполняются точные
+тождества:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo>−</mo><mi>v</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>T</mi><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>X</mi><mo>=</mo><mi>p</mi><mo>−</mo><mi>q</mi><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>T</mi><mn>2</mn></msup><mo>−</mo><msup><mi>X</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn><mi>p</mi><mi>q</mi><mo>≥</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">2(u^2 + v^2) = (u + v)^2 + (u - v)^2, \qquad T = p + q, \qquad X = p - q, \qquad T^2 - X^2 = 4pq \ge 0.</annotation></semantics></math></p>
+<p>Обычный арифметический ноль
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>∈</mo><mi mathvariant="double-struck">ℤ</mi></mrow><annotation encoding="application/x-tex">0 \in \mathbb{Z}</annotation></semantics></math>
+сохраняется. Поскольку при одностороннем продолжении
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>5</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p = 5,\; q = 0</annotation></semantics></math>)
+участие ненулевое, хотя
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4pq = 0</annotation></semantics></math>,
+полная классификация требует пары
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>,</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(T, X)</annotation></semantics></math>:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 14%" />
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 31%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Режим
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi><mo>∈</mo><mi mathvariant="double-struck">ℕ</mi></mrow><annotation encoding="application/x-tex">p, q \in \mathbb{N}</annotation></semantics></math>)</th>
+<th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>p</mi><mo>+</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">T = p + q</annotation></semantics></math></th>
+<th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mi>p</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">X = p - q</annotation></semantics></math></th>
+<th style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi><mo>=</mo><msup><mi>T</mi><mn>2</mn></msup><mo>−</mo><msup><mi>X</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4pq = T^2 - X^2</annotation></semantics></math></th>
+<th style="text-align: left;">Пример
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>,</mo><mi>X</mi><mo>,</mo><mn>4</mn><mi>p</mi><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(T, X, 4pq)</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. Отсутствие участия
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>)</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>0</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=0,\; q=0 \implies (0, 0, 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. Одностороннее
+продолжение</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mi>T</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\pm T \neq 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>5</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>0</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>,</mo><mi>+</mi><mn>5</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=5,\; q=0 \implies (5, +5, 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. Встречное со
+сдвигом</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mo stretchy="false" form="prefix">|</mo><mi>X</mi><mo stretchy="false" form="postfix">|</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; \lvert X \rvert &gt; 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\neq 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; 0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>4</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>2</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>,</mo><mi>+</mi><mn>2</mn><mo>,</mo><mn>32</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=4,\; q=2 \implies (6, +2, 32)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. Замкнутое встречное
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn><mi>/</mi><mo>−</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">+0 / -0</annotation></semantics></math>)</strong></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">&gt; 0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td style="text-align: center;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>T</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T^2 &gt; 0</annotation></semantics></math></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>3</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>3</mn><mo>⟹</mo><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>36</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=3,\; q=3 \implies (6, 0, 36)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table>
+<p>При перестановке
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>↔</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">p \leftrightarrow q</annotation></semantics></math>
+симметричны
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+и
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">4pq</annotation></semantics></math>,
+тогда как
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+меняет знак
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>↦</mo><mi>−</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">X \mapsto -X</annotation></semantics></math>),
+обращаясь в
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>
+при
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">p = q</annotation></semantics></math>.
+Следовательно, в четвёртом режиме
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><mn>4</mn><mi>p</mi><mi>q</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">X = 0,\; 4pq &gt; 0</annotation></semantics></math>)
+скалярные величины не различают листы
+<strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">+0</annotation></semantics></math></strong>
+и
+<strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">-0</annotation></semantics></math></strong>
+— их разделяет <strong>некоммутативная история пути возврата</strong>
+(модуль <code>ReturnSpaceAndSignedZero.lean</code>): палиндромный
+возврат
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><msup><mi>B</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><mi>+</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">A B B^{-1} A^{-1} = +1</annotation></semantics></math>
+даёт исходный лист
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">+0</annotation></semantics></math>,
+а обход замкнутого квадрата двух некоммутирующих каналов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>B</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">A B A^{-1} B^{-1} = -1</annotation></semantics></math>
+даёт противоположный лист
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0</mn></mrow><annotation encoding="application/x-tex">-0</annotation></semantics></math>
+с полным возвратом на чётном обходе.</p>
+<p>На составных историях встречных шагов четвёрка
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>P</mi><mo>,</mo><mi>Q</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>J</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle P, Q, S, J\rangle</annotation></semantics></math>
+образует некоммутативный моноид с умножением
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>P</mi><mn>1</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2</mn></msub><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>Q</mi><mn>1</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>2</mn></msub><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>S</mi><mn>1</mn></msub><mo>+</mo><msub><mi>S</mi><mn>2</mn></msub><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>J</mi><mn>1</mn></msub><mo>+</mo><msub><mi>J</mi><mn>2</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><msub><mi>Q</mi><mn>2</mn></msub><mo>−</mo><msub><mi>Q</mi><mn>1</mn></msub><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle P_1 + P_2,\; Q_1 + Q_2,\; S_1 + S_2,\; J_1 + J_2 + (P_1 Q_2 - Q_1 P_2)\rangle</annotation></semantics></math>
+и дефицитом Лагранжа
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>4</mn><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>Q</mi><mo>−</mo><msup><mi>S</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><msub><mo>∑</mo><mrow><mi>i</mi><mo>&lt;</mo><mi>j</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>b</mi><mi>j</mi></msub><mo>−</mo><msub><mi>a</mi><mi>j</mi></msub><msub><mi>b</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 4(PQ - S^2) = 4\sum_{i&lt;j}(a_i b_j - a_j b_i)^2 \ge 0</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math>
+тогда и только тогда, когда отношение
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>:</mo><msub><mi>q</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">p_i : q_i</annotation></semantics></math>
+постоянно вдоль истории; на длине <code>5</code> зеркальные деревья
+<code>AABBA</code> и <code>ABAAB</code> делят сводку
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mn>3</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo>,</mo><mi>+</mi><mn>2</mn><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle 3, 2, 0, +2\rangle</annotation></semantics></math>,
+показывая, что
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>J</mi><annotation encoding="application/x-tex">J</annotation></semantics></math>
+не исчерпывает дерева вложения
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>).</p>
+<h3 id="вывод-q_8-из-циклического-порядка-и-разведение-четырёх-понятий-размерности">4.2.
+Вывод
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>
+из циклического порядка и разведение четырёх понятий размерности</h3>
+<p>На группе
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mn>4</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>C</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">V_4 = \{0, A, B, C\}</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">C = A \oplus B</annotation></semantics></math>)
+ассоциативность нормированного 2-коцикла, антисимметрия на различных
+ненулевых элементах и циклический порядок
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>→</mo><mi>B</mi><mo>→</mo><mi>C</mi><mo>→</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">A \to B \to C \to A</annotation></semantics></math>
+<strong>без постулирования
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">X^2 = -1</annotation></semantics></math></strong>
+выделяют ровно <code>2</code> таблицы из <code>512</code>, обе вынуждают
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>,</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ω</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>,</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ω</mi><mo stretchy="false" form="prefix">(</mo><mi>C</mi><mo>,</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\omega(A,A)=\omega(B,B)=\omega(C,C)=1</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>),
+а любая
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="double-struck">𝔽</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\mathbb{F}_2</annotation></semantics></math>-билинейная
+форма с всеобщим двойным возвратом ограничена рангом
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">dim</mi><mo>⁡</mo></mrow><msub><mi mathvariant="double-struck">𝔽</mi><mn>2</mn></msub></msub><mi>E</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\dim_{\mathbb{F}_2} E \le 2</annotation></semantics></math>
+(<code>CyclicPhaseAndRingPacket.lean</code>). Для кольцевого закона
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ω</mi><mi>N</mi></msub><annotation encoding="application/x-tex">\omega_N</annotation></semantics></math>
+длина
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">N = 3</annotation></semantics></math>
+единственна с этим свойством среди всех
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">N \ge 2</annotation></semantics></math>;
+минимальный переносимый пакет с
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math>
+и ненулевым объёмом
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">CM</mi><mo>⁡</mo></mrow><mn>4</mn></msub><mo>=</mo><mn>32</mn><mi>a</mi><mi>b</mi><mi>c</mi><mo>=</mo><mn>96</mn></mrow><annotation encoding="application/x-tex">\operatorname{CM}_4 = 32abc = 96</annotation></semantics></math>)
+занимает <code>5</code> позиций в <code>6</code> тактах при
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">N \ge 7</annotation></semantics></math>,
+а два пакета при сближении
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>7</mn><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d = 7 \to 1</annotation></semantics></math>
+сжимают совместный определитель
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>144</mn><mo>→</mo><mn>128</mn><mo>→</mo><mn>96</mn><mo>→</mo><mn>80</mn><mo>→</mo><mn>48</mn><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">144 \to 128 \to 96 \to 80 \to 48 \to 0</annotation></semantics></math>,
+защёлкиваясь на
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d = 1</annotation></semantics></math>
+в коммутирующую пару ранга <code>5</code>.</p>
+<p>Во избежание категориальных ошибок строго разводятся четыре не
+взаимозаменяемые величины:</p>
+<table>
+<colgroup>
+<col style="width: 29%" />
+<col style="width: 25%" />
+<col style="width: 44%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: left;">Величина</th>
+<th style="text-align: left;">Объект в модели</th>
+<th style="text-align: left;">Содержательный смысл</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. Генераторы локального
+узла</strong></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k \le 2</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">dim</mi><mo>⁡</mo></mrow><msub><mi mathvariant="double-struck">𝔽</mi><mn>2</mn></msub></msub><mi>E</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\dim_{\mathbb{F}_2} E \le 2</annotation></semantics></math>)</td>
+<td style="text-align: left;">Алгебраическая база одного узла
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. Внутренние каналы
+узла</strong></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>k</mi></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2^k - 1 = 3</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mi>i</mi><mo>,</mo><mi>±</mi><mi>j</mi><mo>,</mo><mi>±</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">\pm i, \pm j, \pm k</annotation></semantics></math>)</td>
+<td style="text-align: left;">Антикоммутирующие направления одного узла
+с точностью до знака</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. Размерность геометрии
+сети</strong></td>
+<td style="text-align: left;">Рост шаров эха
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mo>∼</mo><msup><mi>r</mi><mi>D</mi></msup></mrow><annotation encoding="application/x-tex">M(r) \sim r^D</annotation></semantics></math></td>
+<td style="text-align: left;">Макроскопическая геометрия всей системы
+взаимодействующих периодов</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. Число сосуществующих
+периодов</strong></td>
+<td style="text-align: left;">Ранг
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≤</mo><msup><mn>2</mn><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">\le 2^m</annotation></semantics></math>
+состояний лент)</td>
+<td style="text-align: left;">Сложность организации, плотность материи и
+ёмкость памяти</td>
+</tr>
+</tbody>
+</table>
+<p>Локальный потолок <code>3</code> каналов одного узла сам по себе не
+гарантирует трёхмерности всей сети
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>3</mn></msub><mo>∼</mo><msup><mn>5</mn><mi>r</mi></msup></mrow><annotation encoding="application/x-tex">F_3 \sim 5^r</annotation></semantics></math>,
+группа Гейзенберга
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∼</mo><msup><mi>r</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">\sim r^4</annotation></semantics></math>,
+коммутирующая решётка
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="double-struck">ℤ</mi><mn>3</mn></msup><annotation encoding="application/x-tex">\mathbb{Z}^3</annotation></semantics></math>
+—
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>,</mo><mspace width="0.278em"></mspace><msup><mi mathvariant="normal">Δ</mi><mn>3</mn></msup><mi>M</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">S(r) = 4r^2 + 2,\; \Delta^3 M = 8</annotation></semantics></math>),
+тогда как высокий ранг
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+одновременных периодов необходим для богатства состояний (при глобальном
+ранге
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">D = 3</annotation></semantics></math>
+битовые ленты допускают не более
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2^3 = 8</annotation></semantics></math>
+состояний).</p>
+<h2 id="уровень-iii.-вычислительные-методы-исполнения">5. Уровень III.
+Вычислительные методы исполнения</h2>
+<ol type="1">
+<li><strong>Однозначная свёртка фазовых возвратов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><annotation encoding="application/x-tex">G_\phi^k</annotation></semantics></math>.</strong>
+Пусть участие стартует в фазе
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>W</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\phi \in \{0, \dots, W - 1\}</annotation></semantics></math>
+с внутренним состоянием
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>∈</mo><mi mathvariant="script">𝒰</mi></mrow><annotation encoding="application/x-tex">u \in \mathcal{U}</annotation></semantics></math>,
+а
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n \ge 0</annotation></semantics></math>
+— число согласованных шагов продвижения этого контура:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mi>k</mi><mi>W</mi><mo>+</mo><mi>r</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>k</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">⌊</mo><mfrac><mi>n</mi><mi>W</mi></mfrac><mo stretchy="true" form="postfix">⌋</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mn>0</mn><mo>≤</mo><mi>r</mi><mo>&lt;</mo><mi>W</mi><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>u</mi><mo>′</mo></msup><mo>=</mo><msub><mi>R</mi><mrow><mi>ϕ</mi><mo>,</mo><mi>r</mi></mrow></msub><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msubsup><mi>G</mi><mi>ϕ</mi><mi>k</mi></msubsup><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">n = k W + r, \qquad k = \left\lfloor \frac{n}{W} \right\rfloor, \qquad 0 \le r &lt; W, \qquad u&#39; = R_{\phi, r}\bigl(G_\phi^k(u)\bigr),</annotation></semantics></math>
+где
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>G</mi><mi>ϕ</mi></msub><annotation encoding="application/x-tex">G_\phi</annotation></semantics></math>
+— полный оборот длины
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>,
+начинающийся в фазе
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>,
+а
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>ϕ</mi><mo>,</mo><mi>r</mi></mrow></msub><annotation encoding="application/x-tex">R_{\phi, r}</annotation></semantics></math>
+— остаточное продвижение на
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+шагов. При полном возврате
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>ϕ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">G_\phi(u) = u</annotation></semantics></math>
+на рассматриваемом цикле (не обязательно на всём
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="script">𝒰</mi><annotation encoding="application/x-tex">\mathcal{U}</annotation></semantics></math>);
+при фазовом возврате
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>G</mi><mi>ϕ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>≠</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">G_\phi(u) \neq u</annotation></semantics></math>.
+Реальное вычислительное ускорение достигается тогда и только тогда,
+когда
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>G</mi><mi>ϕ</mi></msub><annotation encoding="application/x-tex">G_\phi</annotation></semantics></math>
+допускает компактную композицию без разрастания описания пропорционально
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+(конечный порядок, перестановки портов за
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">log</mi><mo>⁡</mo></mrow><mi>k</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">O(\log k)</annotation></semantics></math>,
+башни удвоений
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>d</mi></msub><mo>=</mo><msup><mn>2</mn><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">T_d = 2^d</annotation></semantics></math>
+на
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">2d</annotation></semantics></math>
+ссылках со спуском <code>fastTowerStand</code> за
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+шагов).</li>
+<li><strong>Спинорный телепорт и доля времени пребывания.</strong>
+Остаток
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>n</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>⋅</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mrow><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo></mrow><mn>2</mn><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">r_n = (n \cdot p) \bmod (2q)</annotation></semantics></math>
+даёт фазу и лист с полным периодом
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mn>2</mn><mi>q</mi></mrow></msub><mo>=</mo><mn>2</mn><mi>q</mi><mi>/</mi><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mn>2</mn><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T_{2q} = 2q / \gcd(p, 2q)</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>q</mi></mrow><annotation encoding="application/x-tex">2q</annotation></semantics></math>
+и истинный двойной возврат при
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gcd(p, q) = 1</annotation></semantics></math>
+и нечётном
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+без смены листа при чётном
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>).
+При равномерном распределении фазы событие, занимающее
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+фаз периода длительности
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>,
+имеет точную долю времени пребывания
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>/</mi><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">m / T(P)</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1 / T(P)</annotation></semantics></math>
+для одной фазы) без <code>Softmax</code> и генераторов случайных
+чисел.</li>
+<li><strong>Расчёт встреч и частичный возврат.</strong> Совместимость
+двух связанных контуров проверяется условием
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>≡</mo><msub><mi>r</mi><mn>2</mn></msub><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>W</mi><mn>1</mn></msub><mo>,</mo><msub><mi>W</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r_1 \equiv r_2 \pmod{\gcd(W_1, W_2)}</annotation></semantics></math>,
+а первая встреча находится по КТО без пошаговой прокрутки
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≡</mo><mn>30</mn><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mn>31</mn><mo stretchy="false" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.278em"></mspace><mi>n</mi><mo>≡</mo><mn>36</mn><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mn>37</mn><mo stretchy="false" form="postfix">)</mo></mrow><mo>⟹</mo><mi>n</mi><mo>=</mo><mn>1146</mn></mrow><annotation encoding="application/x-tex">n \equiv 30 \pmod{31},\; n \equiv 36 \pmod{37} \implies n = 1146</annotation></semantics></math>).
+Частичный возврат в составном периоде
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">N = pq</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≡</mo><mi>y</mi><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.278em"></mspace><mi>x</mi><mo>≢</mo><mi>y</mi><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mi>q</mi><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x \equiv y \pmod p,\; x \not\equiv y \pmod q</annotation></semantics></math>)
+даёт собственный делитель
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>&lt;</mo><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo stretchy="false" form="prefix">|</mo><mo>,</mo><mi>N</mi><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">1 &lt; \gcd(|x - y|, N) &lt; N</annotation></semantics></math>
+(теорема о частичном возврате в
+<code>SavedAgreementAndFixedCapacity.lean</code>; делитель принадлежит
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{p, q\}</annotation></semantics></math>
+для различных простых
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>,</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">p, q</annotation></semantics></math>,
+и, например, равен
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\gcd(6, 12) = 6</annotation></semantics></math>
+при
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>3</mn><mo>,</mo><mspace width="0.278em"></mspace><mi>q</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">p = 3,\; q = 4</annotation></semantics></math>).</li>
+<li><strong>Переменная глубина разрешения вычисления.</strong>
+Сохранённый контур, у которого не затронуты существенные связи (условие
+<code>EssentialRelationsIntact</code>), продолжается как единое целое
+без раскрытия долей, а возмущение на множестве стоянок
+<code>touched</code> затрагивает не более
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">h</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">d</mi></mrow><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|\mathrm{touched}|</annotation></semantics></math>
+непересекающихся контуров. Достижимость строгого выигрыша в полной
+причинной работе при фиксированной вместимости
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>
+составляет проверяемую гипотезу стенда <code>GENESIS III.5</code> в ядре
+<code>pm</code>. <em>(Отдельно в архивных протоколах представления весов
+<code>Qwen2.5-0.5B</code> зафиксировано побитово обратимое сокращение
+объёма на <code>31,5%</code> — с <code>988,10 МБ</code> до
+<code>677,15 МБ</code> при <code>4 784</code> базовых формах скалярных
+значений и детерминированном воспроизведении эталона <code>f64</code>,
+при честном разделении медленного холодного прохода и быстрого возврата
+сохранённого контекста.)</em></li>
+</ol>
+<h2 id="уровень-iv.-десять-открытых-гипотез-физический-опыт-и-кибернетический-мозг">6.
+Уровень IV. Десять открытых гипотез, физический опыт и кибернетический
+мозг</h2>
+<table>
+<colgroup>
+<col style="width: 4%" />
+<col style="width: 29%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align: right;">№</th>
+<th style="text-align: left;">Гипотеза</th>
+<th style="text-align: left;">Ключевая открытая задача проверки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;"><strong>Первичность времени</strong></td>
+<td style="text-align: left;">Возникновение самой возможности встречи из
+совпадения временны́х продолжений без предзаданной связности</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;"><strong>Природа размерности</strong></td>
+<td style="text-align: left;">Самосборка протяжённой коммутирующей ткани
+эха
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mo>∼</mo><msup><mi>r</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">M(r) \sim r^3</annotation></semantics></math>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">Δ</mi><mn>3</mn></msup><mi>M</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\Delta^3 M = 8</annotation></semantics></math>)
+из локальных узлов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>8</mn></msub><annotation encoding="application/x-tex">Q_8</annotation></semantics></math></td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;"><strong>Природа материи</strong></td>
+<td style="text-align: left;">Материя как устойчивое сцепление
+сосуществующих периодов; частица как неделимый переносимый узел
+возвратов</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;"><strong>Масса, импульс и
+заряд</strong></td>
+<td style="text-align: left;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>p</mi><mi>q</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4pq &gt; 0</annotation></semantics></math>
+при
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">X = 0</annotation></semantics></math>
+как масса покоя,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">X \neq 0</annotation></semantics></math>
+как импульс, и поиск структурного инварианта электрического заряда</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;"><strong>Природа инерции</strong></td>
+<td style="text-align: left;">Сохранение отношения
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>:</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">P_1 : P_2</annotation></semantics></math>
+без пересогласования
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math>)
+и дефицит
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>4</mn><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>Q</mi><mo>−</mo><msup><mi>S</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 4(PQ - S^2) &gt; 0</annotation></semantics></math>
+на изломах</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;"><strong>Природа памяти</strong></td>
+<td style="text-align: left;">Снижение полной причинной работы
+обязательств при
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{total}}(t) = C_{\mathrm{initial}}</annotation></semantics></math>
+(<code>GENESIS III.5</code>)</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;"><strong>Природа интеллекта</strong></td>
+<td style="text-align: left;">Перестройка продолжающегося прошлого
+возможным будущим
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℳ</mi><mn>1</mn></msub><mo>→</mo><msub><mi mathvariant="script">ℳ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\mathcal{M}_1 \to \mathcal{M}_2</annotation></semantics></math>)
+без внешнего диспетчера</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;"><strong>Природа сознания</strong></td>
+<td style="text-align: left;">Критерий организации многих периодов в
+едином периоде, отличающий субъекта от механической синхронизации</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: left;"><strong>Обратная арифметика</strong></td>
+<td style="text-align: left;">Динамическое стягивание связанных периодов
+к точкам частичного возврата быстрее классического перебора</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;"><strong>Рекурсивная
+универсальность</strong></td>
+<td style="text-align: left;">Единство закона замыкания и возврата от
+элементарного узла до памяти и целенаправленного мышления</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Различение импульса и заряда и лабораторный
+протокол.</strong> Поскольку покоящийся электрон заряжен при нулевом
+импульсе, а фотон несёт импульс
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mspace width="0.278em"></mspace><mo stretchy="false" form="prefix">|</mo><mi>X</mi><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mi>T</mi><mo>,</mo><mspace width="0.278em"></mspace><mn>4</mn><mi>p</mi><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T &gt; 0,\; \lvert X\rvert = T,\; 4pq = 0</annotation></semantics></math>)
+без заряда, величина
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mi>p</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">X = p - q</annotation></semantics></math>
+отвечает внешнему переносу (импульсу), тогда как электрический заряд
+должен определяться инвариантным к движению свойством внутренней
+ориентации или истории возврата узла. Против гладких континуальных
+моделей зафиксированы три фальсифицируемых предсказания
+(<code>Frozen Material Protocol</code>): (1) ступенчатая модуляция
+отклика двойного удара по
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi><mrow><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">mod</mi><mo>⁡</mo></mrow><mspace width="0.222em"></mspace><mi>T</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Delta t \bmod T(P)</annotation></semantics></math>,
+(2) импульсный сброс некратного остатка в момент захвата контуров в
+<code>1:1</code> и (3) запирание обмена вне окон
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>W</mi><mn>1</mn></msub><mo>,</mo><msub><mi>W</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\gcd(W_1, W_2)</annotation></semantics></math>
+с инверсией винта через узел согласованности <code>[0]</code>.</p>
+<p><strong>Четыре ступени кибернетического мозга
+(<code>GENESIS IV</code> и <code>prn-core</code>).</strong> Старший
+период будущего
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+не получает полномочий внешнего диспетчера и не несёт функции награды, а
+преимущество перед статическими векторными нейросетями подлежит прямому
+измерению на четырёх ступенях: <strong>(1) Память</strong>
+(воспроизвести пережитую организацию)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<strong>(2) Воображение</strong> (собрать непережитый маршрут
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖠</mi><mo>→</mo><mi mathvariant="sans-serif">𝖡</mi><mo>→</mo><mi mathvariant="sans-serif">𝖢</mi><mo>→</mo><mi mathvariant="sans-serif">𝖣</mi></mrow><annotation encoding="application/x-tex">\mathsf{A} \to \mathsf{B} \to \mathsf{C} \to \mathsf{D}</annotation></semantics></math>
+из фрагментов
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖠</mi><mo>→</mo><mi mathvariant="sans-serif">𝖡</mi></mrow><annotation encoding="application/x-tex">\mathsf{A} \to \mathsf{B}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖡</mi><mo>→</mo><mi mathvariant="sans-serif">𝖢</mi></mrow><annotation encoding="application/x-tex">\mathsf{B} \to \mathsf{C}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="sans-serif">𝖢</mi><mo>→</mo><mi mathvariant="sans-serif">𝖣</mi></mrow><annotation encoding="application/x-tex">\mathsf{C} \to \mathsf{D}</annotation></semantics></math>)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<strong>(3) Интеллект</strong> (выстроить из одной и той же памяти две
+разные организации
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℳ</mi><mn>1</mn></msub><mo>,</mo><msub><mi mathvariant="script">ℳ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\mathcal{M}_1, \mathcal{M}_2</annotation></semantics></math>
+под разные возможные будущие
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>,</mo><msub><mi>P</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">P_1, P_2</annotation></semantics></math>,
+избегая ловушки остановки обмена с миром)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\to</annotation></semantics></math>
+<strong>(4) Самостоятельная целенаправленность</strong> (породить
+причинную цель из незамкнутого отношения самой памяти без застревания на
+неразрешимых противоречиях).</p>
+<h2 id="воспроизведение-результатов-и-дальнейшие-публикации">7.
+Воспроизведение результатов и дальнейшие публикации</h2>
+<p>Формальное ядро <code>TheoryOfTime</code> (<code>33</code> модуля
+<code>Lean 4</code>, <code>879</code> теорем) и целочисленные
+проверочные контуры воспроизводятся локально командами:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> formal</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">lake</span> <span class="at">--wfail</span> build</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">lake</span> env lean <span class="at">-DwarningAsError</span><span class="op">=</span>true Audit.lean</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ..</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> verify_phase_dimension.py</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> verify.py</span></code></pre></div>
+<p>За настоящим препринтом (Работа I) следуют <strong>Работа II</strong>
+(<em>Computing Memory from Return Periods: Self-Organization, Local
+Coordination, and Inertial Continuation</em> — по итогам проверки
+<code>GENESIS III.5</code> в <code>pm</code>) и <strong>Работа
+III</strong> (<em>The Cybernetic Brain: The Formation of the Present
+through Past and Future</em> — по итогам <code>GENESIS IV</code> и
+<code>prn-core</code>).</p>
+<h2 class="unnumbered" id="литература">Литература</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bombelli1987" class="csl-entry" role="listitem">
+Bombelli, Luca, Joohan Lee, David Meyer, и Rafael D. Sorkin. 1987 г.
+<span>«Space-Time as a Causal Set»</span>. <em>Physical Review
+Letters</em> 59 (5): 521–24. <a href="https://doi.org/10.1103/PhysRevLett.59.521">https://doi.org/10.1103/PhysRevLett.59.521</a>.
+</div>
+<div id="ref-bondi1964" class="csl-entry" role="listitem">
+Bondi, Hermann. 1964 г. <em>Relativity and Common Sense: A New Approach
+to Einstein</em>. Doubleday.
+</div>
+<div id="ref-buzsaki2006" class="csl-entry" role="listitem">
+Buzsáki, György. 2006 г. <em>Rhythms of the Brain</em>. Oxford
+University Press.
+</div>
+<div id="ref-connes1994" class="csl-entry" role="listitem">
+Connes, Alain, и Carlo Rovelli. 1994 г. <span>«Von Neumann Algebra
+Automorphisms and Time-Thermodynamics Relation in Generally Covariant
+Quantum Theories»</span>. <em>Classical and Quantum Gravity</em> 11
+(12): 2899–917. <a href="https://doi.org/10.1088/0264-9381/11/12/007">https://doi.org/10.1088/0264-9381/11/12/007</a>.
+</div>
+<div id="ref-moura2021" class="csl-entry" role="listitem">
+<span class="nocase">de Moura, Leonardo, и Sebastian Ullrich</span>.
+2021 г. <span>«The <span>Lean</span> 4 Theorem Prover and Programming
+Language»</span>. <em>Automated Deduction – CADE 28</em>, Lecture Notes
+в Computer Science, т. 12699: 625–35. <a href="https://doi.org/10.1007/978-3-030-79876-5_37">https://doi.org/10.1007/978-3-030-79876-5_37</a>.
+</div>
+<div id="ref-diba2007" class="csl-entry" role="listitem">
+Diba, Kamran, и György Buzsáki. 2007 г. <span>«Forward and Reverse
+Hippocampal Place-Cell Sequences During Ripples»</span>. <em>Nature
+Neuroscience</em> 10 (10): 1241–42. <a href="https://doi.org/10.1038/nn1961">https://doi.org/10.1038/nn1961</a>.
+</div>
+<div id="ref-foster2006" class="csl-entry" role="listitem">
+Foster, David J., и Matthew A. Wilson. 2006 г. <span>«Reverse Replay of
+Behavioural Sequences in Hippocampal Place Cells During the Awake
+State»</span>. <em>Nature</em> 440: 680–83. <a href="https://doi.org/10.1038/nature04587">https://doi.org/10.1038/nature04587</a>.
+</div>
+<div id="ref-gorard2020" class="csl-entry" role="listitem">
+Gorard, Jonathan. 2020 г. <span>«Some Relativistic and Gravitational
+Properties of the Wolfram Model»</span>. <em>Complex Systems</em> 29
+(2): 599–654. <a href="https://doi.org/10.25088/ComplexSystems.29.2.599">https://doi.org/10.25088/ComplexSystems.29.2.599</a>.
+</div>
+<div id="ref-gosper1984" class="csl-entry" role="listitem">
+Gosper, R. William. 1984 г. <span>«Exploiting Regularities in Large
+Cellular Spaces»</span>. <em>Physica D: Nonlinear Phenomena</em> 10
+(1–2): 75–80. <a href="https://doi.org/10.1016/0167-2789(84)90251-3">https://doi.org/10.1016/0167-2789(84)90251-3</a>.
+</div>
+<div id="ref-hebb1949" class="csl-entry" role="listitem">
+Hebb, Donald O. 1949 г. <em>The Organization of Behavior: A
+Neuropsychological Theory</em>. Wiley.
+</div>
+<div id="ref-kac1947" class="csl-entry" role="listitem">
+Kac, Mark. 1947 г. <span>«On the Notion of Recurrence in Discrete
+Stochastic Processes»</span>. <em>Bulletin of the American Mathematical
+Society</em> 53 (10): 1002–10. <a href="https://doi.org/10.1090/S0002-9904-1947-08927-8">https://doi.org/10.1090/S0002-9904-1947-08927-8</a>.
+</div>
+<div id="ref-krohn1965" class="csl-entry" role="listitem">
+Krohn, Kenneth, и John Rhodes. 1965 г. <span>«Algebraic Theory of
+Machines. I. Prime Decomposition Theorem for Finite Semigroups and
+Machines»</span>. <em>Transactions of the American Mathematical
+Society</em> 116: 450–64. <a href="https://doi.org/10.1090/S0002-9947-1965-0188316-1">https://doi.org/10.1090/S0002-9947-1965-0188316-1</a>.
+</div>
+<div id="ref-leibniz1717" class="csl-entry" role="listitem">
+Leibniz, Gottfried Wilhelm, и Samuel Clarke. 1717 г. <em>A Collection of
+Papers, Which Passed Between the Late Learned Mr. Leibnitz, and Dr.
+Clarke, In the Years 1715 and 1716</em>. James Knapton.
+</div>
+<div id="ref-penrose1971" class="csl-entry" role="listitem">
+Penrose, Roger. 1971 г. <span>«Angular Momentum: An Approach to
+Combinatorial Space-Time»</span>. В <em>Quantum Theory and Beyond</em>,
+под редакцией Ted Bastin. Cambridge University Press.
+</div>
+<div id="ref-pfeiffer2013" class="csl-entry" role="listitem">
+Pfeiffer, Brad E., и David J. Foster. 2013 г. <span>«Hippocampal
+Place-Cell Sequences Depict Future Paths to Remembered Goals»</span>.
+<em>Nature</em> 497: 74–79. <a href="https://doi.org/10.1038/nature12112">https://doi.org/10.1038/nature12112</a>.
+</div>
+<div id="ref-rovelli1996" class="csl-entry" role="listitem">
+Rovelli, Carlo. 1996 г. <span>«Relational Quantum Mechanics»</span>.
+<em>International Journal of Theoretical Physics</em> 35 (8): 1637–78.
+<a href="https://doi.org/10.1007/BF02302261">https://doi.org/10.1007/BF02302261</a>.
+</div>
+</div>
+</body>
+</html>
