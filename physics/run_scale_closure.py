@@ -25,8 +25,8 @@ def manifest():
               'physics/active_return_experiments.py','tests/test_active_returns.py','checks/models/oriented-return.maude']
     paths += ['physics/return_formation.py','physics/return_formation_experiment.py',
               'tests/test_return_formation.py','checks/models/return-formation.maude']
-    paths += [str(p.relative_to(ROOT)) for p in (ROOT/'formal/PeriodicInertia').glob('*.lean')]
-    paths += ['formal/PeriodicInertia.lean', 'formal/lean-toolchain', 'formal/lakefile.toml']
+    paths += [str(p.relative_to(ROOT)) for p in (ROOT/'formal/TheoryOfTime').glob('*.lean')]
+    paths += ['formal/TheoryOfTime.lean', 'formal/lean-toolchain', 'formal/lakefile.toml']
     return {name: sha256((ROOT/name).read_bytes()).hexdigest() for name in sorted(paths)}
 
 

@@ -8,7 +8,7 @@
 
 В фазовом регистре находится один A среди B. Адрес A задаёт сохранённую фазу. Соседний обмен перемещает A на одну ступень; последовательность таких обменов реализует нужное продолжение. Полный адрес различим: переход через несколько оборотов сохраняется в состоянии и влияет на пространственные разности.
 
-В [PhaseBridge.lean](formal/PeriodicInertia/PhaseBridge.lean) доказаны:
+В [PhaseBridge.lean](formal/TheoryOfTime/PhaseBridge.lean) доказаны:
 
 ```text
 marker_exchange           encode(i) --exchange(i,j)--> encode(j)

@@ -1,7 +1,7 @@
-import PeriodicInertia
+import TheoryOfTime
 import Lean
 
-open PeriodicInertia Lean
+open TheoryOfTime Lean
 
 def adjacentPath (start goal : Fin n) : List (Fin n) :=
   if h : start.val ≤ goal.val then

@@ -75,7 +75,7 @@ U(p,W_{rest})=2|W_{rest}|=2\sqrt{L_{rest}}.
 $$
 
 Все эти равенства и единственность неотрицательного корня доказаны в
-[IncidenceReturns.lean](formal/PeriodicInertia/IncidenceReturns.lean).
+[IncidenceReturns.lean](formal/TheoryOfTime/IncidenceReturns.lean).
 Для изменяющегося слова формула описывает следующий полный обход. Уже
 начатый обход дополнительно сохраняет старые незакрытые долги; их удаление
 из текущего `W` не считается возвращением.

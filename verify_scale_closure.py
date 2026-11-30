@@ -96,14 +96,14 @@ def main():
         raise RuntimeError('The formal receipt no longer covers the executed sources')
     report['formal'] = dict(theorems={n:a for n,a in formal['proofs']['theorems'].items()
                            if n.rsplit('.',1)[-1] in re.findall(r'^theorem\s+(\w+)',
-                               (ROOT/'formal/PeriodicInertia/ScaleClosure.lean').read_text(),re.M)},
+                               (ROOT/'formal/TheoryOfTime/ScaleClosure.lean').read_text(),re.M)},
                            toolchain=formal['proofs']['toolchain'])
     active_names = re.findall(r'^theorem\s+(\w+)',
-                              (ROOT/'formal/PeriodicInertia/ActiveReturns.lean').read_text(), re.M)
+                              (ROOT/'formal/TheoryOfTime/ActiveReturns.lean').read_text(), re.M)
     report['formal']['active_theorems'] = {n:a for n,a in formal['proofs']['theorems'].items()
                                           if n.rsplit('.',1)[-1] in active_names}
     formation_names = re.findall(r'^theorem\s+(\w+)',
-        (ROOT/'formal/PeriodicInertia/ReturnFormation.lean').read_text(),re.M)
+        (ROOT/'formal/TheoryOfTime/ReturnFormation.lean').read_text(),re.M)
     report['formal']['formation_theorems'] = {n:a for n,a in formal['proofs']['theorems'].items()
                                             if n.rsplit('.',1)[-1] in formation_names}
     (OUT/'results.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n')

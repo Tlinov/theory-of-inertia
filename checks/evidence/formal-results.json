@@ -11,47 +11,47 @@
     "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
     "checks/models/return-source.maude": "1bb2e1448323525dfacee12c0ac7707bf05675dcc7a1bca3de0110fc475e2375",
     "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
-    "formal/Audit.lean": "b79c3ab793fb2dd579e2495ec5c219ae8d7c21eb2cec8858d2eeb22984d19741",
-    "formal/Main.lean": "fe5f1a25d1bce33805671756830cf768c40b81c66cd8fd5568e60f6a10eb3ac9",
-    "formal/MutualReturnMain.lean": "dd8db6a3105526fd4635620d831c9d62ac7513680b031ed2f6db6cdb7f039fcc",
-    "formal/PeriodicInertia/ActiveReturns.lean": "8ca822d4e919576e8f0d9a948a79f68c25ba554ce7df46a86983e1b368e98710",
-    "formal/PeriodicInertia/AsyncDestructionOfU.lean": "c3efb9bbbca6d3d6223867512cf32728f437d66027c8e2d3dcd2298bdccd8cd3",
-    "formal/PeriodicInertia/CollectiveTransitionAndHistoryMonoid.lean": "950fecc76ce2c9b2699d1e971ff6beace1c43dc74e52a9e9cc655107b831dda0",
-    "formal/PeriodicInertia/CollectiveWork.lean": "8ad0ff33848e1e63af456944ef9cf3600610231fe1a7a1fe87c23d8f7d7fe083",
-    "formal/PeriodicInertia/CompiledReturns.lean": "85741cb1a917d213685f1dd889aff280f3a182881dbbb3e00b235633c203a26e",
-    "formal/PeriodicInertia/Coupling.lean": "56a0494470d20e804eeebe08564c3c7d228849fd749ff81704ee1d7a243b716a",
-    "formal/PeriodicInertia/CyclicPhaseAndRingPacket.lean": "f5ecd1cc60c771b3b68c97d91a131890853444a2656a77e6e1e282dda4647d84",
-    "formal/PeriodicInertia/Dynamics.lean": "4e30cd313eafad6a5ba70b385a1e9b7bb90b92b88f459deb106b474407c57c88",
-    "formal/PeriodicInertia/EnergyClosure.lean": "bbda8d4a629ec4840820c2796038ecf4f466f461f202ea9adae53ac5b81654e8",
-    "formal/PeriodicInertia/Examples.lean": "2c9bf94c5bf2c1117529b27680ccc7ed68342b72eea033481020b7f08f92bc60",
-    "formal/PeriodicInertia/Exchange.lean": "bad13d53064903857fccaed8b99ddea9a2c4d459098f240d32dd1af1d7b4f500",
-    "formal/PeriodicInertia/Finite.lean": "d749d14756abce033a0bddbc4bd101eb27c89bef79c4eaa4f38c0e5b812c84f6",
-    "formal/PeriodicInertia/Hierarchy.lean": "da1bde1f004a4673877605de52e6116d07a78729e1a1b60627a8b53d185618e9",
-    "formal/PeriodicInertia/IncidenceReturns.lean": "e2422addf876fd900ab7d2183cbc00ee214d2a7497b046c2f092754b8ee802a2",
-    "formal/PeriodicInertia/Memory.lean": "09cb8d5b705c4ed870c5f259c96c13233fccc85bcd19ce0074e552992712e76a",
-    "formal/PeriodicInertia/MicroscopicEnergy.lean": "625c35c8e34acbce3a7179227a0adfb99326f29651199e90d80647c32201f988",
-    "formal/PeriodicInertia/MotionReturns.lean": "7145941dc22e2950f0c781cf39f72f289f52cd8390a4f895b9c790116eba194c",
-    "formal/PeriodicInertia/MutualReturn.lean": "fc5705d3e972a4101af02495bd4b3f49bf42afff0be23df041b34c40e1cc6a0f",
-    "formal/PeriodicInertia/PhaseBridge.lean": "fe7a213c414efd14cf2978fec3a9c54d566facc5e30e0ac6596ae5d18f63170c",
-    "formal/PeriodicInertia/PhaseDimensionSelection.lean": "eef2423ccf9b0f5be1f8a412597860a9c0d7098b1a3dd1a6dfdb9538c81e39db",
-    "formal/PeriodicInertia/RadialReturns.lean": "1ee1fe5fd94064115a365da7770ab2252b93736d4bfa70d64de1453db8e6b5d0",
-    "formal/PeriodicInertia/RelationalBody.lean": "a90ac4600d22a1b5ae455b087c0d25da41180bf6a6c5730df00c26b56e1e6e2e",
-    "formal/PeriodicInertia/RelationalSpaceAndSignedZero.lean": "d1d591c5a3171976e89b7c7d1ac62ccd3411318c5be307d965f778a6a48955b4",
-    "formal/PeriodicInertia/RelayGenesisAndCausalTime.lean": "aff8e2bc957da46ef728e57ae1c1ce431a500c39a879696be9ffaf701a304045",
-    "formal/PeriodicInertia/ReturnFlux.lean": "fe710513c7ba96e76eb9402190b6e51f96fa68fb07b5c60b49d03e1aebd657c5",
-    "formal/PeriodicInertia/ReturnFormation.lean": "9bdd9c2bfbc62c1daf7d6f9ff6991f9a6e1e97ef4188adb3c5d834753c5d889e",
-    "formal/PeriodicInertia/ReturnGeometry.lean": "8e47b41a3bb88ec1f7f60e13fec4fe8fa3e69ae7cadd3850a2b5cb21a33358c6",
-    "formal/PeriodicInertia/ReturnToDoubleCover.lean": "d8188d9bf6e0f526cba45ac259a29896521a355f67218e5a34d7c71f3af916c5",
-    "formal/PeriodicInertia/ReturnWork.lean": "7a0c95c497dbd63f73ea8b708f5cd77b450f514f605a856827aea97dd20a0903",
-    "formal/PeriodicInertia/SavedAgreementAndFixedCapacity.lean": "265504d2a746c80675f18073b1b213230e5f2498b76e7ea7456bdae50f0b0e04",
-    "formal/PeriodicInertia/ScaleClosure.lean": "7399b16ddd17f9d34aa26c60101b9232ff0829dd79b644970a58fc3580e3ba2e",
-    "formal/PeriodicInertia/StarvationConfinement.lean": "d3032b11c21b380ebc0592c4342225417bd045a714e196089be1ad5041f3d705",
-    "formal/PeriodicInertia/UniversalSpinorVolume.lean": "caf4b2c562fd824d3f76d222d769e78731118e5f603b4f093ba38d1d59cf7d6d",
-    "formal/PeriodicInertia.lean": "c8ce8b5e424dddd6d7b62be3393bf5d13510027bc7acb8b3ce920d90c2a90275",
-    "formal/PhaseBridgeMain.lean": "a5d9721bb507a561b967f27cac184f888bd33123cdf7e6aa2f25a13eb6bd65be",
-    "formal/ReturnGeometryMain.lean": "de28aeb1b8ef10a3496cd9dbcc7975b58736e9b615ca215cafd469e1ec6a7ab7",
+    "formal/Audit.lean": "b15c4c20d2cb61ae181a6b73c18c1dfa053466c2be6371ff6ce92edb5c6bbd4e",
+    "formal/Main.lean": "4b6d3e1f59baa48b55d66901f7fee4b2a4a663f51e39d19ed2369795ae2c6962",
+    "formal/MutualReturnMain.lean": "d197f26d03507208f3d4d5145b0c44c34160fea9d514be48426ca7e15e1fa981",
+    "formal/PhaseBridgeMain.lean": "7f2b4cde4800da3f53bcdfac2f581e66b47c0d836d1448423fa9e36261761f9b",
+    "formal/ReturnGeometryMain.lean": "e85ef4f7efa2ceffa660f6b4254974fa9ac55ba85f9fac6107252e2aed29a6a9",
+    "formal/TheoryOfTime/ActiveReturns.lean": "f84fb1ed7ef9cf8c0a964df3f4e03d2127c57972b21fcb15fcd203659e43e22e",
+    "formal/TheoryOfTime/AsyncDestructionOfU.lean": "b5e267c1f17181e86e022127cd9ce451f41f61abc024f4e45cb2b529e2954290",
+    "formal/TheoryOfTime/CollectiveTransitionAndHistoryMonoid.lean": "2053c518c3995738220804e65e8710659af9a58fa92d7da3ef273eafa4d5bf38",
+    "formal/TheoryOfTime/CollectiveWork.lean": "18b9553b18b1282296aa52bb168b3f73ea76d628e66dbea7e1c4dfb32362dd63",
+    "formal/TheoryOfTime/CompiledReturns.lean": "089d73db9b7fc96efbdac6b149a1f23bc959fb9408adf0de81078ac51abe900e",
+    "formal/TheoryOfTime/Coupling.lean": "e949baac49b4e26ffa37d7125f7a86f56101520837ecd13e9f3736b1c8e5633e",
+    "formal/TheoryOfTime/CyclicPhaseAndRingPacket.lean": "efd4db515ce4d86f120040d20ff14f2c9fdd9bf2a24a2117cef56fa01ed43a48",
+    "formal/TheoryOfTime/Dynamics.lean": "f40fdf26f9dba2f90c74a7210f9735b3a0058b3d44eee643e4370a2a4ba2f512",
+    "formal/TheoryOfTime/EnergyClosure.lean": "e727f56b5815c9a1115885bd38c4b627e0e8d4b3d705499ad0652d81b0b18b66",
+    "formal/TheoryOfTime/Examples.lean": "d50de16280f778f4dd26715ee6158e1b2aead24b8d67845fa4d7de72f2bb63df",
+    "formal/TheoryOfTime/Exchange.lean": "a049c31025eb3365c8065b2ad3cea4a45814b6be0f92598a6f3cac4789c882a0",
+    "formal/TheoryOfTime/Finite.lean": "5c5b4dbaaa9694fe38bf7e6601f5e15ccf47a088ea4c4febb5c83fec261bb12b",
+    "formal/TheoryOfTime/Hierarchy.lean": "b24539e07018d48f97f0e01c4c2f616995f9dd25f722e6662f34e086d1074de6",
+    "formal/TheoryOfTime/IncidenceReturns.lean": "6cce0b6f0d4c76ae1aff54292a45ce4426dfa0653aae2980c20cb48ed5efc279",
+    "formal/TheoryOfTime/Memory.lean": "7a5ba4d8fc44cf19dc5f6a5ea484d86eddbc852d0a34ed2bef66a4c4dc3177ac",
+    "formal/TheoryOfTime/MicroscopicEnergy.lean": "6bdc79d6df27620377324e0d9022e51e8b7749aa9bf74fd19df2f8477731d9b2",
+    "formal/TheoryOfTime/MotionReturns.lean": "4f4d7d41df92b5ea02886547663dd4f9f642780f8cd4a7c8b1766cb2f2533d9c",
+    "formal/TheoryOfTime/MutualReturn.lean": "8653283583711cb7746fa719855c4c7e7573825db574dfc36fbf5b0b02527340",
+    "formal/TheoryOfTime/PeriodBody.lean": "cb95f8f746db7c471f00e55c5c80189182a674b3cc554ea12627aa29d33ae876",
+    "formal/TheoryOfTime/PhaseBridge.lean": "d0f37a9837e2748e62912aafb88fa9345d9e5ba04a2ac151b18851f2c1b74504",
+    "formal/TheoryOfTime/PhaseDimensionSelection.lean": "ad9808200050b1043b5e4dc9845b1c8a2e40a9acb1590618996fee142ca2f0c9",
+    "formal/TheoryOfTime/RadialReturns.lean": "8df8cf238bf3fd14b33377f877c0eea0680f292820d56d2a484f10717854f07d",
+    "formal/TheoryOfTime/RelayGenesisAndCausalTime.lean": "2356401590187540f9f454ff9fc1f056388169ff1d656817be71f7d4cd2eaafe",
+    "formal/TheoryOfTime/ReturnFlux.lean": "e00fdb3985445f6f9cb39912243243408d8ff4a5c23f95d31f53eabeae6c1549",
+    "formal/TheoryOfTime/ReturnFormation.lean": "bd22058585253730fe682b0bc455943e8359f483adb3421ce8b6768ea442d2b8",
+    "formal/TheoryOfTime/ReturnGeometry.lean": "2e39c940aaf4f5491043c6cc57f12a08ae49e3f4b349b18df91738e07f72982e",
+    "formal/TheoryOfTime/ReturnSpaceAndSignedZero.lean": "1f07f85eb52e377dbdd5de053e9189f7b4a91cde4a3de405092c380b0974beee",
+    "formal/TheoryOfTime/ReturnToDoubleCover.lean": "fbf26fe9618d6cb50bb7b505c787bd15aa392e4cf7f9425148a50a404ab36ba7",
+    "formal/TheoryOfTime/ReturnWork.lean": "8be3d4ff0901d90e58b855aa4d5f2da645dd5f8cc248e40f13da7dcda4c456c9",
+    "formal/TheoryOfTime/SavedAgreementAndFixedCapacity.lean": "ed36a41227c9cf4d90a444133f0964dc913ee6ffa95bbadb20530d1e8354d522",
+    "formal/TheoryOfTime/ScaleClosure.lean": "97c1fbc7553fcf7a629cf59ad3ef665afa0091ed74611ed06f6cd31212b26441",
+    "formal/TheoryOfTime/StarvationConfinement.lean": "ce9371f38b433a87a56b77a08d4d18dbd9412d0bef6ca4f1aa292206e1db11e8",
+    "formal/TheoryOfTime/UniversalSpinorVolume.lean": "7a306f53f915f558ee1cc0df1512598053f7a4283f21af74b1520ba9181600de",
+    "formal/TheoryOfTime.lean": "b5bc7ed3702de8a5c11dd1e7f330d928114ccfdf5f77ed68384287f9dcc2ec55",
     "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
-    "formal/lakefile.toml": "a7d0b0f990ce67ab71759d0fa2d1741cc3bce086350994001313f579312cb2dd",
+    "formal/lakefile.toml": "5477fc68368ad3f69c06cca8ca3009e6877c12b7663668ade77c3b45557cae93",
     "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
     "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
@@ -93,7 +93,7 @@
     "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
     "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
     "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
-    "verify.py": "e19bff9c4287b204ff42eb52ad6c52adcca83f7ebf2f53cba437effd80bfb544",
+    "verify.py": "6a5bac5a82410f8916cd490ef3e618e2fd233b2e53ec945321e438bdcf75bc02",
     "verify_phase_dimension.py": "806fc1142683e24d6088f2bfe0d0b572c526b8497bd8c14c72dffdc3ad9560b6"
   },
   "provenance_regressions": "passed",
@@ -101,3293 +101,3293 @@
   "proofs": {
     "toolchain": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
     "theorems": {
-      "PeriodicInertia.replace_resident_here": [
+      "TheoryOfTime.replace_resident_here": [
         "propext"
       ],
-      "PeriodicInertia.replace_resident_elsewhere": [
+      "TheoryOfTime.replace_resident_elsewhere": [
         "propext"
       ],
-      "PeriodicInertia.replace_resident_restore": [
+      "TheoryOfTime.replace_resident_restore": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.oriented_departure_is_resident": [],
-      "PeriodicInertia.oriented_arrival_owns_reached": [
+      "TheoryOfTime.oriented_departure_is_resident": [],
+      "TheoryOfTime.oriented_arrival_owns_reached": [
         "propext"
       ],
-      "PeriodicInertia.oriented_step_reversible": [
+      "TheoryOfTime.oriented_step_reversible": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.oriented_reverse_reversible": [
+      "TheoryOfTime.oriented_reverse_reversible": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.oriented_step_injective": [
+      "TheoryOfTime.oriented_step_injective": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.exchanged_role_involution": [
+      "TheoryOfTime.exchanged_role_involution": [
         "propext"
       ],
-      "PeriodicInertia.oriented_inventory_is_role_exchange": [
+      "TheoryOfTime.oriented_inventory_is_role_exchange": [
         "propext"
       ],
-      "PeriodicInertia.oriented_unique_ownership": [
+      "TheoryOfTime.oriented_unique_ownership": [
         "propext"
       ],
-      "PeriodicInertia.iterated_injective": [],
-      "PeriodicInertia.recurrent_injective_returns_to_origin": [],
-      "PeriodicInertia.owned_claims_restore_organization": [
+      "TheoryOfTime.iterated_injective": [],
+      "TheoryOfTime.recurrent_injective_returns_to_origin": [],
+      "TheoryOfTime.owned_claims_restore_organization": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.foreign_return_cannot_resume": [
+      "TheoryOfTime.foreign_return_cannot_resume": [
         "propext"
       ],
-      "PeriodicInertia.actual_return_selects_continuation": [
+      "TheoryOfTime.actual_return_selects_continuation": [
         "propext"
       ],
-      "PeriodicInertia.returned_side_cannot_be_preselected": [
+      "TheoryOfTime.returned_side_cannot_be_preselected": [
         "propext"
       ],
-      "PeriodicInertia.private_closed_return_preserves_future": [],
-      "PeriodicInertia.int_sq_nonneg": [
+      "TheoryOfTime.private_closed_return_preserves_future": [],
+      "TheoryOfTime.int_sq_nonneg": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_sq_ge_four_of_abs_ge_two": [
+      "TheoryOfTime.int_sq_ge_four_of_abs_ge_two": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_sum_two_squares_eq_one": [
+      "TheoryOfTime.int_sum_two_squares_eq_one": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.integer_plane_rotor_cannot_turn_a_to_b": [
+      "TheoryOfTime.integer_plane_rotor_cannot_turn_a_to_b": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_sq_mod4": [
+      "TheoryOfTime.int_sq_mod4": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.dyadic_sum_two_squares_eq_pow4": [
+      "TheoryOfTime.dyadic_sum_two_squares_eq_pow4": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.dyadic_plane_rotor_cannot_turn_a_to_b": [
+      "TheoryOfTime.dyadic_plane_rotor_cannot_turn_a_to_b": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cl4FnNormSq_nonneg": [
+      "TheoryOfTime.cl4FnNormSq_nonneg": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.fn_defs_match_cl4": [
+      "TheoryOfTime.fn_defs_match_cl4": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cl4ToFn_mul_basis_hom": [
+      "TheoryOfTime.cl4ToFn_mul_basis_hom": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.w3_step_preserves_3d_cell_and_quadruples_norm": [
+      "TheoryOfTime.w3_step_preserves_3d_cell_and_quadruples_norm": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.hurwitz_w3_conserves_unit_norm_all_t": [
+      "TheoryOfTime.hurwitz_w3_conserves_unit_norm_all_t": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.u_sync_vs_async_norm_steps": [
+      "TheoryOfTime.u_sync_vs_async_norm_steps": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sync_u_pow_norm_and_subalg": [
+      "TheoryOfTime.sync_u_pow_norm_and_subalg": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_pow4_pos": [
+      "TheoryOfTime.int_pow4_pos": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_pow2_ge_two": [
+      "TheoryOfTime.int_pow2_ge_two": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.async_u_norm_decays_as_inv_pow2": [
+      "TheoryOfTime.async_u_norm_decays_as_inv_pow2": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cl4FnMul_scale_right": [
+      "TheoryOfTime.cl4FnMul_scale_right": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cl4FnMul_scale_left": [
+      "TheoryOfTime.cl4FnMul_scale_left": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conjStepTwoU_scale": [
+      "TheoryOfTime.conjStepTwoU_scale": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conjStepTwoU_vec4": [
+      "TheoryOfTime.conjStepTwoU_vec4": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.conjIterTwoU_eq_orbitVecU": [
+      "TheoryOfTime.conjIterTwoU_eq_orbitVecU": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.w3_orbit_trajectory_full_rank_3": [
+      "TheoryOfTime.w3_orbit_trajectory_full_rank_3": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.orbit_u_half_period_antisymmetry": [
+      "TheoryOfTime.orbit_u_half_period_antisymmetry": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.u_trajectory_three_series_dependent": [
+      "TheoryOfTime.u_trajectory_three_series_dependent": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.readVec4Obs_conjIterTwoU": [
+      "TheoryOfTime.readVec4Obs_conjIterTwoU": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conjIterTwoU_three_linear_obs_dependent_all_t": [
+      "TheoryOfTime.conjIterTwoU_three_linear_obs_dependent_all_t": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.getElem_congr_idx": [],
-      "PeriodicInertia.advance_succ": [],
-      "PeriodicInertia.ite_true_eq": [],
-      "PeriodicInertia.ite_false_eq": [],
-      "PeriodicInertia.mod_add_one_mod": [
+      "TheoryOfTime.getElem_congr_idx": [],
+      "TheoryOfTime.advance_succ": [],
+      "TheoryOfTime.ite_true_eq": [],
+      "TheoryOfTime.ite_false_eq": [],
+      "TheoryOfTime.mod_add_one_mod": [
         "propext"
       ],
-      "PeriodicInertia.getElem1_of_eq_cons2": [],
-      "PeriodicInertia.filter_finRange_succ": [
+      "TheoryOfTime.getElem1_of_eq_cons2": [],
+      "TheoryOfTime.filter_finRange_succ": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countFin_eq_filter_finRange": [
+      "TheoryOfTime.countFin_eq_filter_finRange": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countFin_ext": [
+      "TheoryOfTime.countFin_ext": [
         "propext"
       ],
-      "PeriodicInertia.countFin_eq_zero_iff": [
+      "TheoryOfTime.countFin_eq_zero_iff": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countFin_pos_of_true": [
+      "TheoryOfTime.countFin_pos_of_true": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countFin_ge_two_of_two": [
+      "TheoryOfTime.countFin_ge_two_of_two": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bool_disjoint_or_count": [],
-      "PeriodicInertia.bool_and_not_right_disj": [],
-      "PeriodicInertia.bool_and_not_left_disj": [],
-      "PeriodicInertia.countFin_disjoint_or": [
+      "TheoryOfTime.bool_disjoint_or_count": [],
+      "TheoryOfTime.bool_and_not_right_disj": [],
+      "TheoryOfTime.bool_and_not_left_disj": [],
+      "TheoryOfTime.countFin_disjoint_or": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countAt_eq_stay_add_out": [
+      "TheoryOfTime.countAt_eq_stay_add_out": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.countAt_next_eq_stay_add_in": [
+      "TheoryOfTime.countAt_next_eq_stay_add_in": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.countAt_flow_balance": [
+      "TheoryOfTime.countAt_flow_balance": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumNatFin_add": [
+      "TheoryOfTime.sumNatFin_add": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumNatFin_eq_zero_of_all_zero": [
+      "TheoryOfTime.sumNatFin_eq_zero_of_all_zero": [
         "propext"
       ],
-      "PeriodicInertia.sumNatFin_delta": [
+      "TheoryOfTime.sumNatFin_delta": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumNatFin_countAt": [
+      "TheoryOfTime.sumNatFin_countAt": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumNatFin_le_of_le": [
+      "TheoryOfTime.sumNatFin_le_of_le": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumNatFin_eq_pointwise_of_le": [
+      "TheoryOfTime.sumNatFin_eq_pointwise_of_le": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.saturated_le_cap_forces_eq_cap": [
+      "TheoryOfTime.saturated_le_cap_forces_eq_cap": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.saturated_single_carrier_zero_moves": [
+      "TheoryOfTime.saturated_single_carrier_zero_moves": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ringSuccVal_eq_mod": [
+      "TheoryOfTime.ringSuccVal_eq_mod": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countFin_le_one_of_unique": [
+      "TheoryOfTime.countFin_le_one_of_unique": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.latchCycleTrajectory_unchanged_except": [
+      "TheoryOfTime.latchCycleTrajectory_unchanged_except": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.single_latch_unlocks_saturated_cycle_single_steps": [
+      "TheoryOfTime.single_latch_unlocks_saturated_cycle_single_steps": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.list_mem_split": [
+      "TheoryOfTime.list_mem_split": [
         "propext"
       ],
-      "PeriodicInertia.exists_index_of_mem": [
+      "TheoryOfTime.exists_index_of_mem": [
         "propext"
       ],
-      "PeriodicInertia.nodup_getElem_inj": [
+      "TheoryOfTime.nodup_getElem_inj": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.nodup_append_singleton": [
+      "TheoryOfTime.nodup_append_singleton": [
         "propext"
       ],
-      "PeriodicInertia.nodup_reverse_of_nodup": [
+      "TheoryOfTime.nodup_reverse_of_nodup": [
         "propext"
       ],
-      "PeriodicInertia.listPredCount_append": [
+      "TheoryOfTime.listPredCount_append": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.nodup_remove_middle": [
+      "TheoryOfTime.nodup_remove_middle": [
         "propext"
       ],
-      "PeriodicInertia.nodup_subset_length_le": [
+      "TheoryOfTime.nodup_subset_length_le": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.nodup_map_of_injective": [
+      "TheoryOfTime.nodup_map_of_injective": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.finRange_nodup_and_mem": [
+      "TheoryOfTime.finRange_nodup_and_mem": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.nodup_fin_length_le": [
+      "TheoryOfTime.nodup_fin_length_le": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.orbitPrefix_length": [
+      "TheoryOfTime.orbitPrefix_length": [
         "propext"
       ],
-      "PeriodicInertia.getElem_append_singleton_left": [],
-      "PeriodicInertia.getElem_append_singleton_last": [],
-      "PeriodicInertia.not_nodup_exists_repeat": [
+      "TheoryOfTime.getElem_append_singleton_left": [],
+      "TheoryOfTime.getElem_append_singleton_last": [],
+      "TheoryOfTime.not_nodup_exists_repeat": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.get_orbitPrefix": [
+      "TheoryOfTime.get_orbitPrefix": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.injective_fin_minimal_period": [
+      "TheoryOfTime.injective_fin_minimal_period": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumNatFin_const_one": [
+      "TheoryOfTime.sumNatFin_const_one": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.unit_countAt_injective_surjective": [
+      "TheoryOfTime.unit_countAt_injective_surjective": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.saturated_transition_zero_flow_balance_and_unit_cycles": [
+      "TheoryOfTime.saturated_transition_zero_flow_balance_and_unit_cycles": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.lockedSucc_injective_of_mutual": [],
-      "PeriodicInertia.rotateOne_length": [
+      "TheoryOfTime.lockedSucc_injective_of_mutual": [],
+      "TheoryOfTime.rotateOne_length": [
         "propext"
       ],
-      "PeriodicInertia.rotateList_length": [
+      "TheoryOfTime.rotateList_length": [
         "propext"
       ],
-      "PeriodicInertia.mem_rotateOne_iff": [
+      "TheoryOfTime.mem_rotateOne_iff": [
         "propext"
       ],
-      "PeriodicInertia.mem_rotateList_iff": [
+      "TheoryOfTime.mem_rotateList_iff": [
         "propext"
       ],
-      "PeriodicInertia.rotateOne_nodup": [
+      "TheoryOfTime.rotateOne_nodup": [
         "propext"
       ],
-      "PeriodicInertia.rotateList_nodup": [
+      "TheoryOfTime.rotateList_nodup": [
         "propext"
       ],
-      "PeriodicInertia.getElem_rotateOne": [
+      "TheoryOfTime.getElem_rotateOne": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.getElem_rotateList": [
+      "TheoryOfTime.getElem_rotateList": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.nextInCycle_not_mem": [
+      "TheoryOfTime.nextInCycle_not_mem": [
         "propext"
       ],
-      "PeriodicInertia.nextInCycle_cons_eq": [],
-      "PeriodicInertia.nextInCycle_cons_ne": [],
-      "PeriodicInertia.nextInCycle_append_rot": [
+      "TheoryOfTime.nextInCycle_cons_eq": [],
+      "TheoryOfTime.nextInCycle_cons_ne": [],
+      "TheoryOfTime.nextInCycle_append_rot": [
         "propext"
       ],
-      "PeriodicInertia.cycleShift_rotateOne_eq": [
+      "TheoryOfTime.cycleShift_rotateOne_eq": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.cycleShift_rotateList_eq": [
+      "TheoryOfTime.cycleShift_rotateList_eq": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.cycleShift_getElem": [
+      "TheoryOfTime.cycleShift_getElem": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.cycleShift_not_mem": [
+      "TheoryOfTime.cycleShift_not_mem": [
         "propext"
       ],
-      "PeriodicInertia.cycleShift_reverse_cancel": [
+      "TheoryOfTime.cycleShift_reverse_cancel": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.lockedCycle_iter_getElem": [
+      "TheoryOfTime.lockedCycle_iter_getElem": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mutual_lock_cycle_disjointness_and_leaderless_shift": [
+      "TheoryOfTime.mutual_lock_cycle_disjointness_and_leaderless_shift": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.four_ring_neighbor_check_counterexample": [
+      "TheoryOfTime.four_ring_neighbor_check_counterexample": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.listPredCount_eq_of_nodup_same_mem": [
+      "TheoryOfTime.listPredCount_eq_of_nodup_same_mem": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.listPredCount_map": [],
-      "PeriodicInertia.countFin_eq_listPredCount_finRange": [
+      "TheoryOfTime.listPredCount_map": [],
+      "TheoryOfTime.countFin_eq_listPredCount_finRange": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countFin_bijection_invariant": [
+      "TheoryOfTime.countFin_bijection_invariant": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.isConfirmedEscrowCycleBool_rotateOne": [
+      "TheoryOfTime.isConfirmedEscrowCycleBool_rotateOne": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.isConfirmedEscrowCycleBool_rotateList": [
+      "TheoryOfTime.isConfirmedEscrowCycleBool_rotateList": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.applyConfirmedCollectiveShift_of_false": [
+      "TheoryOfTime.applyConfirmedCollectiveShift_of_false": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.escrow_irrevocability_and_confirmed_collective_shift_safety": [
+      "TheoryOfTime.escrow_irrevocability_and_confirmed_collective_shift_safety": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.probeRingState_ext": [],
-      "PeriodicInertia.shiftBackVal_lt": [
+      "TheoryOfTime.probeRingState_ext": [],
+      "TheoryOfTime.shiftBackVal_lt": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.shiftBackVal_inj": [
+      "TheoryOfTime.shiftBackVal_inj": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.ringPredVal_spec": [
+      "TheoryOfTime.ringPredVal_spec": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.shiftBackVal_pred": [
+      "TheoryOfTime.shiftBackVal_pred": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.shiftBackVal_last_eq_succ": [
+      "TheoryOfTime.shiftBackVal_last_eq_succ": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.forwardedPrefix_length": [
+      "TheoryOfTime.forwardedPrefix_length": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.splitFirstPending_forwardedPrefix_append": [
+      "TheoryOfTime.splitFirstPending_forwardedPrefix_append": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_forwardedPrefix_iff": [
+      "TheoryOfTime.mem_forwardedPrefix_iff": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.finRange_take_append_step": [
+      "TheoryOfTime.finRange_take_append_step": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.oneProbeRound_intermediate": [
+      "TheoryOfTime.oneProbeRound_intermediate": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.oneProbeRound_step": [
+      "TheoryOfTime.oneProbeRound_step": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.oneProbeRound_final_intermediate": [
+      "TheoryOfTime.oneProbeRound_final_intermediate": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.oneProbeRound_final": [
+      "TheoryOfTime.oneProbeRound_final": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.advance_oneProbeRound_eq_expected": [
+      "TheoryOfTime.advance_oneProbeRound_eq_expected": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.probe_buffer_pcap_one_deadlock_vs_pcap_k_full_traversal": [
+      "TheoryOfTime.probe_buffer_pcap_one_deadlock_vs_pcap_k_full_traversal": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_then_assoc": [
+      "TheoryOfTime.causal_then_assoc": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_then_empty_left": [
+      "TheoryOfTime.causal_then_empty_left": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_then_empty_right": [
+      "TheoryOfTime.causal_then_empty_right": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.listCausalSummary_eq_foldl": [
+      "TheoryOfTime.listCausalSummary_eq_foldl": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.listCausalSummary_append": [
+      "TheoryOfTime.listCausalSummary_append": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.treeCausalSummary_eq_listCausalSummary": [
+      "TheoryOfTime.treeCausalSummary_eq_listCausalSummary": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.orientedPairHead_eq_summary": [
+      "TheoryOfTime.orientedPairHead_eq_summary": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.listCausalSummary_J_eq_pairwise": [
+      "TheoryOfTime.listCausalSummary_J_eq_pairwise": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_then_J_commutator": [
+      "TheoryOfTime.causal_then_J_commutator": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.listCausalSummary_reverse": [
+      "TheoryOfTime.listCausalSummary_reverse": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.palindrome_history_J_zero": [
+      "TheoryOfTime.palindrome_history_J_zero": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_history_monoid_and_reversal_laws": [
+      "TheoryOfTime.causal_history_monoid_and_reversal_laws": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.pole_summary_PQ": [
+      "TheoryOfTime.pole_summary_PQ": [
         "propext"
       ],
-      "PeriodicInertia.pole_list_J_eq_forward_sub_reverse": [
+      "TheoryOfTime.pole_list_J_eq_forward_sub_reverse": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_history_calibration_contrasts_and_boundary": [],
-      "PeriodicInertia.replicate_bilateralComposite_summary": [
+      "TheoryOfTime.causal_history_calibration_contrasts_and_boundary": [],
+      "TheoryOfTime.replicate_bilateralComposite_summary": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.unbound_primary_steps_vs_born_bilateral_composite": [
+      "TheoryOfTime.unbound_primary_steps_vs_born_bilateral_composite": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.netCausalSavings_strict_mono_int": [
+      "TheoryOfTime.netCausalSavings_strict_mono_int": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.memory_payoff_strict_monotone_and_exact_break_even": [
+      "TheoryOfTime.memory_payoff_strict_monotone_and_exact_break_even": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.two_child_work_decomposition": [
+      "TheoryOfTime.two_child_work_decomposition": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.relative_return_work_nonnegative": [
+      "TheoryOfTime.relative_return_work_nonnegative": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.shared_return_rate_has_no_relative_work": [
+      "TheoryOfTime.shared_return_rate_has_no_relative_work": [
         "propext"
       ],
-      "PeriodicInertia.opposite_returns_keep_positive_internal_work": [
+      "TheoryOfTime.opposite_returns_keep_positive_internal_work": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.equal_children_exchange_preserves_work": [
+      "TheoryOfTime.equal_children_exchange_preserves_work": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.unequal_width_exchange_changes_work": [],
-      "PeriodicInertia.private_cut_fold": [
+      "TheoryOfTime.unequal_width_exchange_changes_work": [],
+      "TheoryOfTime.private_cut_fold": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.private_cut_composition": [
+      "TheoryOfTime.private_cut_composition": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.decoded_private_cut_fold": [
+      "TheoryOfTime.decoded_private_cut_fold": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.undelivered_cut_stays_open": [
+      "TheoryOfTime.undelivered_cut_stays_open": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.concurrent_returns_closed": [
+      "TheoryOfTime.concurrent_returns_closed": [
         "propext"
       ],
-      "PeriodicInertia.concurrent_returns_not_early": [
+      "TheoryOfTime.concurrent_returns_not_early": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.quiet_components_compose": [
+      "TheoryOfTime.quiet_components_compose": [
         "propext"
       ],
-      "PeriodicInertia.guarded_prefix_continuation": [],
-      "PeriodicInertia.join_two_rings": [
+      "TheoryOfTime.guarded_prefix_continuation": [],
+      "TheoryOfTime.join_two_rings": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ring_read": [
+      "TheoryOfTime.ring_read": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ring_advance": [
+      "TheoryOfTime.ring_advance": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ring_returns": [
+      "TheoryOfTime.ring_returns": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ring_first_return": [
+      "TheoryOfTime.ring_first_return": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.joined_return": [
+      "TheoryOfTime.joined_return": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.joined_first_return": [
+      "TheoryOfTime.joined_first_return": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.coupling_reversible": [
+      "TheoryOfTime.coupling_reversible": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.encounter_conserves_occupants": [
+      "TheoryOfTime.encounter_conserves_occupants": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.v4_cocycle_diagonal_from_antisymmetry": [],
-      "PeriodicInertia.v4_cyclic_cocycle_forces_double_return": [],
-      "PeriodicInertia.v4_all_512_tables_classification": [
+      "TheoryOfTime.v4_cocycle_diagonal_from_antisymmetry": [],
+      "TheoryOfTime.v4_cyclic_cocycle_forces_double_return": [],
+      "TheoryOfTime.v4_all_512_tables_classification": [
         "propext"
       ],
-      "PeriodicInertia.v4_normalized_table_roundtrip": [
+      "TheoryOfTime.v4_normalized_table_roundtrip": [
         "propext"
       ],
-      "PeriodicInertia.foldBoolTree_and_step": [
+      "TheoryOfTime.foldBoolTree_and_step": [
         "propext"
       ],
-      "PeriodicInertia.v4_tree_exact_two_q8_bits": [
+      "TheoryOfTime.v4_tree_exact_two_q8_bits": [
         "propext"
       ],
-      "PeriodicInertia.v4_normalized_function_cyclic_cocycle_iff_two_q8_tables": [
+      "TheoryOfTime.v4_normalized_function_cyclic_cocycle_iff_two_q8_tables": [
         "propext"
       ],
-      "PeriodicInertia.f2Bilinear_zero_left": [],
-      "PeriodicInertia.f2Bilinear_zero_right": [],
-      "PeriodicInertia.f2_polar_identity": [],
-      "PeriodicInertia.f2_symp_bilinear_right": [],
-      "PeriodicInertia.f2_central_extension_associative": [],
-      "PeriodicInertia.f2_bilinear_anisotropic_forbids_three_generators": [],
-      "PeriodicInertia.bvecSnoc_init_last": [
+      "TheoryOfTime.f2Bilinear_zero_left": [],
+      "TheoryOfTime.f2Bilinear_zero_right": [],
+      "TheoryOfTime.f2_polar_identity": [],
+      "TheoryOfTime.f2_symp_bilinear_right": [],
+      "TheoryOfTime.f2_central_extension_associative": [],
+      "TheoryOfTime.f2_bilinear_anisotropic_forbids_three_generators": [],
+      "TheoryOfTime.bvecSnoc_init_last": [
         "propext"
       ],
-      "PeriodicInertia.bvecInit_snoc": [
+      "TheoryOfTime.bvecInit_snoc": [
         "propext"
       ],
-      "PeriodicInertia.bvecLast_snoc": [
+      "TheoryOfTime.bvecLast_snoc": [
         "propext"
       ],
-      "PeriodicInertia.bvecRotLeft_rotRight": [
+      "TheoryOfTime.bvecRotLeft_rotRight": [
         "propext"
       ],
-      "PeriodicInertia.bvecRotRight_rotLeft": [
+      "TheoryOfTime.bvecRotRight_rotLeft": [
         "propext"
       ],
-      "PeriodicInertia.bvecAnd_xor_left": [
+      "TheoryOfTime.bvecAnd_xor_left": [
         "propext"
       ],
-      "PeriodicInertia.bvecAnd_xor_right": [
+      "TheoryOfTime.bvecAnd_xor_right": [
         "propext"
       ],
-      "PeriodicInertia.bvecSnoc_xor": [
+      "TheoryOfTime.bvecSnoc_xor": [
         "propext"
       ],
-      "PeriodicInertia.bvecRotLeft_xor": [
+      "TheoryOfTime.bvecRotLeft_xor": [
         "propext"
       ],
-      "PeriodicInertia.ringOmega_bilinear_and_assoc": [
+      "TheoryOfTime.ringOmega_bilinear_and_assoc": [
         "propext"
       ],
-      "PeriodicInertia.bvecInit_and": [
+      "TheoryOfTime.bvecInit_and": [
         "propext"
       ],
-      "PeriodicInertia.bvecLast_and": [
+      "TheoryOfTime.bvecLast_and": [
         "propext"
       ],
-      "PeriodicInertia.bvecInit_xor": [
+      "TheoryOfTime.bvecInit_xor": [
         "propext"
       ],
-      "PeriodicInertia.bvecLast_xor": [
+      "TheoryOfTime.bvecLast_xor": [
         "propext"
       ],
-      "PeriodicInertia.bvecRotRight_and": [
+      "TheoryOfTime.bvecRotRight_and": [
         "propext"
       ],
-      "PeriodicInertia.bvecRotRight_xor": [
+      "TheoryOfTime.bvecRotRight_xor": [
         "propext"
       ],
-      "PeriodicInertia.bvecPopcnt_snoc": [
+      "TheoryOfTime.bvecPopcnt_snoc": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecOddPopcnt_snoc": [
+      "TheoryOfTime.bvecOddPopcnt_snoc": [
         "propext"
       ],
-      "PeriodicInertia.bvecPopcnt_rotLeft": [
+      "TheoryOfTime.bvecPopcnt_rotLeft": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecOddPopcnt_rotLeft": [
+      "TheoryOfTime.bvecOddPopcnt_rotLeft": [
         "propext"
       ],
-      "PeriodicInertia.bvecPopcnt_rotRight": [
+      "TheoryOfTime.bvecPopcnt_rotRight": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecOddPopcnt_rotRight": [
+      "TheoryOfTime.bvecOddPopcnt_rotRight": [
         "propext"
       ],
-      "PeriodicInertia.ringOmega_and_hamming_shift_invariant": [
+      "TheoryOfTime.ringOmega_and_hamming_shift_invariant": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.ringOmega_rotLeft_invariant": [
+      "TheoryOfTime.ringOmega_rotLeft_invariant": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.ring_n2_degenerate_and_n4_commutative": [
+      "TheoryOfTime.ring_n2_degenerate_and_n4_commutative": [
         "propext"
       ],
-      "PeriodicInertia.ring_n3_universal_double_return_and_hurwitz_automorphism": [
+      "TheoryOfTime.ring_n3_universal_double_return_and_hurwitz_automorphism": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ring_n3_hurwitz_signed_intertwining_and_outer_on_q8": [
+      "TheoryOfTime.ring_n3_hurwitz_signed_intertwining_and_outer_on_q8": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecAnd_zero_left": [
+      "TheoryOfTime.bvecAnd_zero_left": [
         "propext"
       ],
-      "PeriodicInertia.bvecAnd_cons_false_zero_left": [
+      "TheoryOfTime.bvecAnd_cons_false_zero_left": [
         "propext"
       ],
-      "PeriodicInertia.bvecSnoc_zero_succ": [],
-      "PeriodicInertia.bvecAnd_snoc": [
+      "TheoryOfTime.bvecSnoc_zero_succ": [],
+      "TheoryOfTime.bvecAnd_snoc": [
         "propext"
       ],
-      "PeriodicInertia.ring_n_ge_4_breaks_universal_double_return": [
+      "TheoryOfTime.ring_n_ge_4_breaks_universal_double_return": [
         "propext"
       ],
-      "PeriodicInertia.ring3Trans_comp_law": [
+      "TheoryOfTime.ring3Trans_comp_law": [
         "propext"
       ],
-      "PeriodicInertia.mem_allBVec": [
+      "TheoryOfTime.mem_allBVec": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_allRing3States": [
+      "TheoryOfTime.mem_allRing3States": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.ring3_automaton_generates_exact_q8_in_sym16": [
+      "TheoryOfTime.ring3_automaton_generates_exact_q8_in_sym16": [
         "propext"
       ],
-      "PeriodicInertia.homomorphic_parity_sign_always_symmetric": [],
-      "PeriodicInertia.bvec_hamming_distances_abc": [
+      "TheoryOfTime.homomorphic_parity_sign_always_symmetric": [],
+      "TheoryOfTime.bvec_hamming_distances_abc": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCM4_eq_32_abc": [
+      "TheoryOfTime.bvecCM4_eq_32_abc": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCounts_snoc": [
+      "TheoryOfTime.bvecCounts_snoc": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCounts_rotLeft": [
+      "TheoryOfTime.bvecCounts_rotLeft": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCounts_rotRight": [
+      "TheoryOfTime.bvecCounts_rotRight": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.generatesRingQ8_rotRight": [
+      "TheoryOfTime.generatesRingQ8_rotRight": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.generatesRingQ8_sum_diag_redundant": [
+      "TheoryOfTime.generatesRingQ8_sum_diag_redundant": [
         "propext"
       ],
-      "PeriodicInertia.bvecXor_four": [
+      "TheoryOfTime.bvecXor_four": [
         "propext"
       ],
-      "PeriodicInertia.bvecXor_ite_same": [
+      "TheoryOfTime.bvecXor_ite_same": [
         "propext"
       ],
-      "PeriodicInertia.ringOmega_linComb": [
+      "TheoryOfTime.ringOmega_linComb": [
         "propext"
       ],
-      "PeriodicInertia.generatesRingQ8_subgroup_isomorphism": [
+      "TheoryOfTime.generatesRingQ8_subgroup_isomorphism": [
         "propext"
       ],
-      "PeriodicInertia.bvecCount11_zero_left": [
+      "TheoryOfTime.bvecCount11_zero_left": [
         "propext"
       ],
-      "PeriodicInertia.algebraic_q8_vs_geometric_volume_separation": [
+      "TheoryOfTime.algebraic_q8_vs_geometric_volume_separation": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCount01_zero_both": [
+      "TheoryOfTime.bvecCount01_zero_both": [
         "propext"
       ],
-      "PeriodicInertia.bvecCount10_zero_both": [
+      "TheoryOfTime.bvecCount10_zero_both": [
         "propext"
       ],
-      "PeriodicInertia.minimal_packet_base_properties": [
+      "TheoryOfTime.minimal_packet_base_properties": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.minimal_3d_packet_all_n_ge_7_and_shifts": [
+      "TheoryOfTime.minimal_3d_packet_all_n_ge_7_and_shifts": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecOddPopcnt_eq_mod2": [
+      "TheoryOfTime.bvecOddPopcnt_eq_mod2": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCount_nonneg": [
+      "TheoryOfTime.bvecCount_nonneg": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.even_subspace_abc_same_parity_and_min_sum": [
+      "TheoryOfTime.even_subspace_abc_same_parity_and_min_sum": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecGetNat_snoc_lt": [
+      "TheoryOfTime.bvecGetNat_snoc_lt": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecGetNat_rotLeft_lt": [
+      "TheoryOfTime.bvecGetNat_rotLeft_lt": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecRotLeftIter_shift": [],
-      "PeriodicInertia.bvecGetNat_rotLeftIter_zero": [
+      "TheoryOfTime.bvecRotLeftIter_shift": [],
+      "TheoryOfTime.bvecGetNat_rotLeftIter_zero": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.exists_common_bit_of_count11_pos": [
+      "TheoryOfTime.exists_common_bit_of_count11_pos": [
         "propext"
       ],
-      "PeriodicInertia.bvecPopcnt_zero": [
+      "TheoryOfTime.bvecPopcnt_zero": [
         "propext"
       ],
-      "PeriodicInertia.bvecPopcnt_eq_zero_iff": [
+      "TheoryOfTime.bvecPopcnt_eq_zero_iff": [
         "propext"
       ],
-      "PeriodicInertia.popcnt1_cons_true_omega": [
+      "TheoryOfTime.popcnt1_cons_true_omega": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCount10_self": [
+      "TheoryOfTime.bvecCount10_self": [
         "propext"
       ],
-      "PeriodicInertia.xor_first_last_omega_false": [
+      "TheoryOfTime.xor_first_last_omega_false": [
         "propext"
       ],
-      "PeriodicInertia.ring_q8_positive_volume_requires_five_sites": [
+      "TheoryOfTime.ring_q8_positive_volume_requires_five_sites": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.embedWindow5_indep_of_m": [
+      "TheoryOfTime.embedWindow5_indep_of_m": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.window5_zero_solutions_at_m0": [
+      "TheoryOfTime.window5_zero_solutions_at_m0": [
         "propext"
       ],
-      "PeriodicInertia.no_3d_q8_packet_in_five_tick_window_all_n_ge_7": [
+      "TheoryOfTime.no_3d_q8_packet_in_five_tick_window_all_n_ge_7": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecZero_of_all_getNat_false": [
+      "TheoryOfTime.bvecZero_of_all_getNat_false": [
         "propext"
       ],
-      "PeriodicInertia.bvecRotRightIter_shift": [
+      "TheoryOfTime.bvecRotRightIter_shift": [
         "propext"
       ],
-      "PeriodicInertia.bvecRotRightIter_rotLeftIter": [
+      "TheoryOfTime.bvecRotRightIter_rotLeftIter": [
         "propext"
       ],
-      "PeriodicInertia.supportedInShifted5Window_eq_embedWindow5": [
+      "TheoryOfTime.supportedInShifted5Window_eq_embedWindow5": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.no_3d_q8_packet_supported_in_five_tick_window": [
+      "TheoryOfTime.no_3d_q8_packet_supported_in_five_tick_window": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.doubled_count11_eq_origin_hamming_gram": [
+      "TheoryOfTime.doubled_count11_eq_origin_hamming_gram": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.n9_two_shifted_packets_det48_and_partial_anticommutator": [
+      "TheoryOfTime.n9_two_shifted_packets_det48_and_partial_anticommutator": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_swap6": [
+      "TheoryOfTime.sumFin_swap6": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_mul_right6": [
+      "TheoryOfTime.sumFin_mul_right6": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.n9_two_shifted_packets_gram_trivial_kernel": [
+      "TheoryOfTime.n9_two_shifted_packets_gram_trivial_kernel": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.integer_schur_complement_3d_exit_criterion": [
+      "TheoryOfTime.integer_schur_complement_3d_exit_criterion": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cl4FnMul_fnOne_vec3": [
+      "TheoryOfTime.cl4FnMul_fnOne_vec3": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.q8_and_cl2_holonomy_trivial_iff_central_sign": [
+      "TheoryOfTime.q8_and_cl2_holonomy_trivial_iff_central_sign": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ab_vs_ba_active_branch_separation": [
+      "TheoryOfTime.ab_vs_ba_active_branch_separation": [
         "propext"
       ],
-      "PeriodicInertia.double_impulse_inverts_branch_quadruple_restores": [
+      "TheoryOfTime.double_impulse_inverts_branch_quadruple_restores": [
         "propext"
       ],
-      "PeriodicInertia.twoSiteBareStep_pullback_and_evenPair_q8_bridge": [
+      "TheoryOfTime.twoSiteBareStep_pullback_and_evenPair_q8_bridge": [
         "propext"
       ],
-      "PeriodicInertia.advance_twoSiteBareStep_mod3": [
+      "TheoryOfTime.advance_twoSiteBareStep_mod3": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.twoSiteBareStep_asymmetry_eq_chiThree": [
+      "TheoryOfTime.twoSiteBareStep_asymmetry_eq_chiThree": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.chiThree_multiplicative": [
+      "TheoryOfTime.chiThree_multiplicative": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.n5_coplanar_lag_asymmetry_breaks_multiplicativity": [
+      "TheoryOfTime.n5_coplanar_lag_asymmetry_breaks_multiplicativity": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecQuadResidual_nonneg": [
+      "TheoryOfTime.bvecQuadResidual_nonneg": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecQuadResidual_eq_zero_iff_sitewise": [
+      "TheoryOfTime.bvecQuadResidual_eq_zero_iff_sitewise": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecQuadResidual_eq_gram_quadratic": [
+      "TheoryOfTime.bvecQuadResidual_eq_gram_quadratic": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecCount11_symm": [
+      "TheoryOfTime.bvecCount11_symm": [
         "propext"
       ],
-      "PeriodicInertia.bvec_gram4_nonneg_and_integer_squeeze": [
+      "TheoryOfTime.bvec_gram4_nonneg_and_integer_squeeze": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.run_append": [],
-      "PeriodicInertia.future_refl": [],
-      "PeriodicInertia.future_symm": [],
-      "PeriodicInertia.future_trans": [],
-      "PeriodicInertia.future_observe": [],
-      "PeriodicInertia.future_step": [],
-      "PeriodicInertia.future_trace": [
+      "TheoryOfTime.run_append": [],
+      "TheoryOfTime.future_refl": [],
+      "TheoryOfTime.future_symm": [],
+      "TheoryOfTime.future_trans": [],
+      "TheoryOfTime.future_observe": [],
+      "TheoryOfTime.future_step": [],
+      "TheoryOfTime.future_trace": [
         "propext"
       ],
-      "PeriodicInertia.bisimulation_sound": [],
-      "PeriodicInertia.future_is_greatest_bisimulation": [],
-      "PeriodicInertia.representation_run": [],
-      "PeriodicInertia.representation_observation": [],
-      "PeriodicInertia.safe_merge": [],
-      "PeriodicInertia.diagnostics_erasure": [],
-      "PeriodicInertia.advance_add": [],
-      "PeriodicInertia.fold_blocks": [
+      "TheoryOfTime.bisimulation_sound": [],
+      "TheoryOfTime.future_is_greatest_bisimulation": [],
+      "TheoryOfTime.representation_run": [],
+      "TheoryOfTime.representation_observation": [],
+      "TheoryOfTime.safe_merge": [],
+      "TheoryOfTime.diagnostics_erasure": [],
+      "TheoryOfTime.advance_add": [],
+      "TheoryOfTime.fold_blocks": [
         "propext"
       ],
-      "PeriodicInertia.periodic_return": [
+      "TheoryOfTime.periodic_return": [
         "propext"
       ],
-      "PeriodicInertia.periodic_remainder": [
+      "TheoryOfTime.periodic_remainder": [
         "propext"
       ],
-      "PeriodicInertia.folded_intervention": [
+      "TheoryOfTime.folded_intervention": [
         "propext"
       ],
-      "PeriodicInertia.changed_law_intervention": [
+      "TheoryOfTime.changed_law_intervention": [
         "propext"
       ],
-      "PeriodicInertia.causal_cone": [],
-      "PeriodicInertia.relative_return_continues": [],
-      "PeriodicInertia.counter_return_rectangle": [
+      "TheoryOfTime.causal_cone": [],
+      "TheoryOfTime.relative_return_continues": [],
+      "TheoryOfTime.counter_return_rectangle": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.counter_return_positive": [
+      "TheoryOfTime.counter_return_positive": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.elastic_rebinding_condition": [
+      "TheoryOfTime.elastic_rebinding_condition": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.return_transfer_energy": [
+      "TheoryOfTime.return_transfer_energy": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.return_transfer_momentum": [
+      "TheoryOfTime.return_transfer_momentum": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.elastic_return_work": [
+      "TheoryOfTime.elastic_return_work": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.two_word_work": [
+      "TheoryOfTime.two_word_work": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.source_emission_energy": [
+      "TheoryOfTime.source_emission_energy": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.source_emission_momentum": [
+      "TheoryOfTime.source_emission_momentum": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.closed_source_target_balance": [
+      "TheoryOfTime.closed_source_target_balance": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.capture_and_radiation_balance": [
+      "TheoryOfTime.capture_and_radiation_balance": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.rest_word_identity": [
+      "TheoryOfTime.rest_word_identity": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.retained_word_work_factor": [
+      "TheoryOfTime.retained_word_work_factor": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.retained_word_cannot_below_rest": [
+      "TheoryOfTime.retained_word_cannot_below_rest": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.small_recoil_cohorts": [
+      "TheoryOfTime.small_recoil_cohorts": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.small_recoil_retains_links": [
+      "TheoryOfTime.small_recoil_retains_links": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.small_recoil_word": [
+      "TheoryOfTime.small_recoil_word": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.small_recoil_direction": [
+      "TheoryOfTime.small_recoil_direction": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.small_recoil_inertial_estimate": [
+      "TheoryOfTime.small_recoil_inertial_estimate": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.low_recoil_work_error": [
+      "TheoryOfTime.low_recoil_work_error": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.return_clock_transport_budget": [
+      "TheoryOfTime.return_clock_transport_budget": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.Examples.duplicate_all_futures": [
+      "TheoryOfTime.Examples.duplicate_all_futures": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.Examples.hidden_equal_now": [
+      "TheoryOfTime.Examples.hidden_equal_now": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.Examples.hidden_different_future": [
+      "TheoryOfTime.Examples.hidden_different_future": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.Examples.memory_equal_now": [
+      "TheoryOfTime.Examples.memory_equal_now": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.Examples.memory_distinguished_by_contact": [
+      "TheoryOfTime.Examples.memory_distinguished_by_contact": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.Examples.retained_relation_is_causal": [
+      "TheoryOfTime.Examples.retained_relation_is_causal": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.Examples.homogeneous_state_returns_early": [
+      "TheoryOfTime.Examples.homogeneous_state_returns_early": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.action_identity": [
+      "TheoryOfTime.action_identity": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.action_composition": [
+      "TheoryOfTime.action_composition": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.exchange_matches_swap": [
+      "TheoryOfTime.exchange_matches_swap": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.exchange_conserves": [
+      "TheoryOfTime.exchange_conserves": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.action_power_correct": [
+      "TheoryOfTime.action_power_correct": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.compile_correct": [
+      "TheoryOfTime.compile_correct": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conduct_conserves": [
+      "TheoryOfTime.conduct_conserves": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.compiled_power_correct": [
+      "TheoryOfTime.compiled_power_correct": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.action_depends_on": [
+      "TheoryOfTime.action_depends_on": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.vector_function_agree": [
+      "TheoryOfTime.vector_function_agree": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.action_as_map": [
+      "TheoryOfTime.action_as_map": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.action_permutation_conserves": [
+      "TheoryOfTime.action_permutation_conserves": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.compiled_power_conserves": [
+      "TheoryOfTime.compiled_power_conserves": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.power_composition_bound": [
+      "TheoryOfTime.power_composition_bound": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.certificate_sound": [
+      "TheoryOfTime.certificate_sound": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.identity_stable": [
+      "TheoryOfTime.identity_stable": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.discovered_merge_sound": [
+      "TheoryOfTime.discovered_merge_sound": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.quotient_continuation": [
+      "TheoryOfTime.quotient_continuation": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.hierarchy_correct": [
+      "TheoryOfTime.hierarchy_correct": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.hierarchical_return_order": [
+      "TheoryOfTime.hierarchical_return_order": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.hierarchy_conserves": [
+      "TheoryOfTime.hierarchy_conserves": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.endpoint_returns_are_unshared": [
+      "TheoryOfTime.endpoint_returns_are_unshared": [
         "propext"
       ],
-      "PeriodicInertia.orbit_length_from_owned_word": [
+      "TheoryOfTime.orbit_length_from_owned_word": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sum_orbit_dot": [
+      "TheoryOfTime.sum_orbit_dot": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sum_affine_dot": [
+      "TheoryOfTime.sum_affine_dot": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sum_orbit_lengths": [
+      "TheoryOfTime.sum_orbit_lengths": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.all_orbits_twice_retention": [
+      "TheoryOfTime.all_orbits_twice_retention": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.parallel_continuation_adds_no_encounter": [
+      "TheoryOfTime.parallel_continuation_adds_no_encounter": [
         "propext"
       ],
-      "PeriodicInertia.opposed_pair_adds_four": [],
-      "PeriodicInertia.rest_orbit_is_twice_word": [
+      "TheoryOfTime.opposed_pair_adds_four": [],
+      "TheoryOfTime.rest_orbit_is_twice_word": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.rest_retention_is_word_square": [
+      "TheoryOfTime.rest_retention_is_word_square": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.rest_root_is_word_length": [
+      "TheoryOfTime.rest_root_is_word_length": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.incidence_two_halves_restore": [],
-      "PeriodicInertia.incidence_handover_conserves": [],
-      "PeriodicInertia.extend_cut_preserves_prefix": [
+      "TheoryOfTime.incidence_two_halves_restore": [],
+      "TheoryOfTime.incidence_handover_conserves": [],
+      "TheoryOfTime.extend_cut_preserves_prefix": [
         "propext"
       ],
-      "PeriodicInertia.release_cut_preserves_obligations": [
+      "TheoryOfTime.release_cut_preserves_obligations": [
         "propext"
       ],
-      "PeriodicInertia.even_handover_batch": [
+      "TheoryOfTime.even_handover_batch": [
         "propext"
       ],
-      "PeriodicInertia.odd_handover_batch_keeps_cut": [
+      "TheoryOfTime.odd_handover_batch_keeps_cut": [
         "propext"
       ],
-      "PeriodicInertia.exchange_additive_balance": [
+      "TheoryOfTime.exchange_additive_balance": [
         "propext"
       ],
-      "PeriodicInertia.fixed_count_needs_energy_clock_calibration": [
+      "TheoryOfTime.fixed_count_needs_energy_clock_calibration": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.encounter_keeps_routing": [
+      "TheoryOfTime.encounter_keeps_routing": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.memory_step_conserves": [
+      "TheoryOfTime.memory_step_conserves": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.memory_run_conserves": [
+      "TheoryOfTime.memory_run_conserves": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.pass_keeps_form": [
+      "TheoryOfTime.pass_keeps_form": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.pass_many_correct": [
+      "TheoryOfTime.pass_many_correct": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.separate_participation": [
+      "TheoryOfTime.separate_participation": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.weave_handover_conserves": [],
-      "PeriodicInertia.complete_owner_rows": [
+      "TheoryOfTime.weave_handover_conserves": [],
+      "TheoryOfTime.complete_owner_rows": [
         "propext"
       ],
-      "PeriodicInertia.closed_weave_preserves_rectangle": [
+      "TheoryOfTime.closed_weave_preserves_rectangle": [
         "propext"
       ],
-      "PeriodicInertia.binary_relay_changes_body_rectangle": [],
-      "PeriodicInertia.binary_relay_rest_invariant_changes": [],
-      "PeriodicInertia.binary_relay_actual_exchange": [
+      "TheoryOfTime.binary_relay_changes_body_rectangle": [],
+      "TheoryOfTime.binary_relay_rest_invariant_changes": [],
+      "TheoryOfTime.binary_relay_actual_exchange": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.spatial_incidence_induction": [
+      "TheoryOfTime.spatial_incidence_induction": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.spatial_elastic_work": [
+      "TheoryOfTime.spatial_elastic_work": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.port_inventory_unit": [
+      "TheoryOfTime.port_inventory_unit": [
         "propext"
       ],
-      "PeriodicInertia.unshared_port_returns_nonnegative": [
+      "TheoryOfTime.unshared_port_returns_nonnegative": [
         "propext"
       ],
-      "PeriodicInertia.spatial_word_rest_identity": [
+      "TheoryOfTime.spatial_word_rest_identity": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.spatial_recoil_five": [],
-      "PeriodicInertia.spatial_recoil_nine": [],
-      "PeriodicInertia.no_fixed_gravity_carrier_price": [
+      "TheoryOfTime.spatial_recoil_five": [],
+      "TheoryOfTime.spatial_recoil_nine": [],
+      "TheoryOfTime.no_fixed_gravity_carrier_price": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.motion_moments_compose": [
+      "TheoryOfTime.motion_moments_compose": [
         "propext"
       ],
-      "PeriodicInertia.motion_moments_associative": [
+      "TheoryOfTime.motion_moments_associative": [
         "propext"
       ],
-      "PeriodicInertia.zero_impulse_can_retain_transport": [],
-      "PeriodicInertia.retained_before_execute": [
+      "TheoryOfTime.zero_impulse_can_retain_transport": [],
+      "TheoryOfTime.retained_before_execute": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.retained_before_work": [],
-      "PeriodicInertia.more_retention_more_work": [
+      "TheoryOfTime.retained_before_work": [],
+      "TheoryOfTime.more_retention_more_work": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.phase_cut_preserves_work": [
+      "TheoryOfTime.phase_cut_preserves_work": [
         "propext"
       ],
-      "PeriodicInertia.phase_cut_preserves_release": [
+      "TheoryOfTime.phase_cut_preserves_release": [
         "propext"
       ],
-      "PeriodicInertia.return_word_work": [
+      "TheoryOfTime.return_word_work": [
         "propext"
       ],
-      "PeriodicInertia.advance_start_commutes": [],
-      "PeriodicInertia.return_word_releases": [
+      "TheoryOfTime.advance_start_commutes": [],
+      "TheoryOfTime.return_word_releases": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.return_word_phase_independent": [
+      "TheoryOfTime.return_word_phase_independent": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.return_blocks_release": [
+      "TheoryOfTime.return_blocks_release": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.return_ratio_positive": [
+      "TheoryOfTime.return_ratio_positive": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.return_ratio_at_most_one": [
+      "TheoryOfTime.return_ratio_at_most_one": [
         "propext"
       ],
-      "PeriodicInertia.return_ratio_cross_monotone": [
+      "TheoryOfTime.return_ratio_cross_monotone": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.common_burden_phase_independent": [],
-      "PeriodicInertia.common_burden_positive": [],
-      "PeriodicInertia.common_burden_monotone": [
+      "TheoryOfTime.common_burden_phase_independent": [],
+      "TheoryOfTime.common_burden_positive": [],
+      "TheoryOfTime.common_burden_monotone": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mutual_renewal_balance": [
+      "TheoryOfTime.mutual_renewal_balance": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.period_burden_local": [
+      "TheoryOfTime.period_burden_local": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.period_burden_causal": [
+      "TheoryOfTime.period_burden_causal": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.transfer_ledger_balanced": [
+      "TheoryOfTime.transfer_ledger_balanced": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.joined_transfer_ledgers_balanced": [
+      "TheoryOfTime.joined_transfer_ledgers_balanced": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.marker_exchange": [
+      "TheoryOfTime.moved_continuation_future": [
+        "propext"
+      ],
+      "TheoryOfTime.moved_continuation_return": [
+        "propext"
+      ],
+      "TheoryOfTime.moved_resident_keeps_identity": [
+        "propext"
+      ],
+      "TheoryOfTime.two_site_seam_preserves_tagged_body": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.phase_marker_injective": [
+      "TheoryOfTime.intrinsic_return_closed": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.marker_walk": [
+      "TheoryOfTime.intrinsic_return_preserves_participants": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.phase_transfer_commutes": [
+      "TheoryOfTime.intrinsic_return_folded": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.phase_backward_forward": [
+      "TheoryOfTime.independent_exchanges_commute": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.phase_forward_backward": [
+      "TheoryOfTime.causal_reference_interval": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.phase_indices_decode": [
+      "TheoryOfTime.opposed_continuations_balance": [
         "propext",
         "Quot.sound"
+      ],
+      "TheoryOfTime.retained_transport_residue": [
+        "propext"
+      ],
+      "TheoryOfTime.retained_transport_next_return": [
+        "propext"
       ],
-      "PeriodicInertia.phase_memory_encoding_injective": [
+      "TheoryOfTime.exchange_binding_commutes": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.phase_forward_refines_binary": [
+      "TheoryOfTime.relay_word_inventory": [],
+      "TheoryOfTime.relay_positive_measure": [],
+      "TheoryOfTime.opened_pair_positive_measure": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.action_preserves_uniform": [
+      "TheoryOfTime.returned_member_positive_measure": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
-      ],
-      "PeriodicInertia.spinor_teleport_double_return": [
-        "propext"
       ],
-      "PeriodicInertia.spinor_teleport_single_return_inverts_sheet": [
+      "TheoryOfTime.participation_measure_nonnegative": [],
+      "TheoryOfTime.directed_square_increment": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.spinor_teleport_additive": [
-        "propext"
+      "TheoryOfTime.causal_path_cut_telescopes": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.three_state_spins_solve_all_16_gates": [
-        "propext"
+      "TheoryOfTime.returned_source_crosses_cut_once": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.laplace_frame_shift_invariant": [
+      "TheoryOfTime.marker_exchange": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sierpinski_senior_exceeds_gap": [
+      "TheoryOfTime.phase_marker_injective": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.readout_fold_matches_sierpinski": [
+      "TheoryOfTime.marker_walk": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.hanoi_top_down_solves_odd_and_even": [
-        "propext"
-      ],
-      "PeriodicInertia.xor_cayley_menger_eq_32_abc": [
+      "TheoryOfTime.phase_transfer_commutes": [
         "propext",
         "Classical.choice",
         "Quot.sound"
-      ],
-      "PeriodicInertia.disjoint_tapes_cm4_trap": [],
-      "PeriodicInertia.q8_mul_associative": [],
-      "PeriodicInertia.q8_nonscalar_double_return": [],
-      "PeriodicInertia.anticommute_of_double_return": [
-        "propext"
       ],
-      "PeriodicInertia.third_generator_commutes_with_pair": [],
-      "PeriodicInertia.universal_double_return_forbids_third_generator": [
-        "propext"
+      "TheoryOfTime.phase_backward_forward": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.cl4_basis_associative": [
+      "TheoryOfTime.phase_forward_backward": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cl4_square_mod4_law": [
+      "TheoryOfTime.phase_indices_decode": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.car_fermion_and_path_identities": [
+      "TheoryOfTime.phase_memory_encoding_injective": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.hurwitz_3d_axis_three_cycle": [
+      "TheoryOfTime.phase_forward_refines_binary": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.counterexample_4d_u_and_even_subalg_split": [
+      "TheoryOfTime.action_preserves_uniform": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.fraction_turn_four": [],
-      "PeriodicInertia.fraction_turn_shift_inward": [],
-      "PeriodicInertia.fraction_turn_shift_outward": [],
-      "PeriodicInertia.fraction_turn_radial_carry": [],
-      "PeriodicInertia.fraction_turn_radial_hold": [],
-      "PeriodicInertia.radial_youngest_front_is_retained": [
+      "TheoryOfTime.spinor_teleport_double_return": [
         "propext"
       ],
-      "PeriodicInertia.radial_return_passes_to_older": [
-        "propext"
-      ],
-      "PeriodicInertia.radial_strike_preserves_rings": [
-        "propext"
-      ],
-      "PeriodicInertia.radial_two_arrivals_close": [
-        "propext"
-      ],
-      "PeriodicInertia.radial_admission_preserves_owners": [
-        "propext"
-      ],
-      "PeriodicInertia.radial_release_preserves_owners": [
-        "propext"
-      ],
-      "PeriodicInertia.radial_circulation_preserves_owners": [
-        "propext"
-      ],
-      "PeriodicInertia.spatial_retention_work": [
+      "TheoryOfTime.spinor_teleport_single_return_inverts_sheet": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.radial_absorption_changes_rest_incidence": [],
-      "PeriodicInertia.moved_continuation_future": [
+      "TheoryOfTime.spinor_teleport_additive": [
         "propext"
       ],
-      "PeriodicInertia.moved_continuation_return": [
+      "TheoryOfTime.three_state_spins_solve_all_16_gates": [
         "propext"
-      ],
-      "PeriodicInertia.moved_resident_keeps_identity": [
-        "propext"
-      ],
-      "PeriodicInertia.two_site_seam_preserves_tagged_body": [
-        "propext",
-        "Quot.sound"
       ],
-      "PeriodicInertia.intrinsic_return_closed": [
+      "TheoryOfTime.laplace_frame_shift_invariant": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.intrinsic_return_preserves_participants": [
+      "TheoryOfTime.sierpinski_senior_exceeds_gap": [
         "propext",
-        "Quot.sound"
-      ],
-      "PeriodicInertia.intrinsic_return_folded": [
-        "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.independent_exchanges_commute": [
+      "TheoryOfTime.readout_fold_matches_sierpinski": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_reference_interval": [
-        "propext",
-        "Classical.choice",
-        "Quot.sound"
+      "TheoryOfTime.hanoi_top_down_solves_odd_and_even": [
+        "propext"
       ],
-      "PeriodicInertia.opposed_continuations_balance": [
+      "TheoryOfTime.xor_cayley_menger_eq_32_abc": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.retained_transport_residue": [
+      "TheoryOfTime.disjoint_tapes_cm4_trap": [],
+      "TheoryOfTime.q8_mul_associative": [],
+      "TheoryOfTime.q8_nonscalar_double_return": [],
+      "TheoryOfTime.anticommute_of_double_return": [
         "propext"
       ],
-      "PeriodicInertia.retained_transport_next_return": [
+      "TheoryOfTime.third_generator_commutes_with_pair": [],
+      "TheoryOfTime.universal_double_return_forbids_third_generator": [
         "propext"
-      ],
-      "PeriodicInertia.exchange_binding_commutes": [
-        "propext",
-        "Quot.sound"
       ],
-      "PeriodicInertia.relay_word_inventory": [],
-      "PeriodicInertia.relay_positive_measure": [],
-      "PeriodicInertia.opened_pair_positive_measure": [
+      "TheoryOfTime.cl4_basis_associative": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.returned_member_positive_measure": [
+      "TheoryOfTime.cl4_square_mod4_law": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.participation_measure_nonnegative": [],
-      "PeriodicInertia.directed_square_increment": [
+      "TheoryOfTime.car_fermion_and_path_identities": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_path_cut_telescopes": [
+      "TheoryOfTime.hurwitz_3d_axis_three_cycle": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.returned_source_crosses_cut_once": [
+      "TheoryOfTime.counterexample_4d_u_and_even_subalg_split": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.q8_exact_two_signed_zeros": [
+      "TheoryOfTime.fraction_turn_four": [],
+      "TheoryOfTime.fraction_turn_shift_inward": [],
+      "TheoryOfTime.fraction_turn_shift_outward": [],
+      "TheoryOfTime.fraction_turn_radial_carry": [],
+      "TheoryOfTime.fraction_turn_radial_hold": [],
+      "TheoryOfTime.radial_youngest_front_is_retained": [
         "propext"
       ],
-      "PeriodicInertia.q8_tree_backtrack_vs_square_and_triangle": [],
-      "PeriodicInertia.ring3TransInv_eq_flip": [
+      "TheoryOfTime.radial_return_passes_to_older": [
         "propext"
       ],
-      "PeriodicInertia.mem_nonzeroEvenRing3": [
+      "TheoryOfTime.radial_strike_preserves_rings": [
         "propext"
       ],
-      "PeriodicInertia.s16_loop_check_pair": [
+      "TheoryOfTime.radial_two_arrivals_close": [
         "propext"
-      ],
-      "PeriodicInertia.s16_tree_backtrack_vs_square_and_triangle": [
-        "propext",
-        "Quot.sound"
       ],
-      "PeriodicInertia.signed_zero_counterwave_work_and_pole_readout": [
-        "propext",
-        "Classical.choice",
-        "Quot.sound"
+      "TheoryOfTime.radial_admission_preserves_owners": [
+        "propext"
       ],
-      "PeriodicInertia.length_eq_succ_eraseFirst": [
+      "TheoryOfTime.radial_release_preserves_owners": [
         "propext"
       ],
-      "PeriodicInertia.mem_eraseFirst_of_ne": [
+      "TheoryOfTime.radial_circulation_preserves_owners": [
         "propext"
       ],
-      "PeriodicInertia.length_le_of_distinct_inj_into": [
+      "TheoryOfTime.spatial_retention_work": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.length_flatMap_pair": [
+      "TheoryOfTime.radial_absorption_changes_rest_incidence": [],
+      "TheoryOfTime.turnCount_pos": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.allBVec_length": [
+      "TheoryOfTime.leafTurnSum_pos": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvec_states_determined_by_D_coords_le_pow2": [
+      "TheoryOfTime.remTicks_enterForm": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvec_states_determined_by_three_coords_le_eight": [
+      "TheoryOfTime.remTicks_homeWalk": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bitToInt_inj": [
+      "TheoryOfTime.climbAndHandoff_when_zero": [
         "propext",
         "Quot.sound"
-      ],
-      "PeriodicInertia.bvec_ext_nat": [
-        "propext"
       ],
-      "PeriodicInertia.projectCoords_eq_iff": [
-        "propext"
+      "TheoryOfTime.climbAndHandoff_when_pos": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.intVecDot_comm": [
+      "TheoryOfTime.relayStep_decrements_or_wraps": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.intVecDot_sub_left": [
+      "TheoryOfTime.advance_relayStep_remTicks": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.intVecDot_mul_left": [
+      "TheoryOfTime.advance_succ_apply": [],
+      "TheoryOfTime.relay_return_period_eq_leaf_sum": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.intVecDot_sumFin_left": [
+      "TheoryOfTime.leafTurnSum_eq_weighted_composition": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.intVecDot_self_nonneg": [
+      "TheoryOfTime.listLeafTurnSum_eq_weighted_composition": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.intVecDot_self_eq_zero_iff": [
+      "TheoryOfTime.int_unit_nat_eq_one": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.gram_kernel_implies_int_span": [
+      "TheoryOfTime.causal_mediant_and_stern_brocot_coprime": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.findNonzeroBelow_some": [
+      "TheoryOfTime.distinctList_of_pairwiseNeBool": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.findNonzeroBelow_none": [
+      "TheoryOfTime.structural_isomers_5_and_8_distinct_handoff_traces": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_elim": [
+      "TheoryOfTime.tableShareSlots_append": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_diff_comb": [
+      "TheoryOfTime.parentShareRefs_append": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_mul_ne_zero": [
-        "propext"
+      "TheoryOfTime.parentShareRefs_gt_len": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.pivotCoords_zero_of_span": [
+      "TheoryOfTime.doubling_parentShareRefs_exact": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.gram_span_rank_D_implies_2powD_states": [
+      "TheoryOfTime.doubling_tower_exponential_compression": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.maximal_gram_basis_step": [
+      "TheoryOfTime.fastTowerFramesAux_length": [],
+      "TheoryOfTime.fastTowerFramesAux_zero_snoc": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.exists_nontrivial_kernel_of_not_trivial": [
+      "TheoryOfTime.enterForm_doublingRelayTree": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_neg_mul": [
+      "TheoryOfTime.initTowerStand_eq_fast_zero": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.pow2_pos": [
+      "TheoryOfTime.climbAndHandoff_fastTowerFramesAux": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.pow2_mono": [
+      "TheoryOfTime.relayStep_fastTowerStand": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.centered_gram_rank_D_implies_2powD_states": [
+      "TheoryOfTime.fast_tower_stand_eq_advance": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecStepDot_eq_neg_overlap_and_nonpos": [
+      "TheoryOfTime.stepArena_preserves_birthOrder": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecHamming_pos_of_ne": [
+      "TheoryOfTime.runArena_preserves_birthOrder": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvec_no_collinear_midpoint_in_root_hamming": [
+      "TheoryOfTime.ownershipPlus_strict_lt": [],
+      "TheoryOfTime.ownership_dag_preserved_under_birth": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.two_packet_approach_funnel_n16": [
+      "TheoryOfTime.sharePath_snoc": [],
+      "TheoryOfTime.three_memory_modes_partition": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecLast_zero_succ": [
-        "propext"
+      "TheoryOfTime.countOcc_pos_iff_mem": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.bvecInit_zero_succ": [
-        "propext"
+      "TheoryOfTime.sumListNat_pos_iff": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.bvecRotRight_minimalPacketA_succ": [
-        "propext"
+      "TheoryOfTime.decShareKeepers_eq_sub_countOcc": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.bvecRotRight_minimalPacketB_succ": [
-        "propext"
+      "TheoryOfTime.sumListNat_deactivate_unique": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.embedWindow7In8_gram_and_symp": [
-        "propext"
+      "TheoryOfTime.sharePath_avoids_unkept": [],
+      "TheoryOfTime.reclaimStep_preserves_invariant": [
+        "propext",
+        "Quot.sound"
+      ],
+      "TheoryOfTime.runCascadeSchedule_preserves_invariant": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.d1PacketVecs_eq_embedWindow7In8": [
+      "TheoryOfTime.countBoolList_le_len": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.d1PacketVecs_gram_and_symp_indep_of_m": [
+      "TheoryOfTime.liveNodeCount_le_n": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.bvecGetNat_zero": [],
-      "PeriodicInertia.bvecGetNat_embedWindow7In8_ge8": [
+      "TheoryOfTime.countBoolList_eq_zero_iff": [
         "propext"
       ],
-      "PeriodicInertia.sumFin_swap5": [
+      "TheoryOfTime.countBoolList_deactivate_lt": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_mul_right5": [
+      "TheoryOfTime.find_none_iff_all_false": [
+        "propext"
+      ],
+      "TheoryOfTime.find_some_pred": [],
+      "TheoryOfTime.releaseCascadeLoop_spec": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.trivial_kernel5_of_adj": [
+      "TheoryOfTime.rank_lt_maxRankPlusOne": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.d1_m0_finite_checks": [
+      "TheoryOfTime.quiescent_live_implies_reachable": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.d1_locked_pair_hinge_and_rank5_all_n_ge_8": [
+      "TheoryOfTime.release_cascade_exact_survival_and_confluence": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.echoBall3DNum_div3": [
+      "TheoryOfTime.footprintDisjoint_symm": [],
+      "TheoryOfTime.causal_diamond_commutes": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumPosSlices_closed": [
+      "TheoryOfTime.eventPerm_mem_iff": [
+        "propext"
+      ],
+      "TheoryOfTime.eventPerm_preserves_disjoint": [
+        "propext"
+      ],
+      "TheoryOfTime.pairwise_disjoint_batch_perm_invariant": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_append": [
-        "propext"
-      ],
-      "PeriodicInertia.mem_pairProd": [
+      "TheoryOfTime.two_node_relay_events_commute": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_map_pair": [
+      "TheoryOfTime.trajectoryEnd_eq_add_netDisp": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_pairProd": [
+      "TheoryOfTime.tickDisplacement_bounds": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.length_pairProd": [
+      "TheoryOfTime.internalTickCount_eq_zero_of_all": [
         "propext"
       ],
-      "PeriodicInertia.mem_twoSigns": [
+      "TheoryOfTime.trajectoryNetDisp_bounds_and_extremes": [
         "propext",
         "Classical.choice",
-        "Quot.sound"
-      ],
-      "PeriodicInertia.distinctList_twoSigns": [
-        "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_l1Interior2D": [
+      "TheoryOfTime.paused_step_displacement_bound_and_extremes": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_l1Interior2D": [
+      "TheoryOfTime.nat_div_le_of_le": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.length_l1Interior2D": [
+      "TheoryOfTime.completed_internal_turns_antitone": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_l1Sphere2D": [
+      "TheoryOfTime.counter_continuation_identity_and_scaling": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_l1Sphere2D": [
+      "TheoryOfTime.pythagorean_rational_velocity_and_addition": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.length_l1Sphere2D_eq_diamond": [
+      "TheoryOfTime.listSummary_append": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_l1PosSlices3D": [
+      "TheoryOfTime.historySummary_eq_listSummary": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_l1PosSlices3D": [
+      "TheoryOfTime.crossSqSumHead_eq_summary": [
         "propext",
         "Classical.choice",
-        "Quot.sound"
-      ],
-      "PeriodicInertia.length_l1PosSlices3D": [
-        "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_l1Sphere3D": [
+      "TheoryOfTime.lagrange_pq_sub_sq": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_l1Sphere3D": [
+      "TheoryOfTime.crossSqSumHead_nonneg": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.length_l1Sphere3D": [
+      "TheoryOfTime.pairwiseCrossSqSum_nonneg": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_l1Ball3D": [
+      "TheoryOfTime.crossSqSumHead_eq_zero_iff": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_l1Ball3D": [
+      "TheoryOfTime.pairwiseCrossSqSum_eq_zero_iff": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.echo_ball_shell_and_finite_differences": [
+      "TheoryOfTime.lagrange_history_deficit_eq_pairwise_squares": [
         "propext",
         "Classical.choice",
         "Quot.sound"
-      ],
-      "PeriodicInertia.finList_length": [
-        "propext"
       ],
-      "PeriodicInertia.mem_finList": [
+      "TheoryOfTime.gcd_q_sub_two_eq_gcd_two": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_finList": [
+      "TheoryOfTime.gcd_two_odd": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.mem_allFinProd3": [
+      "TheoryOfTime.gcd_two_le_two": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.length_flatMap_const": [
+      "TheoryOfTime.gcd_two_lt_of_gt_two": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.allFinProd3_length": [
+      "TheoryOfTime.mixed_sheet_involution_exposes_both_factors": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.coprime_mul_dvd": [
+      "TheoryOfTime.even_factor_mixed_sheet_boundary_example": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.dvd_sub_of_mod_eq": [
+      "TheoryOfTime.mod_eq_of_dvd_natAbs_sub": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.crtMod3_injective": [
+      "TheoryOfTime.partial_return_exposes_factor": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.findPreimage_spec": [
-        "propext",
-        "Quot.sound"
+      "TheoryOfTime.route_crossings_telescope": [
+        "propext"
+      ],
+      "TheoryOfTime.outward_route_has_unit_flux": [
+        "propext"
+      ],
+      "TheoryOfTime.closed_route_has_zero_net_flux": [
+        "propext"
       ],
-      "PeriodicInertia.crt_composite_period_ring_isomorphism": [
+      "TheoryOfTime.shell_sign_class_sum": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.heis_ext": [],
-      "PeriodicInertia.heisPow_A_B_C": [
+      "TheoryOfTime.cut_sign_class_sum": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.heisenberg_group_and_quadratic_commutator": [
+      "TheoryOfTime.port_flux_holding_identity": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.two_step_coincidence_counts_z3_heisenberg_tree": [
+      "TheoryOfTime.port_flux_remainder_bound": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.turnCount_pos": [
-        "propext",
-        "Quot.sound"
+      "TheoryOfTime.confirmation_requires_owned_closure": [
+        "propext"
+      ],
+      "TheoryOfTime.first_owned_return_is_not_confirmation": [
+        "propext"
+      ],
+      "TheoryOfTime.unfinished_ownership_blocks_formation": [
+        "propext"
+      ],
+      "TheoryOfTime.incomplete_participation_blocks_formation": [
+        "propext"
+      ],
+      "TheoryOfTime.changed_internal_phase_blocks_confirmation": [
+        "propext"
+      ],
+      "TheoryOfTime.different_return_word_blocks_confirmation": [
+        "propext"
+      ],
+      "TheoryOfTime.different_owners_block_confirmation": [
+        "propext"
+      ],
+      "TheoryOfTime.changed_outward_continuation_blocks_confirmation": [
+        "propext"
+      ],
+      "TheoryOfTime.equal_consecutive_closed_returns_confirm": [
+        "propext"
+      ],
+      "TheoryOfTime.formation_preserves_inventory": [
+        "propext"
+      ],
+      "TheoryOfTime.formation_preserves_unique_constituents": [
+        "propext"
       ],
-      "PeriodicInertia.leafTurnSum_pos": [
+      "TheoryOfTime.confirmed_return_preserves_outward_future": [],
+      "TheoryOfTime.two_executed_returns_restore_boundary": [],
+      "TheoryOfTime.mutual_return_contact_count": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.remTicks_enterForm": [
+      "TheoryOfTime.conserved_contact_lift_total": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.remTicks_homeWalk": [
+      "TheoryOfTime.conserved_contact_read_lift": [],
+      "TheoryOfTime.conserved_contact_lift_read": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.climbAndHandoff_when_zero": [
+      "TheoryOfTime.conserved_contact_unique_coordinates": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.climbAndHandoff_when_pos": [
+      "TheoryOfTime.conserved_contact_additive": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.relayStep_decrements_or_wraps": [
+      "TheoryOfTime.contact_quotient_exact": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
+      ],
+      "TheoryOfTime.contact_quotient_surjective": [
+        "propext"
       ],
-      "PeriodicInertia.advance_relayStep_remTicks": [
+      "TheoryOfTime.contact_quotient_read_additive": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.advance_succ_apply": [],
-      "PeriodicInertia.relay_return_period_eq_leaf_sum": [
+      "TheoryOfTime.contact_quotient_coordinates_section": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.leafTurnSum_eq_weighted_composition": [
+      "TheoryOfTime.contact_quotient_section_coordinates": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.listLeafTurnSum_eq_weighted_composition": [
+      "TheoryOfTime.contact_quotient_add_representatives": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_unit_nat_eq_one": [
+      "TheoryOfTime.contact_channels_orthogonal": [],
+      "TheoryOfTime.contact_channel_reconstruction": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.causal_mediant_and_stern_brocot_coprime": [
+      "TheoryOfTime.contact_orthogonal_channels_not_integer_basis": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.distinctList_of_pairwiseNeBool": [
+      "TheoryOfTime.binary_contact_inventory_unit": [],
+      "TheoryOfTime.contact_exchange_difference_conserved": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.structural_isomers_5_and_8_distinct_handoff_traces": [
+      "TheoryOfTime.contact_exchange_partner_balance": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.tableShareSlots_append": [
+      "TheoryOfTime.binary_edge_balance": [],
+      "TheoryOfTime.binary_path_balance": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.parentShareRefs_append": [
+      "TheoryOfTime.closed_binary_path_balances_crossings": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.parentShareRefs_gt_len": [
+      "TheoryOfTime.closed_contact_difference_two_coordinates": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.doubling_parentShareRefs_exact": [
+      "TheoryOfTime.closed_contact_fixed_population_one_coordinate": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.doubling_tower_exponential_compression": [
+      "TheoryOfTime.cycle_shell_two_addresses": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.fastTowerFramesAux_length": [],
-      "PeriodicInertia.fastTowerFramesAux_zero_snoc": [
+      "TheoryOfTime.cycle_shell_addresses_distinct": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.enterForm_doublingRelayTree": [
+      "TheoryOfTime.joined_cycle_shell": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.initTowerStand_eq_fast_zero": [
+      "TheoryOfTime.local_return_dependencies": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.climbAndHandoff_fastTowerFramesAux": [
+      "TheoryOfTime.local_return_wavefront": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.relayStep_fastTowerStand": [
-        "propext",
-        "Quot.sound"
+      "TheoryOfTime.cut_flux_cancels_internal": [
+        "propext"
       ],
-      "PeriodicInertia.fast_tower_stand_eq_advance": [
+      "TheoryOfTime.discrete_cut_flux": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.stepArena_preserves_birthOrder": [
-        "propext",
-        "Quot.sound"
+      "TheoryOfTime.q8_exact_two_signed_zeros": [
+        "propext"
       ],
-      "PeriodicInertia.runArena_preserves_birthOrder": [
-        "propext",
-        "Quot.sound"
+      "TheoryOfTime.q8_tree_backtrack_vs_square_and_triangle": [],
+      "TheoryOfTime.ring3TransInv_eq_flip": [
+        "propext"
       ],
-      "PeriodicInertia.ownershipPlus_strict_lt": [],
-      "PeriodicInertia.ownership_dag_preserved_under_birth": [
+      "TheoryOfTime.mem_nonzeroEvenRing3": [
+        "propext"
+      ],
+      "TheoryOfTime.s16_loop_check_pair": [
+        "propext"
+      ],
+      "TheoryOfTime.s16_tree_backtrack_vs_square_and_triangle": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sharePath_snoc": [],
-      "PeriodicInertia.three_memory_modes_partition": [
+      "TheoryOfTime.signed_zero_counterwave_work_and_pole_readout": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.countOcc_pos_iff_mem": [
-        "propext",
-        "Quot.sound"
+      "TheoryOfTime.length_eq_succ_eraseFirst": [
+        "propext"
       ],
-      "PeriodicInertia.sumListNat_pos_iff": [
-        "propext",
-        "Quot.sound"
+      "TheoryOfTime.mem_eraseFirst_of_ne": [
+        "propext"
       ],
-      "PeriodicInertia.decShareKeepers_eq_sub_countOcc": [
+      "TheoryOfTime.length_le_of_distinct_inj_into": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumListNat_deactivate_unique": [
+      "TheoryOfTime.length_flatMap_pair": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sharePath_avoids_unkept": [],
-      "PeriodicInertia.reclaimStep_preserves_invariant": [
+      "TheoryOfTime.allBVec_length": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.runCascadeSchedule_preserves_invariant": [
+      "TheoryOfTime.bvec_states_determined_by_D_coords_le_pow2": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countBoolList_le_len": [
+      "TheoryOfTime.bvec_states_determined_by_three_coords_le_eight": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.liveNodeCount_le_n": [
+      "TheoryOfTime.bitToInt_inj": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.countBoolList_eq_zero_iff": [
+      "TheoryOfTime.bvec_ext_nat": [
         "propext"
-      ],
-      "PeriodicInertia.countBoolList_deactivate_lt": [
-        "propext",
-        "Quot.sound"
       ],
-      "PeriodicInertia.find_none_iff_all_false": [
+      "TheoryOfTime.projectCoords_eq_iff": [
         "propext"
       ],
-      "PeriodicInertia.find_some_pred": [],
-      "PeriodicInertia.releaseCascadeLoop_spec": [
+      "TheoryOfTime.intVecDot_comm": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.rank_lt_maxRankPlusOne": [
+      "TheoryOfTime.intVecDot_sub_left": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.quiescent_live_implies_reachable": [
+      "TheoryOfTime.intVecDot_mul_left": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.release_cascade_exact_survival_and_confluence": [
+      "TheoryOfTime.intVecDot_sumFin_left": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.footprintDisjoint_symm": [],
-      "PeriodicInertia.causal_diamond_commutes": [
+      "TheoryOfTime.intVecDot_self_nonneg": [
         "propext",
         "Classical.choice",
         "Quot.sound"
-      ],
-      "PeriodicInertia.eventPerm_mem_iff": [
-        "propext"
-      ],
-      "PeriodicInertia.eventPerm_preserves_disjoint": [
-        "propext"
       ],
-      "PeriodicInertia.pairwise_disjoint_batch_perm_invariant": [
+      "TheoryOfTime.intVecDot_self_eq_zero_iff": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.two_node_relay_events_commute": [
+      "TheoryOfTime.gram_kernel_implies_int_span": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.trajectoryEnd_eq_add_netDisp": [
+      "TheoryOfTime.findNonzeroBelow_some": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.tickDisplacement_bounds": [
+      "TheoryOfTime.findNonzeroBelow_none": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
-      ],
-      "PeriodicInertia.internalTickCount_eq_zero_of_all": [
-        "propext"
       ],
-      "PeriodicInertia.trajectoryNetDisp_bounds_and_extremes": [
+      "TheoryOfTime.sumFin_elim": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.paused_step_displacement_bound_and_extremes": [
+      "TheoryOfTime.sumFin_diff_comb": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.nat_div_le_of_le": [
+      "TheoryOfTime.int_mul_ne_zero": [
+        "propext"
+      ],
+      "TheoryOfTime.pivotCoords_zero_of_span": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.completed_internal_turns_antitone": [
+      "TheoryOfTime.gram_span_rank_D_implies_2powD_states": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.counter_continuation_identity_and_scaling": [
+      "TheoryOfTime.maximal_gram_basis_step": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.pythagorean_rational_velocity_and_addition": [
+      "TheoryOfTime.exists_nontrivial_kernel_of_not_trivial": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.listSummary_append": [
+      "TheoryOfTime.sumFin_neg_mul": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.historySummary_eq_listSummary": [
+      "TheoryOfTime.pow2_pos": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.crossSqSumHead_eq_summary": [
+      "TheoryOfTime.pow2_mono": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.lagrange_pq_sub_sq": [
+      "TheoryOfTime.centered_gram_rank_D_implies_2powD_states": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.crossSqSumHead_nonneg": [
+      "TheoryOfTime.bvecStepDot_eq_neg_overlap_and_nonpos": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.pairwiseCrossSqSum_nonneg": [
+      "TheoryOfTime.bvecHamming_pos_of_ne": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.crossSqSumHead_eq_zero_iff": [
+      "TheoryOfTime.bvec_no_collinear_midpoint_in_root_hamming": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.pairwiseCrossSqSum_eq_zero_iff": [
+      "TheoryOfTime.two_packet_approach_funnel_n16": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.lagrange_history_deficit_eq_pairwise_squares": [
+      "TheoryOfTime.bvecLast_zero_succ": [
+        "propext"
+      ],
+      "TheoryOfTime.bvecInit_zero_succ": [
+        "propext"
+      ],
+      "TheoryOfTime.bvecRotRight_minimalPacketA_succ": [
+        "propext"
+      ],
+      "TheoryOfTime.bvecRotRight_minimalPacketB_succ": [
+        "propext"
+      ],
+      "TheoryOfTime.embedWindow7In8_gram_and_symp": [
+        "propext"
+      ],
+      "TheoryOfTime.d1PacketVecs_eq_embedWindow7In8": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.gcd_q_sub_two_eq_gcd_two": [
+      "TheoryOfTime.d1PacketVecs_gram_and_symp_indep_of_m": [
         "propext",
         "Quot.sound"
+      ],
+      "TheoryOfTime.bvecGetNat_zero": [],
+      "TheoryOfTime.bvecGetNat_embedWindow7In8_ge8": [
+        "propext"
       ],
-      "PeriodicInertia.gcd_two_odd": [
+      "TheoryOfTime.sumFin_swap5": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.gcd_two_le_two": [
+      "TheoryOfTime.sumFin_mul_right5": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.gcd_two_lt_of_gt_two": [
+      "TheoryOfTime.trivial_kernel5_of_adj": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.mixed_sheet_involution_exposes_both_factors": [
+      "TheoryOfTime.d1_m0_finite_checks": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.even_factor_mixed_sheet_boundary_example": [
+      "TheoryOfTime.d1_locked_pair_hinge_and_rank5_all_n_ge_8": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.mod_eq_of_dvd_natAbs_sub": [
+      "TheoryOfTime.echoBall3DNum_div3": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.partial_return_exposes_factor": [
+      "TheoryOfTime.sumPosSlices_closed": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.route_crossings_telescope": [
+      "TheoryOfTime.distinctList_append": [
         "propext"
       ],
-      "PeriodicInertia.outward_route_has_unit_flux": [
-        "propext"
+      "TheoryOfTime.mem_pairProd": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.closed_route_has_zero_net_flux": [
-        "propext"
+      "TheoryOfTime.distinctList_map_pair": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.shell_sign_class_sum": [
+      "TheoryOfTime.distinctList_pairProd": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
+      ],
+      "TheoryOfTime.length_pairProd": [
+        "propext"
       ],
-      "PeriodicInertia.cut_sign_class_sum": [
+      "TheoryOfTime.mem_twoSigns": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.port_flux_holding_identity": [
+      "TheoryOfTime.distinctList_twoSigns": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.port_flux_remainder_bound": [
+      "TheoryOfTime.mem_l1Interior2D": [
         "propext",
         "Classical.choice",
         "Quot.sound"
-      ],
-      "PeriodicInertia.confirmation_requires_owned_closure": [
-        "propext"
-      ],
-      "PeriodicInertia.first_owned_return_is_not_confirmation": [
-        "propext"
-      ],
-      "PeriodicInertia.unfinished_ownership_blocks_formation": [
-        "propext"
-      ],
-      "PeriodicInertia.incomplete_participation_blocks_formation": [
-        "propext"
-      ],
-      "PeriodicInertia.changed_internal_phase_blocks_confirmation": [
-        "propext"
-      ],
-      "PeriodicInertia.different_return_word_blocks_confirmation": [
-        "propext"
-      ],
-      "PeriodicInertia.different_owners_block_confirmation": [
-        "propext"
-      ],
-      "PeriodicInertia.changed_outward_continuation_blocks_confirmation": [
-        "propext"
-      ],
-      "PeriodicInertia.equal_consecutive_closed_returns_confirm": [
-        "propext"
       ],
-      "PeriodicInertia.formation_preserves_inventory": [
-        "propext"
+      "TheoryOfTime.distinctList_l1Interior2D": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
       ],
-      "PeriodicInertia.formation_preserves_unique_constituents": [
-        "propext"
+      "TheoryOfTime.length_l1Interior2D": [
+        "propext",
+        "Quot.sound"
       ],
-      "PeriodicInertia.confirmed_return_preserves_outward_future": [],
-      "PeriodicInertia.two_executed_returns_restore_boundary": [],
-      "PeriodicInertia.mutual_return_contact_count": [
+      "TheoryOfTime.mem_l1Sphere2D": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conserved_contact_lift_total": [
+      "TheoryOfTime.distinctList_l1Sphere2D": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conserved_contact_read_lift": [],
-      "PeriodicInertia.conserved_contact_lift_read": [
+      "TheoryOfTime.length_l1Sphere2D_eq_diamond": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.conserved_contact_unique_coordinates": [
+      "TheoryOfTime.mem_l1PosSlices3D": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conserved_contact_additive": [
+      "TheoryOfTime.distinctList_l1PosSlices3D": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.contact_quotient_exact": [
+      "TheoryOfTime.length_l1PosSlices3D": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.contact_quotient_surjective": [
-        "propext"
+      "TheoryOfTime.mem_l1Sphere3D": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
       ],
-      "PeriodicInertia.contact_quotient_read_additive": [
+      "TheoryOfTime.distinctList_l1Sphere3D": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.contact_quotient_coordinates_section": [
+      "TheoryOfTime.length_l1Sphere3D": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.contact_quotient_section_coordinates": [
+      "TheoryOfTime.mem_l1Ball3D": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.contact_quotient_add_representatives": [
+      "TheoryOfTime.distinctList_l1Ball3D": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.contact_channels_orthogonal": [],
-      "PeriodicInertia.contact_channel_reconstruction": [
+      "TheoryOfTime.echo_ball_shell_and_finite_differences": [
         "propext",
         "Classical.choice",
         "Quot.sound"
+      ],
+      "TheoryOfTime.finList_length": [
+        "propext"
       ],
-      "PeriodicInertia.contact_orthogonal_channels_not_integer_basis": [
+      "TheoryOfTime.mem_finList": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.binary_contact_inventory_unit": [],
-      "PeriodicInertia.contact_exchange_difference_conserved": [
+      "TheoryOfTime.distinctList_finList": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.contact_exchange_partner_balance": [
+      "TheoryOfTime.mem_allFinProd3": [
         "propext",
-        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.binary_edge_balance": [],
-      "PeriodicInertia.binary_path_balance": [
+      "TheoryOfTime.length_flatMap_const": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.closed_binary_path_balances_crossings": [
+      "TheoryOfTime.allFinProd3_length": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.closed_contact_difference_two_coordinates": [
+      "TheoryOfTime.coprime_mul_dvd": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.closed_contact_fixed_population_one_coordinate": [
+      "TheoryOfTime.dvd_sub_of_mod_eq": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cycle_shell_two_addresses": [
+      "TheoryOfTime.crtMod3_injective": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cycle_shell_addresses_distinct": [
+      "TheoryOfTime.findPreimage_spec": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.joined_cycle_shell": [
+      "TheoryOfTime.crt_composite_period_ring_isomorphism": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.local_return_dependencies": [
+      "TheoryOfTime.heis_ext": [],
+      "TheoryOfTime.heisPow_A_B_C": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.local_return_wavefront": [
+      "TheoryOfTime.heisenberg_group_and_quadratic_commutator": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.cut_flux_cancels_internal": [
-        "propext"
-      ],
-      "PeriodicInertia.discrete_cut_flux": [
+      "TheoryOfTime.two_step_coincidence_counts_z3_heisenberg_tree": [
         "propext",
+        "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.bare_exchanged_role_noncommuting": [
+      "TheoryOfTime.bare_exchanged_role_noncommuting": [
         "propext"
       ],
-      "PeriodicInertia.bare_exchanged_role_square_not_id": [
+      "TheoryOfTime.bare_exchanged_role_square_not_id": [
         "propext"
       ],
-      "PeriodicInertia.bare_exchanged_role_three_cycle": [
+      "TheoryOfTime.bare_exchanged_role_three_cycle": [
         "propext"
       ],
-      "PeriodicInertia.pair_cycle_double_return": [
+      "TheoryOfTime.pair_cycle_double_return": [
         "propext"
       ],
-      "PeriodicInertia.shared_mediator_cancels": [
+      "TheoryOfTime.shared_mediator_cancels": [
         "propext"
       ],
-      "PeriodicInertia.pair_cycles_satisfy_clifford_relations": [
+      "TheoryOfTime.pair_cycles_satisfy_clifford_relations": [
         "propext"
       ],
-      "PeriodicInertia.shared_mediator_triangle_q8": [
+      "TheoryOfTime.shared_mediator_triangle_q8": [
         "propext"
       ],
-      "PeriodicInertia.triangle_q8_homomorphism": [
+      "TheoryOfTime.triangle_q8_homomorphism": [
         "propext"
       ],
-      "PeriodicInertia.disjoint_pair_cycles_commute": [],
-      "PeriodicInertia.fourth_site_disjoint_pair_breaks_double_return": [
+      "TheoryOfTime.disjoint_pair_cycles_commute": [],
+      "TheoryOfTime.fourth_site_disjoint_pair_breaks_double_return": [
         "propext"
       ],
-      "PeriodicInertia.paired_return_work_is_square_difference": [
+      "TheoryOfTime.paired_return_work_is_square_difference": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.counted_work_path_telescopes": [
+      "TheoryOfTime.counted_work_path_telescopes": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.closed_momentum_excursion_returns_work": [
+      "TheoryOfTime.closed_momentum_excursion_returns_work": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.impulse_changes_phase_resolved_transport": [
+      "TheoryOfTime.impulse_changes_phase_resolved_transport": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.two_half_return_gate_balance": [
+      "TheoryOfTime.two_half_return_gate_balance": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.relational_velocity_change": [
+      "TheoryOfTime.relational_velocity_change": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.reciprocal_return_capacity": [
+      "TheoryOfTime.reciprocal_return_capacity": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.no_fixed_work_per_new_open_return": [
+      "TheoryOfTime.no_fixed_work_per_new_open_return": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.escrowEdgeOk_implies_indivEscrowEdgeOk": [
+      "TheoryOfTime.escrowEdgeOk_implies_indivEscrowEdgeOk": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.uniform_escrow_implies_indiv_escrow": [
+      "TheoryOfTime.uniform_escrow_implies_indiv_escrow": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.heterogeneous_epochs_confirmed_witness": [
+      "TheoryOfTime.heterogeneous_epochs_confirmed_witness": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.isIndivConfirmedEscrowCycleBool_rotateOne": [
+      "TheoryOfTime.isIndivConfirmedEscrowCycleBool_rotateOne": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.isIndivConfirmedEscrowCycleBool_rotateList": [
+      "TheoryOfTime.isIndivConfirmedEscrowCycleBool_rotateList": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.applyIndivConfirmedCollectiveShift_of_false": [
+      "TheoryOfTime.applyIndivConfirmedCollectiveShift_of_false": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.indiv_confirmed_shift_rotation_safety_and_replay_immunity": [
+      "TheoryOfTime.indiv_confirmed_shift_rotation_safety_and_replay_immunity": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.fourAttrBerthPool_ext": [],
-      "PeriodicInertia.applyNestedTransfers_invariants": [
+      "TheoryOfTime.fourAttrBerthPool_ext": [],
+      "TheoryOfTime.applyNestedTransfers_invariants": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.four_attr_budget_conservation_and_dissolution_reversibility": [
+      "TheoryOfTime.four_attr_budget_conservation_and_dissolution_reversibility": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.stackBerthPool_ext": [],
-      "PeriodicInertia.stack_birth_pop_intrinsic_reversibility": [
+      "TheoryOfTime.stackBerthPool_ext": [],
+      "TheoryOfTime.stack_birth_pop_intrinsic_reversibility": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.countFin_le_of_imp": [
+      "TheoryOfTime.countFin_le_of_imp": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.non_evicting_birth_share_bound_and_block": [
+      "TheoryOfTime.non_evicting_birth_share_bound_and_block": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.saturated_birth_requires_joint_carrier_participation": [
+      "TheoryOfTime.saturated_birth_requires_joint_carrier_participation": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.fixed_capacity_saturated_zero_single_move_with_composites": [
+      "TheoryOfTime.fixed_capacity_saturated_zero_single_move_with_composites": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.savedAgreementWorld_ext": [],
-      "PeriodicInertia.mem_cycleShift_reverse_of_mem": [
+      "TheoryOfTime.savedAgreementWorld_ext": [],
+      "TheoryOfTime.mem_cycleShift_reverse_of_mem": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.cycleShift_iter_getElem": [
+      "TheoryOfTime.cycleShift_iter_getElem": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.cycleShift_period_return": [
+      "TheoryOfTime.cycleShift_period_return": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.stepSavedContour_preserves_intact": [
+      "TheoryOfTime.stepSavedContour_preserves_intact": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.advance_stepSavedContour_resident_and_intact": [
+      "TheoryOfTime.advance_stepSavedContour_resident_and_intact": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.saved_contour_step_correctness_safety_and_periodicity": [
+      "TheoryOfTime.saved_contour_step_correctness_safety_and_periodicity": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.stepSavedContour_blocked_of_false": [
+      "TheoryOfTime.stepSavedContour_blocked_of_false": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.saved_agreement_essential_vs_nonessential_contacts": [
+      "TheoryOfTime.saved_agreement_essential_vs_nonessential_contacts": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.essentialRelationsIntactBool_frame": [
+      "TheoryOfTime.essentialRelationsIntactBool_frame": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.brokenContourCount_congr": [
+      "TheoryOfTime.brokenContourCount_congr": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.brokenContourCount_le_touched": [
+      "TheoryOfTime.brokenContourCount_le_touched": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.saved_agreement_causal_locality_of_recoordination": [
+      "TheoryOfTime.saved_agreement_causal_locality_of_recoordination": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.effLt_trans": [
+      "TheoryOfTime.effLt_trans": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conditional_efficiency_criterion_and_break_even_bridge": [
+      "TheoryOfTime.conditional_efficiency_criterion_and_break_even_bridge": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.conditional_efficiency_distinct_commitments": [
+      "TheoryOfTime.conditional_efficiency_distinct_commitments": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.two_role_nontrivial_exchange": [
+      "TheoryOfTime.two_role_nontrivial_exchange": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.relay_composition": [
+      "TheoryOfTime.relay_composition": [
         "propext"
       ],
-      "PeriodicInertia.nested_return_same_rule": [
+      "TheoryOfTime.nested_return_same_rule": [
         "propext"
       ],
-      "PeriodicInertia.nested_return_inventory": [
+      "TheoryOfTime.nested_return_inventory": [
         "propext"
       ],
-      "PeriodicInertia.scale_step_commutes": [
+      "TheoryOfTime.scale_step_commutes": [
         "propext"
       ],
-      "PeriodicInertia.scale_all_future_arrivals": [
+      "TheoryOfTime.scale_all_future_arrivals": [
         "propext"
       ],
-      "PeriodicInertia.scale_regrouping_future": [
+      "TheoryOfTime.scale_regrouping_future": [
         "propext"
       ],
-      "PeriodicInertia.scale_refold_after_intervention": [
+      "TheoryOfTime.scale_refold_after_intervention": [
         "propext"
       ],
-      "PeriodicInertia.scale_exposed_interruption": [
+      "TheoryOfTime.scale_exposed_interruption": [
         "propext"
       ],
-      "PeriodicInertia.advance_first": [],
-      "PeriodicInertia.owner_rotation_prefix": [
+      "TheoryOfTime.advance_first": [],
+      "TheoryOfTime.owner_rotation_prefix": [
         "propext"
       ],
-      "PeriodicInertia.owner_rotation_closed": [
+      "TheoryOfTime.owner_rotation_closed": [
         "propext"
       ],
-      "PeriodicInertia.relay_round_roster": [
+      "TheoryOfTime.relay_round_roster": [
         "propext"
       ],
-      "PeriodicInertia.return_roster_injective": [
+      "TheoryOfTime.return_roster_injective": [
         "propext"
       ],
-      "PeriodicInertia.relay_rounds_roster": [
+      "TheoryOfTime.relay_rounds_roster": [
         "propext"
       ],
-      "PeriodicInertia.full_tagged_return": [
+      "TheoryOfTime.full_tagged_return": [
         "propext"
       ],
-      "PeriodicInertia.full_tagged_returns_fold": [
+      "TheoryOfTime.full_tagged_returns_fold": [
         "propext"
       ],
-      "PeriodicInertia.path_unit_mul_assoc": [
+      "TheoryOfTime.path_unit_mul_assoc": [
         "propext"
       ],
-      "PeriodicInertia.off_diagonal_path_nilpotent": [
+      "TheoryOfTime.off_diagonal_path_nilpotent": [
         "propext"
       ],
-      "PeriodicInertia.reciprocal_path_restores_cell": [
+      "TheoryOfTime.reciprocal_path_restores_cell": [
         "propext"
       ],
-      "PeriodicInertia.sumFin_neg": [
+      "TheoryOfTime.sumFin_neg": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.matUnit_mul": [
+      "TheoryOfTime.matUnit_mul": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.matrix_car_and_collective_double_return": [
+      "TheoryOfTime.matrix_car_and_collective_double_return": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.anyFin_eq_false": [],
-      "PeriodicInertia.unifiedNetState_ext": [],
-      "PeriodicInertia.liveFire_imp_fires": [
+      "TheoryOfTime.anyFin_eq_false": [],
+      "TheoryOfTime.unifiedNetState_ext": [],
+      "TheoryOfTime.liveFire_imp_fires": [
         "propext"
       ],
-      "PeriodicInertia.unified_dag_debt_strictly_increasing": [
+      "TheoryOfTime.unified_dag_debt_strictly_increasing": [
         "propext"
       ],
-      "PeriodicInertia.unified_dag_closes_zero_cycles": [
+      "TheoryOfTime.unified_dag_closes_zero_cycles": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.unified_dag_fuel_decay": [
+      "TheoryOfTime.unified_dag_fuel_decay": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.unified_dag_extinct_at_horizon": [
+      "TheoryOfTime.unified_dag_extinct_at_horizon": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.open_escape_exact_trajectory": [
+      "TheoryOfTime.open_escape_exact_trajectory": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.open_escape_confined_within_horizon": [
+      "TheoryOfTime.open_escape_confined_within_horizon": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.fin2_cases": [
+      "TheoryOfTime.fin2_cases": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.unified_dimer_exact_orbit": [
+      "TheoryOfTime.unified_dimer_exact_orbit": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.unified_dimer_eternal_survival": [
+      "TheoryOfTime.unified_dimer_eternal_survival": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.unified_dimer_dies_at_horizon_one": [
+      "TheoryOfTime.unified_dimer_dies_at_horizon_one": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.xorBits_assoc": [
+      "TheoryOfTime.xorBits_assoc": [
         "propext"
       ],
-      "PeriodicInertia.xorBits_length": [
+      "TheoryOfTime.xorBits_length": [
         "propext"
       ],
-      "PeriodicInertia.xorBits_false_left": [
+      "TheoryOfTime.xorBits_false_left": [
         "propext"
       ],
-      "PeriodicInertia.xorBits_false_right": [
+      "TheoryOfTime.xorBits_false_right": [
         "propext"
       ],
-      "PeriodicInertia.xorBits_self": [
+      "TheoryOfTime.xorBits_self": [
         "propext"
       ],
-      "PeriodicInertia.oddPopcnt_xorBits": [
+      "TheoryOfTime.oddPopcnt_xorBits": [
         "propext"
       ],
-      "PeriodicInertia.oddPopcnt_eq_mod2": [
+      "TheoryOfTime.oddPopcnt_eq_mod2": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.clNegSignParity_cocycle": [
+      "TheoryOfTime.clNegSignParity_cocycle": [
         "propext"
       ],
-      "PeriodicInertia.cl_blade_mul_associative_all_k": [
+      "TheoryOfTime.cl_blade_mul_associative_all_k": [
         "propext"
       ],
-      "PeriodicInertia.cl_square_sign_mod4_all_k": [
+      "TheoryOfTime.cl_square_sign_mod4_all_k": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.half_triangular_step": [
+      "TheoryOfTime.half_triangular_step": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.half_triangular_odd_iff_mod4": [
+      "TheoryOfTime.half_triangular_odd_iff_mod4": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.q8_iso_cl2_and_q8z2_iso_cl3": [
+      "TheoryOfTime.q8_iso_cl2_and_q8z2_iso_cl3": [
         "propext"
       ],
-      "PeriodicInertia.q8_surjective_onto_cl2_and_cl3_blades": [
+      "TheoryOfTime.q8_surjective_onto_cl2_and_cl3_blades": [
         "propext"
       ],
-      "PeriodicInertia.bvecXor_assoc": [
+      "TheoryOfTime.bvecXor_assoc": [
         "propext"
       ],
-      "PeriodicInertia.bvecXor_comm": [
+      "TheoryOfTime.bvecXor_comm": [
         "propext"
       ],
-      "PeriodicInertia.bvecXor_zero_left": [
+      "TheoryOfTime.bvecXor_zero_left": [
         "propext"
       ],
-      "PeriodicInertia.bvecXor_zero_right": [
+      "TheoryOfTime.bvecXor_zero_right": [
         "propext"
       ],
-      "PeriodicInertia.bvecXor_self": [
+      "TheoryOfTime.bvecXor_self": [
         "propext"
       ],
-      "PeriodicInertia.bvecOddPopcnt_zero": [
+      "TheoryOfTime.bvecOddPopcnt_zero": [
         "propext"
       ],
-      "PeriodicInertia.bvecOddPopcnt_unit": [
+      "TheoryOfTime.bvecOddPopcnt_unit": [
         "propext"
       ],
-      "PeriodicInertia.bvecOddPopcnt_xor": [
+      "TheoryOfTime.bvecOddPopcnt_xor": [
         "propext"
       ],
-      "PeriodicInertia.clPosParity_zero_left": [
+      "TheoryOfTime.clPosParity_zero_left": [
         "propext"
       ],
-      "PeriodicInertia.clPosParity_zero_right": [
+      "TheoryOfTime.clPosParity_zero_right": [
         "propext"
       ],
-      "PeriodicInertia.clPosParity_cocycle": [
+      "TheoryOfTime.clPosParity_cocycle": [
         "propext"
       ],
-      "PeriodicInertia.clPosParity_units": [
+      "TheoryOfTime.clPosParity_units": [
         "propext"
       ],
-      "PeriodicInertia.clPosModel_nondegenerate": [
+      "TheoryOfTime.clPosModel_nondegenerate": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.hammingInt_eq_popcntBits": [
+      "TheoryOfTime.hammingInt_eq_popcntBits": [
         "propext"
       ],
-      "PeriodicInertia.hamming_xor_closure_distances": [
+      "TheoryOfTime.hamming_xor_closure_distances": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.tape_cayley_menger_eq_32_abc_all_widths": [
+      "TheoryOfTime.tape_cayley_menger_eq_32_abc_all_widths": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.t2_spin_solves_arbitrary_k_xor": [
+      "TheoryOfTime.t2_spin_solves_arbitrary_k_xor": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.walshTape_length": [
+      "TheoryOfTime.walshTape_length": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.popcntBits_append": [
+      "TheoryOfTime.popcntBits_append": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.popcntBits_add_map_not": [
+      "TheoryOfTime.popcntBits_add_map_not": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.xorBits_append": [
+      "TheoryOfTime.xorBits_append": [
         "propext"
       ],
-      "PeriodicInertia.xorBits_map_not_right": [
+      "TheoryOfTime.xorBits_map_not_right": [
         "propext"
       ],
-      "PeriodicInertia.xorBits_map_not_left": [
+      "TheoryOfTime.xorBits_map_not_left": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.xorBits_map_not_both": [
+      "TheoryOfTime.xorBits_map_not_both": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.walshTape_xor": [
+      "TheoryOfTime.walshTape_xor": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.walshTape_weight_half": [
+      "TheoryOfTime.walshTape_weight_half": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_const": [
+      "TheoryOfTime.sumFin_const": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_add": [
+      "TheoryOfTime.sumFin_add": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_eq_zero": [
+      "TheoryOfTime.sumFin_eq_zero": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.simplex_gram_kernel_trivial": [
+      "TheoryOfTime.simplex_gram_kernel_trivial": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_mul_const_left": [
+      "TheoryOfTime.sumFin_mul_const_left": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.sumFin_point_mass": [
+      "TheoryOfTime.sumFin_point_mass": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.zeroTape_add": [
+      "TheoryOfTime.zeroTape_add": [
         "propext"
       ],
-      "PeriodicInertia.walshTape_zero": [
+      "TheoryOfTime.walshTape_zero": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.popcntBits_zeroTape": [],
-      "PeriodicInertia.hammingInt_zeroTape_left": [
+      "TheoryOfTime.popcntBits_zeroTape": [],
+      "TheoryOfTime.hammingInt_zeroTape_left": [
         "propext"
       ],
-      "PeriodicInertia.xorBits_any_false_eq": [
+      "TheoryOfTime.xorBits_any_false_eq": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.walsh_doubled_gram_entry": [
+      "TheoryOfTime.walsh_doubled_gram_entry": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.natToMask_length": [
+      "TheoryOfTime.natToMask_length": [
         "propext"
       ],
-      "PeriodicInertia.maskToNat_natToMask": [
+      "TheoryOfTime.maskToNat_natToMask": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.maskToNat_eq_zero_of_any_false": [
+      "TheoryOfTime.maskToNat_eq_zero_of_any_false": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.nonzeroMask_any_true": [
+      "TheoryOfTime.nonzeroMask_any_true": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.nonzeroMask_eq_iff": [
+      "TheoryOfTime.nonzeroMask_eq_iff": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.walshGramMatrix_entry": [
+      "TheoryOfTime.walshGramMatrix_entry": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.int_pow2_pos": [
+      "TheoryOfTime.int_pow2_pos": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.walsh_closure_gram_full_rank_all_k": [
+      "TheoryOfTime.walsh_closure_gram_full_rank_all_k": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.spinorIter_div_mod": [
+      "TheoryOfTime.spinorIter_div_mod": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.spinor_step_iter_eq_double_mod": [
+      "TheoryOfTime.spinor_step_iter_eq_double_mod": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.baryWeight_sum_all": [
+      "TheoryOfTime.baryWeight_sum_all": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.baryWeight_last_ge_top_octave": [
+      "TheoryOfTime.baryWeight_last_ge_top_octave": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.sierpinski_excludes_central_hole_all_n": [
+      "TheoryOfTime.sierpinski_excludes_central_hole_all_n": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.hanoiMoves_length": [
+      "TheoryOfTime.hanoiMoves_length": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.execHanoi_append": [],
-      "PeriodicInertia.hanoi_top_down_legal_and_reaches_target_all_n": [
+      "TheoryOfTime.execHanoi_append": [],
+      "TheoryOfTime.hanoi_top_down_legal_and_reaches_target_all_n": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.listGetOpt_eq_getElemOpt": [
+      "TheoryOfTime.listGetOpt_eq_getElemOpt": [
         "propext"
       ],
-      "PeriodicInertia.listGetOpt_append": [
+      "TheoryOfTime.listGetOpt_append": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.ctzNat_lt": [
+      "TheoryOfTime.ctzNat_lt": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ctzNat_succ_fuel": [
+      "TheoryOfTime.ctzNat_succ_fuel": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.ctzNat_pow2": [
+      "TheoryOfTime.ctzNat_pow2": [
         "propext",
         "Quot.sound"
       ],
-      "PeriodicInertia.ctzNat_add_pow2": [
+      "TheoryOfTime.ctzNat_add_pow2": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.topDownSpin_child": [
+      "TheoryOfTime.topDownSpin_child": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "PeriodicInertia.hanoiMoves_eq_ctz_schedule": [
+      "TheoryOfTime.hanoiMoves_eq_ctz_schedule": [
         "propext",
         "Classical.choice",
         "Quot.sound"
@@ -3395,9 +3395,9 @@
     },
     "custom_axioms": [],
     "native_proof_shortcuts": false,
-    "scope": "The theorem statements in formal/PeriodicInertia; includes helper lemmas and counterexamples"
+    "scope": "The theorem statements in formal/TheoryOfTime; includes helper lemmas and counterexamples"
   },
-  "native_binary_sha256": "8beb15841d37b23400ef73bc04a731c6500735dd917945ac590be91931884501",
+  "native_binary_sha256": "eadd86a669d40b5bbd809322478411928f884be663d7fb21d18beb312f8e7fa3",
   "native": {
     "status": "passed",
     "cases": [
@@ -3562,7 +3562,7 @@
           70,
           10
         ],
-        "native_elapsed_ns": 2500,
+        "native_elapsed_ns": 2875,
         "kind": "compiled-relay",
         "input": [
           10,
@@ -3595,7 +3595,7 @@
             "operation": "eval",
             "preview": {
               "term": {
-                "reference": "run-6f7a53f5a1da433e97c69ae283af4954",
+                "reference": "run-2a52dd8c842a4aaca1d346b7a1c5f3ab",
                 "sort": "Physical",
                 "text": "picture(a, b, c, left)",
                 "truncated": false
@@ -3618,14 +3618,14 @@
             "read": [
               "calc",
               "--workspace",
-              "/Users/amir/Documents/projects/Исследование/Теория инерции времени/checks",
+              "/Users/amir/Documents/projects/Исследование/Теория времени/checks",
               "runs",
               "show",
-              "run-6f7a53f5a1da433e97c69ae283af4954",
+              "run-2a52dd8c842a4aaca1d346b7a1c5f3ab",
               "--json"
             ],
             "record": {
-              "run_id": "run-6f7a53f5a1da433e97c69ae283af4954",
+              "run_id": "run-2a52dd8c842a4aaca1d346b7a1c5f3ab",
               "status": "saved"
             },
             "schema_version": 1,
@@ -3638,7 +3638,7 @@
           "operation": "run",
           "preview": {
             "last_state": {
-              "reference": "run-c944734387da42c3a48ec77f8aac0228",
+              "reference": "run-03b92e6c6c4448fc8cbeb66f6c0b763f",
               "sort": "State",
               "text": "world(a, b, c, left, 6)",
               "truncated": false
@@ -3672,14 +3672,14 @@
           "read": [
             "calc",
             "--workspace",
-            "/Users/amir/Documents/projects/Исследование/Теория инерции времени/checks",
+            "/Users/amir/Documents/projects/Исследование/Теория времени/checks",
             "runs",
             "show",
-            "run-c944734387da42c3a48ec77f8aac0228",
+            "run-03b92e6c6c4448fc8cbeb66f6c0b763f",
             "--json"
           ],
           "record": {
-            "run_id": "run-c944734387da42c3a48ec77f8aac0228",
+            "run_id": "run-03b92e6c6c4448fc8cbeb66f6c0b763f",
             "status": "saved"
           },
           "schema_version": 1,
@@ -3698,7 +3698,7 @@
             "operation": "eval",
             "preview": {
               "term": {
-                "reference": "run-c79b629a3718436ea64d89261442ce29",
+                "reference": "run-b08bd3362cd24b73b9cf79eed4b8a07b",
                 "sort": "Physical",
                 "text": "picture(a, b, c, left)",
                 "truncated": false
@@ -3721,14 +3721,14 @@
             "read": [
               "calc",
               "--workspace",
-              "/Users/amir/Documents/projects/Исследование/Теория инерции времени/checks",
+              "/Users/amir/Documents/projects/Исследование/Теория времени/checks",
               "runs",
               "show",
-              "run-c79b629a3718436ea64d89261442ce29",
+              "run-b08bd3362cd24b73b9cf79eed4b8a07b",
               "--json"
             ],
             "record": {
-              "run_id": "run-c79b629a3718436ea64d89261442ce29",
+              "run_id": "run-b08bd3362cd24b73b9cf79eed4b8a07b",
               "status": "saved"
             },
             "schema_version": 1,
@@ -3741,7 +3741,7 @@
           "operation": "run",
           "preview": {
             "last_state": {
-              "reference": "run-39152cdbbb5d433da0a9b80687d6ebd3",
+              "reference": "run-ffaddf18d96242c7815d086ddc225cee",
               "sort": "State",
               "text": "world(a, b, c, left, 1000000006)",
               "truncated": false
@@ -3775,14 +3775,14 @@
           "read": [
             "calc",
             "--workspace",
-            "/Users/amir/Documents/projects/Исследование/Теория инерции времени/checks",
+            "/Users/amir/Documents/projects/Исследование/Теория времени/checks",
             "runs",
             "show",
-            "run-39152cdbbb5d433da0a9b80687d6ebd3",
+            "run-ffaddf18d96242c7815d086ddc225cee",
             "--json"
           ],
           "record": {
-            "run_id": "run-39152cdbbb5d433da0a9b80687d6ebd3",
+            "run_id": "run-ffaddf18d96242c7815d086ddc225cee",
             "status": "saved"
           },
           "schema_version": 1,
@@ -3801,7 +3801,7 @@
             "operation": "eval",
             "preview": {
               "term": {
-                "reference": "run-1e2dcd8bc8fe4799a140ed97a0555be2",
+                "reference": "run-b5bca94dcff44d62a01e053fb9818dd8",
                 "sort": "Physical",
                 "text": "picture(a, b, c, right)",
                 "truncated": false
@@ -3824,14 +3824,14 @@
             "read": [
               "calc",
               "--workspace",
-              "/Users/amir/Documents/projects/Исследование/Теория инерции времени/checks",
+              "/Users/amir/Documents/projects/Исследование/Теория времени/checks",
               "runs",
               "show",
-              "run-1e2dcd8bc8fe4799a140ed97a0555be2",
+              "run-b5bca94dcff44d62a01e053fb9818dd8",
               "--json"
             ],
             "record": {
-              "run_id": "run-1e2dcd8bc8fe4799a140ed97a0555be2",
+              "run_id": "run-b5bca94dcff44d62a01e053fb9818dd8",
               "status": "saved"
             },
             "schema_version": 1,
@@ -3844,7 +3844,7 @@
           "operation": "run",
           "preview": {
             "last_state": {
-              "reference": "run-ad86d7eb67884e39bd6e50743dd94661",
+              "reference": "run-5c7a9faaa8fa451b9a56ab79bf832bb3",
               "sort": "State",
               "text": "world(a, b, c, right, 6)",
               "truncated": false
@@ -3878,14 +3878,14 @@
           "read": [
             "calc",
             "--workspace",
-            "/Users/amir/Documents/projects/Исследование/Теория инерции времени/checks",
+            "/Users/amir/Documents/projects/Исследование/Теория времени/checks",
             "runs",
             "show",
-            "run-ad86d7eb67884e39bd6e50743dd94661",
+            "run-5c7a9faaa8fa451b9a56ab79bf832bb3",
             "--json"
           ],
           "record": {
-            "run_id": "run-ad86d7eb67884e39bd6e50743dd94661",
+            "run_id": "run-5c7a9faaa8fa451b9a56ab79bf832bb3",
             "status": "saved"
           },
           "schema_version": 1,
@@ -3912,47 +3912,47 @@
     "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
     "checks/models/return-source.maude": "1bb2e1448323525dfacee12c0ac7707bf05675dcc7a1bca3de0110fc475e2375",
     "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
-    "formal/Audit.lean": "b79c3ab793fb2dd579e2495ec5c219ae8d7c21eb2cec8858d2eeb22984d19741",
-    "formal/Main.lean": "fe5f1a25d1bce33805671756830cf768c40b81c66cd8fd5568e60f6a10eb3ac9",
-    "formal/MutualReturnMain.lean": "dd8db6a3105526fd4635620d831c9d62ac7513680b031ed2f6db6cdb7f039fcc",
-    "formal/PeriodicInertia/ActiveReturns.lean": "8ca822d4e919576e8f0d9a948a79f68c25ba554ce7df46a86983e1b368e98710",
-    "formal/PeriodicInertia/AsyncDestructionOfU.lean": "c3efb9bbbca6d3d6223867512cf32728f437d66027c8e2d3dcd2298bdccd8cd3",
-    "formal/PeriodicInertia/CollectiveTransitionAndHistoryMonoid.lean": "950fecc76ce2c9b2699d1e971ff6beace1c43dc74e52a9e9cc655107b831dda0",
-    "formal/PeriodicInertia/CollectiveWork.lean": "8ad0ff33848e1e63af456944ef9cf3600610231fe1a7a1fe87c23d8f7d7fe083",
-    "formal/PeriodicInertia/CompiledReturns.lean": "85741cb1a917d213685f1dd889aff280f3a182881dbbb3e00b235633c203a26e",
-    "formal/PeriodicInertia/Coupling.lean": "56a0494470d20e804eeebe08564c3c7d228849fd749ff81704ee1d7a243b716a",
-    "formal/PeriodicInertia/CyclicPhaseAndRingPacket.lean": "f5ecd1cc60c771b3b68c97d91a131890853444a2656a77e6e1e282dda4647d84",
-    "formal/PeriodicInertia/Dynamics.lean": "4e30cd313eafad6a5ba70b385a1e9b7bb90b92b88f459deb106b474407c57c88",
-    "formal/PeriodicInertia/EnergyClosure.lean": "bbda8d4a629ec4840820c2796038ecf4f466f461f202ea9adae53ac5b81654e8",
-    "formal/PeriodicInertia/Examples.lean": "2c9bf94c5bf2c1117529b27680ccc7ed68342b72eea033481020b7f08f92bc60",
-    "formal/PeriodicInertia/Exchange.lean": "bad13d53064903857fccaed8b99ddea9a2c4d459098f240d32dd1af1d7b4f500",
-    "formal/PeriodicInertia/Finite.lean": "d749d14756abce033a0bddbc4bd101eb27c89bef79c4eaa4f38c0e5b812c84f6",
-    "formal/PeriodicInertia/Hierarchy.lean": "da1bde1f004a4673877605de52e6116d07a78729e1a1b60627a8b53d185618e9",
-    "formal/PeriodicInertia/IncidenceReturns.lean": "e2422addf876fd900ab7d2183cbc00ee214d2a7497b046c2f092754b8ee802a2",
-    "formal/PeriodicInertia/Memory.lean": "09cb8d5b705c4ed870c5f259c96c13233fccc85bcd19ce0074e552992712e76a",
-    "formal/PeriodicInertia/MicroscopicEnergy.lean": "625c35c8e34acbce3a7179227a0adfb99326f29651199e90d80647c32201f988",
-    "formal/PeriodicInertia/MotionReturns.lean": "7145941dc22e2950f0c781cf39f72f289f52cd8390a4f895b9c790116eba194c",
-    "formal/PeriodicInertia/MutualReturn.lean": "fc5705d3e972a4101af02495bd4b3f49bf42afff0be23df041b34c40e1cc6a0f",
-    "formal/PeriodicInertia/PhaseBridge.lean": "fe7a213c414efd14cf2978fec3a9c54d566facc5e30e0ac6596ae5d18f63170c",
-    "formal/PeriodicInertia/PhaseDimensionSelection.lean": "eef2423ccf9b0f5be1f8a412597860a9c0d7098b1a3dd1a6dfdb9538c81e39db",
-    "formal/PeriodicInertia/RadialReturns.lean": "1ee1fe5fd94064115a365da7770ab2252b93736d4bfa70d64de1453db8e6b5d0",
-    "formal/PeriodicInertia/RelationalBody.lean": "a90ac4600d22a1b5ae455b087c0d25da41180bf6a6c5730df00c26b56e1e6e2e",
-    "formal/PeriodicInertia/RelationalSpaceAndSignedZero.lean": "d1d591c5a3171976e89b7c7d1ac62ccd3411318c5be307d965f778a6a48955b4",
-    "formal/PeriodicInertia/RelayGenesisAndCausalTime.lean": "aff8e2bc957da46ef728e57ae1c1ce431a500c39a879696be9ffaf701a304045",
-    "formal/PeriodicInertia/ReturnFlux.lean": "fe710513c7ba96e76eb9402190b6e51f96fa68fb07b5c60b49d03e1aebd657c5",
-    "formal/PeriodicInertia/ReturnFormation.lean": "9bdd9c2bfbc62c1daf7d6f9ff6991f9a6e1e97ef4188adb3c5d834753c5d889e",
-    "formal/PeriodicInertia/ReturnGeometry.lean": "8e47b41a3bb88ec1f7f60e13fec4fe8fa3e69ae7cadd3850a2b5cb21a33358c6",
-    "formal/PeriodicInertia/ReturnToDoubleCover.lean": "d8188d9bf6e0f526cba45ac259a29896521a355f67218e5a34d7c71f3af916c5",
-    "formal/PeriodicInertia/ReturnWork.lean": "7a0c95c497dbd63f73ea8b708f5cd77b450f514f605a856827aea97dd20a0903",
-    "formal/PeriodicInertia/SavedAgreementAndFixedCapacity.lean": "265504d2a746c80675f18073b1b213230e5f2498b76e7ea7456bdae50f0b0e04",
-    "formal/PeriodicInertia/ScaleClosure.lean": "7399b16ddd17f9d34aa26c60101b9232ff0829dd79b644970a58fc3580e3ba2e",
-    "formal/PeriodicInertia/StarvationConfinement.lean": "d3032b11c21b380ebc0592c4342225417bd045a714e196089be1ad5041f3d705",
-    "formal/PeriodicInertia/UniversalSpinorVolume.lean": "caf4b2c562fd824d3f76d222d769e78731118e5f603b4f093ba38d1d59cf7d6d",
-    "formal/PeriodicInertia.lean": "c8ce8b5e424dddd6d7b62be3393bf5d13510027bc7acb8b3ce920d90c2a90275",
-    "formal/PhaseBridgeMain.lean": "a5d9721bb507a561b967f27cac184f888bd33123cdf7e6aa2f25a13eb6bd65be",
-    "formal/ReturnGeometryMain.lean": "de28aeb1b8ef10a3496cd9dbcc7975b58736e9b615ca215cafd469e1ec6a7ab7",
+    "formal/Audit.lean": "b15c4c20d2cb61ae181a6b73c18c1dfa053466c2be6371ff6ce92edb5c6bbd4e",
+    "formal/Main.lean": "4b6d3e1f59baa48b55d66901f7fee4b2a4a663f51e39d19ed2369795ae2c6962",
+    "formal/MutualReturnMain.lean": "d197f26d03507208f3d4d5145b0c44c34160fea9d514be48426ca7e15e1fa981",
+    "formal/PhaseBridgeMain.lean": "7f2b4cde4800da3f53bcdfac2f581e66b47c0d836d1448423fa9e36261761f9b",
+    "formal/ReturnGeometryMain.lean": "e85ef4f7efa2ceffa660f6b4254974fa9ac55ba85f9fac6107252e2aed29a6a9",
+    "formal/TheoryOfTime/ActiveReturns.lean": "f84fb1ed7ef9cf8c0a964df3f4e03d2127c57972b21fcb15fcd203659e43e22e",
+    "formal/TheoryOfTime/AsyncDestructionOfU.lean": "b5e267c1f17181e86e022127cd9ce451f41f61abc024f4e45cb2b529e2954290",
+    "formal/TheoryOfTime/CollectiveTransitionAndHistoryMonoid.lean": "2053c518c3995738220804e65e8710659af9a58fa92d7da3ef273eafa4d5bf38",
+    "formal/TheoryOfTime/CollectiveWork.lean": "18b9553b18b1282296aa52bb168b3f73ea76d628e66dbea7e1c4dfb32362dd63",
+    "formal/TheoryOfTime/CompiledReturns.lean": "089d73db9b7fc96efbdac6b149a1f23bc959fb9408adf0de81078ac51abe900e",
+    "formal/TheoryOfTime/Coupling.lean": "e949baac49b4e26ffa37d7125f7a86f56101520837ecd13e9f3736b1c8e5633e",
+    "formal/TheoryOfTime/CyclicPhaseAndRingPacket.lean": "efd4db515ce4d86f120040d20ff14f2c9fdd9bf2a24a2117cef56fa01ed43a48",
+    "formal/TheoryOfTime/Dynamics.lean": "f40fdf26f9dba2f90c74a7210f9735b3a0058b3d44eee643e4370a2a4ba2f512",
+    "formal/TheoryOfTime/EnergyClosure.lean": "e727f56b5815c9a1115885bd38c4b627e0e8d4b3d705499ad0652d81b0b18b66",
+    "formal/TheoryOfTime/Examples.lean": "d50de16280f778f4dd26715ee6158e1b2aead24b8d67845fa4d7de72f2bb63df",
+    "formal/TheoryOfTime/Exchange.lean": "a049c31025eb3365c8065b2ad3cea4a45814b6be0f92598a6f3cac4789c882a0",
+    "formal/TheoryOfTime/Finite.lean": "5c5b4dbaaa9694fe38bf7e6601f5e15ccf47a088ea4c4febb5c83fec261bb12b",
+    "formal/TheoryOfTime/Hierarchy.lean": "b24539e07018d48f97f0e01c4c2f616995f9dd25f722e6662f34e086d1074de6",
+    "formal/TheoryOfTime/IncidenceReturns.lean": "6cce0b6f0d4c76ae1aff54292a45ce4426dfa0653aae2980c20cb48ed5efc279",
+    "formal/TheoryOfTime/Memory.lean": "7a5ba4d8fc44cf19dc5f6a5ea484d86eddbc852d0a34ed2bef66a4c4dc3177ac",
+    "formal/TheoryOfTime/MicroscopicEnergy.lean": "6bdc79d6df27620377324e0d9022e51e8b7749aa9bf74fd19df2f8477731d9b2",
+    "formal/TheoryOfTime/MotionReturns.lean": "4f4d7d41df92b5ea02886547663dd4f9f642780f8cd4a7c8b1766cb2f2533d9c",
+    "formal/TheoryOfTime/MutualReturn.lean": "8653283583711cb7746fa719855c4c7e7573825db574dfc36fbf5b0b02527340",
+    "formal/TheoryOfTime/PeriodBody.lean": "cb95f8f746db7c471f00e55c5c80189182a674b3cc554ea12627aa29d33ae876",
+    "formal/TheoryOfTime/PhaseBridge.lean": "d0f37a9837e2748e62912aafb88fa9345d9e5ba04a2ac151b18851f2c1b74504",
+    "formal/TheoryOfTime/PhaseDimensionSelection.lean": "ad9808200050b1043b5e4dc9845b1c8a2e40a9acb1590618996fee142ca2f0c9",
+    "formal/TheoryOfTime/RadialReturns.lean": "8df8cf238bf3fd14b33377f877c0eea0680f292820d56d2a484f10717854f07d",
+    "formal/TheoryOfTime/RelayGenesisAndCausalTime.lean": "2356401590187540f9f454ff9fc1f056388169ff1d656817be71f7d4cd2eaafe",
+    "formal/TheoryOfTime/ReturnFlux.lean": "e00fdb3985445f6f9cb39912243243408d8ff4a5c23f95d31f53eabeae6c1549",
+    "formal/TheoryOfTime/ReturnFormation.lean": "bd22058585253730fe682b0bc455943e8359f483adb3421ce8b6768ea442d2b8",
+    "formal/TheoryOfTime/ReturnGeometry.lean": "2e39c940aaf4f5491043c6cc57f12a08ae49e3f4b349b18df91738e07f72982e",
+    "formal/TheoryOfTime/ReturnSpaceAndSignedZero.lean": "1f07f85eb52e377dbdd5de053e9189f7b4a91cde4a3de405092c380b0974beee",
+    "formal/TheoryOfTime/ReturnToDoubleCover.lean": "fbf26fe9618d6cb50bb7b505c787bd15aa392e4cf7f9425148a50a404ab36ba7",
+    "formal/TheoryOfTime/ReturnWork.lean": "8be3d4ff0901d90e58b855aa4d5f2da645dd5f8cc248e40f13da7dcda4c456c9",
+    "formal/TheoryOfTime/SavedAgreementAndFixedCapacity.lean": "ed36a41227c9cf4d90a444133f0964dc913ee6ffa95bbadb20530d1e8354d522",
+    "formal/TheoryOfTime/ScaleClosure.lean": "97c1fbc7553fcf7a629cf59ad3ef665afa0091ed74611ed06f6cd31212b26441",
+    "formal/TheoryOfTime/StarvationConfinement.lean": "ce9371f38b433a87a56b77a08d4d18dbd9412d0bef6ca4f1aa292206e1db11e8",
+    "formal/TheoryOfTime/UniversalSpinorVolume.lean": "7a306f53f915f558ee1cc0df1512598053f7a4283f21af74b1520ba9181600de",
+    "formal/TheoryOfTime.lean": "b5bc7ed3702de8a5c11dd1e7f330d928114ccfdf5f77ed68384287f9dcc2ec55",
     "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
-    "formal/lakefile.toml": "a7d0b0f990ce67ab71759d0fa2d1741cc3bce086350994001313f579312cb2dd",
+    "formal/lakefile.toml": "5477fc68368ad3f69c06cca8ca3009e6877c12b7663668ade77c3b45557cae93",
     "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
     "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
@@ -3994,7 +3994,7 @@
     "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
     "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
     "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
-    "verify.py": "e19bff9c4287b204ff42eb52ad6c52adcca83f7ebf2f53cba437effd80bfb544",
+    "verify.py": "6a5bac5a82410f8916cd490ef3e618e2fd233b2e53ec945321e438bdcf75bc02",
     "verify_phase_dimension.py": "806fc1142683e24d6088f2bfe0d0b572c526b8497bd8c14c72dffdc3ad9560b6"
   },
   "source_sha256": {
@@ -4008,47 +4008,47 @@
     "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
     "checks/models/return-source.maude": "1bb2e1448323525dfacee12c0ac7707bf05675dcc7a1bca3de0110fc475e2375",
     "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
-    "formal/Audit.lean": "b79c3ab793fb2dd579e2495ec5c219ae8d7c21eb2cec8858d2eeb22984d19741",
-    "formal/Main.lean": "fe5f1a25d1bce33805671756830cf768c40b81c66cd8fd5568e60f6a10eb3ac9",
-    "formal/MutualReturnMain.lean": "dd8db6a3105526fd4635620d831c9d62ac7513680b031ed2f6db6cdb7f039fcc",
-    "formal/PeriodicInertia/ActiveReturns.lean": "8ca822d4e919576e8f0d9a948a79f68c25ba554ce7df46a86983e1b368e98710",
-    "formal/PeriodicInertia/AsyncDestructionOfU.lean": "c3efb9bbbca6d3d6223867512cf32728f437d66027c8e2d3dcd2298bdccd8cd3",
-    "formal/PeriodicInertia/CollectiveTransitionAndHistoryMonoid.lean": "950fecc76ce2c9b2699d1e971ff6beace1c43dc74e52a9e9cc655107b831dda0",
-    "formal/PeriodicInertia/CollectiveWork.lean": "8ad0ff33848e1e63af456944ef9cf3600610231fe1a7a1fe87c23d8f7d7fe083",
-    "formal/PeriodicInertia/CompiledReturns.lean": "85741cb1a917d213685f1dd889aff280f3a182881dbbb3e00b235633c203a26e",
-    "formal/PeriodicInertia/Coupling.lean": "56a0494470d20e804eeebe08564c3c7d228849fd749ff81704ee1d7a243b716a",
-    "formal/PeriodicInertia/CyclicPhaseAndRingPacket.lean": "f5ecd1cc60c771b3b68c97d91a131890853444a2656a77e6e1e282dda4647d84",
-    "formal/PeriodicInertia/Dynamics.lean": "4e30cd313eafad6a5ba70b385a1e9b7bb90b92b88f459deb106b474407c57c88",
-    "formal/PeriodicInertia/EnergyClosure.lean": "bbda8d4a629ec4840820c2796038ecf4f466f461f202ea9adae53ac5b81654e8",
-    "formal/PeriodicInertia/Examples.lean": "2c9bf94c5bf2c1117529b27680ccc7ed68342b72eea033481020b7f08f92bc60",
-    "formal/PeriodicInertia/Exchange.lean": "bad13d53064903857fccaed8b99ddea9a2c4d459098f240d32dd1af1d7b4f500",
-    "formal/PeriodicInertia/Finite.lean": "d749d14756abce033a0bddbc4bd101eb27c89bef79c4eaa4f38c0e5b812c84f6",
-    "formal/PeriodicInertia/Hierarchy.lean": "da1bde1f004a4673877605de52e6116d07a78729e1a1b60627a8b53d185618e9",
-    "formal/PeriodicInertia/IncidenceReturns.lean": "e2422addf876fd900ab7d2183cbc00ee214d2a7497b046c2f092754b8ee802a2",
-    "formal/PeriodicInertia/Memory.lean": "09cb8d5b705c4ed870c5f259c96c13233fccc85bcd19ce0074e552992712e76a",
-    "formal/PeriodicInertia/MicroscopicEnergy.lean": "625c35c8e34acbce3a7179227a0adfb99326f29651199e90d80647c32201f988",
-    "formal/PeriodicInertia/MotionReturns.lean": "7145941dc22e2950f0c781cf39f72f289f52cd8390a4f895b9c790116eba194c",
-    "formal/PeriodicInertia/MutualReturn.lean": "fc5705d3e972a4101af02495bd4b3f49bf42afff0be23df041b34c40e1cc6a0f",
-    "formal/PeriodicInertia/PhaseBridge.lean": "fe7a213c414efd14cf2978fec3a9c54d566facc5e30e0ac6596ae5d18f63170c",
-    "formal/PeriodicInertia/PhaseDimensionSelection.lean": "eef2423ccf9b0f5be1f8a412597860a9c0d7098b1a3dd1a6dfdb9538c81e39db",
-    "formal/PeriodicInertia/RadialReturns.lean": "1ee1fe5fd94064115a365da7770ab2252b93736d4bfa70d64de1453db8e6b5d0",
-    "formal/PeriodicInertia/RelationalBody.lean": "a90ac4600d22a1b5ae455b087c0d25da41180bf6a6c5730df00c26b56e1e6e2e",
-    "formal/PeriodicInertia/RelationalSpaceAndSignedZero.lean": "d1d591c5a3171976e89b7c7d1ac62ccd3411318c5be307d965f778a6a48955b4",
-    "formal/PeriodicInertia/RelayGenesisAndCausalTime.lean": "aff8e2bc957da46ef728e57ae1c1ce431a500c39a879696be9ffaf701a304045",
-    "formal/PeriodicInertia/ReturnFlux.lean": "fe710513c7ba96e76eb9402190b6e51f96fa68fb07b5c60b49d03e1aebd657c5",
-    "formal/PeriodicInertia/ReturnFormation.lean": "9bdd9c2bfbc62c1daf7d6f9ff6991f9a6e1e97ef4188adb3c5d834753c5d889e",
-    "formal/PeriodicInertia/ReturnGeometry.lean": "8e47b41a3bb88ec1f7f60e13fec4fe8fa3e69ae7cadd3850a2b5cb21a33358c6",
-    "formal/PeriodicInertia/ReturnToDoubleCover.lean": "d8188d9bf6e0f526cba45ac259a29896521a355f67218e5a34d7c71f3af916c5",
-    "formal/PeriodicInertia/ReturnWork.lean": "7a0c95c497dbd63f73ea8b708f5cd77b450f514f605a856827aea97dd20a0903",
-    "formal/PeriodicInertia/SavedAgreementAndFixedCapacity.lean": "265504d2a746c80675f18073b1b213230e5f2498b76e7ea7456bdae50f0b0e04",
-    "formal/PeriodicInertia/ScaleClosure.lean": "7399b16ddd17f9d34aa26c60101b9232ff0829dd79b644970a58fc3580e3ba2e",
-    "formal/PeriodicInertia/StarvationConfinement.lean": "d3032b11c21b380ebc0592c4342225417bd045a714e196089be1ad5041f3d705",
-    "formal/PeriodicInertia/UniversalSpinorVolume.lean": "caf4b2c562fd824d3f76d222d769e78731118e5f603b4f093ba38d1d59cf7d6d",
-    "formal/PeriodicInertia.lean": "c8ce8b5e424dddd6d7b62be3393bf5d13510027bc7acb8b3ce920d90c2a90275",
-    "formal/PhaseBridgeMain.lean": "a5d9721bb507a561b967f27cac184f888bd33123cdf7e6aa2f25a13eb6bd65be",
-    "formal/ReturnGeometryMain.lean": "de28aeb1b8ef10a3496cd9dbcc7975b58736e9b615ca215cafd469e1ec6a7ab7",
+    "formal/Audit.lean": "b15c4c20d2cb61ae181a6b73c18c1dfa053466c2be6371ff6ce92edb5c6bbd4e",
+    "formal/Main.lean": "4b6d3e1f59baa48b55d66901f7fee4b2a4a663f51e39d19ed2369795ae2c6962",
+    "formal/MutualReturnMain.lean": "d197f26d03507208f3d4d5145b0c44c34160fea9d514be48426ca7e15e1fa981",
+    "formal/PhaseBridgeMain.lean": "7f2b4cde4800da3f53bcdfac2f581e66b47c0d836d1448423fa9e36261761f9b",
+    "formal/ReturnGeometryMain.lean": "e85ef4f7efa2ceffa660f6b4254974fa9ac55ba85f9fac6107252e2aed29a6a9",
+    "formal/TheoryOfTime/ActiveReturns.lean": "f84fb1ed7ef9cf8c0a964df3f4e03d2127c57972b21fcb15fcd203659e43e22e",
+    "formal/TheoryOfTime/AsyncDestructionOfU.lean": "b5e267c1f17181e86e022127cd9ce451f41f61abc024f4e45cb2b529e2954290",
+    "formal/TheoryOfTime/CollectiveTransitionAndHistoryMonoid.lean": "2053c518c3995738220804e65e8710659af9a58fa92d7da3ef273eafa4d5bf38",
+    "formal/TheoryOfTime/CollectiveWork.lean": "18b9553b18b1282296aa52bb168b3f73ea76d628e66dbea7e1c4dfb32362dd63",
+    "formal/TheoryOfTime/CompiledReturns.lean": "089d73db9b7fc96efbdac6b149a1f23bc959fb9408adf0de81078ac51abe900e",
+    "formal/TheoryOfTime/Coupling.lean": "e949baac49b4e26ffa37d7125f7a86f56101520837ecd13e9f3736b1c8e5633e",
+    "formal/TheoryOfTime/CyclicPhaseAndRingPacket.lean": "efd4db515ce4d86f120040d20ff14f2c9fdd9bf2a24a2117cef56fa01ed43a48",
+    "formal/TheoryOfTime/Dynamics.lean": "f40fdf26f9dba2f90c74a7210f9735b3a0058b3d44eee643e4370a2a4ba2f512",
+    "formal/TheoryOfTime/EnergyClosure.lean": "e727f56b5815c9a1115885bd38c4b627e0e8d4b3d705499ad0652d81b0b18b66",
+    "formal/TheoryOfTime/Examples.lean": "d50de16280f778f4dd26715ee6158e1b2aead24b8d67845fa4d7de72f2bb63df",
+    "formal/TheoryOfTime/Exchange.lean": "a049c31025eb3365c8065b2ad3cea4a45814b6be0f92598a6f3cac4789c882a0",
+    "formal/TheoryOfTime/Finite.lean": "5c5b4dbaaa9694fe38bf7e6601f5e15ccf47a088ea4c4febb5c83fec261bb12b",
+    "formal/TheoryOfTime/Hierarchy.lean": "b24539e07018d48f97f0e01c4c2f616995f9dd25f722e6662f34e086d1074de6",
+    "formal/TheoryOfTime/IncidenceReturns.lean": "6cce0b6f0d4c76ae1aff54292a45ce4426dfa0653aae2980c20cb48ed5efc279",
+    "formal/TheoryOfTime/Memory.lean": "7a5ba4d8fc44cf19dc5f6a5ea484d86eddbc852d0a34ed2bef66a4c4dc3177ac",
+    "formal/TheoryOfTime/MicroscopicEnergy.lean": "6bdc79d6df27620377324e0d9022e51e8b7749aa9bf74fd19df2f8477731d9b2",
+    "formal/TheoryOfTime/MotionReturns.lean": "4f4d7d41df92b5ea02886547663dd4f9f642780f8cd4a7c8b1766cb2f2533d9c",
+    "formal/TheoryOfTime/MutualReturn.lean": "8653283583711cb7746fa719855c4c7e7573825db574dfc36fbf5b0b02527340",
+    "formal/TheoryOfTime/PeriodBody.lean": "cb95f8f746db7c471f00e55c5c80189182a674b3cc554ea12627aa29d33ae876",
+    "formal/TheoryOfTime/PhaseBridge.lean": "d0f37a9837e2748e62912aafb88fa9345d9e5ba04a2ac151b18851f2c1b74504",
+    "formal/TheoryOfTime/PhaseDimensionSelection.lean": "ad9808200050b1043b5e4dc9845b1c8a2e40a9acb1590618996fee142ca2f0c9",
+    "formal/TheoryOfTime/RadialReturns.lean": "8df8cf238bf3fd14b33377f877c0eea0680f292820d56d2a484f10717854f07d",
+    "formal/TheoryOfTime/RelayGenesisAndCausalTime.lean": "2356401590187540f9f454ff9fc1f056388169ff1d656817be71f7d4cd2eaafe",
+    "formal/TheoryOfTime/ReturnFlux.lean": "e00fdb3985445f6f9cb39912243243408d8ff4a5c23f95d31f53eabeae6c1549",
+    "formal/TheoryOfTime/ReturnFormation.lean": "bd22058585253730fe682b0bc455943e8359f483adb3421ce8b6768ea442d2b8",
+    "formal/TheoryOfTime/ReturnGeometry.lean": "2e39c940aaf4f5491043c6cc57f12a08ae49e3f4b349b18df91738e07f72982e",
+    "formal/TheoryOfTime/ReturnSpaceAndSignedZero.lean": "1f07f85eb52e377dbdd5de053e9189f7b4a91cde4a3de405092c380b0974beee",
+    "formal/TheoryOfTime/ReturnToDoubleCover.lean": "fbf26fe9618d6cb50bb7b505c787bd15aa392e4cf7f9425148a50a404ab36ba7",
+    "formal/TheoryOfTime/ReturnWork.lean": "8be3d4ff0901d90e58b855aa4d5f2da645dd5f8cc248e40f13da7dcda4c456c9",
+    "formal/TheoryOfTime/SavedAgreementAndFixedCapacity.lean": "ed36a41227c9cf4d90a444133f0964dc913ee6ffa95bbadb20530d1e8354d522",
+    "formal/TheoryOfTime/ScaleClosure.lean": "97c1fbc7553fcf7a629cf59ad3ef665afa0091ed74611ed06f6cd31212b26441",
+    "formal/TheoryOfTime/StarvationConfinement.lean": "ce9371f38b433a87a56b77a08d4d18dbd9412d0bef6ca4f1aa292206e1db11e8",
+    "formal/TheoryOfTime/UniversalSpinorVolume.lean": "7a306f53f915f558ee1cc0df1512598053f7a4283f21af74b1520ba9181600de",
+    "formal/TheoryOfTime.lean": "b5bc7ed3702de8a5c11dd1e7f330d928114ccfdf5f77ed68384287f9dcc2ec55",
     "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
-    "formal/lakefile.toml": "a7d0b0f990ce67ab71759d0fa2d1741cc3bce086350994001313f579312cb2dd",
+    "formal/lakefile.toml": "5477fc68368ad3f69c06cca8ca3009e6877c12b7663668ade77c3b45557cae93",
     "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "physics/active_return_clocks.py": "71cee9b5e5d40e278b461468604d0b701c5bf2c31bae707be74c60e1b0eaf0ec",
     "physics/active_return_experiments.py": "15003b4e807bfb256bd0bafc1dbe7cb36db1ab4c818ad5a5d4cdf9f14bf06a01",
@@ -4090,7 +4090,7 @@
     "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
     "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
     "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
-    "verify.py": "e19bff9c4287b204ff42eb52ad6c52adcca83f7ebf2f53cba437effd80bfb544",
+    "verify.py": "6a5bac5a82410f8916cd490ef3e618e2fd233b2e53ec945321e438bdcf75bc02",
     "verify_phase_dimension.py": "806fc1142683e24d6088f2bfe0d0b572c526b8497bd8c14c72dffdc3ad9560b6"
   }
 }

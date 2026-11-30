@@ -1,7 +1,7 @@
-import PeriodicInertia
+import TheoryOfTime
 import Lean
 
-open PeriodicInertia Lean
+open TheoryOfTime Lean
 
 def executeReturn (args : List String) : IO Json := do
   let [heldText, freeText, phaseText] := args

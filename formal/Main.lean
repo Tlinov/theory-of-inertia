@@ -1,7 +1,7 @@
-import PeriodicInertia
+import TheoryOfTime
 import Lean
 
-open PeriodicInertia Lean
+open TheoryOfTime Lean
 
 def expect (condition : Bool) (message : String) : IO Unit :=
   unless condition do throw (IO.userError message)
