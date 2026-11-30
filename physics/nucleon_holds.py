@@ -10,6 +10,7 @@ from fractions import Fraction
 from itertools import chain, combinations, permutations
 from math import lcm
 from physics.echo_impedance import UNIT, WORD, multiply
+from physics.reciprocal_clocks import port_offers
 
 Q = Fraction
 UP_TREE = ((-1,), (1, 1, -1))
@@ -90,6 +91,83 @@ def contact_orbit(shares):
     return len(visited)
 
 
+class ReturningBranch:
+    """Only an own handoff advances the local leaf and its retained current."""
+    def __init__(self, tree, depth):
+        if not tree or not all(tree):
+            raise ValueError("each branch must have a nonempty contact word")
+        self.tree, self.depth = tree, depth
+        self.outer = self.inner = self.share = self.velocity = self.held = 0
+
+    def state(self):
+        return (self.outer,self.inner,self.share,self.velocity,self.held)
+
+    def advance(self):
+        child = self.tree[self.outer]
+        self.velocity,self.held = transfer(self.velocity,self.held,child[self.inner])
+        self.share = (self.share+1) % self.depth
+        if self.share == 0:
+            self.inner = (self.inner+1) % len(child)
+            if self.inner == 0:
+                self.outer = (self.outer+1) % len(self.tree)
+                if self.outer == 0 and (self.velocity or self.held):
+                    raise ValueError("the contact word leaves a secular current after one traversal")
+
+
+def loaded_nucleon_return(slots, depth, service):
+    """Read the rotor and then the whole rotor-plus-cascade at actual returns."""
+    if not slots or depth < 1 or service not in ("independent","one_berth","all_pairs"):
+        raise ValueError("invalid branch service")
+    branches = [ReturningBranch(tree,depth) for tree in slots]
+    rotor, arm, slot = UNIT, 0, 0
+    own = offers = first_side = net_service = 0
+    rotor_returns = []
+    initial = (rotor,arm,slot,tuple(b.state() for b in branches))
+    seen = set()
+    while True:
+        whole = (rotor,arm,slot,tuple(b.state() for b in branches))
+        if whole in seen:
+            if whole != initial:
+                raise ValueError("this branch preparation has a transient")
+            return {"period":offers, "own_handoffs":own, "rotor_homes":rotor_returns,
+                    "first_service_orientation":first_side, "net_service":net_service}
+        seen.add(whole)
+        branch = branches[slot]
+        work = 0
+        if service == "one_berth":
+            work = int(branch.held != 0)
+        elif service == "all_pairs":
+            work = abs(branch.held)
+        for half,side in enumerate(port_offers(work, -1 if branch.held < 0 else 1)):
+            offers += 1
+            if side:
+                net_service += side
+                if half % 2 == 0:
+                    first_side += side
+            else:
+                branch.advance()
+                rotor = multiply(rotor,WORD[arm])
+                arm = (arm+1) % len(WORD)
+                slot = (slot+1) % len(slots)
+                own += 1
+                if rotor==UNIT and arm==slot==0:
+                    rotor_returns.append(offers)
+
+
+def shared_baryon_experiment(depth, single_period):
+    output = {}
+    for service in ("independent","one_berth","all_pairs"):
+        p = loaded_nucleon_return((UP_TREE,UP_TREE,DOWN_TREE),depth,service)
+        n = loaded_nucleon_return((DOWN_TREE,DOWN_TREE,UP_TREE),depth,service)
+        assert p["period"] == n["period"] and p["rotor_homes"] == n["rotor_homes"]
+        assert p["first_service_orientation"] == -n["first_service_orientation"]
+        assert p["net_service"] == n["net_service"] == 0
+        output[service] = {"p":p, "n":n, "Te_Tp_full":Q(single_period,p["period"]),
+                           "Te_Tn_full":Q(single_period,n["period"]),
+                           "Te_Tp_first_rotor":Q(single_period,p["rotor_homes"][0])}
+    return output
+
+
 def nucleon_experiment():
     branches = [read_branch(UP_TREE, 1), read_branch(DOWN_TREE, -1)]
     word = tuple(chain.from_iterable(UP_TREE))
@@ -122,6 +200,7 @@ def nucleon_experiment():
         entry["g"] = 2*p["ticks"]*entry.pop("moment_per_tick")
     periods = tuple(contact_orbit(slots) for slots in ((0,), (0,0,1), (1,1,0)))
     return {"depth": depth, "period": boundary, "cascade": held, "branches": branches,
+            "live_port_feedback":shared_baryon_experiment(depth,periods[0]),
             "bare_contact_periods_e_p_n": periods, "bare_Te_Tp": Q(periods[0],periods[1]),
             "bare_Te_Tn": Q(periods[0],periods[2]),
             "p": p, "n": n, "splitting": n["mass"]-p["mass"],

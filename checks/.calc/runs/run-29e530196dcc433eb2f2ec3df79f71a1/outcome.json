@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "operation": "run",
+  "provenance": {
+    "model_id": "source.relational-exchange.342f065caea9",
+    "source_digest": "sha256:ccdc4948357a8fb6da5f9a9d1afd421d420b7a6ddc7b4e15b2cfc24d820e80b6",
+    "engine": "maude",
+    "engine_version": "3.5.1",
+    "engine_fingerprint": "sha256:d7bd2495d5293690e77d2af4ab9c334de944c881ce551fdf71edb83a212b02d3",
+    "profile": "explicit-state-v1",
+    "limits": {
+      "wall_ms": 5000,
+      "output_bytes": 1048576,
+      "transitions": 6
+    },
+    "transitions_committed": 6,
+    "rules_fired": {
+      "left-contact": 3,
+      "right-contact": 3
+    },
+    "basis": {
+      "scope": "definition_dependencies",
+      "imports": [
+        "NAT"
+      ],
+      "input_read": "world((a).Carrier, (b).Carrier, (c).Carrier, (right).Place, (0).Zero)",
+      "assumptions": [
+        {
+          "operator": "_+_",
+          "axioms": "assoc comm"
+        }
+      ],
+      "numbers": {
+        "dependencies": true,
+        "rules": [
+          "left-contact",
+          "right-contact"
+        ],
+        "operators": [],
+        "terms": true
+      }
+    }
+  },
+  "record": {
+    "status": "saved",
+    "run_id": "run-29e530196dcc433eb2f2ec3df79f71a1",
+    "created_at": "2026-11-30T23:37:06.205721Z"
+  },
+  "status": "limit",
+  "reason": "transitions",
+  "phase": "execute",
+  "last_state": {
+    "text": "world(a, b, c, right, 6)",
+    "sort": "State",
+    "native": "(('world).Qid[(('a.Carrier).Qid, (('b.Carrier).Qid, (('c.Carrier).Qid, (('right.Place).Qid, (('s_^6).Qid[('0.Zero).Qid])))))])"
+  }
+}

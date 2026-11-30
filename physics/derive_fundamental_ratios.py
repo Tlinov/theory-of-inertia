@@ -11,6 +11,7 @@ if __package__ in (None, ""):
 
 from physics.echo_impedance import radial_experiment
 from physics.echo_contacts import contact_experiment
+from physics.reciprocal_clocks import reciprocal_clock_experiment
 from physics.nucleon_holds import nucleon_experiment
 
 Q = Fraction
@@ -110,41 +111,20 @@ def qed_comparison(alpha_inv):
                 one_loop_cf=common_digits(*one), two_loop_cf=common_digits(*two))
 
 
-def series_product(a, b):
-    return [sum(a[i]*b[k-i] for i in range(k+1)) for k in range(3)]
-
-
-def series_quotient(a, b):
-    c = []
-    for k in range(3):
-        c.append(Q(a[k]-sum(c[i]*b[k-i] for i in range(k)), b[0]))
-    return c
-
-
-def orbit_readout(lapse, length):
-    """Isotropic geodesic diagnostic. Series coefficients are in GM/r."""
-    lapse_sq = series_product(lapse,lapse)
-    length_sq = series_product(length,length)
-    radial = series_quotient([1,0,0],lapse_sq)
-    radial[0] -= 1
-    return {"optical": series_quotient(length,lapse),
-            "rest_radial": series_product(length_sq,radial)}
-
-
 def run():
     # Complete the mechanical runs before opening any measured ratios.
     echo = radial_experiment()
     contacts = contact_experiment()
     baryon = nucleon_experiment()
-    orbit = orbit_readout([1,-1,0], [1,1,0])
-    isotropic_gr = orbit_readout(series_quotient([1,Q(-1,2),0],[1,Q(1,2),0]),
-                                series_product([1,Q(1,2),0],[1,Q(1,2),0]))
+    orbits, clocks = reciprocal_clock_experiment()
     checks = {}
     def compare(key, value, root):
         checks[key] = residual((value,value), reference(root))
 
     checks["echo_as_alpha_inverse"] = residual(echo["infinite_bounds"],reference("alpha_inverse"))
     echo["infinite_cf"] = common_digits(*echo["infinite_bounds"])
+    fine_bounds = tuple(Q(n,10**9) for n in echo["depth_512_limit_billionths"])
+    echo["depth_512_limit_cf"] = common_digits(*fine_bounds)
     for member, root in (("p","proton"),("n","neutron")):
         compare(root, baryon[member]["mass"],root+"_electron")
         compare(root+"_g", baryon[member]["g"],root+"_g")
@@ -163,12 +143,12 @@ def run():
     for label in ("one_loop","two_loop"):
         lo,hi = qed[label]
         qed[label+"_residual"] = residual((-hi,-lo),reference("electron_g"))
-    assert orbit["rest_radial"][2] == 7 and isotropic_gr["rest_radial"][2] == 6
+    assert orbits["echo"]["rest_radial"][2] == 7 and orbits["Schwarzschild"]["rest_radial"][2] == 6
     assert qed["one_loop_cf"][:2] == [2,430] and qed["two_loop_cf"][:2] == [2,431]
     assert baryon["equal_inertia_ratio"] == Q(-3,2)
     return {"shell_exchange": echo, "history_routing": contacts,
             "nucleon_exchange": baryon, "comparisons": checks,
-            "isotropic_orbits": {"echo": orbit, "Schwarzschild": isotropic_gr},
+            "isotropic_orbits": orbits, "reciprocal_clocks": clocks,
             "external_QED_with_measured_alpha": qed,
             "muon_trial_with_measured_alpha": muon_trial,
             "reference_digits": {key: {"central": continued(reference(key)[0]),
@@ -192,9 +172,19 @@ if __name__ == "__main__":
     else:
         e, b = result["shell_exchange"], result["nucleon_exchange"]
         print("Shell limit:", *outward(*e["infinite_bounds"],5), "CF", e["infinite_cf"])
+        print("Shell limit at depth 512, billionths:", *e["depth_512_limit_billionths"])
         print("p/e, n/e, (n-p)/e:", b["p"]["mass"], b["n"]["mass"], b["splitting"])
         print("Moment ratios:", b["equal_inertia_ratio"], b["unequal_inertia_ratio"])
         print("History-matched contact offers:", result["history_routing"]["offers_on_2_3_local_returns"])
+        for gate in result["history_routing"]["closed_gate_cycles"]:
+            if gate["shells"] == 2 and gate["retains_sheet"]:
+                print("Signed gate, reversed order =", gate["reversed_service"],
+                      "offers/escape", gate["offers_per_escape"],
+                      "launches/escape", gate["launched_per_escape"],
+                      "rotor homes/escape", gate["mean_escape_period_over_rotor_period"])
+        for mode, clocks in b["live_port_feedback"].items():
+            print(mode, "first rotor home", clocks["p"]["rotor_homes"][0],
+                  "complete period", clocks["p"]["period"], "Te/Tp", clocks["Te_Tp_full"])
         for name, check in result["comparisons"].items():
             print(name, "relative error interval", *outward(*check["relative_to_interval"],7))
         for name, metric in result["isotropic_orbits"].items():

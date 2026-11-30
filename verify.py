@@ -33,7 +33,7 @@ def source_manifest() -> dict[str, str]:
         FORMAL / "lean-toolchain", FORMAL / "lakefile.toml", FORMAL / "lake-manifest.json",
         ROOT / "verify.py", ROOT / "verify_phase_dimension.py",
         ROOT / "physics/derive_fundamental_ratios.py", ROOT / "physics/echo_impedance.py",
-        ROOT / "physics/echo_contacts.py", ROOT / "physics/nucleon_holds.py",
+        ROOT / "physics/echo_contacts.py", ROOT / "physics/nucleon_holds.py", ROOT / "physics/reciprocal_clocks.py",
         ROOT / "checks/models/relational-exchange.maude",
     ]
     sources += list((ROOT / "tests").glob("*.py"))
@@ -187,6 +187,7 @@ def check_fundamental_ratios(report):
     measured = invoke(["lake", "env", "lean", "--stdin"], stdin="""
 import TheoryOfInertia.EchoImpedance
 import TheoryOfInertia.NucleonExchange
+import TheoryOfInertia.ReciprocalClock
 import Lean.Data.Json
 open TheoryOfInertia
 #eval IO.println (Lean.toJson (measuredRatios.map fun v => Lean.Json.arr #[
@@ -197,8 +198,18 @@ open TheoryOfInertia
   Lean.toJson (toString ((threeSlotMoment (-1) 2 1 (-2) : Rat) / threeSlotNorm 1 (-2) / 3)),
   Lean.toJson (cyclicSpinCurrent (1,1,-2) (-2,1,1)),
   Lean.toJson (cyclicSpinCurrent (1,1,-2) (1,-2,1))]).compress
+#eval IO.println (Id.run do
+  let samples := [3,9].map fun half =>
+    let shifted := movePairsRight 1 (List.replicate half [false,true]).flatten
+    [sharedClockInterval (ownerLoads false shifted), sharedClockInterval (ownerLoads true shifted)]
+  let debts := branchPortDebts 0 0 (branchCascadeWord 24)
+  let intervals := [3*debts.length, 3*sharedClockInterval (debts.map fun d => if d=0 then 0 else 1),
+    3*sharedClockInterval debts]
+  let jet := reciprocalClockJet 1
+  return (Lean.Json.arr #[Lean.toJson samples, Lean.toJson intervals,
+    Lean.toJson ([jet.1,jet.2.1,jet.2.2].map toString), Lean.toJson (toString (3+4-2*jet.2.2))]).compress)
 """)
-    readings, mechanical = map(json.loads, measured.stdout.splitlines())
+    readings, mechanical, clock_results = map(json.loads, measured.stdout.splitlines())
     test = json.loads(invoke([sys.executable, "physics/derive_fundamental_ratios.py", "--json"], cwd=ROOT).stdout)
     if {r[0] for r in readings} != set(REFERENCES):
         raise RuntimeError("Lean and the comparator cover different measurements")
@@ -214,8 +225,16 @@ open TheoryOfInertia
             or Fraction(n) != Fraction(baryon["n"]["tree_moment"])
             or any(baryon[k]["cyclic_spin_currents"] != [forward, reverse] for k in ("p","n"))):
         raise RuntimeError("The Lean and Python shell or three-contact readouts differ")
+    samples, periods, jet, coefficient = clock_results
+    clock = test["reciprocal_clocks"]
+    feedback = baryon["live_port_feedback"]
+    if (samples != [row["forward"] for row in clock["layer_readings"]]
+            or periods != [feedback[mode]["p"]["period"] for mode in ("independent","one_berth","all_pairs")]
+            or list(map(Fraction, jet)) != list(map(Fraction, clock["measured_clock_coefficients"]))
+            or Fraction(coefficient) != Fraction(test["isotropic_orbits"]["balanced_ports_linear_hop"]["rest_radial"][2])):
+        raise RuntimeError("Bilateral clock counts, orbital coefficient, or port-loaded periods differ")
     report["fundamental_ratios"] = test
-    print("PASS: exact return, contact and nucleon experiments; all CODATA intervals agree with Lean", flush=True)
+    print("PASS: exact return, phase-gated shell, bilateral clock and loaded nucleon experiments; CODATA intervals agree with Lean", flush=True)
 
 
 def main():

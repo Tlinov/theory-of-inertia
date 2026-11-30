@@ -100,6 +100,19 @@ def radial_ports(radius):
     return ports
 
 
+def returns_from_shells(ports, heads, revolutions=None):
+    """Run one admitted pulse up to its physical return or its outer exit."""
+    r = 1
+    while 1 <= r <= len(ports):
+        back, total = ports[r-1]
+        slot = heads[r-1]
+        heads[r-1] = (slot+1) % total
+        if revolutions is not None and heads[r-1] == 0:
+            revolutions[r-1] += 1
+        r += -1 if slot < back else 1
+    return r == 0
+
+
 def pulse_cycle(radius, origin=0, refinement=1):
     """Count complete excursions event by event; no rate formula is used here.
 
@@ -136,13 +149,7 @@ def pulse_cycle(radius, origin=0, refinement=1):
         entrance = rotated_port(state, SIGNED_PORTS[outlet])
         outlet = (outlet+1) % len(SIGNED_PORTS)
         emitted += 1
-        r = 1
-        while 1 <= r <= radius:
-            back, total = ports[r-1]
-            slot = heads[r-1]
-            heads[r-1] = (slot+1) % total
-            r += -1 if slot < back else 1
-        if r == 0:
+        if returns_from_shells(ports, heads):
             returned += 1
             state = multiply(entrance, state)
         else:
@@ -171,12 +178,17 @@ def radial_experiment():
     z = shell_feedback(depth)
     assert z == sum(Q(cut_ports(0), cut_ports(j)) for j in range(depth+1))
     lo, hi = impedance_bounds(depth)
+    # Enclose the infinite object independently of the depth-16 display.
+    fine_lo, fine_hi = impedance_bounds(512)
+    billion = 10**9
+    limit_billionths = ((fine_lo*billion)//1, -((-fine_hi*billion)//1))
     assert 1 < lo < hi < Q(3, 2)
     lifts = [(k, *lifted_returns(k)) for k in range(1, 9)]
     assert all(outer == 4*k and inner == 2*outer for k, outer, inner in lifts)
     coupled = [(k, *pulse_cycle(2, refinement=k)) for k in range(1, 9)]
     assert all(Q(sent, escaped) == shell_feedback(2) for _,_,sent,_,escaped in coupled)
     return {"shells": depth, "finite": z, "infinite_bounds": (lo, hi),
+            "depth_512_limit_billionths":limit_billionths,
             "pulse_counts_radius_origin_transient_sent_returned_escaped": pulses,
             "two_shell_independent_starts_by_transient": transient_lengths,
             "refinement_quotient_full": lifts, "coupled_refinements": coupled}

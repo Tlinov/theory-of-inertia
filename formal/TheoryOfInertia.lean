@@ -34,6 +34,7 @@ import TheoryOfInertia.SavedAgreementAndFixedCapacity
 import TheoryOfInertia.InertiaFoundations
 import TheoryOfInertia.QuantumFromPeriods
 import TheoryOfInertia.RelativityFromEcho
+import TheoryOfInertia.ReciprocalClock
 import TheoryOfInertia.MeasuredRatios
 import TheoryOfInertia.ConstantEnclosures
 import TheoryOfInertia.ConstantsGraph

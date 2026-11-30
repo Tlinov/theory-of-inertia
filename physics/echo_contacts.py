@@ -4,7 +4,8 @@ from fractions import Fraction
 from itertools import product
 from math import lcm
 
-from physics.echo_impedance import SIGNED_PORTS, UNIT, multiply
+from physics.echo_impedance import (SIGNED_PORTS, UNIT, WORD, multiply, radial_ports,
+                                    returns_from_shells, rotated_port, shell_feedback)
 
 
 @dataclass(frozen=True)
@@ -59,6 +60,82 @@ def eligible(memory, rotor_phase, live_phases, side):
 
 def inverse(arm):
     return multiply(multiply(arm,arm),arm)
+
+
+def locked_contact_cycle(radius, retain_sheet, reverse_service=False, basis=UNIT):
+    """Each port remembers the relative frame of its first actual encounter.
+
+    The holder offers a unit at each rotor step. A refused unit stays with
+    the holder. A returning admitted unit acts back on the emitting frame.
+    Input offers and actual launches across the shell boundary are counted
+    separately over the first complete recurrent cycle of all the machinery.
+    """
+    if radius < 1:
+        raise ValueError("the contact must face at least one shell")
+    shells = radial_ports(radius)
+    heads = [0]*radius
+    revolutions = [0]*radius
+    order = SIGNED_PORTS[::-1] if reverse_service else SIGNED_PORTS
+    ports = tuple(rotated_port(basis,port) for port in order)
+    address = {port:k for k,port in enumerate(ports)}
+    arms = tuple(rotated_port(basis,arm) for arm in WORD)
+    local_frames = [UNIT]*len(ports)
+    remembered = [None]*len(ports)
+    rotor, cursor, outlet = UNIT, 0, 0
+    previous_counts = {}
+    offers = launches = escapes = rotor_homes = 0
+    while True:
+        whole = (rotor,cursor,outlet,tuple(local_frames),tuple(remembered),tuple(heads))
+        if whole in previous_counts:
+            transient, earlier_launches, earlier_escapes, old_homes, old_revs = previous_counts[whole]
+            trials = offers-transient
+            entered = launches-earlier_launches
+            exits = escapes-earlier_escapes
+            homes = rotor_homes-old_homes
+            turns = tuple(now-old for now,old in zip(revolutions,old_revs))
+            return {"transient":transient, "offers":trials, "launched":entered,
+                    "escaped":exits, "retained":trials-entered, "returned":entered-exits,
+                    "shell_revolutions":turns, "rotor_homes":homes,
+                    "mean_escape_period_over_rotor_period":Fraction(homes,exits) if exits and homes else None,
+                    "offers_per_escape":Fraction(trials,exits) if exits else None,
+                    "launched_per_escape":Fraction(entered,exits) if exits else None}
+        previous_counts[whole] = (offers,launches,escapes,rotor_homes,tuple(revolutions))
+        offers += 1
+        rotor = multiply(rotor,arms[cursor])
+        cursor = (cursor+1) % len(arms)
+        contact = rotated_port(rotor,ports[outlet])
+        outlet = (outlet+1) % len(ports)
+        k = address[contact]
+        difference = multiply(inverse(rotor),local_frames[k])
+        observed = difference if retain_sheet else difference[1:]
+        local_frames[k] = multiply(local_frames[k],contact)
+        if remembered[k] is None:
+            remembered[k] = observed
+        if observed == remembered[k]:
+            launches += 1
+            if returns_from_shells(shells,heads,revolutions):
+                rotor = multiply(contact,rotor)
+            else:
+                escapes += 1
+        if rotor == UNIT and cursor == 0:
+            rotor_homes += 1
+
+
+def phase_lock_experiment():
+    cases = []
+    for radius in (1,2):
+        for signed in (False,True):
+            for reverse in (False,True):
+                reading = locked_contact_cycle(radius,signed,reverse)
+                assert reading["launched_per_escape"] == shell_feedback(radius)
+                if radius == 2:
+                    u,v = reading["shell_revolutions"]
+                    assert reading["launched"]+5*v == 6*u and 5*u == 18*v
+                    assert reading["escaped"] == 13*v
+                assert reading == locked_contact_cycle(radius,signed,reverse,basis=WORD[0])
+                cases.append({"shells":radius, "retains_sheet":signed,
+                              "reversed_service":reverse, **reading})
+    return cases
 
 
 def return_packet(path):
@@ -122,4 +199,4 @@ def contact_experiment():
     assert not any(phases.values())
     return {"arm_pairs":len(paths),"sheet_backtrack_commutator":paths[0],
             "held_by_level_after_each_child_home":stores, "zero_one_two_matches":counts,
-            "offers_on_2_3_local_returns":cycle}
+            "offers_on_2_3_local_returns":cycle, "closed_gate_cycles":phase_lock_experiment()}

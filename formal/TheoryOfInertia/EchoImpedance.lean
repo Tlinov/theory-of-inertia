@@ -105,4 +105,20 @@ theorem shell_cannot_reach_reference (r : Nat) : mixedShellZ r < 2 := by
   simp only [Rat.div_def, Rat.one_mul] at h
   grind
 
+/-- In a recurrent two-shell trace, the inner rotor serves 1 inward and 5
+    outward contacts and the outer rotor serves 5 inward and 13 outward.
+    Before the inner boundary an arbitrary source may keep a unit for any
+    number of offers. Only actual launches appear in these balances. -/
+theorem gated_two_shell_flux (launched escaped inner outer : Nat)
+    (first : launched+5*outer = 6*inner) (second : 5*inner = 18*outer)
+    (exitCount : escaped=13*outer) : 65*launched = 83*escaped := by omega
+
+theorem source_wait_factorization (offers launched escaped : Rat)
+    (enters : 0 < launched) (leaves : 0 < escaped) :
+    offers/escaped = offers/launched * (launched/escaped) := by
+  have h := Rat.div_mul_cancel (a := offers) (Rat.ne_of_gt enters)
+  have e := Rat.div_mul_cancel (a := launched) (Rat.ne_of_gt leaves)
+  have t := Rat.div_mul_cancel (a := offers) (Rat.ne_of_gt leaves)
+  grind
+
 end TheoryOfInertia

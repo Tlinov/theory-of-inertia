@@ -59,4 +59,26 @@ theorem nested_return_all_depths (k p n : Nat) (hk : 0 < k) (hp : 0 < p) :
     0 < k*p ∧ ((n % (k*p) = 0) ↔ k*p ∣ n) ∧ k*p / k = p := by
   exact ⟨Nat.mul_pos hk hp, Nat.dvd_iff_mod_eq_zero.symm, Nat.mul_div_cancel_left p hk⟩
 
+/-- Number of occupied pairs at the actual port before each successful handoff. -/
+def branchPortDebts (v h : Int) : List Int → List Nat
+  | [] => []
+  | impulse::tail => h.natAbs :: branchPortDebts (v+impulse) (h-v-(v+impulse)) tail
+
+theorem conjugate_branch_port_debts (xs : List Int) (v h : Int) :
+    branchPortDebts (-v) (-h) (xs.map (· * (-1))) = branchPortDebts v h xs := by
+  induction xs generalizing v h with
+  | nil => rfl
+  | cons i tail ih =>
+    simp only [List.map_cons, branchPortDebts, Int.natAbs_neg]
+    rw [show -v+i * (-1) = -(v+i) by omega,
+        show -h- -v- -(v+i) = -(h-v-(v+i)) by omega, ih]
+
+def branchCascadeWord (depth : Nat) : List Int :=
+  ([-1,1,1,-1] : List Int).flatMap fun impulse => List.replicate depth impulse
+
+theorem branch_retention_at_cascade_return :
+    let pairs := branchPortDebts 0 0 (branchCascadeWord 24)
+    pairs.length = 96 ∧ (pairs.filter (· != 0)).length = 95 ∧ pairs.sum = 55296 := by
+  decide +kernel
+
 end TheoryOfInertia

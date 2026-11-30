@@ -1,1 +1,11 @@
-Build completed successfully (100 jobs).
+✔ [82/102] Built TheoryOfInertia.ReciprocalClock:c.o (79ms)
+✔ [88/102] Built TheoryOfInertia (320ms)
+✔ [91/102] Built PhaseBridgeMain (868ms)
+✔ [93/102] Built MutualReturnMain (869ms)
+✔ [95/102] Built ReturnGeometryMain (869ms)
+✔ [97/102] Built Main (935ms)
+✔ [99/102] Built inertia_core:exe (460ms)
+✔ [100/102] Built phase_bridge:exe (459ms)
+✔ [101/102] Built mutual_return:exe (469ms)
+✔ [102/102] Built return_geometry:exe (472ms)
+Build completed successfully (102 jobs).
