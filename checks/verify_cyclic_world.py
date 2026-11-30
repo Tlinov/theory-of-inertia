@@ -77,7 +77,7 @@ def main():
     cases = inputs()
     sources = [*sorted((ROOT/'physics').glob('*.py')), ROOT/'physics/native_ports.c',
                Path(__file__), ROOT/'checks/verify_compiled_returns.py',
-               ROOT/'formal/TheoryOfTime/CompiledReturns.lean']
+               ROOT/'formal/TheoryOfInertia/CompiledReturns.lean']
     manifest = lambda: {str(p.relative_to(ROOT)): sha256(p.read_bytes()).hexdigest() for p in sources}
     before = manifest()
     result = dict(scope=cases['scope'], complete=False, source_sha256=before,

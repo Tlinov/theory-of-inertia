@@ -162,7 +162,7 @@
         70,
         10
       ],
-      "native_elapsed_ns": 2875,
+      "native_elapsed_ns": 2375,
       "kind": "compiled-relay",
       "input": [
         10,

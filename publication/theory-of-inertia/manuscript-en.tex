@@ -1,0 +1,397 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=25mm,top=24.5mm,bottom=24.5mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs,array}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage[variant=american]{english}
+
+\setmainfont{cmunrm.otf}[
+  BoldFont       = cmunbx.otf,
+  ItalicFont     = cmunti.otf,
+  BoldItalicFont = cmunbi.otf,
+  Ligatures      = TeX
+]
+\setsansfont{cmunss.otf}[Scale=MatchLowercase]
+\setmonofont{cmuntt.otf}[Scale=MatchLowercase]
+
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\usepackage{fancyhdr}
+
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2.5em}
+\renewcommand{\baselinestretch}{1.10}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape A.~Tlinov}
+\fancyhead[R]{\small\itshape Theory of Inertia}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-3.4ex \@plus -0.8ex \@minus -0.2ex}%
+  {1.6ex \@plus 0.3ex}%
+  {\normalfont\large\bfseries\raggedright}}
+\makeatother
+
+\begin{document}
+
+\makeatletter
+\renewcommand{\@seccntformat}[1]{%
+  \expandafter\ifx\csname c@#1\endcsname\c@section\S\,\fi
+  \csname the#1\endcsname.\hspace{0.55em}}
+\makeatother
+
+\thispagestyle{plain}
+
+\begin{center}
+  {\LARGE\bfseries Theory of Inertia\par}
+  \vspace{1.0em}
+  {\large Amir Tlinov\footnote{ORCID: \href{https://orcid.org/0009-0009-0745-9141}{0009-0009-0745-9141}. December 2026 (CC~BY~4.0).}\par}
+\end{center}
+\vspace{1.2em}
+
+\section{Inertia and the Distinguishability of Continuation}
+
+Consider a clock whose dial bears no markings of any kind. By what means could we detect from the position of its hand either the passage of time or displacement in space?
+
+If at every observation the hand is found in one and the same state $A$, the sequence of its continuations
+\[
+  A \longrightarrow A \longrightarrow A \longrightarrow A
+\]
+reveals no change whatever. From such a sequence it is impossible to decide whether the hand has remained at rest or has completed whole revolutions between observations: an isolated undisturbed continuation possesses neither distinguishable time nor spatial extension. It expresses the primary capacity of a process to preserve its own continuation—\emph{inertia}. To call this state ``time'' prior to any distinguishable change would be to presuppose what has yet to emerge.
+
+For change to become detectable, at least two distinguishable states of continuation must exist; let us denote them by $A$ and $B$. Suppose the hand is found first in $A$, next in the distinct position $B$, and then once again in $A$:
+\[
+  A \longrightarrow B \longrightarrow A.
+\]
+Change and return have now been established, yet the sense of traversal remains indeterminate: motion in opposite directions produces the very same sequence of observations. In a two-state cycle opposite shifts coincide:
+\begin{equation}
+  +1 \equiv -1 \pmod 2.
+  \label{eq:mod2}
+\end{equation}
+Distinction of inertias therefore precedes the determination of direction; on a cycle of $N \ge 2$ phases, forward and reverse unit shifts $+1$ and $-1$ are distinguishable if and only if $N \ge 3$.
+
+\section{Coordination of Inertias and the First Persistent Relation}
+
+Let us now remove the dial altogether and refer the states $A$ and $B$ solely to one another, without presupposing any surrounding spatial container.
+
+Take one complete return as the unit of phase. If the two halves of the return are commensurate, then relative to state $A$ the state $B$ lies at half a turn, and by the very same token, relative to $B$ the state $A$ lies at half of the same turn. Taking each participant's own state as its origin and denoting the opposite phase by a minus sign, we write
+\begin{equation}
+  A \longrightarrow B \;:\; -\frac{1}{2}, \qquad B \longrightarrow A \;:\; -\frac{1}{2}.
+  \label{eq:half_turn}
+\end{equation}
+This mutual assignment is consistent because $+\tfrac{1}{2} \equiv -\tfrac{1}{2} \pmod 1$. Moreover, among all phases of a closed turn, half a period possesses a unique property: the congruence
+\begin{equation}
+  \delta \equiv -\delta \pmod 1, \qquad \delta \in [0, 1),
+  \label{eq:self_inverse_phase}
+\end{equation}
+admits only two solutions—$\delta = 0$ (coincidence with oneself) and $\delta = \tfrac{1}{2}$ (symmetric opposition). Neither state holds priority over the other, and the minus sign in~\eqref{eq:half_turn} expresses mutual opposition without a preferred sense of rotation.
+
+Suppose now that both conjugate continuations advance in coordination through $0, 1, 0, 1, \dots$ and $1, 0, 1, 0, \dots$. Although each state changes at every step, their modulo-$2$ sum remains invariant throughout:
+\begin{equation}
+  A \oplus B = 1.
+  \label{eq:xor_invariant}
+\end{equation}
+Coordinated change generates permanence: what endures is not a frozen state of an isolated carrier, but the mutual relation between continuing inertias.
+
+\section{Continuity of Inertia and Nested Remainder Towers}
+
+That at least two states $A$ and $B$ are required to detect difference does not imply that the transition $A \to B$ is an indivisible jump, nor that nature is built out of atomic ticks.
+
+We lay at the foundation of the theory that \emph{inertia is continuous}. Between $A$ and $B$ lies an inexhaustible depth of intermediate states of continuation open to finer discrimination. Between any two distinct rational fractions of a turn $\frac{a}{b} < \frac{c}{d}$ ($b, d > 0$), joint counting of returns interpolates the mediant
+\begin{equation}
+  \frac{a}{b} < \frac{a + c}{b + d} < \frac{c}{d}.
+  \label{eq:mediant}
+\end{equation}
+Two states form the minimal condition for detecting difference, not indivisible atoms of time: discrete ticks arise only when one inertia commensurates another.
+
+Every ratio of returns unfolds without recourse to an arbitrary decimal radix into a tower of integer mutual remainders (continued fraction)
+\begin{equation}
+  [a_0;\, a_1, \dots, a_k] = a_0 + \cfrac{1}{a_1 + \cfrac{1}{\ddots + \cfrac{1}{a_k}}}, \qquad
+  \begin{pmatrix} p_k & p_{k-1} \\ q_k & q_{k-1} \end{pmatrix}
+  = \begin{pmatrix} a_0 & 1 \\ 1 & 0 \end{pmatrix} \cdots \begin{pmatrix} a_k & 1 \\ 1 & 0 \end{pmatrix}.
+  \label{eq:continued_fraction}
+\end{equation}
+Because each elementary step matrix in~\eqref{eq:continued_fraction} has determinant $-1$, Bézout's identity $p_k q_{k-1} - p_{k-1} q_k = (-1)^{k+1}$ holds at every depth $k$, guaranteeing exact irreducibility $\gcd(p_k, q_k) = 1$ of every convergent (thus $923 : 100 = [9;\, 4, 2, 1, 7]$, commensurate inertias terminate at finite depth, and incommensurate ratios unfold indefinitely, such as $[1;\, 2, 2, 2, \dots]$).
+
+\section{Time as Commensuration of Returns, Nesting, and Mobility}
+
+Consider two inertias $A$ and $B$ possessing the property of return~\cite{leibniz1717}. If between two consecutive joint returns the first completes $p$ full revolutions while the second completes $q$ full revolutions ($p, q \in \mathbb{N}_{>0}$), the durations of their individual returns satisfy directly
+\begin{equation}
+  \frac{T_A}{T_B} = \frac{q}{p}.
+  \label{eq:commensuration}
+\end{equation}
+No external universal clock is needed: \emph{time arises as the mutual commensuration of returning inertias}.
+
+Whenever the joint return of $A$ and $B$ reproduces itself, their coupled continuation forms a composite \emph{period} $P$ capable of entering as a single participant into commensuration with a third inertia $C$. Here we must strictly distinguish the period $P$—understood as a definite organization of coupled continuations—from its scalar return duration $T(P)$:
+\begin{equation}
+  T(P_1) = T(P_2) \;\not\Longrightarrow\; P_1 = P_2.
+  \label{eq:P_vs_T}
+\end{equation}
+In particular, two sequential organizations $(A, A, B)$ and $(A, B, A)$ built from the same non-commuting constituents share duration $2T(A) + T(B)$ while differing in internal order. Likewise, return of the outer boundary of length $W \ge 1$ need not entail simultaneous return of all internal constituents: after $n = kW + r$ steps ($0 \le r < W$), the internal state $u \in \mathcal{U}$ obeys
+\begin{equation}
+  u' = R_{\phi, r}\bigl(G_\phi^k(u)\bigr),
+  \label{eq:monodromy}
+\end{equation}
+distinguishing \emph{full return} ($G_\phi(u) = u$) from \emph{phase (partial) return} ($G_\phi(u) \neq u$), in which a repeating outer boundary carries ongoing internal transformation (full return being guaranteed in any finite closed state space under an injective transition~\cite{kac1947}, with uniform residence fraction $m / T(P)$ across $m$ phases). Two coupled periods $W_1, W_2$ meet if and only if $r_1 \equiv r_2 \pmod{\gcd(W_1, W_2)}$, while partial return in a composite period $N = pq$ ($x \equiv y \pmod p$, $x \not\equiv y \pmod q$) isolates a proper structural divisor
+\begin{equation}
+  1 < \gcd(|x - y|, N) < N.
+  \label{eq:partial_divisor}
+\end{equation}
+
+Nesting also resolves how a body can remain internally rigid while moving and rotating freely relative to its surroundings. Let a composite organization $P = (A, B)$ be commensurated with a third inertia $C$ across $N \ge 3$ phases, where opposite shifts are strictly distinct (e.g.\ $+\tfrac{1}{4} \not\equiv -\tfrac{1}{4} \pmod 1$). Advancing both constituents uniformly relative to $C$ by any shift $\delta$ leaves their internal phase separation identically unchanged:
+\begin{equation}
+  \bigl((\phi_B + \delta) - (\phi_A + \delta)\bigr) \bmod N = (\phi_B - \phi_A) \bmod N,
+  \label{eq:rigidity_mobility}
+\end{equation}
+whereas the external phase $(\phi_A + \delta) \bmod N$ sweeps across all $N$ orientations relative to $C$. Internal rigidity at one level of nesting thus coexists naturally with external rotation and mobility at the next.
+
+\section{Simultaneous Emergence of Space and Material Boundary}
+
+Neither empty space (vacuum) nor mechanical impenetrability need be postulated separately: both arise simultaneously as two regimes of one and the same relation of return periods.
+
+Suppose an organization $A$ returns to a region of potential contact with period $T_A > 0$, occupying an active phase interval of width $w$ ($1 \le w \le T_A$) on each revolution, while a probe inertia $B$ traverses that region over duration $T_B \ge 1$ starting at initial phase $\phi_0$ of $A$. Compare $T_B$ with the free gap $T_A - w$ between consecutive returns of $A$:
+\begin{equation}
+  T_B > T_A - w \quad (\text{impenetrable boundary}), \qquad T_B \le T_A - w \quad (\text{open vacuum window}).
+  \label{eq:barrier_vacuum}
+\end{equation}
+In the first regime ($T_B > T_A - w$), write $r = \phi_0 \bmod T_A$. If $r < w$, encounter occurs immediately at $t = 0$; if $w \le r < T_A$, then after $t^* = T_A - r \le T_A - w < T_B$ the phase of $A$ reaches $(\phi_0 + t^*) \bmod T_A = 0 < w$, so encounter is again unavoidable. Relative to any slower process, a rapidly returning organization therefore forms a \emph{continuous mechanically impenetrable boundary} across every entry phase (just as a rapidly spinning propeller acts as a solid disk to a slow body). In the second regime ($T_B \le T_A - w$), for every initial phase in the non-empty interval $\phi_0 \in [w, T_A - T_B]$ and all $0 \le t < T_B$ we have $w \le \phi_0 + t < T_A$, whence \mbox{$(\phi_0 + t) \bmod T_A \ge w$} (and commensurate entry $\phi_k = r + k T_A$ with $w \le r < T_A$ yields resonant stroboscopic transparency). The unclosed interval between encounters opens to a faster process as encounter-free continuation—\emph{emergent vacuum space}.
+
+At the macroscopic scale of many coupled periods, this primary threshold is complemented by the ratio of the internal bond-rearrangement period $T_{\mathrm{reorg}}$ to the external action duration $T_{\mathrm{ext}}$ (the Deborah number~\cite{reiner1964}):
+\begin{equation}
+  \mathrm{De} = \frac{T_{\mathrm{reorg}}}{T_{\mathrm{ext}}}.
+  \label{eq:deborah}
+\end{equation}
+For $\mathrm{De} \gg 1$ internal couplings preserve coordination throughout contact (an elastic solid, such as a table under one's hand), whereas for $\mathrm{De} \ll 1$ the medium rearranges repeatedly and exhibits flow. Three distinct properties of a material body are thereby separated: \emph{stability} (persistence of mutual coordination), \emph{rigidity} (resistance of internal relations to perturbation), and \emph{density} (concentration of coexisting periods per unit of mutual-return volume).
+
+\section{Orientation of Continuation, Double Return, and Magnetism}
+
+Let us examine the algebraic structure of an oriented cycle upon passing from two phases to the minimal directed cycle of three nontrivial phases $e_1 \to e_2 \to e_3 \to e_1$. On the Klein four-group $V_4 = \{0, e_1, e_2, e_3\}$ ($e_1 + e_2 + e_3 = 0$ over $\mathbb{F}_2$), consider sequential composition $u(x)u(y) = (-1)^{\omega(x,y)} u(x + y)$ with normalized factor $\omega(x,0) = \omega(0,x) = 0$, requiring only associativity
+\begin{equation}
+  \omega(x, y) + \omega(x + y, z) \equiv \omega(y, z) + \omega(x, y + z) \pmod 2,
+  \label{eq:cocycle}
+\end{equation}
+mutual non-commutativity $\omega(x, y) + \omega(y, x) \equiv 1 \pmod 2$ ($x \neq y \in \{e_1, e_2, e_3\}$), and cyclic symmetry $\omega(e_1, e_2) = \omega(e_2, e_3) = \omega(e_3, e_1) = c \in \{0, 1\}$. Setting $x = e_1$ and $y = z = e_2$ in~\eqref{eq:cocycle} gives $\omega(e_2, e_2) \equiv \omega(e_1, e_2) + \omega(e_3, e_2) \equiv c + (1 - c) \equiv 1 \pmod 2$, whence—independently of chirality $c \in \{0, 1\}$—
+\begin{equation}
+  u(e_1)^2 = u(e_2)^2 = u(e_3)^2 = -1.
+  \label{eq:q8_double}
+\end{equation}
+Distinguishable direction in a three-phase cycle necessarily forces the \emph{double return} of the quaternion group $Q_8$: fractional traversal $r_n = (n \cdot p) \bmod (2q)$ has exact period $T_{2q} = 2q / \gcd(p, 2q)$ (inverting sheet at $n = q$ for odd $p$), and closed zero-shift walks split into sheet $+0$ (\mbox{$g_1 g_2 g_2^{-1} g_1^{-1} = +1$}) and sheet $-0$ (\mbox{$g_1 g_2 g_1^{-1} g_2^{-1} = -1$}). Moreover, in any associative monoid with $-1 \neq +1$, $A^2 = B^2 = (AB)^2 = -1$ implies $BA = -AB$; a third independent generator $C$ satisfying universal double return would force both $C(AB) = -A(CB) = +(AB)C$ and $(AB)C = -C(AB)$, yielding the impossible $-1 = +1$. Thus an individual node obeys $\dim_{\mathbb{F}_2} E \le 2$ and carries at most $2^2 - 1 = 3$ anticommuting channels~\cite{penrose1971}, distinct both from the macroscopic echo dimension $M(r) \sim r^D$ of an extended network ($5^r$ on $F_3$, $r^4$ on the Heisenberg group, and $S(r) = 4r^2 + 2$, $\Delta^3 M(r) = 8$ when external shifts commute) and from the rank $m$ of coexisting periods. On a fully occupied carrier $U$, bijectivity $\sigma : U \to U$ forbids single-participant contour moves, making vacancy-free cyclic shift an irreducible collective transition, while at the foundation of network geometry opens a question deepening Einstein's reduction of coordinates to coincidences~\cite{einstein1916,bombelli1987,rovelli1996,gorard2020}: can the very \emph{possibility of encounter} arise solely from coincidence of inertial continuations without any pre-given contact graph?
+
+Oriented continuation likewise reveals the origin of \emph{magnetism}. Suppose two opposite coupling polarities $+e$ and $-e$ form a counter-circulating closed loop with opposite traversal orientations $+w$ and $-w$. First-order net electric polarity cancels, whereas the second-order oriented moment doubles and reverses sign under reversal of orientation:
+\begin{equation}
+  Q = (+e) + (-e) = 0, \qquad M = (+e)(+w) + (-e)(-w) = 2ew \neq 0.
+  \label{eq:magnetic_moment}
+\end{equation}
+An electrically neutral organization—whether a closed counter-current loop or a composite neutral particle such as the neutron—thus retains a non-vanishing second-order interaction of oriented continuations.
+
+\section{Counter-Continuation, Kinematics, and Scale of Quantities}
+
+At a chosen scale of commensuration, consider $p \ge 0$ forward and $q \ge 0$ counter-transitions. Setting
+\begin{equation}
+  T = p + q, \qquad X = p - q, \qquad T^2 - X^2 = (p + q)^2 - (p - q)^2 = 4pq \ge 0
+  \label{eq:4pq}
+\end{equation}
+partitions continuation into four regimes (Table~\ref{tab:regimes}): at $p = q > 0$ external transport vanishes ($X = 0$) while internal counter-continuation attains its maximum $4pq = T^2 > 0$ across sheets $+0 / -0$.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Regimes of counter-continuation for $p, q \ge 0$.}
+\label{tab:regimes}
+\vspace{0.4em}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Continuation regime & Relation of $p$ and $q$ & $T = p + q$ & $X = p - q$ & $4pq = T^2 - X^2$ \\
+\midrule
+Absence of participation ($\varnothing$) & $p = 0,\; q = 0$ & $0$ & $0$ & $0$ \\
+Unilateral transport & $pq = 0,\; p + q > 0$ & $> 0$ & $\pm T \neq 0$ & $0$ \\
+Drifted counter-continuation & $p > 0,\; q > 0,\; p \neq q$ & $> |X| > 0$ & $\neq 0$ & $> 0$ \\
+Closed retention ($+0 / -0$) & $p = q > 0$ & $2p > 0$ & $0$ & $T^2 > 0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Along a multi-segment trajectory $(p_1, q_1), \dots, (p_n, q_n)$, the totals $P = \sum p_i$, $Q = \sum q_i$, and antisymmetric order invariant $J = \sum_{i < j} (p_i q_j - q_i p_j)$ compose via the non-commutative monoid
+\begin{equation}
+  \langle P_1, Q_1, J_1 \rangle \circ \langle P_2, Q_2, J_2 \rangle = \langle P_1 + P_2,\; Q_1 + Q_2,\; J_1 + J_2 + P_1 Q_2 - Q_1 P_2 \rangle,
+  \label{eq:history_monoid}
+\end{equation}
+while consecutive segment invariants $I_i = 4p_i q_i$ and $I_{1+2} = 4(p_1 + p_2)(q_1 + q_2)$ satisfy
+\begin{equation}
+  \bigl(I_{1+2} - I_1 - I_2\bigr)^2 - 4 I_1 I_2 = 16(p_1 q_2 - p_2 q_1)^2 \ge 0,
+  \label{eq:inertia}
+\end{equation}
+vanishing if and only if $p_1 : q_1 = p_2 : q_2$: uniform rectilinear motion is the persistence of an established counter-continuation ratio without phase recoordination.
+
+For $T > 0$, the dimensionless velocity is $v = X / T = (p - q)/(p + q)$, so $p / q = (1 + v)/(1 - v) = k^2$~\cite{bondi1964}. Successive commensuration multiplies period ratios $(p_{12} : q_{12}) = (p_1 p_2 : q_1 q_2)$, yielding identically Einstein's velocity addition law~\cite{einstein1905}:
+\begin{equation}
+  v_{12} = \frac{p_1 p_2 - q_1 q_2}{p_1 p_2 + q_1 q_2} = \frac{(p_1 - q_1)(p_2 + q_2) + (p_1 + q_1)(p_2 - q_2)}{(p_1 + q_1)(p_2 + q_2) + (p_1 - q_1)(p_2 - q_2)} = \frac{v_1 + v_2}{1 + v_1 v_2}.
+  \label{eq:lorentz_add}
+\end{equation}
+Reciprocal scaling $(p', q') = (kp, k^{-1}q)$ preserves $4p'q' = 4pq$ and generates the Lorentz boost. Applying this scaling to two opposing streams $(p_+, q_+)$ and $(p_-, q_-)$ that are electrically balanced at rest ($T_+ = p_+ + q_+ = p_- + q_- = T_-$, $X_+ \neq X_-$) via $2 T'_\pm = (k + k^{-1}) T_\pm + (k - k^{-1}) X_\pm$ gives
+\begin{equation}
+  2(T'_+ - T'_-) = (k - k^{-1})(X_+ - X_-),
+  \label{eq:em_induction}
+\end{equation}
+so that a rest-neutral oriented current acquires non-vanishing net electric density under relative motion~\cite{einstein1905,purcell1963}.
+
+Full-turn normalization likewise eliminates arbitrary macroscopic standards across all physical quantities. Setting unilateral propagation $c = 1 : 1$, one full-turn quantum of action $h = 1$, elementary charge participation $e = 1$, and thermal unit $k_B = 1$, the five-dimensional SI exponent lattice $(L, T, M, I, \Theta) \in \mathbb{Z}^5$ decomposes over $s = (0,1,0,0,0)$, $c = (1,-1,0,0,0)$, $h = (2,-1,1,0,0)$, $e = (0,1,0,1,0)$, and $k_B = (2,-2,1,0,-1)$ via a unimodular transformation of determinant $-1$:
+\begin{equation}
+  (L, T, M, I, \Theta) = (L + T - M - I - \Theta)\,s + (L - 2M)\,c + (M + \Theta)\,h + I\,e - \Theta\,k_B.
+  \label{eq:unimodular_si}
+\end{equation}
+At $c = h = e = k_B = 1$, the dimension of every physical quantity collapses uniquely to an integer power $s^{L + T - M - I - \Theta}$ of a single reference return period (taking the electron Compton return $T_e = 1$ with $s_i = T_i / T_e$ and full-turn circle factor $\kappa = 2\pi$: particle masses become $m_i = 1/s_i$, gravitation $G = \kappa s_P^2$, magnetic flux quantum $\Phi_0 = \tfrac{1}{2}$, resistance quantum $R_K = 1 : 1$, vacuum permeability $\mu_0 = 2\alpha$). All physical constants thereby reduce to dimensionless continued-fraction period ratios such as $\alpha^{-1} = [137;\, 27, 1, 3, \dots]$ and $T_e : T_p = [1836;\, 6, 1, 1, 4, \dots]$. Deriving these integer towers as stable resonant closures of nested inertias—together with three-dimensional gravitational equations~\cite{einstein1916,connes1994} and experimental tests of stepwise two-pulse response in $\Delta t \bmod T(P)$, residue ejection upon $1:1$ locking, and suppression of exchange outside $\gcd(W_1, W_2)$ windows—defines the concrete physical program of the theory.
+
+\section{Preservation of Acquired Organization}
+
+Once interaction among several periods forms a stable joint continuation, its further persistence depends not upon repeating the external circumstances of its birth, but upon preserving the essential internal relations among its constituents~\cite{krohn1965}. The consequence of a past interaction continues to act after the interaction itself has ended. We call such preserved organization \emph{memory}.
+
+Upon subsequent encounter with another period, the outcome is governed not only by the instantaneous manifestation $O(s)$ at contact, but also by retained internal couplings. Writing $\mathrm{run}(s, w)$ for the state reached from $s$ across an interaction sequence $w$, two states are continuation-indistinguishable if and only if
+\begin{equation}
+  s \sim t \quad \Longleftrightarrow \quad \forall w,\; O\bigl(\mathrm{run}(s, w)\bigr) = O\bigl(\mathrm{run}(t, w)\bigr).
+  \label{eq:memory_equiv}
+\end{equation}
+Whenever $O(s) = O(t)$ while $s \not\sim t$, identical present appearance conceals distinct memory revealed through diverging continuations.
+
+Over a carrier of $|U| = C_0$ elementary sites, formation and dissolution of composite periods repartition membership while conserving $|U| = C_0$. So long as external interactions leave the essential couplings of a composite period intact, it advances by inertia as a single unit without internal recoordination~\cite{gosper1984}; a perturbation on $S \subset U$ unfolds only those pairwise disjoint composite periods intersecting $S$ (at most $|S|$ in number). Preserved organization capable of selective unfolding thus forms a natural medium of computation.
+
+\section{Past and Future}
+
+Consider finally a composite period whose internal couplings have been shaped by prior interactions, yet have not reached complete joint return.
+
+Its preserved organization holds already established periods within the present—\emph{the continuing past}. At the same time, its unclosed couplings determine the set of admissible closures—\emph{the possible future active within the present}. The present is therefore not a durationless boundary point on a real line, but the ongoing coupling of continuing past and possible future.
+
+Crucially, an encompassing period $P$ acquires no privileged external authority over its constituents: its reciprocal influence upon them arises from the very same mutual-closure condition through which the constituents formed and sustain $P$. A striking biological counterpart appears in hippocampal cell assemblies, where experienced sequences replay both in reverse and in anticipatory forward order, assembling novel goal-directed trajectories out of separately traversed segments~\cite{hebb1949,buzsaki2006,foster2006,diba2007,pfeiffer2013}.
+
+We place the coexistence of multiple continuing periods across scales within a single encompassing period at the foundation of investigating \emph{consciousness}. And we place the capacity of that period to transform its own organization through the coupling of retained and possible continuations—reproducing established structure, composing separate links $A \to B$, $B \to C$, $C \to D$ into $A \to D$, reorganizing identical retained memory into distinct working arrangements $\mathcal{M}_1 \neq \mathcal{M}_2$ under distinct admissible closures $P_1 \neq P_2$, and generating directed search from internal non-closure—at the foundation of investigating \emph{intelligence}.
+
+\section*{Appendix. Formal Verification of Finite Relations}
+
+The finite algebraic and combinatorial propositions of \S\S\,1--8—indistinguishability of isolated inertia, uniqueness of the self-inverse half-turn~\eqref{eq:self_inverse_phase} and direction threshold $N \ge 3$, coprimality of continued-fraction convergents~\eqref{eq:continued_fraction}, recurrence in finite injective dynamics, proper-factor extraction via partial return~\eqref{eq:partial_divisor}, invariance of internal phase separation under external rotation~\eqref{eq:rigidity_mobility}, simultaneous partition into impenetrable boundary and vacuum window~\eqref{eq:barrier_vacuum}, derivation of $Q_8$ double return~\eqref{eq:q8_double} and bound $\dim_{\mathbb{F}_2} E \le 2$, immobility of vacancy-free contours under single moves, doubling of oriented magnetic moment in a neutral loop~\eqref{eq:magnetic_moment}, the history monoid~\eqref{eq:history_monoid}, inertial discrepancy identity~\eqref{eq:inertia}, velocity addition~\eqref{eq:lorentz_add}, charge-density induction from a neutral current~\eqref{eq:em_induction}, unimodular dimensional collapse~\eqref{eq:unimodular_si}, conservation of carrier capacity $|U| = C_0$, locality of unfolding, and continuation equivalence~\eqref{eq:memory_equiv}—have been mechanically checked in Lean~4~\cite{moura2021} within the \texttt{TheoryOfInertia} package (\texttt{formal/TheoryOfInertia/}, $34$ modules, $905$ theorems):
+\begin{quote}
+\small\ttfamily
+cd formal \&\& lake --wfail build\\
+lake env lean -DwarningAsError=true Audit.lean\\
+cd .. \&\& python3 verify\_phase\_dimension.py \&\& python3 verify.py
+\end{quote}
+
+\begin{thebibliography}{99}
+\small
+
+\bibitem{leibniz1717}
+G.\,W.~Leibniz and S.~Clarke,
+\emph{A Collection of Papers, Which Passed Between the Late Learned Mr.~Leibnitz, and Dr.~Clarke, In the Years 1715 and 1716}
+(James Knapton, London, 1717).
+
+\bibitem{kac1947}
+M.~Kac,
+``On the notion of recurrence in discrete stochastic processes,''
+Bull.\ Amer.\ Math.\ Soc.\ \textbf{53} (10), 1002--1010 (1947).
+
+\bibitem{reiner1964}
+M.~Reiner,
+``The Deborah number,''
+Physics Today \textbf{17} (1), 62 (1964).
+
+\bibitem{penrose1971}
+R.~Penrose,
+``Angular momentum: an approach to combinatorial space-time,''
+in \emph{Quantum Theory and Beyond}, ed.\ by T.~Bastin
+(Cambridge Univ.\ Press, Cambridge, 1971), pp.~151--180.
+
+\bibitem{einstein1916}
+A.~Einstein,
+``Die Grundlage der allgemeinen Relativit\"atstheorie,''
+Ann.\ Phys.\ (Leipzig) \textbf{49} (7), 769--822 (1916).
+
+\bibitem{bombelli1987}
+L.~Bombelli, J.~Lee, D.~Meyer, and R.\,D.~Sorkin,
+``Space-time as a causal set,''
+Phys.\ Rev.\ Lett.\ \textbf{59} (5), 521--524 (1987).
+
+\bibitem{rovelli1996}
+C.~Rovelli,
+``Relational quantum mechanics,''
+Int.\ J.\ Theor.\ Phys.\ \textbf{35} (8), 1637--1678 (1996).
+
+\bibitem{gorard2020}
+J.~Gorard,
+``Some relativistic and gravitational properties of the Wolfram model,''
+Complex Systems \textbf{29} (2), 599--654 (2020).
+
+\bibitem{bondi1964}
+H.~Bondi,
+\emph{Relativity and Common Sense: A New Approach to Einstein}
+(Doubleday, Garden City, NY, 1964).
+
+\bibitem{einstein1905}
+A.~Einstein,
+``Zur Elektrodynamik bewegter K\"orper,''
+Ann.\ Phys.\ (Leipzig) \textbf{17} (10), 891--921 (1905).
+
+\bibitem{purcell1963}
+E.\,M.~Purcell,
+\emph{Electricity and Magnetism}, Berkeley Physics Course, Vol.~2
+(McGraw-Hill, New York, 1963).
+
+\bibitem{connes1994}
+A.~Connes and C.~Rovelli,
+``Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories,''
+Class.\ Quantum Grav.\ \textbf{11} (12), 2899--2917 (1994).
+
+\bibitem{krohn1965}
+K.~Krohn and J.~Rhodes,
+``Algebraic theory of machines. I. Prime decomposition theorem for finite semigroups and machines,''
+Trans.\ Amer.\ Math.\ Soc.\ \textbf{116}, 450--464 (1965).
+
+\bibitem{gosper1984}
+R.\,W.~Gosper,
+``Exploiting regularities in large cellular spaces,''
+Physica~D \textbf{10} (1--2), 75--80 (1984).
+
+\bibitem{hebb1949}
+D.\,O.~Hebb,
+\emph{The Organization of Behavior: A Neuropsychological Theory}
+(Wiley, New York, 1949).
+
+\bibitem{buzsaki2006}
+G.~Buzs\'aki,
+\emph{Rhythms of the Brain}
+(Oxford Univ.\ Press, Oxford, 2006).
+
+\bibitem{foster2006}
+D.\,J.~Foster and M.\,A.~Wilson,
+``Reverse replay of behavioural sequences in hippocampal place cells during the awake state,''
+Nature \textbf{440}, 680--683 (2006).
+
+\bibitem{diba2007}
+K.~Diba and G.~Buzs\'aki,
+``Forward and reverse hippocampal place-cell sequences during ripples,''
+Nat.\ Neurosci.\ \textbf{10} (10), 1241--1242 (2007).
+
+\bibitem{pfeiffer2013}
+B.\,E.~Pfeiffer and D.\,J.~Foster,
+``Hippocampal place-cell sequences depict future paths to remembered goals,''
+Nature \textbf{497}, 74--79 (2013).
+
+\bibitem{moura2021}
+L.~de~Moura and S.~Ullrich,
+``The Lean~4 theorem prover and programming language,''
+in \emph{Automated Deduction -- CADE~28}, Lecture Notes in Computer Science, Vol.~12699
+(Springer, Cham, 2021), pp.~625--635.
+
+\end{thebibliography}
+
+\end{document}

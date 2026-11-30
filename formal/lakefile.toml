@@ -1,15 +1,15 @@
-name = "theory-of-time"
+name = "theory-of-inertia"
 version = "0.1.0"
-defaultTargets = ["TheoryOfTime", "time_core", "phase_bridge", "mutual_return", "return_geometry"]
+defaultTargets = ["TheoryOfInertia", "inertia_core", "phase_bridge", "mutual_return", "return_geometry"]
 
 [leanOptions]
 warningAsError = true
 
 [[lean_lib]]
-name = "TheoryOfTime"
+name = "TheoryOfInertia"
 
 [[lean_exe]]
-name = "time_core"
+name = "inertia_core"
 root = "Main"
 
 [[lean_exe]]

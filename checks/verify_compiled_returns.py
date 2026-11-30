@@ -179,7 +179,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     inputs = input_cases()
     source_paths = [*sorted((ROOT/'physics').glob('*.py')), ROOT/'physics/native_ports.c', Path(__file__),
-                    ROOT/'formal/TheoryOfTime/CompiledReturns.lean',
+                    ROOT/'formal/TheoryOfInertia/CompiledReturns.lean',
                     ROOT/'checks/models/compiled-incidence.maude']
     manifest = lambda: {str(p.relative_to(ROOT)): sha256(p.read_bytes()).hexdigest() for p in source_paths}
     before = manifest()

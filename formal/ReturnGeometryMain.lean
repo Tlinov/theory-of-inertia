@@ -1,7 +1,7 @@
-import TheoryOfTime
+import TheoryOfInertia
 import Lean
 
-open TheoryOfTime Lean
+open TheoryOfInertia Lean
 
 def main (args : List String) : IO Unit := do
   let [leftText, rightText] := args

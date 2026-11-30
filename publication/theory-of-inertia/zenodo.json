@@ -1,0 +1,26 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-01",
+  "version": "1.0",
+  "title": "Theory of Inertia",
+  "creators": [
+    {
+      "name": "Tlinov, Amir",
+      "orcid": "0009-0009-0745-9141"
+    }
+  ],
+  "description": "Develops a foundational theory of inertia proceeding from the self-preservation of continuation without external clocks, pre-assigned spatial coordinates, or arbitrary macroscopic units. Shows how time (mutual return count), space and mechanical impenetrability, nested mobility, double return and oriented magnetism, special-relativistic kinematics, unimodular dimensional collapse to continued-fraction period ratios, preserved memory, and the coupling of past and future arise sequentially from the organization of return periods.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "theory of inertia",
+    "return periods",
+    "emergent time and space",
+    "oriented magnetism and relativity",
+    "continued-fraction constants",
+    "memory and continuation"
+  ],
+  "notes": "Includes the English manuscript (theory-of-inertia-en.pdf, Theory of Inertia), the Russian manuscript (theory-of-inertia-ru.pdf, Теория инерции), and the reproducible source archive (theory-of-inertia-source.tar.gz) with 34 Lean 4 modules (905 verified theorems)."
+}

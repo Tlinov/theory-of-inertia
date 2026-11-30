@@ -191,7 +191,7 @@ def main():
         'state(1, 0)','true','true']
     source_paths=[Path(__file__),ROOT/'checks/models/three-body-mixed-return.maude',
                   ROOT/'physics/motion_returns.py',ROOT/'checks/models/motion-returns.maude',
-                  ROOT/'formal/TheoryOfTime/MotionReturns.lean',
+                  ROOT/'formal/TheoryOfInertia/MotionReturns.lean',
                   CONTROL/'threebody/validated.py',CONTROL/'threebody/model.py',CONTROL/'threebody/fold.py']
     result=dict(passed=True,solver_created=False,newtonian_gravity_derived_from_periods=False,
         three_body_goal_complete=False,cases=reports,numerical=control,calc=native,motion_calc=motion_native,

@@ -65,8 +65,8 @@ def main():
     report=dict(passed=experiment['passed'],checks=experiment['checks'],
         source_sha256=before,source_sha256_after=sources(),native=probes,references=references,experiment=experiment,
         formal={n:a for n,a in formal['proofs']['theorems'].items() if n in {
-            'TheoryOfTime.'+name for name in re.findall(r'^theorem (\w+)',
-                (ROOT/'formal/TheoryOfTime/RadialReturns.lean').read_text(),re.M)}})
+            'TheoryOfInertia.'+name for name in re.findall(r'^theorem (\w+)',
+                (ROOT/'formal/TheoryOfInertia/RadialReturns.lean').read_text(),re.M)}})
     (OUT/'results.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print('PASS' if report['passed'] else 'FAIL',report['checks'])
     for case in experiment['impacts']:
