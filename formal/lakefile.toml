@@ -1,15 +1,15 @@
-name = "theory-of-inertia"
+name = "distinguishability"
 version = "0.1.0"
-defaultTargets = ["TheoryOfInertia", "inertia_core", "phase_bridge", "mutual_return", "return_geometry"]
+defaultTargets = ["Distinguishability", "distinguishability_core", "phase_bridge", "mutual_return", "return_geometry"]
 
 [leanOptions]
 warningAsError = true
 
 [[lean_lib]]
-name = "TheoryOfInertia"
+name = "Distinguishability"
 
 [[lean_exe]]
-name = "inertia_core"
+name = "distinguishability_core"
 root = "Main"
 
 [[lean_exe]]

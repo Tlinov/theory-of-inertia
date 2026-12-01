@@ -1,7 +1,7 @@
-import TheoryOfInertia
+import Distinguishability
 import Lean
 
-open TheoryOfInertia Lean
+open Distinguishability Lean
 
 def main (args : List String) : IO Unit := do
   let [leftText, rightText] := args

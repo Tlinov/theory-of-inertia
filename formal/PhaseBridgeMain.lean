@@ -1,7 +1,7 @@
-import TheoryOfInertia
+import Distinguishability
 import Lean
 
-open TheoryOfInertia Lean
+open Distinguishability Lean
 
 def adjacentPath (start goal : Fin n) : List (Fin n) :=
   if h : start.val ≤ goal.val then

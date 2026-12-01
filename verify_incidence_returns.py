@@ -52,12 +52,12 @@ def main():
     print('Checking ownership after every local action...',flush=True)
     local_balance=local_balance_trials()
     if before!=sources():raise RuntimeError('Sources changed during verification')
-    names=re.findall(r'^theorem (\w+)',(ROOT/'formal/TheoryOfInertia/IncidenceReturns.lean').read_text(),re.M)
+    names=re.findall(r'^theorem (\w+)',(ROOT/'formal/Distinguishability/IncidenceReturns.lean').read_text(),re.M)
     passed=data['mechanism_verified'] and all(all(c.values()) for c in controls.values())
     receipt=dict(passed=passed,requested_program_complete=False,source_sha256=before,
         source_sha256_after=sources(),experiment_sha256=sha256((OUT/'experiment.json').read_bytes()).hexdigest(),
         trace=summary['full_trace'],checks=data['checks'],comparisons=controls,native=native,
-        proofs={'TheoryOfInertia.'+n:formal['proofs']['theorems']['TheoryOfInertia.'+n] for n in names},
+        proofs={'Distinguishability.'+n:formal['proofs']['theorems']['Distinguishability.'+n] for n in names},
         formal_receipt_sha256=sha256(formal_bytes).hexdigest(),
         science=data['scientific_status'],local_balance=local_balance)
     (OUT/'results.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')

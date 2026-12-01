@@ -1,7 +1,7 @@
-import TheoryOfInertia
+import Distinguishability
 import Lean
 
-open TheoryOfInertia Lean
+open Distinguishability Lean
 
 def expect (condition : Bool) (message : String) : IO Unit :=
   unless condition do throw (IO.userError message)
@@ -141,7 +141,7 @@ def main (args : List String) : IO UInt32 := do
           | some n => pure n
           | none => throw (IO.userError s!"Invalid occupant: {value}")
         IO.println (← advanceReport k parsed).pretty
-    | _ => throw (IO.userError "Usage: inertia [demo | advance ROUNDS VALUE ...]")
+    | _ => throw (IO.userError "Usage: distinguishability_core [demo | advance ROUNDS VALUE ...]")
     return 0
   catch error =>
     IO.eprintln error.toString

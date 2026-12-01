@@ -1,0 +1,27 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-01",
+  "version": "1.0",
+  "title": "Distinguishability",
+  "creators": [
+    {
+      "name": "Tlinov, Amir",
+      "orcid": "0009-0009-0745-9141"
+    }
+  ],
+  "description": "Develops Distinguishability—a foundational physical and mathematical theory proceeding from the preservation and continuation of distinction without external clocks, pre-assigned spatial coordinates, or arbitrary macroscopic units. Shows how physical vacuum [-0 | +0] gives birth to light [-1/1 | +1/1] (explaining why the speed of light is independent of emitter velocity), how distinguishability-preserving simultaneous exchange (A, B) -> (B, A) generates elementary place, spin [-1/2 | +1/2], Pauli exclusion, and 3D gyroscopic volume, and how the unified periodic system (gluons, quarks, nucleons, Mendeleev's 2n^2 shells), rest mass E = mc^2, reciprocal-clock gravitation, nonsingular black-hole interiors, cosmic vacuum perspective, the signed system of 81 physical constants, memory, consciousness, and intelligence arise from nested return periods.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "distinguishability",
+    "vacuum polarity and light",
+    "return periods",
+    "unified periodic system",
+    "reciprocal-clock gravitation",
+    "continued-fraction constants",
+    "memory and continuation"
+  ],
+  "notes": "Includes the English manuscript (distinguishability-en.pdf, Distinguishability), the Russian manuscript (distinguishability-ru.pdf, Различимость), and the reproducible source archive (distinguishability-source.tar.gz) with 45 Lean 4 modules and the complete 1060-theorem audit (checks/evidence/formal-results.json)."
+}

@@ -247,7 +247,7 @@ python3 checks/measure_spatial_energy_bridge.py
 python3 -m unittest discover -s tests -p test_microscopic_energy.py
 ```
 
-Доказательства: `formal/TheoryOfInertia/MicroscopicEnergy.lean`.
+Доказательства: `formal/Distinguishability/MicroscopicEnergy.lean`.
 Исполнение: `return_weave.py`, `energy_period.py`, `spatial_energy.py`.
 Исходные и конечные хеши, поштучная трасса и оба причинных чтения находятся
 в `checks/evidence/energy-returns/spatial-bridge.json`.

@@ -1,7 +1,7 @@
-import TheoryOfInertia
+import Distinguishability
 import Lean
 
-open TheoryOfInertia Lean
+open Distinguishability Lean
 
 def executeReturn (args : List String) : IO Json := do
   let [heldText, freeText, phaseText] := args

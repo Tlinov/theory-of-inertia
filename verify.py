@@ -27,8 +27,8 @@ def sha256(path: Path) -> str:
 
 
 def source_manifest() -> dict[str, str]:
-    sources = list((FORMAL / "TheoryOfInertia").glob("*.lean")) + [
-        FORMAL / "TheoryOfInertia.lean", FORMAL / "Main.lean", FORMAL / "PhaseBridgeMain.lean",
+    sources = list((FORMAL / "Distinguishability").glob("*.lean")) + [
+        FORMAL / "Distinguishability.lean", FORMAL / "Main.lean", FORMAL / "PhaseBridgeMain.lean",
         FORMAL / "MutualReturnMain.lean", FORMAL / "ReturnGeometryMain.lean", FORMAL / "Audit.lean",
         FORMAL / "lean-toolchain", FORMAL / "lakefile.toml", FORMAL / "lake-manifest.json",
         ROOT / "verify.py", ROOT / "verify_phase_dimension.py",
@@ -74,14 +74,14 @@ def invoke(argv: list[str], *, cwd: Path = FORMAL, expected: int = 0, stdin: str
 
 def theorem_names() -> list[str]:
     names = []
-    for source in sorted((FORMAL / "TheoryOfInertia").glob("*.lean")):
+    for source in sorted((FORMAL / "Distinguishability").glob("*.lean")):
         text = source.read_text()
         # This also prevents admitting an unproved result that is not reached
         # from one of the public theorems in the audit below.
         forbidden = re.search(r"sorry|admit|axiom|native_decide|unsafe|Float", text)
         if forbidden:
             raise RuntimeError(f"Forbidden proof shortcut in {source.name}: {forbidden.group()}")
-        namespace = "TheoryOfInertia.Examples" if source.stem == "Examples" else "TheoryOfInertia"
+        namespace = "Distinguishability.Examples" if source.stem == "Examples" else "Distinguishability"
         names += [f"{namespace}.{name}" for name in re.findall(
             r"^\s*(?:@\[[^\n]*\]\s*)?theorem\s+([A-Za-z0-9_]+)", text, re.M)]
     return names
@@ -96,7 +96,7 @@ def check_proofs(report):
     (EVIDENCE / "lean-build.txt").write_text(build.stdout + build.stderr)
     names = theorem_names()
     audit_path = FORMAL / "Audit.lean"
-    expected_audit = "import TheoryOfInertia\n\n" + "\n".join(
+    expected_audit = "import Distinguishability\n\n" + "\n".join(
         f"#print axioms {name}" for name in names) + "\n"
     if audit_path.read_text() != expected_audit:
         raise RuntimeError("Audit.lean does not cover exactly the current theorem declarations")
@@ -118,13 +118,13 @@ def check_proofs(report):
         "theorems": actual,
         "custom_axioms": [],
         "native_proof_shortcuts": False,
-        "scope": "The theorem statements in formal/TheoryOfInertia; includes helper lemmas and counterexamples",
+        "scope": "The theorem statements in formal/Distinguishability; includes helper lemmas and counterexamples",
     }
     print(f"PASS: {len(actual)} theorem declarations; no domain axioms or admitted proofs", flush=True)
 
 
 def check_native(report):
-    executable = FORMAL / ".lake/build/bin/inertia_core"
+    executable = FORMAL / ".lake/build/bin/distinguishability_core"
     binary_before = sha256(executable)
     print("Running contact, retention, quotient, hierarchy and billion-round examples...", flush=True)
     demo = json.loads(invoke([str(executable), "demo"]).stdout)
@@ -191,13 +191,13 @@ def check_fundamental_ratios(report):
     from physics.derive_fundamental_ratios import REFERENCES
 
     measured = invoke(["lake", "env", "lean", "--stdin"], stdin="""
-import TheoryOfInertia.EchoImpedance
-import TheoryOfInertia.NucleonExchange
-import TheoryOfInertia.ReciprocalClock
-import TheoryOfInertia.CoulombShells
-import TheoryOfInertia.HelicalShells
+import Distinguishability.EchoImpedance
+import Distinguishability.NucleonExchange
+import Distinguishability.ReciprocalClock
+import Distinguishability.CoulombShells
+import Distinguishability.HelicalShells
 import Lean.Data.Json
-open TheoryOfInertia
+open Distinguishability
 #eval IO.println (Lean.toJson (measuredRatios.map fun v => Lean.Json.arr #[
   Lean.toJson v.label, Lean.toJson v.numerator, Lean.toJson v.denominator,
   Lean.toJson v.uncertainty, Lean.toJson v.centralPrefix, Lean.toJson v.intervalPrefix])).compress
