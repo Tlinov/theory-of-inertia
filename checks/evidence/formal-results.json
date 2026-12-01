@@ -11,7 +11,7 @@
     "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
     "checks/models/return-source.maude": "1bb2e1448323525dfacee12c0ac7707bf05675dcc7a1bca3de0110fc475e2375",
     "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
-    "formal/Audit.lean": "e15b7f89b79df986e4928e04ac34f488a7de7c977adb162c5dcd5219e77b5796",
+    "formal/Audit.lean": "37993c5b7b9844dcfc89a2d0884cc35fbfc389ad55c37b24a9c388ce1f2cbb96",
     "formal/Main.lean": "5bd78e64488fb8a018cd931fed08ef86567580bfa1c01faf399a3b5844161623",
     "formal/MutualReturnMain.lean": "d887d2d5e5205b462b465eeee246a0429e5de1c50c6326de09017ae7f164b2bf",
     "formal/PhaseBridgeMain.lean": "971bc7195b8c57551ca5466320b2240fdec9f54480fc83671b0fd709fe5b1355",
@@ -23,6 +23,7 @@
     "formal/TheoryOfInertia/CompiledReturns.lean": "526da85981e70b499ae9fa888c9af2c3cbf24eb9c57be1d5c03b3750563df150",
     "formal/TheoryOfInertia/ConstantEnclosures.lean": "f5dc4430be1784024ba387ab8dba27d19a2bf8033e7138ae01a77a11607e4139",
     "formal/TheoryOfInertia/ConstantsGraph.lean": "71196fd35ea98d09f9efd48e61d8414d3afdaf2697d1ed2058342dd7abc03393",
+    "formal/TheoryOfInertia/CoulombShells.lean": "76252af73b1ede1a99b49c28aa1c737b0c70860317dde0e2c55031a4299e5ad8",
     "formal/TheoryOfInertia/Coupling.lean": "23c262b1a881be9e0db42196e5dfb18437eeae29873d426561d2ad0c77cbc95d",
     "formal/TheoryOfInertia/CyclicPhaseAndRingPacket.lean": "7b70c93a9bd3c2c673be03b8069e4e11b44246b91694ceaca6018c9d7e4cdc25",
     "formal/TheoryOfInertia/Dynamics.lean": "2f95179ea8e15b0eb51ebc3d6e993c06b5d06d93a4755d327e08c0ad8823377a",
@@ -32,6 +33,7 @@
     "formal/TheoryOfInertia/Examples.lean": "784bcdeee49a38f4b226a10ef6ac07a218a90dd9869f51fa4534fabae1f873e3",
     "formal/TheoryOfInertia/Exchange.lean": "ae8203bf22798c26f076e75f856f4b7aba3818d17f718f6831e33059dbc75c7a",
     "formal/TheoryOfInertia/Finite.lean": "da7585b4c543d33314ce7ba397e93cfc0b21ec5dea25ad25ba97961d86bf403b",
+    "formal/TheoryOfInertia/HelicalShells.lean": "1476720043d566e2cfb8a7932e0c69855e76d75a9d448fe2ca779f19c81c7934",
     "formal/TheoryOfInertia/Hierarchy.lean": "b54cbe255f4690797a211fe1917845ec0b6cb88ed563863bb9652d92efa5e685",
     "formal/TheoryOfInertia/IncidenceReturns.lean": "376a98a16ccc67ca493fc287a74023c50a2885d2b9bad7a51d850b6a37cb5492",
     "formal/TheoryOfInertia/InertiaFoundations.lean": "8e65d98b5e11c8d849b38c0891c0c6fb5db1c37f05fa1c82bc01b4ef9dd2b309",
@@ -46,7 +48,7 @@
     "formal/TheoryOfInertia/PhaseDimensionSelection.lean": "5c2dc9b8b9571c3422c76773274a361e67d46cc7ae6d81c42a69896c3516b18f",
     "formal/TheoryOfInertia/QuantumFromPeriods.lean": "08472fbf02f163eae7dc4efb0b3ce3174c61389e2f2a39f7fa55437a889038e6",
     "formal/TheoryOfInertia/RadialReturns.lean": "776ca9041b67f2c1849d5abf20a158368e11989f42e321744fcbfe0a29696a0d",
-    "formal/TheoryOfInertia/ReciprocalClock.lean": "eee9190cec792d5c0df8cc14ea91aab371b386c086aa03c4f8dc6ae12818d7f3",
+    "formal/TheoryOfInertia/ReciprocalClock.lean": "2e5fa347b7874984683d72bf6424dbba0433702f5f3d06bf0f0856176157e135",
     "formal/TheoryOfInertia/RelativityFromEcho.lean": "3e483fbad6ba4d66cea7c5cec99fda50f162c8b27df6a641cf54fabc724306a5",
     "formal/TheoryOfInertia/RelayGenesisAndCausalTime.lean": "48402ca4bb07f6dfdd94576ec217b18ee0e230d23d43a016179816a0a2b9a1f5",
     "formal/TheoryOfInertia/ReturnFlux.lean": "5a8298bb1e20ce59e31e50aa9b2a5465960eddbc29cf10eaf996c3ea8f8e1b3e",
@@ -59,7 +61,7 @@
     "formal/TheoryOfInertia/ScaleClosure.lean": "bb4058973b554feae41088084391d3d9bee986802d4a09936afb29fbbb00e6b4",
     "formal/TheoryOfInertia/StarvationConfinement.lean": "6f9724593f58365a0c10dda2eceeba9e7b7baf23b825294c971277aff8fa828f",
     "formal/TheoryOfInertia/UniversalSpinorVolume.lean": "a92a9ea1a253ee0ec7d5db5277c162e628be52119d12d2c3fd7b309ad6add419",
-    "formal/TheoryOfInertia.lean": "f6cc8a841e15f216ed8c5b2cdaae2b9eaedff105be7a89176c0def1f21923fd8",
+    "formal/TheoryOfInertia.lean": "f3012e9e71c0409df21ef6a49d53718a79c95bc9726c74fdd2fa1dde64e89402",
     "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
     "formal/lakefile.toml": "8eb45e70c3a8303e3f0b5e208a1c7ae5089bd289a555353724677cda08dac3bb",
     "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -73,10 +75,12 @@
     "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
     "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
     "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/coulomb_shells.py": "aaff65a3b69b70d289f44e8e63eb828574b8f1247a586c5eb7367e3b6a191203",
     "physics/cyclic_ports.py": "b0a2661754e943cc37a4b42fb5bfe036d18a0339eff94bb98cae92f2f142da96",
-    "physics/derive_fundamental_ratios.py": "3317ac603daa4bd31880f6b6f05a49ff8cd3dddd2cd4d2f9f41baf07012e14d0",
+    "physics/derive_fundamental_ratios.py": "da766dfb20ada0c295b53fc36f459b2ee9e6a2c17430fbd83c3c3d0c500cf16d",
     "physics/echo_contacts.py": "6931180481977dfb2593a90b33e69013dff89e3f5953a3ee353cc36ecbb27c1e",
     "physics/echo_impedance.py": "00900169774533c65fd91fd5a0ecfa1a8f14c810c6781b2e67ef81d0a6853122",
+    "physics/helical_shells.py": "59573d0247f567825d1e068b465623423cd8ebef0d973e43acb659f9c4f4d79a",
     "physics/incidence_body.py": "6f117dc8fa21b454048cab1c1164704e9f006db85e171e4acda9bad5be1cc4eb",
     "physics/incidence_experiment.py": "a0445a56c9ae181f1c7e1f13a20a97bf91f2c6e639d1ca21437c2a77f06e4087",
     "physics/incidence_returns.py": "7a3a32216dafc04a1286cdb1a7ab841a41259414facfe786bc26a614fea3ea6d",
@@ -87,7 +91,7 @@
     "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
     "physics/private_incidence.py": "ebaa8811ed0d4eb3e5153a8e338abde10639fb653ddaf437bf215c2ad7d8188b",
     "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
-    "physics/reciprocal_clocks.py": "a94e511f66fe26266798ce8533e0489a65cc5d46820ae6fbcca7ac0463e24d8a",
+    "physics/reciprocal_clocks.py": "889550572bbb181e97f56513f075181a67ff3ccd30edb8b7b7f85dcf645bcf5d",
     "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
     "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
     "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
@@ -108,7 +112,7 @@
     "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
     "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
     "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
-    "verify.py": "4c4a71eb2d4adf43b648ac928af3473c1901b81d9bc820657521b6350594649e",
+    "verify.py": "15e7275b6dd0a7689bff5078f44c6e1a93285a61de03cd8c4848efa20997e581",
     "verify_phase_dimension.py": "806fc1142683e24d6088f2bfe0d0b572c526b8497bd8c14c72dffdc3ad9560b6"
   },
   "provenance_regressions": "passed",
@@ -830,6 +834,81 @@
         "Classical.choice",
         "Quot.sound"
       ],
+      "TheoryOfInertia.coulomb_radial_stops_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.coulomb_radial_live_through_degree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.coulomb_radial_zero_tail": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.polar_polynomial_degree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.polar_lower_step_unique": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.polar_polynomial_solves_equation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.polar_leading_coefficient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.angular_address_recovers_mode": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.angular_address_recovers_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.square_edge_selects_radial_return": [
+        "propext",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.angular_turns_range": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.angular_turns_multiplicity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.odd_angular_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.atomic_shell_occupancy_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.atomic_shell_filled_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.one_particle_shell_capacities": [],
       "TheoryOfInertia.join_two_rings": [
         "propext",
         "Classical.choice",
@@ -1573,6 +1652,21 @@
         "propext",
         "Quot.sound"
       ],
+      "TheoryOfInertia.transverse_first_return_and_sheet": [],
+      "TheoryOfInertia.transverse_phase_origin": [],
+      "TheoryOfInertia.transverse_repeated_circuits": [],
+      "TheoryOfInertia.helical_first_shell_port_counts": [],
+      "TheoryOfInertia.helical_inward_window": [],
+      "TheoryOfInertia.helical_first_shell_balance": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.helical_one_shell_exact": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
       "TheoryOfInertia.hierarchy_correct": [
         "propext",
         "Classical.choice",
@@ -2305,7 +2399,31 @@
         "propext",
         "Quot.sound"
       ],
+      "TheoryOfInertia.clock_owner_partition": [
+        "propext",
+        "Quot.sound"
+      ],
       "TheoryOfInertia.paired_clock_finite_transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.paired_clock_reachable_bounds": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.nonempty_pair_inventory_cannot_transfer_all": [
+        "propext",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.positive_finite_clock_stack": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TheoryOfInertia.smallest_clock_saturation": [],
+      "TheoryOfInertia.reversed_loads_do_not_fix_gradient": [
         "propext",
         "Classical.choice",
         "Quot.sound"
@@ -4430,6 +4548,198 @@
         }
       ]
     },
+    "helical_shells": {
+      "1": {
+        "open": {
+          "escape": "5/6",
+          "launches_per_escape": "6/5",
+          "offers_per_launch": "1",
+          "transverse_contacts_per_launch": "0"
+        },
+        "reserve": {
+          "escape": "5/6",
+          "launches_per_escape": "6/5",
+          "offers_per_launch": "1",
+          "transverse_contacts_per_launch": "16/3"
+        },
+        "reoffer": {
+          "escape": "3133/4320",
+          "launches_per_escape": "4320/3133",
+          "offers_per_launch": "1187/720",
+          "transverse_contacts_per_launch": "1187/216",
+          "continued_fraction": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            3,
+            2,
+            2,
+            2,
+            1,
+            5
+          ]
+        },
+        "both_faces": {
+          "escape": "55/63",
+          "launches_per_escape": "63/55",
+          "offers_per_launch": "41/21",
+          "transverse_contacts_per_launch": "164/21"
+        }
+      },
+      "2": {
+        "open": {
+          "escape": "7/9",
+          "launches_per_escape": "9/7",
+          "offers_per_launch": "22/9",
+          "transverse_contacts_per_launch": "0"
+        },
+        "reserve": {
+          "escape": "7/9",
+          "launches_per_escape": "9/7",
+          "offers_per_launch": "22/9",
+          "transverse_contacts_per_launch": "3040/243"
+        },
+        "reoffer": {
+          "escape": "376229110211/649455921450",
+          "launches_per_escape": "649455921450/376229110211",
+          "offers_per_launch": "459678939638/108242653575",
+          "transverse_contacts_per_launch": "4290298283456/324727960725",
+          "continued_fraction": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            7,
+            4,
+            33,
+            2,
+            1,
+            4,
+            1,
+            7,
+            3,
+            2,
+            3,
+            1,
+            20,
+            7,
+            1,
+            1,
+            11,
+            2
+          ]
+        },
+        "both_faces": {
+          "escape": "1553077/1873558",
+          "launches_per_escape": "1873558/1553077",
+          "offers_per_launch": "4747383/936779",
+          "transverse_contacts_per_launch": "18989532/936779"
+        }
+      },
+      "3": {
+        "open": {
+          "escape": "637/852",
+          "launches_per_escape": "852/637",
+          "offers_per_launch": "317/71",
+          "transverse_contacts_per_launch": "0"
+        },
+        "reserve": {
+          "escape": "637/852",
+          "launches_per_escape": "852/637",
+          "offers_per_launch": "317/71",
+          "transverse_contacts_per_launch": "123268/5751"
+        },
+        "reoffer": {
+          "escape": "76026771409969694997673841/160601767207295247277510779",
+          "launches_per_escape": "160601767207295247277510779/76026771409969694997673841",
+          "offers_per_launch": "419593588921251316584582308/53533922402431749092503593",
+          "transverse_contacts_per_launch": "3719640471390376933699070872/160601767207295247277510779",
+          "continued_fraction": [
+            2,
+            8,
+            1,
+            8,
+            2,
+            2,
+            1,
+            2,
+            2,
+            6,
+            9,
+            5,
+            1,
+            1,
+            1,
+            3,
+            1,
+            3,
+            3,
+            5,
+            1,
+            2,
+            1,
+            9,
+            6,
+            59,
+            2,
+            2,
+            78,
+            1,
+            3,
+            1,
+            1,
+            1,
+            7,
+            1,
+            1,
+            8,
+            2,
+            3,
+            2,
+            1,
+            3,
+            1,
+            1,
+            1,
+            2,
+            2,
+            18,
+            2,
+            7,
+            4,
+            2
+          ]
+        },
+        "both_faces": {
+          "escape": "822075503102/1021423282575",
+          "launches_per_escape": "1021423282575/822075503102",
+          "offers_per_launch": "6430623685611/680948855050",
+          "transverse_contacts_per_launch": "12861247371222/340474427525"
+        }
+      }
+    },
+    "coulomb_shells": {
+      "capacities": [
+        2,
+        8,
+        18,
+        32
+      ],
+      "radial_3s": [
+        "1",
+        "-1",
+        "1/6"
+      ],
+      "polar_3d_m0": [
+        "-1/3",
+        "0",
+        "1"
+      ]
+    },
     "nucleon_exchange": {
       "depth": 24,
       "period": 96,
@@ -4639,6 +4949,63 @@
         "relative_to_interval": [
           "-28014940759750044637247043170525854979/28312584559074446160710327453545854979",
           "-22850677681945035478516693535785013/23093462112884955854461330430785013"
+        ],
+        "intersects": false
+      },
+      "helical_depth_1_as_alpha_inverse": {
+        "predicted": [
+          "4320/3133",
+          "4320/3133"
+        ],
+        "standard_interval": [
+          "34258999789/250000000",
+          "68517999599/500000000"
+        ],
+        "relative_to_center": [
+          "-425013785421541/429333785421541",
+          "-425013785421541/429333785421541"
+        ],
+        "relative_to_interval": [
+          "-212506892743667/214666892743667",
+          "-106253446338937/107333446338937"
+        ],
+        "intersects": false
+      },
+      "helical_depth_2_as_alpha_inverse": {
+        "predicted": [
+          "649455921450/376229110211",
+          "649455921450/376229110211"
+        ],
+        "standard_interval": [
+          "34258999789/250000000",
+          "68517999599/500000000"
+        ],
+        "relative_to_center": [
+          "-7272496587969719756621/7365276005319719756621",
+          "-7272496587969719756621/7365276005319719756621"
+        ],
+        "relative_to_interval": [
+          "-3636248294549203543627/3682638003224203543627",
+          "-1818124146710258106497/1841319001047758106497"
+        ],
+        "intersects": false
+      },
+      "helical_depth_3_as_alpha_inverse": {
+        "predicted": [
+          "160601767207295247277510779/76026771409969694997673841",
+          "160601767207295247277510779/76026771409969694997673841"
+        ],
+        "standard_interval": [
+          "34258999789/250000000",
+          "68517999599/500000000"
+        ],
+        "relative_to_center": [
+          "-10257802817159279006018662713190428857/10418404584366574253296173492190428857",
+          "-10257802817159279006018662713190428857/10418404584366574253296173492190428857"
+        ],
+        "relative_to_interval": [
+          "-5128901409377920602814013154070789759/5209202292981568226452768543570789759",
+          "-2564450703890679201602324779559819549/2604601145692503013421702474309819549"
         ],
         "intersects": false
       },
@@ -4943,6 +5310,10 @@
             14,
             10
           ],
+          "saturated": [
+            6,
+            18
+          ],
           "signed_flux": "1/3"
         },
         {
@@ -4959,6 +5330,10 @@
           "reverse": [
             38,
             34
+          ],
+          "saturated": [
+            18,
+            54
           ],
           "signed_flux": "1/9"
         }
@@ -5418,7 +5793,7 @@
       }
     }
   },
-  "native_binary_sha256": "ebcb5e11a03055b9f2831ae527d26815632289e231dd09b9332d2e761a20f8ba",
+  "native_binary_sha256": "5a3a8803502a58992c296fa4e94cae866dbf431ab9eeb30cf164bc3fbf8b4f62",
   "native": {
     "status": "passed",
     "cases": [
@@ -5583,7 +5958,7 @@
           70,
           10
         ],
-        "native_elapsed_ns": 2167,
+        "native_elapsed_ns": 2334,
         "kind": "compiled-relay",
         "input": [
           10,
@@ -5616,7 +5991,7 @@
             "operation": "eval",
             "preview": {
               "term": {
-                "reference": "run-c6b5d19546d34aee80b33d70105b8fa2",
+                "reference": "run-9cd00994043e4ab98d4d487edacd8037",
                 "sort": "Physical",
                 "text": "picture(a, b, c, left)",
                 "truncated": false
@@ -5642,11 +6017,11 @@
               "/Users/amir/Documents/projects/Исследование/Теория инерции/checks",
               "runs",
               "show",
-              "run-c6b5d19546d34aee80b33d70105b8fa2",
+              "run-9cd00994043e4ab98d4d487edacd8037",
               "--json"
             ],
             "record": {
-              "run_id": "run-c6b5d19546d34aee80b33d70105b8fa2",
+              "run_id": "run-9cd00994043e4ab98d4d487edacd8037",
               "status": "saved"
             },
             "schema_version": 1,
@@ -5659,7 +6034,7 @@
           "operation": "run",
           "preview": {
             "last_state": {
-              "reference": "run-04e96f8e3c524d7685aa775d2d2ea8a1",
+              "reference": "run-64b332ea9e5f40a2bbf72a8dafaf283f",
               "sort": "State",
               "text": "world(a, b, c, left, 6)",
               "truncated": false
@@ -5696,11 +6071,11 @@
             "/Users/amir/Documents/projects/Исследование/Теория инерции/checks",
             "runs",
             "show",
-            "run-04e96f8e3c524d7685aa775d2d2ea8a1",
+            "run-64b332ea9e5f40a2bbf72a8dafaf283f",
             "--json"
           ],
           "record": {
-            "run_id": "run-04e96f8e3c524d7685aa775d2d2ea8a1",
+            "run_id": "run-64b332ea9e5f40a2bbf72a8dafaf283f",
             "status": "saved"
           },
           "schema_version": 1,
@@ -5719,7 +6094,7 @@
             "operation": "eval",
             "preview": {
               "term": {
-                "reference": "run-ec40d9aedd9e4b6395cfcb0951a27a51",
+                "reference": "run-0526899c7aa548e1b35e4329281a7f0c",
                 "sort": "Physical",
                 "text": "picture(a, b, c, left)",
                 "truncated": false
@@ -5745,11 +6120,11 @@
               "/Users/amir/Documents/projects/Исследование/Теория инерции/checks",
               "runs",
               "show",
-              "run-ec40d9aedd9e4b6395cfcb0951a27a51",
+              "run-0526899c7aa548e1b35e4329281a7f0c",
               "--json"
             ],
             "record": {
-              "run_id": "run-ec40d9aedd9e4b6395cfcb0951a27a51",
+              "run_id": "run-0526899c7aa548e1b35e4329281a7f0c",
               "status": "saved"
             },
             "schema_version": 1,
@@ -5762,7 +6137,7 @@
           "operation": "run",
           "preview": {
             "last_state": {
-              "reference": "run-8722af60b1ac48009f6dee9a2f2cc6ad",
+              "reference": "run-383408e3189848678901ddb1b7580875",
               "sort": "State",
               "text": "world(a, b, c, left, 1000000006)",
               "truncated": false
@@ -5799,11 +6174,11 @@
             "/Users/amir/Documents/projects/Исследование/Теория инерции/checks",
             "runs",
             "show",
-            "run-8722af60b1ac48009f6dee9a2f2cc6ad",
+            "run-383408e3189848678901ddb1b7580875",
             "--json"
           ],
           "record": {
-            "run_id": "run-8722af60b1ac48009f6dee9a2f2cc6ad",
+            "run_id": "run-383408e3189848678901ddb1b7580875",
             "status": "saved"
           },
           "schema_version": 1,
@@ -5822,7 +6197,7 @@
             "operation": "eval",
             "preview": {
               "term": {
-                "reference": "run-5a9cbd9a91844c88a89769ec313e5109",
+                "reference": "run-45a4c9d1b62643d390fb8c292eb5fc1c",
                 "sort": "Physical",
                 "text": "picture(a, b, c, right)",
                 "truncated": false
@@ -5848,11 +6223,11 @@
               "/Users/amir/Documents/projects/Исследование/Теория инерции/checks",
               "runs",
               "show",
-              "run-5a9cbd9a91844c88a89769ec313e5109",
+              "run-45a4c9d1b62643d390fb8c292eb5fc1c",
               "--json"
             ],
             "record": {
-              "run_id": "run-5a9cbd9a91844c88a89769ec313e5109",
+              "run_id": "run-45a4c9d1b62643d390fb8c292eb5fc1c",
               "status": "saved"
             },
             "schema_version": 1,
@@ -5865,7 +6240,7 @@
           "operation": "run",
           "preview": {
             "last_state": {
-              "reference": "run-29e530196dcc433eb2f2ec3df79f71a1",
+              "reference": "run-0a27f48cef0f4a40a69c6f987406052e",
               "sort": "State",
               "text": "world(a, b, c, right, 6)",
               "truncated": false
@@ -5902,11 +6277,11 @@
             "/Users/amir/Documents/projects/Исследование/Теория инерции/checks",
             "runs",
             "show",
-            "run-29e530196dcc433eb2f2ec3df79f71a1",
+            "run-0a27f48cef0f4a40a69c6f987406052e",
             "--json"
           ],
           "record": {
-            "run_id": "run-29e530196dcc433eb2f2ec3df79f71a1",
+            "run_id": "run-0a27f48cef0f4a40a69c6f987406052e",
             "status": "saved"
           },
           "schema_version": 1,
@@ -5933,7 +6308,7 @@
     "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
     "checks/models/return-source.maude": "1bb2e1448323525dfacee12c0ac7707bf05675dcc7a1bca3de0110fc475e2375",
     "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
-    "formal/Audit.lean": "e15b7f89b79df986e4928e04ac34f488a7de7c977adb162c5dcd5219e77b5796",
+    "formal/Audit.lean": "37993c5b7b9844dcfc89a2d0884cc35fbfc389ad55c37b24a9c388ce1f2cbb96",
     "formal/Main.lean": "5bd78e64488fb8a018cd931fed08ef86567580bfa1c01faf399a3b5844161623",
     "formal/MutualReturnMain.lean": "d887d2d5e5205b462b465eeee246a0429e5de1c50c6326de09017ae7f164b2bf",
     "formal/PhaseBridgeMain.lean": "971bc7195b8c57551ca5466320b2240fdec9f54480fc83671b0fd709fe5b1355",
@@ -5945,6 +6320,7 @@
     "formal/TheoryOfInertia/CompiledReturns.lean": "526da85981e70b499ae9fa888c9af2c3cbf24eb9c57be1d5c03b3750563df150",
     "formal/TheoryOfInertia/ConstantEnclosures.lean": "f5dc4430be1784024ba387ab8dba27d19a2bf8033e7138ae01a77a11607e4139",
     "formal/TheoryOfInertia/ConstantsGraph.lean": "71196fd35ea98d09f9efd48e61d8414d3afdaf2697d1ed2058342dd7abc03393",
+    "formal/TheoryOfInertia/CoulombShells.lean": "76252af73b1ede1a99b49c28aa1c737b0c70860317dde0e2c55031a4299e5ad8",
     "formal/TheoryOfInertia/Coupling.lean": "23c262b1a881be9e0db42196e5dfb18437eeae29873d426561d2ad0c77cbc95d",
     "formal/TheoryOfInertia/CyclicPhaseAndRingPacket.lean": "7b70c93a9bd3c2c673be03b8069e4e11b44246b91694ceaca6018c9d7e4cdc25",
     "formal/TheoryOfInertia/Dynamics.lean": "2f95179ea8e15b0eb51ebc3d6e993c06b5d06d93a4755d327e08c0ad8823377a",
@@ -5954,6 +6330,7 @@
     "formal/TheoryOfInertia/Examples.lean": "784bcdeee49a38f4b226a10ef6ac07a218a90dd9869f51fa4534fabae1f873e3",
     "formal/TheoryOfInertia/Exchange.lean": "ae8203bf22798c26f076e75f856f4b7aba3818d17f718f6831e33059dbc75c7a",
     "formal/TheoryOfInertia/Finite.lean": "da7585b4c543d33314ce7ba397e93cfc0b21ec5dea25ad25ba97961d86bf403b",
+    "formal/TheoryOfInertia/HelicalShells.lean": "1476720043d566e2cfb8a7932e0c69855e76d75a9d448fe2ca779f19c81c7934",
     "formal/TheoryOfInertia/Hierarchy.lean": "b54cbe255f4690797a211fe1917845ec0b6cb88ed563863bb9652d92efa5e685",
     "formal/TheoryOfInertia/IncidenceReturns.lean": "376a98a16ccc67ca493fc287a74023c50a2885d2b9bad7a51d850b6a37cb5492",
     "formal/TheoryOfInertia/InertiaFoundations.lean": "8e65d98b5e11c8d849b38c0891c0c6fb5db1c37f05fa1c82bc01b4ef9dd2b309",
@@ -5968,7 +6345,7 @@
     "formal/TheoryOfInertia/PhaseDimensionSelection.lean": "5c2dc9b8b9571c3422c76773274a361e67d46cc7ae6d81c42a69896c3516b18f",
     "formal/TheoryOfInertia/QuantumFromPeriods.lean": "08472fbf02f163eae7dc4efb0b3ce3174c61389e2f2a39f7fa55437a889038e6",
     "formal/TheoryOfInertia/RadialReturns.lean": "776ca9041b67f2c1849d5abf20a158368e11989f42e321744fcbfe0a29696a0d",
-    "formal/TheoryOfInertia/ReciprocalClock.lean": "eee9190cec792d5c0df8cc14ea91aab371b386c086aa03c4f8dc6ae12818d7f3",
+    "formal/TheoryOfInertia/ReciprocalClock.lean": "2e5fa347b7874984683d72bf6424dbba0433702f5f3d06bf0f0856176157e135",
     "formal/TheoryOfInertia/RelativityFromEcho.lean": "3e483fbad6ba4d66cea7c5cec99fda50f162c8b27df6a641cf54fabc724306a5",
     "formal/TheoryOfInertia/RelayGenesisAndCausalTime.lean": "48402ca4bb07f6dfdd94576ec217b18ee0e230d23d43a016179816a0a2b9a1f5",
     "formal/TheoryOfInertia/ReturnFlux.lean": "5a8298bb1e20ce59e31e50aa9b2a5465960eddbc29cf10eaf996c3ea8f8e1b3e",
@@ -5981,7 +6358,7 @@
     "formal/TheoryOfInertia/ScaleClosure.lean": "bb4058973b554feae41088084391d3d9bee986802d4a09936afb29fbbb00e6b4",
     "formal/TheoryOfInertia/StarvationConfinement.lean": "6f9724593f58365a0c10dda2eceeba9e7b7baf23b825294c971277aff8fa828f",
     "formal/TheoryOfInertia/UniversalSpinorVolume.lean": "a92a9ea1a253ee0ec7d5db5277c162e628be52119d12d2c3fd7b309ad6add419",
-    "formal/TheoryOfInertia.lean": "f6cc8a841e15f216ed8c5b2cdaae2b9eaedff105be7a89176c0def1f21923fd8",
+    "formal/TheoryOfInertia.lean": "f3012e9e71c0409df21ef6a49d53718a79c95bc9726c74fdd2fa1dde64e89402",
     "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
     "formal/lakefile.toml": "8eb45e70c3a8303e3f0b5e208a1c7ae5089bd289a555353724677cda08dac3bb",
     "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -5995,10 +6372,12 @@
     "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
     "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
     "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/coulomb_shells.py": "aaff65a3b69b70d289f44e8e63eb828574b8f1247a586c5eb7367e3b6a191203",
     "physics/cyclic_ports.py": "b0a2661754e943cc37a4b42fb5bfe036d18a0339eff94bb98cae92f2f142da96",
-    "physics/derive_fundamental_ratios.py": "3317ac603daa4bd31880f6b6f05a49ff8cd3dddd2cd4d2f9f41baf07012e14d0",
+    "physics/derive_fundamental_ratios.py": "da766dfb20ada0c295b53fc36f459b2ee9e6a2c17430fbd83c3c3d0c500cf16d",
     "physics/echo_contacts.py": "6931180481977dfb2593a90b33e69013dff89e3f5953a3ee353cc36ecbb27c1e",
     "physics/echo_impedance.py": "00900169774533c65fd91fd5a0ecfa1a8f14c810c6781b2e67ef81d0a6853122",
+    "physics/helical_shells.py": "59573d0247f567825d1e068b465623423cd8ebef0d973e43acb659f9c4f4d79a",
     "physics/incidence_body.py": "6f117dc8fa21b454048cab1c1164704e9f006db85e171e4acda9bad5be1cc4eb",
     "physics/incidence_experiment.py": "a0445a56c9ae181f1c7e1f13a20a97bf91f2c6e639d1ca21437c2a77f06e4087",
     "physics/incidence_returns.py": "7a3a32216dafc04a1286cdb1a7ab841a41259414facfe786bc26a614fea3ea6d",
@@ -6009,7 +6388,7 @@
     "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
     "physics/private_incidence.py": "ebaa8811ed0d4eb3e5153a8e338abde10639fb653ddaf437bf215c2ad7d8188b",
     "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
-    "physics/reciprocal_clocks.py": "a94e511f66fe26266798ce8533e0489a65cc5d46820ae6fbcca7ac0463e24d8a",
+    "physics/reciprocal_clocks.py": "889550572bbb181e97f56513f075181a67ff3ccd30edb8b7b7f85dcf645bcf5d",
     "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
     "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
     "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
@@ -6030,7 +6409,7 @@
     "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
     "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
     "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
-    "verify.py": "4c4a71eb2d4adf43b648ac928af3473c1901b81d9bc820657521b6350594649e",
+    "verify.py": "15e7275b6dd0a7689bff5078f44c6e1a93285a61de03cd8c4848efa20997e581",
     "verify_phase_dimension.py": "806fc1142683e24d6088f2bfe0d0b572c526b8497bd8c14c72dffdc3ad9560b6"
   },
   "source_sha256": {
@@ -6044,7 +6423,7 @@
     "checks/models/return-formation.maude": "e34e31fa5156c30b4c308e5dfafbd4fec32d3197de70085d2a7313c00f943d4d",
     "checks/models/return-source.maude": "1bb2e1448323525dfacee12c0ac7707bf05675dcc7a1bca3de0110fc475e2375",
     "checks/models/scale-closure.maude": "1e335b29feda10d41bd8a224429eb74390b40d0abf993999761df0b32a96e7c7",
-    "formal/Audit.lean": "e15b7f89b79df986e4928e04ac34f488a7de7c977adb162c5dcd5219e77b5796",
+    "formal/Audit.lean": "37993c5b7b9844dcfc89a2d0884cc35fbfc389ad55c37b24a9c388ce1f2cbb96",
     "formal/Main.lean": "5bd78e64488fb8a018cd931fed08ef86567580bfa1c01faf399a3b5844161623",
     "formal/MutualReturnMain.lean": "d887d2d5e5205b462b465eeee246a0429e5de1c50c6326de09017ae7f164b2bf",
     "formal/PhaseBridgeMain.lean": "971bc7195b8c57551ca5466320b2240fdec9f54480fc83671b0fd709fe5b1355",
@@ -6056,6 +6435,7 @@
     "formal/TheoryOfInertia/CompiledReturns.lean": "526da85981e70b499ae9fa888c9af2c3cbf24eb9c57be1d5c03b3750563df150",
     "formal/TheoryOfInertia/ConstantEnclosures.lean": "f5dc4430be1784024ba387ab8dba27d19a2bf8033e7138ae01a77a11607e4139",
     "formal/TheoryOfInertia/ConstantsGraph.lean": "71196fd35ea98d09f9efd48e61d8414d3afdaf2697d1ed2058342dd7abc03393",
+    "formal/TheoryOfInertia/CoulombShells.lean": "76252af73b1ede1a99b49c28aa1c737b0c70860317dde0e2c55031a4299e5ad8",
     "formal/TheoryOfInertia/Coupling.lean": "23c262b1a881be9e0db42196e5dfb18437eeae29873d426561d2ad0c77cbc95d",
     "formal/TheoryOfInertia/CyclicPhaseAndRingPacket.lean": "7b70c93a9bd3c2c673be03b8069e4e11b44246b91694ceaca6018c9d7e4cdc25",
     "formal/TheoryOfInertia/Dynamics.lean": "2f95179ea8e15b0eb51ebc3d6e993c06b5d06d93a4755d327e08c0ad8823377a",
@@ -6065,6 +6445,7 @@
     "formal/TheoryOfInertia/Examples.lean": "784bcdeee49a38f4b226a10ef6ac07a218a90dd9869f51fa4534fabae1f873e3",
     "formal/TheoryOfInertia/Exchange.lean": "ae8203bf22798c26f076e75f856f4b7aba3818d17f718f6831e33059dbc75c7a",
     "formal/TheoryOfInertia/Finite.lean": "da7585b4c543d33314ce7ba397e93cfc0b21ec5dea25ad25ba97961d86bf403b",
+    "formal/TheoryOfInertia/HelicalShells.lean": "1476720043d566e2cfb8a7932e0c69855e76d75a9d448fe2ca779f19c81c7934",
     "formal/TheoryOfInertia/Hierarchy.lean": "b54cbe255f4690797a211fe1917845ec0b6cb88ed563863bb9652d92efa5e685",
     "formal/TheoryOfInertia/IncidenceReturns.lean": "376a98a16ccc67ca493fc287a74023c50a2885d2b9bad7a51d850b6a37cb5492",
     "formal/TheoryOfInertia/InertiaFoundations.lean": "8e65d98b5e11c8d849b38c0891c0c6fb5db1c37f05fa1c82bc01b4ef9dd2b309",
@@ -6079,7 +6460,7 @@
     "formal/TheoryOfInertia/PhaseDimensionSelection.lean": "5c2dc9b8b9571c3422c76773274a361e67d46cc7ae6d81c42a69896c3516b18f",
     "formal/TheoryOfInertia/QuantumFromPeriods.lean": "08472fbf02f163eae7dc4efb0b3ce3174c61389e2f2a39f7fa55437a889038e6",
     "formal/TheoryOfInertia/RadialReturns.lean": "776ca9041b67f2c1849d5abf20a158368e11989f42e321744fcbfe0a29696a0d",
-    "formal/TheoryOfInertia/ReciprocalClock.lean": "eee9190cec792d5c0df8cc14ea91aab371b386c086aa03c4f8dc6ae12818d7f3",
+    "formal/TheoryOfInertia/ReciprocalClock.lean": "2e5fa347b7874984683d72bf6424dbba0433702f5f3d06bf0f0856176157e135",
     "formal/TheoryOfInertia/RelativityFromEcho.lean": "3e483fbad6ba4d66cea7c5cec99fda50f162c8b27df6a641cf54fabc724306a5",
     "formal/TheoryOfInertia/RelayGenesisAndCausalTime.lean": "48402ca4bb07f6dfdd94576ec217b18ee0e230d23d43a016179816a0a2b9a1f5",
     "formal/TheoryOfInertia/ReturnFlux.lean": "5a8298bb1e20ce59e31e50aa9b2a5465960eddbc29cf10eaf996c3ea8f8e1b3e",
@@ -6092,7 +6473,7 @@
     "formal/TheoryOfInertia/ScaleClosure.lean": "bb4058973b554feae41088084391d3d9bee986802d4a09936afb29fbbb00e6b4",
     "formal/TheoryOfInertia/StarvationConfinement.lean": "6f9724593f58365a0c10dda2eceeba9e7b7baf23b825294c971277aff8fa828f",
     "formal/TheoryOfInertia/UniversalSpinorVolume.lean": "a92a9ea1a253ee0ec7d5db5277c162e628be52119d12d2c3fd7b309ad6add419",
-    "formal/TheoryOfInertia.lean": "f6cc8a841e15f216ed8c5b2cdaae2b9eaedff105be7a89176c0def1f21923fd8",
+    "formal/TheoryOfInertia.lean": "f3012e9e71c0409df21ef6a49d53718a79c95bc9726c74fdd2fa1dde64e89402",
     "formal/lake-manifest.json": "51ed54bb344644c3d7fca6e64a1e5f29d0dfb0d038ba9e385ad31f5400a45129",
     "formal/lakefile.toml": "8eb45e70c3a8303e3f0b5e208a1c7ae5089bd289a555353724677cda08dac3bb",
     "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -6106,10 +6487,12 @@
     "physics/contact_motion.py": "824fb3f115abf49dcfa5a1feda3f1f84e1d53ebeac5423e431b3b91e304ab558",
     "physics/continuation_clocks.py": "dd31f0db9daacd7d0c40ff2653a2cfe92783ae38e98f871f90b0573bbc3bc52e",
     "physics/continuation_core.py": "07c37ee62fe0701723fe415c42ae9fe549064dd79e5e0f5dd20471eb52fd92e4",
+    "physics/coulomb_shells.py": "aaff65a3b69b70d289f44e8e63eb828574b8f1247a586c5eb7367e3b6a191203",
     "physics/cyclic_ports.py": "b0a2661754e943cc37a4b42fb5bfe036d18a0339eff94bb98cae92f2f142da96",
-    "physics/derive_fundamental_ratios.py": "3317ac603daa4bd31880f6b6f05a49ff8cd3dddd2cd4d2f9f41baf07012e14d0",
+    "physics/derive_fundamental_ratios.py": "da766dfb20ada0c295b53fc36f459b2ee9e6a2c17430fbd83c3c3d0c500cf16d",
     "physics/echo_contacts.py": "6931180481977dfb2593a90b33e69013dff89e3f5953a3ee353cc36ecbb27c1e",
     "physics/echo_impedance.py": "00900169774533c65fd91fd5a0ecfa1a8f14c810c6781b2e67ef81d0a6853122",
+    "physics/helical_shells.py": "59573d0247f567825d1e068b465623423cd8ebef0d973e43acb659f9c4f4d79a",
     "physics/incidence_body.py": "6f117dc8fa21b454048cab1c1164704e9f006db85e171e4acda9bad5be1cc4eb",
     "physics/incidence_experiment.py": "a0445a56c9ae181f1c7e1f13a20a97bf91f2c6e639d1ca21437c2a77f06e4087",
     "physics/incidence_returns.py": "7a3a32216dafc04a1286cdb1a7ab841a41259414facfe786bc26a614fea3ea6d",
@@ -6120,7 +6503,7 @@
     "physics/period_body.py": "d48ccb3b6e1601e2e9cf3c575b11df1e773f8737b5632257136264be47d39420",
     "physics/private_incidence.py": "ebaa8811ed0d4eb3e5153a8e338abde10639fb653ddaf437bf215c2ad7d8188b",
     "physics/radial_experiment.py": "cdb71cf87b0b9274d08c71809121b1ed42ce64921f383596a9e69e045b9c8c63",
-    "physics/reciprocal_clocks.py": "a94e511f66fe26266798ce8533e0489a65cc5d46820ae6fbcca7ac0463e24d8a",
+    "physics/reciprocal_clocks.py": "889550572bbb181e97f56513f075181a67ff3ccd30edb8b7b7f85dcf645bcf5d",
     "physics/return_formation.py": "6714a9a70a9cffcf486a54f44045217f167c82f8ebd6d8de18a952dfd9c6d2c5",
     "physics/return_formation_experiment.py": "29c0e2b150917e7db148e43b573b1c296a3c716dfbf2e150365ffda9427dfad9",
     "physics/return_forms.py": "36cf9d98f1e6de6d94d2de00a2cc6fa21e6a4ace6a2158b8b2d936cb0143923d",
@@ -6141,7 +6524,7 @@
     "tests/test_return_formation.py": "846a9c43aae791ba56799c972d9c602cf1ff98ff239f87f0a09185e406be9958",
     "tests/test_scale_closure.py": "ee6ef45a0cd4fbbf89be76571f92e385c0c201dbe65cf37c3b50e735aaa5cd31",
     "tests/test_verification.py": "1f43a77aa8224e849fd9e45f0dee00556b5b16340c60ae8751ceac2d792f4990",
-    "verify.py": "4c4a71eb2d4adf43b648ac928af3473c1901b81d9bc820657521b6350594649e",
+    "verify.py": "15e7275b6dd0a7689bff5078f44c6e1a93285a61de03cd8c4848efa20997e581",
     "verify_phase_dimension.py": "806fc1142683e24d6088f2bfe0d0b572c526b8497bd8c14c72dffdc3ad9560b6"
   }
 }

@@ -9,6 +9,8 @@ import sys
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from physics.coulomb_shells import coulomb_experiment
+from physics.helical_shells import helical_experiment
 from physics.echo_impedance import radial_experiment
 from physics.echo_contacts import contact_experiment
 from physics.reciprocal_clocks import reciprocal_clock_experiment
@@ -115,6 +117,8 @@ def run():
     # Complete the mechanical runs before opening any measured ratios.
     echo = radial_experiment()
     contacts = contact_experiment()
+    helical = helical_experiment()
+    atomic = coulomb_experiment()
     baryon = nucleon_experiment()
     orbits, clocks = reciprocal_clock_experiment()
     checks = {}
@@ -122,6 +126,10 @@ def run():
         checks[key] = residual((value,value), reference(root))
 
     checks["echo_as_alpha_inverse"] = residual(echo["infinite_bounds"],reference("alpha_inverse"))
+    for depth, sample in helical.items():
+        z = sample["reoffer"]["launches_per_escape"]
+        compare(f"helical_depth_{depth}_as_alpha_inverse", z, "alpha_inverse")
+        sample["reoffer"]["continued_fraction"] = continued(z)
     echo["infinite_cf"] = common_digits(*echo["infinite_bounds"])
     fine_bounds = tuple(Q(n,10**9) for n in echo["depth_512_limit_billionths"])
     echo["depth_512_limit_cf"] = common_digits(*fine_bounds)
@@ -147,6 +155,7 @@ def run():
     assert qed["one_loop_cf"][:2] == [2,430] and qed["two_loop_cf"][:2] == [2,431]
     assert baryon["equal_inertia_ratio"] == Q(-3,2)
     return {"shell_exchange": echo, "history_routing": contacts,
+            "helical_shells": helical, "coulomb_shells": atomic,
             "nucleon_exchange": baryon, "comparisons": checks,
             "isotropic_orbits": orbits, "reciprocal_clocks": clocks,
             "external_QED_with_measured_alpha": qed,
@@ -171,6 +180,9 @@ if __name__ == "__main__":
         print(json.dumps(result, default=serialize, indent=2))
     else:
         e, b = result["shell_exchange"], result["nucleon_exchange"]
+        print("Coulomb capacities:", result["coulomb_shells"]["capacities"])
+        for depth, modes in result["helical_shells"].items():
+            print("Helical launches per escape, depth", depth, modes["reoffer"]["launches_per_escape"])
         print("Shell limit:", *outward(*e["infinite_bounds"],5), "CF", e["infinite_cf"])
         print("Shell limit at depth 512, billionths:", *e["depth_512_limit_billionths"])
         print("p/e, n/e, (n-p)/e:", b["p"]["mass"], b["n"]["mass"], b["splitting"])

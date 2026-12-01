@@ -76,13 +76,15 @@ def reciprocal_clock_experiment():
             observed = transfer_readings(size,move)
             assert observed == tuple(n+move*s for n,s in zip(neutral,increments))
             assert all(transfer_readings(size,move,origin)==observed for origin in range(size))
+        saturated = transfer_readings(size, size//2)
+        assert saturated == (size, 3*size)
         layer_jet = series_quotient([neutral[0],increments[0],0],[neutral[1],increments[1],0])
         combined = series_product(combined,layer_jet)
         flux_per_pair += Q(2,size)
         forward *= Q(left,right)
         reverse *= Q(lo,hi)
         layers.append({"radius":r, "addresses":size, "neutral":neutral, "forward":(left,right),
-                       "reverse":(lo,hi), "signed_flux":Q(2,size)})
+                       "reverse":(lo,hi), "saturated":saturated, "signed_flux":Q(2,size)})
     # Change variable from actual number of transferred pairs to measured flux.
     lapse = [c / flux_per_pair**i for i,c in enumerate(combined)]
     assert forward * reverse == 1

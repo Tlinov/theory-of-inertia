@@ -69,20 +69,65 @@ theorem owner_service_counts (owners : List Bool) (side : Bool) :
       cases side <;> cases s <;> simp_all [ownerLoads] <;> omega
   rw [h]; simp [ownerLoads]
 
+theorem clock_owner_partition (xs : List Bool) : xs.count false + xs.count true = xs.length := by
+  induction xs with
+  | nil => rfl
+  | cons s rest ih => cases s <;> simp <;> omega
+
 theorem paired_clock_finite_transfer (owners : List Bool) (k : Nat)
     (balanced : owners.count true = owners.count false) (available : k ≤ owners.count false) :
     let shifted := movePairsRight k owners
     sharedClockInterval (ownerLoads false shifted) = 2*(owners.length-k) ∧
     sharedClockInterval (ownerLoads true shifted) = 2*(owners.length+k) := by
-  have counts (xs : List Bool) : xs.count false + xs.count true = xs.length := by
-    induction xs with
-    | nil => rfl
-    | cons s rest ih => cases s <;> simp <;> omega
   have h := transferred_pair_inventory owners k
-  have co := counts owners
-  have ct := counts (movePairsRight k owners)
+  have co := clock_owner_partition owners
+  have ct := clock_owner_partition (movePairsRight k owners)
   simp only [owner_service_counts]
   omega
+
+/-- The neutral preparation owns at most half the available pairs on either
+    side. Even a completely unloaded clock must service every address. -/
+theorem paired_clock_reachable_bounds (owners : List Bool) (k : Nat)
+    (balanced : owners.count true = owners.count false) (available : k ≤ owners.count false)
+    (nonempty : 0 < owners.length) :
+    let l := sharedClockInterval (ownerLoads false (movePairsRight k owners))
+    let r := sharedClockInterval (ownerLoads true (movePairsRight k owners))
+    2*k ≤ owners.length ∧ 0 < l ∧ owners.length ≤ l ∧ l ≤ r ∧ r ≤ 3*l ∧
+      l+r = 4*owners.length ∧ (r = 3*l ↔ 2*k = owners.length) := by
+  have counts := clock_owner_partition owners
+  have h := paired_clock_finite_transfer owners k balanced available
+  dsimp only at h ⊢
+  omega
+
+theorem nonempty_pair_inventory_cannot_transfer_all (owners : List Bool)
+    (balanced : owners.count true = owners.count false) (live : 0 < owners.length) :
+    ¬ owners.length ≤ owners.count false := by
+  have := clock_owner_partition owners
+  omega
+
+/-- Any finite succession of positive clock readings has positive net rate.
+    No uniform lower bound independent of the number of layers is assumed. -/
+theorem positive_finite_clock_stack (rates : List Rat) (live : ∀ r ∈ rates, 0 < r) :
+    0 < rates.foldr (· * ·) 1 := by
+  induction rates with
+  | nil => decide
+  | cons r rs ih =>
+    exact Rat.mul_pos (live r (by simp)) (ih (fun s mem => live s (by simp [mem])))
+
+theorem smallest_clock_saturation :
+    let owners := movePairsRight 1 [false,true]
+    sharedClockInterval (ownerLoads false owners) = 2 ∧
+    sharedClockInterval (ownerLoads true owners) = 6 := by decide
+
+/-- Two allowed reversed preparations both run faster than their partners.
+    Either may be encountered first by a moving probe. -/
+theorem reversed_loads_do_not_fix_gradient :
+    let owners := [false,true,false,true,false,true]
+    let rate := fun k =>
+      let moved := movePairsRight k owners
+      (sharedClockInterval (ownerLoads true moved) : Rat) / sharedClockInterval (ownerLoads false moved)
+    1 < rate 1 ∧ 1 < rate 2 ∧ rate 2 - rate 1 = 3/5 ∧ rate 1 - rate 2 = -3/5 := by
+  decide +kernel
 
 /-- Signed difference divided by the arithmetic mean of two measured periods. -/
 def midpointClockContrast (t₁ t₂ : Rat) : Rat := 2*(t₂-t₁)/(t₂+t₁)

@@ -33,6 +33,7 @@ import TheoryOfInertia.CollectiveTransitionAndHistoryMonoid
 import TheoryOfInertia.SavedAgreementAndFixedCapacity
 import TheoryOfInertia.InertiaFoundations
 import TheoryOfInertia.QuantumFromPeriods
+import TheoryOfInertia.CoulombShells
 import TheoryOfInertia.RelativityFromEcho
 import TheoryOfInertia.ReciprocalClock
 import TheoryOfInertia.MeasuredRatios
@@ -40,4 +41,5 @@ import TheoryOfInertia.ConstantEnclosures
 import TheoryOfInertia.ConstantsGraph
 import TheoryOfInertia.EchoImpedance
 import TheoryOfInertia.EchoContactHistory
+import TheoryOfInertia.HelicalShells
 import TheoryOfInertia.NucleonExchange

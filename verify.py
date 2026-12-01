@@ -33,6 +33,7 @@ def source_manifest() -> dict[str, str]:
         FORMAL / "lean-toolchain", FORMAL / "lakefile.toml", FORMAL / "lake-manifest.json",
         ROOT / "verify.py", ROOT / "verify_phase_dimension.py",
         ROOT / "physics/derive_fundamental_ratios.py", ROOT / "physics/echo_impedance.py",
+        ROOT / "physics/helical_shells.py", ROOT / "physics/coulomb_shells.py",
         ROOT / "physics/echo_contacts.py", ROOT / "physics/nucleon_holds.py", ROOT / "physics/reciprocal_clocks.py",
         ROOT / "checks/models/relational-exchange.maude",
     ]
@@ -188,6 +189,8 @@ def check_fundamental_ratios(report):
 import TheoryOfInertia.EchoImpedance
 import TheoryOfInertia.NucleonExchange
 import TheoryOfInertia.ReciprocalClock
+import TheoryOfInertia.CoulombShells
+import TheoryOfInertia.HelicalShells
 import Lean.Data.Json
 open TheoryOfInertia
 #eval IO.println (Lean.toJson (measuredRatios.map fun v => Lean.Json.arr #[
@@ -208,8 +211,16 @@ open TheoryOfInertia
   let jet := reciprocalClockJet 1
   return (Lean.Json.arr #[Lean.toJson samples, Lean.toJson intervals,
     Lean.toJson ([jet.1,jet.2.1,jet.2.2].map toString), Lean.toJson (toString (3+4-2*jet.2.2))]).compress)
+#eval IO.println (Lean.Json.arr #[
+  Lean.toJson ([false,true].map fun b => toString (preparedShellEscape (false,true,false) (false,false,true) b)),
+  Lean.toJson ([1,2,3,4].map fun n => 2 * orbitalCount n),
+  Lean.toJson ([0,1,2].map fun j => toString (coulombCoefficient 3 0 j)),
+  Lean.toJson ([0,1,2].map fun j => toString (polarCoefficient 0 2 j)),
+  Lean.toJson ([3,9].map fun half =>
+    let moved := movePairsRight half (List.replicate half [false,true]).flatten
+    [sharedClockInterval (ownerLoads false moved), sharedClockInterval (ownerLoads true moved)])]).compress
 """)
-    readings, mechanical, clock_results = map(json.loads, measured.stdout.splitlines())
+    readings, mechanical, clock_results, shell_results = map(json.loads, measured.stdout.splitlines())
     test = json.loads(invoke([sys.executable, "physics/derive_fundamental_ratios.py", "--json"], cwd=ROOT).stdout)
     if {r[0] for r in readings} != set(REFERENCES):
         raise RuntimeError("Lean and the comparator cover different measurements")
@@ -233,8 +244,17 @@ open TheoryOfInertia
             or list(map(Fraction, jet)) != list(map(Fraction, clock["measured_clock_coefficients"]))
             or Fraction(coefficient) != Fraction(test["isotropic_orbits"]["balanced_ports_linear_hop"]["rest_radial"][2])):
         raise RuntimeError("Bilateral clock counts, orbital coefficient, or port-loaded periods differ")
+    escape_shares, capacities, radial, polar, limits = shell_results
+    atom = test["coulomb_shells"]
+    if (list(map(Fraction, escape_shares)) != [Fraction(test["helical_shells"]["1"][rule]["escape"])
+                                               for rule in ("reoffer", "both_faces")]
+            or capacities != atom["capacities"]
+            or list(map(Fraction, radial)) != list(map(Fraction, atom["radial_3s"]))
+            or list(map(Fraction, polar)) != list(map(Fraction, atom["polar_3d_m0"]))
+            or limits != [row["saturated"] for row in clock["layer_readings"]]):
+        raise RuntimeError("The transported sheet, orbital coefficients or clock endpoints differ")
     report["fundamental_ratios"] = test
-    print("PASS: exact return, phase-gated shell, bilateral clock and loaded nucleon experiments; CODATA intervals agree with Lean", flush=True)
+    print("PASS: exact shell routing, Coulomb modes, clock and nucleon readouts agree with Lean; CODATA intervals cross-checked", flush=True)
 
 
 def main():
