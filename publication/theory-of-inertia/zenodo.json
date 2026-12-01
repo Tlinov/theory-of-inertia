@@ -22,5 +22,5 @@
     "continued-fraction constants",
     "memory and continuation"
   ],
-  "notes": "Includes the English manuscript (theory-of-inertia-en.pdf, Theory of Inertia), the Russian manuscript (theory-of-inertia-ru.pdf, Теория инерции), and the reproducible source archive (theory-of-inertia-source.tar.gz) with 34 Lean 4 modules (905 verified theorems)."
+  "notes": "Includes the English manuscript (theory-of-inertia-en.pdf, Theory of Inertia), the Russian manuscript (theory-of-inertia-ru.pdf, Теория инерции), and the reproducible source archive (theory-of-inertia-source.tar.gz) with Lean 4 sources and the complete theorem audit (checks/evidence/formal-results.json)."
 }

@@ -30,8 +30,13 @@ def verify_provenance() -> dict:
         raise RuntimeError(f"Formal verification status is {receipt.get('status')!r}, expected 'passed'")
     proofs = receipt.get("proofs", {})
     theorems = proofs.get("theorems", {})
-    if len(theorems) != 905:
-        raise RuntimeError(f"Expected 905 verified theorems in TheoryOfInertia, found {len(theorems)}")
+    audited_names = {line.removeprefix("#print axioms ") for line in
+                     (ROOT / "formal/Audit.lean").read_text().splitlines() if line.startswith("#print axioms ")}
+    if not theorems or set(theorems) != audited_names:
+        raise RuntimeError("The receipt must cover every declaration in the formal audit")
+    modules = {str(p.relative_to(ROOT)) for p in (ROOT / "formal/TheoryOfInertia").glob("*.lean")}
+    if not modules or not modules.issubset(receipt["source_sha256"]):
+        raise RuntimeError("The receipt is missing formal module hashes")
     if proofs.get("custom_axioms") != [] or proofs.get("native_proof_shortcuts") is not False:
         raise RuntimeError("Unexpected axioms or native_decide shortcuts in receipt")
     for rel_path, expected_hash in receipt["source_sha256"].items():
@@ -83,6 +88,7 @@ def build_archive(receipt: dict) -> Path:
         "06_Система_физических_величин_и_вложенных_отношений.md",
         "phase-dimension-selection.md",
         "lean-proof-program.md",
+        "period-bridge-results.md",
         "checks/evidence/formal-results.json",
         "checks/evidence/lean-axioms.txt",
     ):
@@ -106,8 +112,9 @@ def build_archive(receipt: dict) -> Path:
         "- English manuscript (PDF & LaTeX): `publication/theory-of-inertia/theory-of-inertia-en.pdf`, `publication/theory-of-inertia/manuscript-en.tex`\n"
         "- Russian manuscript (PDF & LaTeX): `publication/theory-of-inertia/theory-of-inertia-ru.pdf`, `publication/theory-of-inertia/manuscript-ru.tex`\n"
         "- Zenodo metadata: `publication/theory-of-inertia/zenodo.json`\n"
-        "- Formal Lean 4 package (`34` modules, `905` verified theorems): `formal/TheoryOfInertia/`\n\n"
-        "Offline verification:\n\n"
+        f"- Formal Lean 4 package ({len(receipt['proofs']['theorems'])} verified declarations): "
+        "`formal/TheoryOfInertia/`\n\n"
+        "Offline verification requires Python, the pinned Lean toolchain, a C compiler and calc with Maude.\n\n"
         "```sh\n"
         "cd formal && lake --wfail build && lake env lean -DwarningAsError=true Audit.lean\n"
         "cd .. && python3 verify_phase_dimension.py && python3 verify.py\n"
@@ -153,7 +160,7 @@ def main() -> int:
     verify_provenance()
     print(
         f"PASS: Built theory-of-inertia-en.pdf, theory-of-inertia-ru.pdf, and {archive.name} "
-        f"({archive.stat().st_size} bytes; 905 Lean 4 theorems verified)."
+        f"({archive.stat().st_size} bytes; {len(receipt['proofs']['theorems'])} Lean 4 theorems verified)."
     )
     return 0
 

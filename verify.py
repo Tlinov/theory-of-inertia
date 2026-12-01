@@ -39,6 +39,11 @@ def source_manifest() -> dict[str, str]:
     ]
     sources += list((ROOT / "tests").glob("*.py"))
     sources += [ROOT / name for name in (
+        "physics/__init__.py", "physics/period_fabric.py", "physics/return_geometry.py",
+        "physics/collective_period.py", "physics/collective_experiment.py", "physics/seam_returns.py",
+        "physics/energy_period.py", "physics/energy_observer.py", "physics/energy_network.py",
+        "physics/work_experiment.py", "physics/run_contact_gravity.py", "physics/run_scale_closure.py",
+        "checks/verify_compiled_returns.py",
         "physics/continuation_core.py", "physics/return_forms.py", "physics/continuation_clocks.py",
         "physics/active_returns.py", "physics/active_return_forms.py", "physics/active_return_clocks.py",
         "physics/active_return_experiments.py", "checks/models/oriented-return.maude",

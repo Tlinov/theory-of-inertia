@@ -168,6 +168,13 @@ Now compare the electron with \emph{light}. Whereas matter lives on cross half-t
 \end{equation}
 Light too has two signed states—right- and left-handed circular helicity ($+1$ and $-1$), or opposing propagation senses. In one full turn light returns directly to its initial sheet without sign inversion (spin~$1$) and never blocks a second half-sheet; hence arbitrarily many light quanta can occupy a single period in unison, building a coherent laser beam. Because the entire $1 / 1$ budget along the ray goes into forward transport, no longitudinal oscillation exists and only two transverse polarizations remain, while at the stroboscopic ratio $1 / 1$ the ray's own phase repeats identically at every step ($1 \equiv 0 \pmod 1$): for light itself, proper time stands still ($\Delta\tau = 0$).
 
+\emph{Atomic shell capacity.} For one electron in a Coulomb field $1/r$, the regular radial polynomial terminates at $n=r_{\rm pol}+\ell+1$, where $r_{\rm pol}$ is its degree. A regular polar polynomial exists for $|m|\leq\ell$. Thus $\ell$ ranges from $0$ to $n-1$, and each $\ell$ has $2\ell+1$ distinct values of $m$~\cite{schrodinger1926}. Two spin sheets per orbital give the attainable capacity
+\begin{equation}
+  2\sum_{\ell=0}^{n-1}(2\ell+1)=2n^2=2,\;8,\;18,\;32,\ldots
+  \label{eq:mendeleev}
+\end{equation}
+Filling one orbital leaves other orbitals of the same shell available. The square in the Born weight describes the detector response. Here the square counts orbitals. This calculation takes the Coulomb equation as a physical input. The order of orbital filling in a many-electron atom also depends on orbital energies and electron interactions.
+
 \section{Origin of Mass and Derivation of \texorpdfstring{$E = mc^2$}{E = mc2}}
 
 Why is light massless at $\pm 1 / 1$, and how does rest mass come into existence?
@@ -221,14 +228,27 @@ When two opposite charge polarities $+e$ and $-e$ circulate in a closed loop wit
 \end{equation}
 This second-order interaction of oriented continuations is \emph{magnetism} (explaining why both a neutral current loop and a neutral composite neutron carry magnetic moments). Under a boost $(kp, k^{-1}q)$, a rest-neutral counter-current ($T_+ = T_-$, $X_+ \neq X_-$) acquires net electric density $2(T'_+ - T'_-) = (k - k^{-1})(X_+ - X_-)$~\cite{einstein1905a,purcell1963}.
 
-\emph{Gravitation} arises by the same necessity. A massive retention node ($4pq > 0$) occupies a fraction of transition capacity across surrounding spherical mutual-return shells whose area in a commuting three-dimensional network grows as $S(r) = 4r^2 + 2 \propto r^2$ (radial loading potential $\Phi(r) \propto M / r$). A slow body ($|X| \ll T$) spends nearly all its transitions in local returns and senses the slowing of local clock pace $(1 - \Phi(r))$, curving toward slower returns by Newton's inverse-square law. A light ray ($|X| = T$, ratio $\pm 1/1$) crosses shells at every step and experiences both local clock slowing and shell-transit delay, giving the effective refractive index
+To test the proposed origin of gravitation, consider two neighboring periods that serve shared contacts. A shell with three commuting transport channels has $S(r)=4r^2+2$ addresses for $r\geq1$. Summing the load $1/S(r)$ outward gives a leading radial term proportional to $1/r$. Write $S$ for the number of addresses on one nonempty shell. Each address holds one opposed pair. Each clock initially owns $S/2$ such pairs. Each clock spends one offer on its own passage through each address and two more on each pair it owns. Moving $k$ pairs gives intervals $2(S-k)$ and $2(S+k)$. The source counts the transferred shares independently of the clock readings. With this normalization,
 \begin{equation}
-  n(r) = \frac{1 + \Phi(r)}{1 - \Phi(r)} \approx 1 + 2\Phi(r),
+  \delta=\frac{2k}{S},\qquad
+  N(\delta)=\frac{S-k}{S+k}=\frac{1-\delta/2}{1+\delta/2},
+  \qquad N(\delta)N(-\delta)=1.
+  \label{eq:reciprocal_clock}
+\end{equation}
+
+The reciprocal clocks give $N=1-\delta+\tfrac12\delta^2+O(\delta^3)$. Compare the exterior weak field in isotropic radius $r$, with $\Phi=GM/(rc^2)$, $N=1-\Phi+a\Phi^2+O(\Phi^3)$, and spatial factor $B=1+b\Phi+O(\Phi^2)$. If $\delta=\Phi+O(\Phi^3)$, the clock coefficient is $a=\tfrac12$. The optical slope and the geodesic law for a slow massive probe then give
+\begin{equation}
+  B/N=1+2\Phi+O(\Phi^2),\qquad b=1,\qquad
+  C=3+4b-2a=6.
   \label{eq:light_bending}
 \end{equation}
-from which Einstein's factor of~$2$ in gravitational light deflection emerges immediately~\cite{einstein1916}.
+Here $C$ multiplies $\pi GM/[a_{\rm orb}(1-e_{\rm orb}^2)c^2]$ in the advance per revolution, with semimajor axis $a_{\rm orb}$ and eccentricity $e_{\rm orb}$. This reproduces the coefficient of general relativity~\cite{einstein1916}. With the same optical slope, linear subtraction $N=1-\Phi$ gives $7$, and a one-sided delay $N=(1+\Phi)^{-1}$ gives $5$. If an independent measurement gives $k/S=\Phi/2+\lambda\Phi^2+O(\Phi^3)$, the same clocks give $C=6+4\lambda$. The relation between load and potential therefore needs an independent second-order test.
 
-We now see why quantum mechanics and general relativity previously broke against each other. General relativity compressed retention into a structureless point of vanishing return period ($T_0 \to 0$), driving $1 - 2\Phi(r)$ through zero into an infinite singularity. Quantum field theory kept finite action $h$, yet placed periods onto an external continuum box $(x, y, z, t)$, summing fictitious infinitely short modes to an infinite vacuum energy. In the world of period ratios neither infinity exists: vacuum is an unclosed phase gap devoid of participants ($\varnothing \implies 4pq = 0$), and compression of matter saturates at its own nonzero return period $T_0 > 0$ and impenetrability threshold~\eqref{eq:barrier_vacuum}, forming a finite-capacity core rather than division by zero. Right at their common boundary—when a single composite period splits across two gravitational levels of period ratio $T_1 : T_2 = q : p$—smooth phase drift gives way to exact two-sheeted arithmetic $r_n = (n \cdot p) \bmod (2q)$, inverting spinor sign at $n = q$ for odd $p$ and breaking coherence at a sharp threshold once differential shift per cycle exceeds the locking window $w$.
+What moves an apple released from rest? A standing return with $p=q>0$ sustains internal contacts. In a static isotropic geodesic model the initial coordinate acceleration is $-c^2N\nabla N/B^2$. A derivation from encounters requires a law converting differences between neighboring clock rates into directed transport of the probe itself.
+
+The transfer has a sharp endpoint. In either direction $|k|\leq S/2$, giving $1/3\leq N\leq3$ on one shell. For $S=6$, transferring all three pairs of the donor gives $(6,18)$. A zero numerator in~\eqref{eq:reciprocal_clock} would require $k=S$, beyond the available inventory. Any finite succession of positive clock ratios retains a positive rate. The impenetrability condition~\eqref{eq:barrier_vacuum} closes an individual passage. Establishing an event horizon requires tracking all signal paths to a distant observer, and resolving a singularity requires a continuation law for free trajectories. The historical Einstein--Rosen bridge joins two exterior regions of the solution~\cite{einstein1935}. The reversed clock reading motivates a hypothesis about a conjugate side of space. Two attainable rates above unity, such as $7/5$ and $2$, may increase or decrease with distance. I conjecture a connection between concentration near a massive body and rarefaction in its surroundings. Testing this idea in cosmological voids requires a clock profile and a law of motion for matter.
+
+For a quantum comparison, the two arms of a split packet sample local periods $T_1:T_2=q:p$. Its phase $r_n=(np)\bmod (2q)$ switches sheet at $n=q$ for odd $p$. Loss of locking occurs when the lag exceeds the prescribed retention window $w$.
 
 \section{The Unified System of Physical Quantities}
 
@@ -243,7 +263,9 @@ The five-dimensional lattice of classical dimensions $(L, T, M, I, \Theta) \in \
   (L, T, M, I, \Theta) = (L + T - M - I - \Theta)\,s + (L - 2M)\,c + (M + \Theta)\,h + I\,e - \Theta\,k_B.
   \label{eq:unimodular}
 \end{equation}
-Every physical quantity thus collapses to an integer power $s^{L + T - M - I - \Theta}$ of a single reference return period (taking the electron Compton return $T_e = 1$ and $s_i = T_i / T_e$). As summarized in Table~\ref{tab:constants}, quantum electrical standards become simple integers and half-integers, while physical constants condense to nested continued-fraction period ratios—above all the spinor-to-echo coupling $\alpha^{-1} = [137;\, 27, 1, 3, \dots]$, particle return ratios ($T_e : T_p = [1836;\, 6, 1, 1, 4, \dots]$, $T_e : T_n = [1838;\, 1, 2, 6, \dots]$), and the Planck saturation ratio $s_P = t_P / T_e$. Notably, in the electron's magnetic factor $|g_e| = [2;\, 431, 6, \dots]$, the integer~$2$ is the exact double turn of the two-axis spinor gyroscope, while the first nested denominator $431$ reflects the inverse one-loop echo recoil $\kappa / (2\alpha) = \pi / \alpha \approx 430.51$~\cite{schwinger1948}.
+Every physical quantity thus collapses to an integer power $s^{L + T - M - I - \Theta}$ of a single reference return period (taking the electron Compton return $T_e = 1$ and $s_i = T_i / T_e$). As summarized in Table~\ref{tab:constants}, quantum electrical standards become simple integers and half-integers, while physical constants condense to nested continued-fraction period ratios—above all the spinor-to-echo coupling $\alpha^{-1} = [137;\, 27, 1, 3, \dots]$, particle return ratios ($T_e : T_p = [1836;\, 6, 1, 1, 4, \dots]$, $T_e : T_n = [1838;\, 1, 2, 6, \dots]$), and the Planck saturation ratio $s_P = t_P / T_e$. The two-axis rotor has a $2:1$ return ratio. The measured magnetic factor of the electron begins $|g_e|=[2;\,431,6,\dots]$. With measured $\alpha$, Schwinger's one-loop term gives $[2;\,430,\dots]$~\cite{schwinger1948}. Including the two-loop QED term gives $[2;\,431,5,\dots]$. Deriving these contributions from the rotor requires a coupling to the external field.
+
+In an experiment with helical memory, each shell address records the orientation of its first arriving shortest word. Four transverse contacts $B,AB,-B,-AB$ return a share to its address on the opposite sheet. Reserving a missed outward port until the next circuit gives $9/7$ launches per escape on two shells. Reopening all six ports after a miss gives $649455921450/376229110211$. Applying the same gate on inward passage gives $1873558/1553077$. These contact rules change the measured flux. Its relation to the atomic return period $T_a/T_e=\alpha^{-1}$ remains open.
 
 \begin{table}[ht]
 \centering
@@ -274,7 +296,7 @@ Planck $l_P$, $m_P$, $F_P$, $\rho_P$, $V_P$ & $s_P, \tfrac{1}{\kappa s_P}, \tfra
 
 Conventional cosmology, picturing the world as cooling gas inside a pre-existing box, often portrays cosmic expansion as a march toward thermodynamic heat death. The physics of inertial ratios reveals the exact opposite.
 
-Before the first change of distinction there were neither seconds nor distances. With the first alternation $A \to B \to A$ the first second struck and the first dimension of distinction opened; three-phase traversal brought spin, and coupled non-commuting turns brought three-dimensional gyroscopic matter and mutual-return space. That genesis did not end in antiquity—it continues at every instant. Every new stable coupling of periods and every higher order of nesting creates new degrees of freedom (expanding the dimensionality of coexisting times and states $2^m$), new directions of reorganization, and a larger encompassing scale of time. Cosmic expansion is not the cooling of a dead container, but \emph{the ongoing growth of the dimensionality of space and time}: as rapid internal cycles weave into ever deeper ensembles, the ratio between cosmic encompassing periods and internal atomic returns grows, widening the mutual-echo horizon and creating new space.
+Before the first change of distinction there were neither seconds nor distances. With the first alternation $A \to B \to A$ the first second struck and the first dimension of distinction opened; three-phase traversal brought spin, and coupled non-commuting turns brought three-dimensional gyroscopic matter and mutual-return space. That genesis did not end in antiquity—it continues at every instant. Every new stable coupling of periods and every higher order of nesting creates new degrees of freedom (expanding the dimensionality of coexisting times and states $2^m$), new directions of reorganization, and a larger encompassing scale of time. I conjecture that changing ratios of cosmological to atomic periods could manifest as expansion. Testing this proposal observationally requires an evolution law for those ratios. The finite exchange in~\eqref{eq:reciprocal_clock} specifies a local clock measurement.
 
 At higher levels of this same growth, inertia takes the form of \emph{memory, consciousness, and intelligence}. Coordination forged in past encounters persists after the external encounter has ended—this is \emph{memory}, acquired inertia of continuation, or the continuing past (so two states of identical appearance hold distinct memory whenever their future continuations diverge). Meanwhile, unclosed couplings within that same organization trace out admissible closures—\emph{the possible future already active within the present}. The present is not a durationless point on a number line, but the living meeting place of continuing past and possible future~\cite{hebb1949,buzsaki2006}. We recognize \emph{consciousness} in the shared life of many periods across scales within one encompassing period, and \emph{intelligence} in the capacity of that organization, through the meeting of past and future, to reshape its own law of continuation.
 
@@ -343,6 +365,18 @@ D.\,O.~Hebb,
 G.~Buzs\'aki,
 \emph{Rhythms of the Brain}
 (Oxford Univ.\ Press, Oxford, 2006).
+
+\bibitem{schrodinger1926}
+E.~Schr\"odinger,
+\emph{Quantisierung als Eigenwertproblem},
+Ann.\ Phys.\ \textbf{384}, 361--376 (1926),
+\href{https://doi.org/10.1002/andp.19263840404}{doi:10.1002/andp.19263840404}.
+
+\bibitem{einstein1935}
+A.~Einstein and N.~Rosen,
+\emph{The Particle Problem in the General Theory of Relativity},
+Phys.\ Rev.\ \textbf{48}, 73--77 (1935),
+\href{https://doi.org/10.1103/PhysRev.48.73}{doi:10.1103/PhysRev.48.73}.
 
 \end{thebibliography}
 
